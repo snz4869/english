@@ -43,6 +43,10 @@ npm run build
 npm run preview
 ```
 
-## Deploy to GitHub Pages
+## Deploy to Vercel
 
-A GitHub Actions workflow (`.github/workflows/deploy.yml`) is included. Enable **Settings → Pages → Source: GitHub Actions** on GitHub and every push to `main` automatically deploys SpeakFlow live.
+This repo is pre-configured for **Vercel** via `vercel.json` (Vite framework preset, Edge CDN caching for `/data/*.json`, and SPA rewrites).
+
+1. Open [vercel.com/new](https://vercel.com/new) and import `snz4869/english`.
+2. Keep the auto-detected **Vite** settings (`npm run build` → `dist`) and click **Deploy**.
+3. Every `git push` to `main` automatically updates your live app over HTTPS (which also enables browser microphone features on mobile & desktop).
