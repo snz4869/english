@@ -1,0 +1,2794 @@
+[
+  {
+    "id": "gram-01",
+    "title": "Gonna, Wanna, Gotta & Everyday Reductions",
+    "category": "Spoken Flow",
+    "tagline": "Biar ngomong nggak kedengaran patah-patah kayak baca subtitle satu per satu.",
+    "whyItMatters": "Di kelas bahasa Inggris, kita diajarin melafalkan setiap kata dengan jelas seperti 'I am going to go'. Padahal dalam obrolan nyata, native speaker menyambung dan memendekkan kata-kata fungsi supaya ritme bicaranya mengalir cepat. Kalau kamu paham dan mulai pakai reduksi ini, kupingmu jadi lebih nyambung saat dengar film atau bule ngomong, plus ngomongmu langsung terdengar santai.",
+    "textbookVsNative": [
+      {
+        "textbook": "I am going to grab some coffee.",
+        "native": "I'm gonna grab some coffee.",
+        "meaningId": "Aku mau beli kopi bentar.",
+        "why": "'Going to' hampir selalu melebur jadi 'gonna' sebelum kata kerja, bikin kalimat jauh lebih ringan diucapin."
+      },
+      {
+        "textbook": "Do you want to hang out later?",
+        "native": "Wanna hang out later?",
+        "meaningId": "Mau nongkrong nanti?",
+        "why": "'Do you want to' sering dipangkas jadi 'wanna' di situasi santai karena konteksnya sudah jelas nanya lawan bicara."
+      },
+      {
+        "textbook": "I have got to head home now.",
+        "native": "I gotta head home now.",
+        "meaningId": "Aku harus pulang sekarang nih.",
+        "why": "'Have got to' disingkat jadi 'gotta'—lebih cepat dan terasa akrab dibanding 'I must go'."
+      },
+      {
+        "textbook": "What did you do last night?",
+        "native": "Whatcha do last night?",
+        "meaningId": "Semalam ngapain aja?",
+        "why": "Gabungan 'what did you' atau 'what are you' sering melebur jadi 'whatcha' saat ngobrol cepat."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Subject + 'm/'re/'s + gonna + [Verb 1]",
+        "explanationId": "Pakai 'gonna' hanya jika setelahnya ada kata kerja (verb). Jangan pakai 'gonna' sebelum nama tempat seperti 'I'm gonna Bali'!",
+        "examples": [
+          {
+            "en": "I'm gonna text him in a bit.",
+            "id": "Nanti bentar lagi aku chat dia."
+          },
+          {
+            "en": "It's gonna rain soon, look at those clouds.",
+            "id": "Bentar lagi kayaknya hujan deh, liat tuh awannya."
+          },
+          {
+            "en": "We're gonna order Thai food tonight.",
+            "id": "Malam ini kita mau pesen makanan Thailand."
+          }
+        ]
+      },
+      {
+        "formula": "Wanna + [Verb 1] / Gotta + [Verb 1]",
+        "explanationId": "'Wanna' untuk keinginan (want to), 'gotta' untuk keharusan (have got to). Di obrolan santai sama teman, 'I' di depan 'gotta' bahkan sering nggak diucapkan.",
+        "examples": [
+          {
+            "en": "Do you wanna split the bill?",
+            "id": "Mau patungan bayarnya?"
+          },
+          {
+            "en": "Sorry, gotta run—my meeting starts in five.",
+            "id": "Sori, aku harus cabut nih—rapatku mulai lima menit lagi."
+          },
+          {
+            "en": "You gotta try this cheesecake, it's insane.",
+            "id": "Kamu wajib coba cheesecake ini, enak parah."
+          }
+        ]
+      },
+      {
+        "formula": "[Verb/Modal] + 'a' (kinda, sorta, lemme, gimme)",
+        "explanationId": "Reduksi lain yang sering muncul setiap hari: 'let me' jadi 'lemme', 'give me' jadi 'gimme', 'out of' jadi 'outta'. Cocok banget buat obrolan kasual.",
+        "examples": [
+          {
+            "en": "Lemme check my calendar real quick.",
+            "id": "Bentar ya, aku cek jadwal dulu."
+          },
+          {
+            "en": "Gimme a second, I'm almost done.",
+            "id": "Tunggu bentar, dikit lagi kelar."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "I'm gonna to the mall.",
+        "natural": "I'm going to the mall. / I'm gonna go to the mall.",
+        "explanationId": "'Gonna' itu singkatan dari 'going to' (menuju kata kerja), bukan kata kerja pergi. Kalau tujuannya tempat, tetap pakai 'going to' atau tambahin 'go'."
+      },
+      {
+        "indoglish": "I wanna a cup of tea.",
+        "natural": "I want a cup of tea. / I wanna get a cup of tea.",
+        "explanationId": "'Wanna' sudah mengandung 'to', jadi nggak boleh langsung ketemu kata benda ('a cup of tea'). Harus ketemu kata kerja dulu."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Bilang ke teman: 'Bentar ya, aku mau ambil jaketku dulu.'",
+        "answerEn": "Hold on, I'm gonna grab my jacket first."
+      },
+      {
+        "promptId": "Tanya teman kantor dengan santai: 'Mau makan siang bareng nggak?'",
+        "answerEn": "Wanna grab lunch together?"
+      },
+      {
+        "promptId": "Pamit buru-buru: 'Sori banget, aku harus berangkat sekarang nih.'",
+        "answerEn": "So sorry, I gotta head out now."
+      }
+    ]
+  },
+  {
+    "id": "gram-02",
+    "title": "Softeners & Hedging (Kind of, Sort of, A bit, I guess)",
+    "category": "Tone & Nuance",
+    "tagline": "Cara menolak, mengkritik, atau bilang nggak yakin tanpa terdengar galak atau kaku.",
+    "whyItMatters": "Kalimat bahasa Inggris yang terlalu lurus seperti 'I don't like it' atau 'It is expensive' sering terdengar ketus buat telinga native, meski maksudmu baik. Di budaya obrolan bahasa Inggris, orang pakai 'softeners' buat memperhalus nada bicara biar tetap ramah dan diplomatis. Ini kunci biar kamu terdengar luwes dan punya social awareness.",
+    "textbookVsNative": [
+      {
+        "textbook": "This soup is too salty.",
+        "native": "This soup is a bit salty, actually.",
+        "meaningId": "Supnya agak keasinan sih ini.",
+        "why": "'A bit' langsung menurunkan nada komplain dari nyinyir jadi masukan yang santai dan sopan."
+      },
+      {
+        "textbook": "I disagree with your idea.",
+        "native": "I'm not really sure that'll work, to be honest.",
+        "meaningId": "Kayaknya aku kurang yakin ide itu bakal jalan sih.",
+        "why": "Jarang banget native bilang 'I disagree' di obrolan biasa; kalimat diperhalus lewat 'not really sure'."
+      },
+      {
+        "textbook": "I am tired.",
+        "native": "I'm kind of beat right now.",
+        "meaningId": "Aku agak capek sih sekarang.",
+        "why": "'Kind of' (atau diucapkan 'kinda') bikin pernyataan terasa lebih santai dan nggak terlalu dramatis."
+      },
+      {
+        "textbook": "Maybe we can go home now.",
+        "native": "We should probably head back, I guess.",
+        "meaningId": "Kayaknya kita udah bisa pulang deh sekarang.",
+        "why": "Menambahkan 'I guess' di akhir ngasih ruang buat lawan bicara setuju atau nolak tanpa rasa tertekan."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "kinda / sorta + [Adjective / Verb]",
+        "explanationId": "Artinya 'agak' atau 'semacam/kayak'. Dipakai saat kamu nggak mau terdengar terlalu ekstrem atau saat sesuatu susah dijelasin persisnya.",
+        "examples": [
+          {
+            "en": "The movie was kinda slow at first, but the ending was great.",
+            "id": "Filmnya agak lambat sih di awal, tapi ending-nya bagus."
+          },
+          {
+            "en": "I sorta forgot to reply to her message.",
+            "id": "Aku kayaknya agak lupa bales chat dia deh."
+          },
+          {
+            "en": "It's kinda awkward bringing that up now.",
+            "id": "Agak canggung sih kalau ngebahas itu sekarang."
+          }
+        ]
+      },
+      {
+        "formula": "a bit / a little bit + [Negative Adjective]",
+        "explanationId": "Paling aman dipakai sebelum kata sifat negatif (mahal, telat, berantakan, ribet) supaya komplainmu nggak terdengar judes.",
+        "examples": [
+          {
+            "en": "The price is a bit steep for me.",
+            "id": "Harganya agak kemahalan buatku."
+          },
+          {
+            "en": "I'm running a little bit behind schedule.",
+            "id": "Aku agak telat dikit dari jadwal nih."
+          }
+        ]
+      },
+      {
+        "formula": "[Statement], I guess / I suppose",
+        "explanationId": "Ditaruh di akhir atau awal kalimat saat kamu menyetujui sesuatu dengan setengah hati, ragu-ragu, atau ngajak orang lain berpendapat.",
+        "examples": [
+          {
+            "en": "Yeah, I guess we could try that place.",
+            "id": "Ya, kayaknya boleh juga sih kita coba tempat itu."
+          },
+          {
+            "en": "It makes sense, I guess.",
+            "id": "Masuk akal juga sih, kayaknya."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "Your room is very messy.",
+        "natural": "Your room is a bit messy, isn't it?",
+        "explanationId": "Langsung bilang 'very messy' terdengar menghakimi. Pakai 'a bit' biar nadanya lebih ringan dan bercanda."
+      },
+      {
+        "indoglish": "No, I don't want to.",
+        "natural": "I'm not really in the mood right now, maybe next time.",
+        "explanationId": "Menolak langsung dengan 'I don't want to' terdengar seperti anak kecil ngambek. Pakai softener supaya tetap akrab."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Bilang dengan halus kalau AC ruangan ini agak terlalu dingin.",
+        "answerEn": "It's a bit chilly in here, isn't it?"
+      },
+      {
+        "promptId": "Bilang kalau kamu agak bingung sama instruksi bosmu.",
+        "answerEn": "I'm kinda confused about the instructions."
+      },
+      {
+        "promptId": "Setuju ikut makan bakso meskipun sebenarnya kamu pengen yang lain.",
+        "answerEn": "Sure, bakso works for me, I guess."
+      }
+    ]
+  },
+  {
+    "id": "gram-03",
+    "title": "Natural Fillers That Buy You Thinking Time",
+    "category": "Spoken Flow",
+    "tagline": "Berhenti bilang 'eee...' atau bengong pas lagi mikir kata bahasa Inggris.",
+    "whyItMatters": "Saat otaknya masih menerjemahkan dari bahasa Indonesia, banyak learner terdiam lama atau bunyi 'ehhh... emmm...' yang bikin obrolan macet. Native speaker juga butuh waktu mikir kok, bedanya mereka mengisi jeda pakai filler yang terdengar alami. Dengan filler yang tepat, kamu tetap terlihat percaya diri sambil nyusun kalimat.",
+    "textbookVsNative": [
+      {
+        "textbook": "(Silence for 4 seconds) ... Yes, I went to Bali.",
+        "native": "Um, yeah, so I actually went to Bali last month.",
+        "meaningId": "Mm, iya, jadi sebenernya bulan lalu aku ke Bali.",
+        "why": "Kombinasi 'um, yeah, so' ngasih kamu 1–2 detik ekstra buat nyiapin cerita tanpa bikin suasana hening canggung."
+      },
+      {
+        "textbook": "Wait, let me think about the answer.",
+        "native": "Ooh, good question. Let's see...",
+        "meaningId": "Wah, pertanyaan bagus tuh. Bentar ya, coba aku inget...",
+        "why": "Memuji pertanyaan atau bilang 'let's see' jauh lebih natural daripada minta orang nunggu kamu mikir."
+      },
+      {
+        "textbook": "What is the word... ah, 'receipt'.",
+        "native": "What do you call it... oh yeah, a receipt.",
+        "meaningId": "Apa sih namanya... oh iya, struk.",
+        "why": "'What do you call it' atau 'how do you say' menjaga aliran bicara tetap hidup saat lupa kosakata."
+      },
+      {
+        "textbook": "In conclusion, it was fun.",
+        "native": "I mean, all in all, it was pretty fun.",
+        "meaningId": "Maksudku, secara keseluruhan sih seru banget.",
+        "why": "'In conclusion' itu bahasa esai/pidato. Di obrolan biasa, pakai 'I mean' atau 'so yeah'."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Let's see... / Let me think...",
+        "explanationId": "Pakai saat kamu lagi mengingat fakta, tanggal, nama orang, atau pilihan. Bikin kamu terkesan sedang fokus mencari info, bukan blank.",
+        "examples": [
+          {
+            "en": "Let's see... I think the last time I saw him was in May.",
+            "id": "Coba inget ya... kayaknya terakhir ketemu dia tuh bulan Mei deh."
+          },
+          {
+            "en": "Hmm, let me think—there's a great ramen spot near the station.",
+            "id": "Hmm, bentar mikir dulu—ada tempat ramen enak deket stasiun."
+          }
+        ]
+      },
+      {
+        "formula": "I mean, ... / You know, ...",
+        "explanationId": "'I mean' dipakai buat mengklarifikasi atau meluruskan maksud; 'you know' dipakai buat ngajak lawan bicara ngerasain konteks yang sama.",
+        "examples": [
+          {
+            "en": "It's expensive. I mean, it's worth it, just pricey.",
+            "id": "Mahal sih. Maksudku ya sepadan sama kualitasnya, cuma lumayan nguras kantong aja."
+          },
+          {
+            "en": "Traffic was crazy today—you know, Monday morning and all.",
+            "id": "Macetnya gila hari ini—tau sendiri lah ya, Senin pagi gitu."
+          },
+          {
+            "en": "I mean, I wouldn't say no to free pizza.",
+            "id": "Ya maksudku, siapa sih yang nolak pizza gratis."
+          }
+        ]
+      },
+      {
+        "formula": "So, basically... / The thing is...",
+        "explanationId": "Bagus banget buat merangkum penjelasan yang panjang supaya langsung masuk ke inti masalah.",
+        "examples": [
+          {
+            "en": "So, basically, we missed our flight by ten minutes.",
+            "id": "Jadi intinya, kita ketinggalan pesawat cuma selisih sepuluh menit."
+          },
+          {
+            "en": "The thing is, I already promised my mom I'd have dinner with her.",
+            "id": "Masalahnya tuh, aku udah janji makan malam sama ibuku."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "Wait, how to say...?",
+        "natural": "How do you say...? / What's the word for...?",
+        "explanationId": "Orang Indonesia sering langsung nerjemahin 'gimana bilang' jadi 'how to say'. Bentuk naturalnya pakai 'How do you say' atau 'What's the word for'."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Beli waktu mikir pas ditanya: 'Menurutmu film terbaik tahun ini apa?'",
+        "answerEn": "Ooh, tough one. Let me think... I'd probably go with..."
+      },
+      {
+        "promptId": "Lagi lupa kata bahasa Inggrisnya 'sedotan', tanya ke lawan bicara.",
+        "answerEn": "Uh, what do you call that thing you drink with? A straw, right?"
+      },
+      {
+        "promptId": "Jelasin inti masalah kenapa kamu nggak bisa ikut liburan.",
+        "answerEn": "The thing is, I can't take time off work that week."
+      }
+    ]
+  },
+  {
+    "id": "gram-04",
+    "title": "Casual Ellipsis: Dropping Words Natives Skip",
+    "category": "Natural Grammar",
+    "tagline": "Nggak semua kalimat harus lengkap S-P-O-K; di obrolan santai, yang penting jelas.",
+    "whyItMatters": "Buku grammar selalu menuntut kalimat utuh seperti 'Are you coming with us?' atau 'That sounds good to me'. Di percakapan sehari-hari, native speaker sering membuang subjek dan kata kerja bantu di awal kalimat kalau konteksnya sudah kelihatan. Tahu bagian mana yang boleh dipotong bikin gaya bicaramu langsung terdengar effortless.",
+    "textbookVsNative": [
+      {
+        "textbook": "Are you coming with us?",
+        "native": "You coming?",
+        "meaningId": "Ikut nggak?",
+        "why": "'Are' di awal pertanyaan yes/no sering hilang saat ngobrol langsung—tinggal naikin intonasi di akhir."
+      },
+      {
+        "textbook": "That sounds good to me.",
+        "native": "Sounds good!",
+        "meaningId": "Boleh banget / Oke tuh.",
+        "why": "Subjek 'That' hampir selalu dibuang di respon cepat seperti 'Sounds good', 'Looks great', 'Makes sense'."
+      },
+      {
+        "textbook": "Do you want some coffee?",
+        "native": "Want some coffee?",
+        "meaningId": "Mau kopi?",
+        "why": "'Do you' sering rontok kalau kita nawarin sesuatu secara langsung sambil megang barangnya."
+      },
+      {
+        "textbook": "Have you got a minute?",
+        "native": "Got a sec?",
+        "meaningId": "Ada waktu bentar?",
+        "why": "'Have you' dihilangkan dan 'minute' sering diganti 'sec' (second) biar makin santai."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "(Are) You + [Verb-ing / Adjective]?",
+        "explanationId": "Membuang 'Are' atau 'Do' di depan 'you' buat pertanyaan santai ke teman dekat atau rekan kerja yang akrab.",
+        "examples": [
+          {
+            "en": "You hungry? I'm about to order.",
+            "id": "Laper nggak? Aku mau pesen makan nih."
+          },
+          {
+            "en": "You heading out already?",
+            "id": "Udah mau pulang duluan?"
+          },
+          {
+            "en": "You kidding me right now?",
+            "id": "Seriusan nih? Nggak bercanda kan?"
+          }
+        ]
+      },
+      {
+        "formula": "(It/That) + [Sense Verb] + [Adjective]",
+        "explanationId": "Membuang 'It' atau 'That' di respon singkat pakai kata kerja indra: sounds, looks, feels, seems, tastes.",
+        "examples": [
+          {
+            "en": "Looks like it's gonna rain.",
+            "id": "Kayaknya mau hujan nih."
+          },
+          {
+            "en": "Tastes amazing! Did you make this?",
+            "id": "Enak banget! Kamu yang bikin?"
+          },
+          {
+            "en": "Makes total sense now.",
+            "id": "Oh, baru masuk akal sekarang."
+          }
+        ]
+      },
+      {
+        "formula": "(I) + [Short Verb Phrase]",
+        "explanationId": "Dalam chat atau obrolan cepat, 'I' dan auxiliary kadang juga hilang pada ungkapan rutin seperti 'Gotta go', 'Missed you', 'Wish I could'.",
+        "examples": [
+          {
+            "en": "Wish I could join, but I'm swamped today.",
+            "id": "Pengen banget ikut, tapi hari ini kerjaanku numpuk."
+          },
+          {
+            "en": "Just saw your text—on my way!",
+            "id": "Baru baca chat kamu—otw nih!"
+          }
+        ]
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Tanya teman yang baru bangun tidur: 'Udah enakan badannya?'",
+        "answerEn": "Feeling any better?"
+      },
+      {
+        "promptId": "Setuju sama usulan jam ketemuan dari teman.",
+        "answerEn": "Sounds good! See you at seven."
+      },
+      {
+        "promptId": "Tanya rekan kerja sebelum kamu bikin kopi: 'Mau kopi sekalian nggak?'",
+        "answerEn": "Want some coffee while I'm up?"
+      }
+    ]
+  },
+  {
+    "id": "gram-05",
+    "title": "Using 'Actually', 'Honestly' & 'To be fair' Naturally",
+    "category": "Tone & Nuance",
+    "tagline": "Biar nggak asal selipin 'actually' di semua kalimat sampai terdengar nyolot.",
+    "whyItMatters": "Banyak orang Indonesia pakai 'actually' terus-terusan buat terjemahin 'sebenernya'. Padahal kalau salah tempat, 'actually' bisa terdengar seperti mengoreksi orang lain dengan nada sok tahu. Mengerti beda tipis antara 'actually', 'honestly', dan 'to be fair' bikin argumenmu terdengar jauh lebih dewasa dan enak didengar.",
+    "textbookVsNative": [
+      {
+        "textbook": "Actually, my name is Andi. (saat kenalan biasa)",
+        "native": "Hi, I'm Andi.",
+        "meaningId": "Hai, aku Andi.",
+        "why": "Jangan pakai 'actually' kalau nggak ada hal yang perlu dikoreksi! 'Actually' cocok saat meluruskan salah paham."
+      },
+      {
+        "textbook": "To tell you the truth, I don't like horror movies.",
+        "native": "Honestly, I'm not huge on horror movies.",
+        "meaningId": "Jujur ya, aku nggak terlalu suka film horor.",
+        "why": "'To tell you the truth' terlalu panjang dan dramatis; 'honestly' lebih ringkas dan akrab."
+      },
+      {
+        "textbook": "On the other hand, the waiter was busy.",
+        "native": "To be fair, the place was packed.",
+        "meaningId": "Tapi wajar sih, tempatnya emang lagi rame banget.",
+        "why": "'To be fair' dipakai buat ngasih pembelaan yang adil biar diskusi tetap seimbang."
+      },
+      {
+        "textbook": "Surprisingly, it was really good.",
+        "native": "It was actually really good!",
+        "meaningId": "Eh, ternyata enak beneran lho!",
+        "why": "Di tengah atau akhir kalimat, 'actually' justru sering dipakai buat nunjukin kejutan positif."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Actually, [Correction] / [Subject + Verb] + actually + [Surprise]",
+        "explanationId": "Pakai 'actually' di depan kalau mau meralat atau nolak dengan halus; taruh di tengah/akhir kalau mau bilang 'eh ternyata di luar dugaan...'.",
+        "examples": [
+          {
+            "en": "Actually, we moved the meeting to Thursday.",
+            "id": "Eh sebenernya, rapatnya udah kita pindah ke hari Kamis."
+          },
+          {
+            "en": "I wasn't expecting much, but the ending was actually pretty cool.",
+            "id": "Awalnya nggak berharap banyak, tapi ternyata ending-nya keren juga."
+          }
+        ]
+      },
+      {
+        "formula": "Honestly, [Personal Opinion / Confession]",
+        "explanationId": "Pakai saat mau jujur soal perasaan, preferensi, atau pengakuan tanpa terdengar mengkritik orang lain.",
+        "examples": [
+          {
+            "en": "Honestly, I have no idea what he's talking about.",
+            "id": "Jujur nih, aku nggak ngerti sama sekali dia ngomongin apa."
+          },
+          {
+            "en": "I'm honestly so ready for the weekend.",
+            "id": "Jujur aku udah pengen banget weekend cepet dateng."
+          }
+        ]
+      },
+      {
+        "formula": "To be fair, [Balanced Reason]",
+        "explanationId": "Sering disingkat 'tbf' di chat. Dipakai buat ngeliat sisi lain dari suatu situasi biar nggak cuma nyalahin satu pihak.",
+        "examples": [
+          {
+            "en": "The food took forever, though to be fair, they were short-staffed.",
+            "id": "Makanannya lama banget datengnya, tapi wajar sih, mereka emang lagi kekurangan staf."
+          },
+          {
+            "en": "To be fair, I didn't remind him either.",
+            "id": "Adilnya sih, aku juga lupa ngingetin dia."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "Actually I want to go home because actually I'm sleepy.",
+        "natural": "Honestly, I think I'm gonna head home—I'm getting pretty sleepy.",
+        "explanationId": "Jangan pakai 'actually' berkali-kali dalam satu kalimat sebagai pengganti 'sebenernya'. Ganti pakai 'honestly' biar nadanya ramah."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Ralat teman yang ngira kamu tinggal di Jakarta, padahal di Bandung.",
+        "answerEn": "Actually, I live in Bandung now."
+      },
+      {
+        "promptId": "Bilang jujur kalau kamu lebih suka kerja dari kafe daripada di rumah.",
+        "answerEn": "Honestly, I focus way better at a café than at home."
+      },
+      {
+        "promptId": "Bela teman yang telat karena memang jalanan lagi banjir.",
+        "answerEn": "To be fair, half the streets were flooded this morning."
+      }
+    ]
+  },
+  {
+    "id": "gram-06",
+    "title": "Tag Questions That Sound Natural, Not Textbook",
+    "category": "Natural Grammar",
+    "tagline": "Berhenti pakai '..., ya kan?' jadi '...isn't it?' di semua kalimat.",
+    "whyItMatters": "Orang Indonesia sering banget pakai 'isn't it?' atau 'right?' di ujung semua kalimat sebagai terjemahan dari 'kan?'. Padahal di textbook pun ada aturan tag question seperti 'You like coffee, don't you?'—dan di obrolan nyata, intonasi justru yang paling menentukan apakah kamu beneran nanya atau cuma minta persetujuan!",
+    "textbookVsNative": [
+      {
+        "textbook": "You went to the party, didn't you? (intonasi naik kaku)",
+        "native": "You went to the party, right?",
+        "meaningId": "Kamu dateng ke pestanya kan?",
+        "why": "Di obrolan santai, 'right?' jauh lebih sering dipakai saat cuma mau konfirmasi cepat daripada ngitung auxiliary verb."
+      },
+      {
+        "textbook": "It is hot today, isn't it? (kaku kayak buku paket)",
+        "native": "Pretty hot today, huh?",
+        "meaningId": "Panas banget ya hari ini?",
+        "why": "Small talk soal cuaca atau suasana sering pakai 'huh?' atau 'isn't it?' dengan intonasi turun."
+      },
+      {
+        "textbook": "You don't eat pork, isn't it? (salah grammar)",
+        "native": "You don't eat pork, do you?",
+        "meaningId": "Kamu nggak makan babi, kan?",
+        "why": "Kalau kalimat depannya negatif ('don't'), tag question yang tepat wajib positif ('do you?'), bukan 'isn't it?'."
+      },
+      {
+        "textbook": "We should leave soon, shouldn't we?",
+        "native": "We should probably get going, yeah?",
+        "meaningId": "Kita udah bisa cabut nih kayaknya, ya?",
+        "why": "Selain 'right?', kata 'yeah?' di ujung kalimat terdengar sangat santai dan ramah."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "[Statement] + right? / yeah? / huh?",
+        "explanationId": "Jalan pintas paling natural buat ngobrol santai. Pakai 'right?' buat ngecek fakta, 'huh?' buat komen bareng (basa-basi), dan 'yeah?' buat ngajak setuju.",
+        "examples": [
+          {
+            "en": "Your brother works in Singapore, right?",
+            "id": "Kakakmu kerja di Singapura, kan?"
+          },
+          {
+            "en": "That presentation took forever, huh?",
+            "id": "Presentasinya lama banget ya tadi?"
+          },
+          {
+            "en": "Let's grab something quick, yeah?",
+            "id": "Kita beli makan yang cepet aja ya?"
+          }
+        ]
+      },
+      {
+        "formula": "[Negative Statement], + [Positive Auxiliary + Subject]?",
+        "explanationId": "Tag question klasik tetap kepakai banget buat kalimat negatif karena kedengaran sangat alami dan nggak bisa diganti 'right?' seenaknya.",
+        "examples": [
+          {
+            "en": "You haven't heard back from them yet, have you?",
+            "id": "Kamu belum dapet kabar dari mereka, ya?"
+          },
+          {
+            "en": "She didn't tell you about the change, did she?",
+            "id": "Dia nggak ngasih tau kamu soal perubahannya, ya?"
+          }
+        ]
+      },
+      {
+        "formula": "Intonation Rule: Falling vs Rising Tag",
+        "explanationId": "Kalau intonasi di tag turun (↘), kamu cuma basa-basi dan yakin lawan bicara bakal setuju. Kalau intonasi naik (↗), kamu beneran nggak yakin dan butuh jawaban.",
+        "examples": [
+          {
+            "en": "This place has the best noodles, doesn't it? (↘)",
+            "id": "Mie di sini emang paling juara ya. (yakin setuju)"
+          },
+          {
+            "en": "You're off tomorrow, aren't you? (↗)",
+            "id": "Besok kamu libur, kan? (beneran nanya)"
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "You live near here, isn't it?",
+        "natural": "You live near here, right? / You live near here, don't you?",
+        "explanationId": "'Isn't it?' cuma buat subjek 'it' atau situasi ('It's nice, isn't it?'). Jangan dipakai buat menggantikan semua 'kan?' dalam bahasa Indonesia."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Konfirmasi ke teman apakah dia alergi kacang atau nggak.",
+        "answerEn": "You're not allergic to peanuts, are you?"
+      },
+      {
+        "promptId": "Basa-basi sama rekan kerja soal hari Jumat yang terasa cepet banget.",
+        "answerEn": "Crazy how it's already Friday, huh?"
+      },
+      {
+        "promptId": "Pastikan ke teman kalau rapatnya jam dua siang.",
+        "answerEn": "The meeting's at two, right?"
+      }
+    ]
+  },
+  {
+    "id": "gram-07",
+    "title": "Talking About Future Plans Like a Native",
+    "category": "Natural Grammar",
+    "tagline": "Berhenti pakai 'I will' buat semua rencana masa depan—itu bikin kamu terdengar kayak robot.",
+    "whyItMatters": "Di sekolah kita diajari future tense = 'will'. Kenyataannya, native speaker jarang banget pakai 'will' buat cerita rencana akhir pekan atau jadwal yang sudah disiapkan! Mereka jauh lebih sering pakai 'be going to' atau bahkan Present Continuous ('I'm meeting...'). Membedakan ketiganya bikin niat dan kesiapanmu langsung kebaca jelas.",
+    "textbookVsNative": [
+      {
+        "textbook": "Tomorrow I will meet my friend at a café.",
+        "native": "I'm meeting a friend at a café tomorrow.",
+        "meaningId": "Besok aku ketemuan sama temen di kafe.",
+        "why": "Kalau janjiannya sudah fix (udah ada tempat/waktu/orangnya), native pakai Present Continuous ('I'm meeting')."
+      },
+      {
+        "textbook": "I will buy a new laptop next month.",
+        "native": "I'm gonna get a new laptop next month.",
+        "meaningId": "Bulan depan aku mau beli laptop baru.",
+        "why": "Untuk niat pribadi yang sudah dipikirin sebelumnya, pakai 'gonna' (going to), bukan 'will'."
+      },
+      {
+        "textbook": "Hold on, I am going to open the door. (padahal baru aja bel bunyi)",
+        "native": "Hold on, I'll get the door!",
+        "meaningId": "Bentar, biar aku yang bukain pintunya!",
+        "why": "Nah, di sinilah 'will' ('ll) bersinar: keputusan spontan detik itu juga, janji, atau tawaran bantu."
+      },
+      {
+        "textbook": "Next week I will fly to Bali.",
+        "native": "I'm flying to Bali next week.",
+        "meaningId": "Minggu depan aku terbang ke Bali.",
+        "why": "Tiket udah di tangan = rencana fix -> pakai 'I'm flying'."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "I'm + [Verb-ing] + [Future Time] (Arranged Plan)",
+        "explanationId": "Pakai untuk jadwal yang sudah dikunci: udah beli tiket, udah janjian sama orang, atau udah masuk kalender.",
+        "examples": [
+          {
+            "en": "We're having dinner with Sarah tonight.",
+            "id": "Malam ini kita makan malam bareng Sarah (udah janjian)."
+          },
+          {
+            "en": "I'm working from home this Friday.",
+            "id": "Jumat ini aku WFH."
+          }
+        ]
+      },
+      {
+        "formula": "I'm gonna + [Verb 1] (Intention)",
+        "explanationId": "Pakai untuk rencana atau niat yang sudah ada di kepalamu, walaupun tanggal atau detailnya belum dikunci mati.",
+        "examples": [
+          {
+            "en": "I'm gonna start hitting the gym again soon.",
+            "id": "Aku mau mulai nge-gym lagi nih bentar lagi."
+          },
+          {
+            "en": "Are you gonna tell him the truth?",
+            "id": "Kamu bakal bilang yang sebenernya ke dia?"
+          }
+        ]
+      },
+      {
+        "formula": "I'll + [Verb 1] (Spontaneous / Offer / Promise)",
+        "explanationId": "Pakai bentuk singkat ''ll' untuk keputusan spontan pas lagi ngobrol, nawarin bantuan, atau janji.",
+        "examples": [
+          {
+            "en": "Forgot your charger? No worries, I'll lend you mine.",
+            "id": "Lupa bawa charger? Tenang, aku pinjemin punyaku."
+          },
+          {
+            "en": "I'll text you as soon as I land.",
+            "id": "Nanti aku kabarin begitu mendarat."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "This weekend I will go to Bandung with my family.",
+        "natural": "We're going to Bandung this weekend. / I'm heading to Bandung with my family this weekend.",
+        "explanationId": "Karena rencana liburan keluarga biasanya udah direncanakan jauh-jauh hari, hindari 'I will go' biar nggak terdengar kayak keputusan mendadak."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Temanmu baru aja jatuhin pulpen, kamu spontan bilang bakal ngambilin.",
+        "answerEn": "Got it, I'll grab that for you."
+      },
+      {
+        "promptId": "Cerita ke teman kantor kalau besok sore kamu udah ada janji ketemu dokter gigi.",
+        "answerEn": "I'm seeing the dentist tomorrow afternoon."
+      },
+      {
+        "promptId": "Bilang kalau libur Lebaran nanti kamu berencana beresin kamar.",
+        "answerEn": "I'm gonna clean out my room over the holidays."
+      }
+    ]
+  },
+  {
+    "id": "gram-08",
+    "title": "Used To vs Would vs Be Used To in Real Stories",
+    "category": "Natural Grammar",
+    "tagline": "Jangan ketuker lagi antara kebiasaan masa lalu dan sudah terbiasa sekarang.",
+    "whyItMatters": "Tiga pola ini punya kata 'used' semua, makanya sering banget bikin learner Indonesia kepleset—misalnya bilang 'I used to wake up early' padahal maksudnya 'aku udah biasa bangun pagi sekarang'. Padahal kalau salah pilih, artinya langsung berubah 180 derajat antara dulu vs sekarang. Menguasai ketiganya bikin cerita masa lalumu jauh lebih kaya.",
+    "textbookVsNative": [
+      {
+        "textbook": "In the past, I lived in Surabaya.",
+        "native": "I used to live in Surabaya.",
+        "meaningId": "Dulu aku pernah tinggal di Surabaya (sekarang udah nggak).",
+        "why": "'Used to' langsung ngasih sinyal ke pendengar bahwa kondisi itu dulu terjadi, tapi sekarang sudah berakhir."
+      },
+      {
+        "textbook": "When I was a kid, I used to wake up early, and I used to play outside, and I used to eat snacks...",
+        "native": "When I was a kid, we'd always wake up early and play outside till dark.",
+        "meaningId": "Dulu pas kecil, kita tuh selalu bangun pagi terus main di luar sampe gelap.",
+        "why": "Dalam nostalgia, native mulai pakai 'used to' lalu lanjut pakai 'would' ('d) biar nggak ngulang-ngulang 'used to' terus."
+      },
+      {
+        "textbook": "I am usual to Jakarta traffic now.",
+        "native": "I'm used to Jakarta traffic by now.",
+        "meaningId": "Sekarang aku udah kebal/terbiasa sama macetnya Jakarta.",
+        "why": "Bukan 'usual to'! Untuk arti 'sudah terbiasa', pakainya 'be used to' + kata benda atau Verb-ing."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Subject + used to + [Verb 1] (Dulu pernah, sekarang nggak)",
+        "explanationId": "Bisa dipakai untuk kebiasaan maupun kondisi/keadaan di masa lalu (tinggal di mana, punya apa, sifat). Catatan: di kalimat tanya/negatif jadi 'did you use to' / 'didn't use to'.",
+        "examples": [
+          {
+            "en": "I used to drink three cups of coffee a day, now I'm down to one.",
+            "id": "Dulu aku sehari minum tiga gelas kopi, sekarang cuma satu."
+          },
+          {
+            "en": "Didn't you use to have long hair?",
+            "id": "Eh, bukannya dulu rambutmu panjang ya?"
+          }
+        ]
+      },
+      {
+        "formula": "When [past time], Subject + 'd (would) + [Verb 1]",
+        "explanationId": "Khusus untuk nostalgia kebiasaan atau aktivitas berulang di masa lalu (bukan keadaan seperti 'live' atau 'have'). Bentuk singkatnya selalu ''d'.",
+        "examples": [
+          {
+            "en": "Every Sunday, my dad would take us out for dim sum.",
+            "id": "Setiap Minggu, ayahku dulu suka ngajak kita makan dimsum."
+          },
+          {
+            "en": "Back in college, we'd stay up till 3 a.m. just talking.",
+            "id": "Pas kuliah dulu, kita sering begadang sampe jam 3 cuma buat ngobrol."
+          }
+        ]
+      },
+      {
+        "formula": "Subject + be/get + used to + [Noun / Verb-ing] (Terbiasa)",
+        "explanationId": "Artinya nggak kaget atau nggak merasa aneh lagi. 'Be used to' = udah biasa; 'get used to' = lagi proses membiasakan diri. Setelah 'to' wajib Noun atau Verb-ing!",
+        "examples": [
+          {
+            "en": "I'm still getting used to waking up at 5 a.m.",
+            "id": "Aku masih ngebiasain diri bangun jam 5 pagi nih."
+          },
+          {
+            "en": "Don't worry, you'll get used to the spicy food here.",
+            "id": "Tenang aja, nanti lama-lama kamu kebiasa kok sama makanan pedas di sini."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "I'm used to eat spicy food.",
+        "natural": "I'm used to eating spicy food.",
+        "explanationId": "Kalau ada 'am/is/are/get' di depan 'used to', maka 'to' di sini bukan to-infinitive—jadi kata kerja setelahnya wajib pakai -ing!"
+      },
+      {
+        "indoglish": "I use to wake up early every day. (maksudnya kebiasaan sekarang)",
+        "natural": "I usually wake up early every day.",
+        "explanationId": "'Used to' itu khusus masa lalu! Kalau kebiasaan yang masih kamu lakuin sekarang, pakainya 'usually' atau simple present biasa."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Bilang kalau kamu dulu benci alpukat, tapi sekarang malah suka banget.",
+        "answerEn": "I used to hate avocado, but now I love it."
+      },
+      {
+        "promptId": "Bilang ke bule kalau kamu sudah terbiasa sama cuaca panas.",
+        "answerEn": "I'm used to the hot weather."
+      },
+      {
+        "promptId": "Cerita kalau pas masih kecil, nenekmu selalu bikin kue tiap Lebaran.",
+        "answerEn": "When I was a kid, my grandma would always bake cookies for Eid."
+      }
+    ]
+  },
+  {
+    "id": "gram-09",
+    "title": "Polite Requests Without Sounding Robotic",
+    "category": "Tone & Nuance",
+    "tagline": "Minta tolong dengan sopan tanpa gaya surat resmi abad ke-19.",
+    "whyItMatters": "Learner sering terjebak di dua ekstrem: terlalu nyuruh kayak 'Give me the file' atau terlalu kaku kayak 'Could you kindly provide me with the file?'. Native speaker punya cara minta tolong yang sopan, hangat, dan santai sekaligus. Dengan pola yang pas, orang lain jauh lebih senang ngebantuin kamu.",
+    "textbookVsNative": [
+      {
+        "textbook": "Please send me the document.",
+        "native": "Could you send over the document when you get a chance?",
+        "meaningId": "Boleh tolong kirimin dokumennya nanti kalau sempet?",
+        "why": "'When you get a chance' bikin permintaan terdengar santai dan menghargai waktu lawan bicara."
+      },
+      {
+        "textbook": "Excuse me, may I sit here?",
+        "native": "Hey, mind if I grab this seat?",
+        "meaningId": "Permisi, boleh duduk di sini nggak?",
+        "why": "'Mind if I...' lebih luwes dan akrab di kafe atau ruang tunggu dibanding 'May I...'."
+      },
+      {
+        "textbook": "Can you help me take a photo?",
+        "native": "Any chance you could snap a quick photo for us?",
+        "meaningId": "Boleh minta tolong fotoin kita bentar nggak?",
+        "why": "'Any chance you could...' ngasih kesan sopan tanpa terdengar terlalu formal."
+      },
+      {
+        "textbook": "Do you mind to open the window? (salah grammar)",
+        "native": "Would you mind opening the window?",
+        "meaningId": "Keberatan nggak kalau jendelanya dibuka?",
+        "why": "Setelah 'mind' wajib pakai Verb-ing ('opening'), dan kalau setuju jawabnya 'Not at all!' atau 'Go ahead!', bukan 'Yes'!"
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Would you mind + [Verb-ing]? / Mind if I + [Verb 1]?",
+        "explanationId": "Sopan dan halus banget. Ingat jebakannya: kalau kamu nggak keberatan, jawabnya 'No, not at all' atau 'Sure, go ahead' (kalau jawab 'Yes', artinya kamu keberatan!).",
+        "examples": [
+          {
+            "en": "Would you mind turning the music down a little?",
+            "id": "Boleh tolong kecilin dikit nggak musiknya?"
+          },
+          {
+            "en": "Hey, mind if I borrow your pen for a sec?",
+            "id": "Eh, boleh pinjem pulpennya bentar nggak?"
+          }
+        ]
+      },
+      {
+        "formula": "Any chance + [you could / I could] + [Verb 1]?",
+        "explanationId": "Formula favorit native buat minta tolong atau minta izin yang agak besar karena kedengaran rendah hati dan nggak maksa.",
+        "examples": [
+          {
+            "en": "Any chance you could cover my shift on Friday?",
+            "id": "Kira-kira bisa gantian shift-ku hari Jumat nggak?"
+          },
+          {
+            "en": "Any chance we could push the call back 15 minutes?",
+            "id": "Bisa nggak ya call-nya dimundurin 15 menit?"
+          }
+        ]
+      },
+      {
+        "formula": "Could you do me a favor and + [Verb 1]?",
+        "explanationId": "Cara klasik tapi tetap hangat sebelum minta tolong teman atau rekan kerja.",
+        "examples": [
+          {
+            "en": "Could you do me a quick favor and check this email?",
+            "id": "Boleh minta tolong bentar nggak buat ngecek email ini?"
+          },
+          {
+            "en": "Could you grab me a bottle of water while you're there?",
+            "id": "Sekalian di sana, boleh tolong ambilin air mineral nggak?"
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "Please help me to check this.",
+        "natural": "Could you help me check this? / Mind taking a look at this?",
+        "explanationId": "Terjemahan langsung 'tolong bantu saya...' pakai 'Please help me...' sering terdengar kayak perintah di telinga native. Pakai pertanyaan 'Could you...' jauh lebih sopan."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Minta tolong orang asing di meja sebelah buat jagain laptopmu 2 menit pas ke toilet.",
+        "answerEn": "Excuse me, would you mind watching my laptop for just two minutes?"
+      },
+      {
+        "promptId": "Tanya ke teman apakah dia bisa jemput kamu di stasiun nanti malam.",
+        "answerEn": "Hey, any chance you could pick me up from the station tonight?"
+      },
+      {
+        "promptId": "Minta rekan kerja ngirim link Zoom kalau dia udah senggang.",
+        "answerEn": "Could you send me the Zoom link when you get a chance?"
+      }
+    ]
+  },
+  {
+    "id": "gram-10",
+    "title": "Casual Past Storytelling (Using Present Tense for Drama)",
+    "category": "Spoken Flow",
+    "tagline": "Cara bercerita kejadian kemarin biar pendengarmu serasa ikut ada di TKP.",
+    "whyItMatters": "Saat bercerita kejadian lucu atau menegangkan di masa lalu, kita sering sibuk mikir Verb 2 sampai ceritanya jadi kaku dan datar. Padahal native speaker sering pindah ke Present Tense di bagian klimaks cerita—persis seperti orang Indonesia bilang 'terus tiba-tiba dia datang nih...'. Ini bikin ceritamu terasa hidup, cepat, dan dramatis!",
+    "textbookVsNative": [
+      {
+        "textbook": "Yesterday I walked into the room and saw my boss, and he said...",
+        "native": "So yesterday I walk into the room, right? And my boss is just standing there, and he goes...",
+        "meaningId": "Jadi kemarin aku masuk ruangan kan? Eh bosku lagi berdiri di situ, terus dia bilang...",
+        "why": "Memakai present tense ('walk', 'is standing', 'goes') membawa pendengar masuk ke momen kejadian secara real-time."
+      },
+      {
+        "textbook": "Then I thought, 'Oh no, I forgot my wallet.'",
+        "native": "And I'm like, 'Oh crap, I left my wallet at home.'",
+        "meaningId": "Terus aku dalem hati kayak, 'Waduh, dompetku ketinggalan di rumah.'",
+        "why": "'I'm like...' adalah cara paling populer buat ngutip ucapan maupun isi pikiran sendiri pas bercerita."
+      },
+      {
+        "textbook": "Suddenly, the dog ran toward me.",
+        "native": "Out of nowhere, this huge dog just starts running straight at me.",
+        "meaningId": "Tiba-tiba aja nih anjing gede langsung lari ke arahku.",
+        "why": "'Out of nowhere' + 'starts running' bikin efek kejutan yang jauh lebih seru."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "So [Past Time], I + [Present Verb], right? And then...",
+        "explanationId": "Buka cerita dengan keterangan waktu lampau ('yesterday', 'last week'), lalu lanjutkan aksi beruntun pakai Present Tense di bagian serunya.",
+        "examples": [
+          {
+            "en": "So last night I open the fridge, and there's literally nothing inside.",
+            "id": "Jadi semalem aku buka kulkas nih, dan isinya bener-bener kosong melompong."
+          },
+          {
+            "en": "We're sitting on the train, minding our own business, and this guy starts singing out loud.",
+            "id": "Kita lagi duduk santai di kereta nih, eh tiba-tiba orang ini mulai nyanyi kenceng banget."
+          }
+        ]
+      },
+      {
+        "formula": "[Subject] + goes / 's like + \"[Quote / Reaction]\"",
+        "explanationId": "Dalam storytelling santai, 'he said' sering diganti 'he goes' atau 'he's like'. 'Be like' bahkan bisa dipakai buat menirukan ekspresi wajah atau pikiran!",
+        "examples": [
+          {
+            "en": "I ask for a discount and the cashier goes, 'Nice try, buddy.'",
+            "id": "Aku minta diskon terus kasirnya bilang, 'Boleh juga usahanya, Mas.'"
+          },
+          {
+            "en": "She saw my haircut and she was just like, 'Whoa, what happened?'",
+            "id": "Dia liat potongan rambutku terus reaksinya kayak, 'Waduh, kenapa tuh?'"
+          }
+        ]
+      },
+      {
+        "formula": "Long story short, [Ending]",
+        "explanationId": "Frasa penyelamat kalau ceritamu kepanjangan dan kamu pengen langsung loncat ke ending yang paling lucu atau penting.",
+        "examples": [
+          {
+            "en": "Long story short, I ended up walking home in the rain.",
+            "id": "Singkat cerita, akhirnya aku jalan kaki pulang hujan-hujanan."
+          },
+          {
+            "en": "Anyway, long story short, we both got the job!",
+            "id": "Pokoknya singkat cerita, kita berdua keterima kerja!"
+          }
+        ]
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Cerita seru ke teman: 'Jadi tadi pagi aku bangun telat, terus pas cek HP ternyata rapatnya batal.'",
+        "answerEn": "So this morning I wake up late, right? Then I check my phone and turns out the meeting was canceled."
+      },
+      {
+        "promptId": "Cerita reaksi temanmu pas dikasih tau harga kopinya mahal banget.",
+        "answerEn": "I tell him the price and he goes, 'Wait, for ONE coffee?'"
+      },
+      {
+        "promptId": "Ringkas cerita panjangmu dengan akhir: 'Singkat cerita, kita malah salah naik kereta.'",
+        "answerEn": "Long story short, we got on the wrong train."
+      }
+    ]
+  },
+  {
+    "id": "gram-11",
+    "title": "Reacting With Echo Questions ('You did?', 'She didn't!')",
+    "category": "Spoken Flow",
+    "tagline": "Cara nunjukin kamu beneran nyimak, bukan cuma ngangguk bilang 'Oh, really?' terus.",
+    "whyItMatters": "Banyak learner pas dengar cerita teman cuma bisa jawab 'Oh, really?' atau 'I see' berulang-ulang. Padahal native speaker menjaga obrolan tetap seru dengan 'echo questions'—mengulang subjek dan kata kerja bantu singkat seperti 'You did?!' atau 'She wasn't?'. Reaksi kecil ini bikin lawan bicara makin semangat cerita.",
+    "textbookVsNative": [
+      {
+        "textbook": "A: I quit my job today. / B: Really? Why did you quit?",
+        "native": "A: I quit my job today. / B: Wait, you did?! What happened?",
+        "meaningId": "A: Aku resign hari ini. / B: Hah, seriusan?! Ada apaan?",
+        "why": "'You did?!' terasa jauh lebih kaget, personal, dan nyambung secara emosional dibanding 'Really?'."
+      },
+      {
+        "textbook": "A: He didn't show up. / B: Oh, he did not show up?",
+        "native": "A: He didn't show up. / B: No way, he didn't?",
+        "meaningId": "A: Dia nggak dateng. / B: Masa sih, nggak dateng dia?",
+        "why": "Cukup ambil auxiliary negatifnya ('didn't') tanpa perlu ngulang seluruh kalimat."
+      },
+      {
+        "textbook": "A: I can speak five languages. / B: Oh, that is amazing.",
+        "native": "A: I can speak five languages. / B: You can? Which ones?",
+        "meaningId": "A: Aku bisa 5 bahasa. / B: Serius bisa? Apa aja?",
+        "why": "Echo question + pertanyaan lanjutan langsung bikin obrolan mengalir dua arah."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "[Subject] + [Matching Auxiliary]? (Positive -> Positive)",
+        "explanationId": "Beda sama tag question! Di echo question, kalau kalimat temanmu positif, reaksimu juga positif (sama-sama ikutin tense-nya: did, is, was, have, can, will).",
+        "examples": [
+          {
+            "en": "A: I ran into my ex at the mall. / B: You did?! Awkward!",
+            "id": "A: Aku papasan sama mantan di mal. / B: Seriusan?! Canggung banget dong!"
+          },
+          {
+            "en": "A: We're moving to Bali next month. / B: Wait, you are?! That's awesome!",
+            "id": "A: Bulan depan kita pindah ke Bali. / B: Bentar, beneran?! Keren banget!"
+          }
+        ]
+      },
+      {
+        "formula": "[Subject] + [Negative Auxiliary]? (Negative -> Negative)",
+        "explanationId": "Kalau temanmu ngomong kalimat negatif, reaksimu juga ikut negatif. Cocok buat ekspresi nggak percaya atau simpati.",
+        "examples": [
+          {
+            "en": "A: I haven't slept since yesterday. / B: You haven't? Go take a nap!",
+            "id": "A: Aku belum tidur dari kemarin. / B: Belum?! Tidur sana bentar!"
+          },
+          {
+            "en": "A: She didn't even say thank you. / B: She didn't?! Wow.",
+            "id": "A: Dia bahkan nggak bilang makasih. / B: Masa sih?! Parah banget."
+          }
+        ]
+      },
+      {
+        "formula": "Short Reaction + Echo Question (No way / Wait / Seriously)",
+        "explanationId": "Tambahkan pemanis di depan seperti 'Wait', 'No way', atau 'For real?' sebelum echo question biar terdengar makin ekspresif.",
+        "examples": [
+          {
+            "en": "A: My flight got upgraded to business class. / B: No way, it did?!",
+            "id": "A: Penerbanganku di-upgrade ke kelas bisnis. / B: Masa sih, beneran?!"
+          },
+          {
+            "en": "A: I've never tried durian. / B: Wait, you haven't? You're missing out!",
+            "id": "A: Aku belum pernah coba durian. / B: Hah, belum pernah? Rugi banget!"
+          }
+        ]
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Temanmu bilang: 'I won the concert tickets!' Balas pakai echo question yang antusias.",
+        "answerEn": "No way, you did?! Congrats!"
+      },
+      {
+        "promptId": "Temanmu bilang: 'My boss wasn't even mad at me.' Balas kaget dengan echo question.",
+        "answerEn": "Wait, he wasn't?! Phew, lucky you!"
+      },
+      {
+        "promptId": "Temanmu bilang: 'I'm thinking of cutting my hair super short.' Balas pakai echo question.",
+        "answerEn": "You are? Honestly, I think that'd look great on you!"
+      }
+    ]
+  },
+  {
+    "id": "gram-12",
+    "title": "Indoglish Fix Pack 1: Thanks Before, OTW, Confused, Boring vs Bored",
+    "category": "Indoglish Fixes",
+    "tagline": "Berhenti bikin bule bengong gara-gara terjemahan mentah dari bahasa Indonesia.",
+    "whyItMatters": "Beberapa istilah bahasa Inggris sudah terlalu nempel di bahasa gaul Indonesia sampai kita nggak sadar kalau bentuk aslinya di bahasa Inggris berbeda jauh. Ungkapan seperti 'thanks before' atau 'I'm boring' bukan cuma kedengaran aneh, tapi sering bikin salah paham. Yuk beresin jebakan klasik ini satu per satu!",
+    "textbookVsNative": [
+      {
+        "textbook": "Thanks before for helping me!",
+        "native": "Thanks in advance for helping me!",
+        "meaningId": "Makasih sebelumnya udah mau bantuin!",
+        "why": "'Thanks before' adalah terjemahan mentah 'terima kasih sebelumnya'. Di bahasa Inggris, pakainya 'Thanks in advance'."
+      },
+      {
+        "textbook": "I'm boring at home.",
+        "native": "I'm bored at home.",
+        "meaningId": "Aku lagi bosen di rumah.",
+        "why": "'I'm boring' artinya 'aku orangnya membosankan'! Perasaanmu itu 'bored' (-ed), sedangkan hal yang bikin bosen itu 'boring' (-ing)."
+      },
+      {
+        "textbook": "I'm still confused to choose.",
+        "native": "I can't decide yet. / I'm torn between the two.",
+        "meaningId": "Aku masih bingung mau pilih yang mana.",
+        "why": "Di Indonesia 'bingung' sering dipakai buat 'belum bisa mutusin'. Native pakai 'I can't decide' atau 'I'm torn', bukan 'confused'."
+      },
+      {
+        "textbook": "I'm OTW now, wait ya.",
+        "native": "I'm on my way now, hang tight!",
+        "meaningId": "Aku lagi di jalan sekarang, tunggu ya!",
+        "why": "Di chat santai boleh tulis 'omw' (on my way), tapi saat ngomong langsung jangan diucapkan 'oh-teh-weh' atau 'oh-ti-double-u'."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "-ed (Perasaanmu) vs -ing (Penyebabnya)",
+        "explanationId": "Aturan cepat yang anti-ketuker: akhiran -ed untuk emosi yang kamu rasakan (bored, tired, excited, confused); akhiran -ing untuk benda/situasi yang memicunya (boring, tiring, exciting, confusing).",
+        "examples": [
+          {
+            "en": "This lecture is so boring—I'm getting bored.",
+            "id": "Kuliahnya ngebosenin banget—aku jadi bosen."
+          },
+          {
+            "en": "The rules are confusing, so I'm a little confused.",
+            "id": "Aturannya bikin bingung, jadi aku agak bingung."
+          }
+        ]
+      },
+      {
+        "formula": "Thanks in advance / Appreciate it!",
+        "explanationId": "Cara alami bilang makasih sebelum orangnya beneran bertindak, baik di chat kerjaan maupun ke teman.",
+        "examples": [
+          {
+            "en": "Could you send the notes over? Thanks in advance!",
+            "id": "Boleh kirim catatannya nggak? Makasih sebelumnya ya!"
+          },
+          {
+            "en": "Thanks a bunch for looking into this—really appreciate it.",
+            "id": "Makasih banyak udah bantuin ngecek ini—ngebantu banget."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "Thanks before!",
+        "natural": "Thanks in advance!",
+        "explanationId": "Native nggak pernah pakai 'thanks before'. Selalu ganti dengan 'thanks in advance' atau 'I really appreciate it'."
+      },
+      {
+        "indoglish": "I'm OTW! (diucapkan saat masih di kasur / lagi ngomong)",
+        "natural": "I'm on my way! / I'm heading out now!",
+        "explanationId": "Singkatan teksnya adalah 'OMW', dan saat diucapkan tetap dibaca lengkap 'I'm on my way'."
+      },
+      {
+        "indoglish": "I'm confused what to eat.",
+        "natural": "I can't decide what to eat. / I'm not sure what I feel like eating.",
+        "explanationId": "'Confused' artinya benar-benar linglung nggak paham situasi. Kalau cuma milih menu makan, pakai 'can't decide' atau 'not sure'."
+      },
+      {
+        "indoglish": "I'm so boring today.",
+        "natural": "I'm so bored today.",
+        "explanationId": "Hati-hati! 'I'm boring' berarti kamu bilang dirimu sendiri ngebosenin buat diajak nongkrong."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Tutup email permintaan tolong ke rekan kerja dengan 'Makasih sebelumnya!'.",
+        "answerEn": "Thanks in advance!"
+      },
+      {
+        "promptId": "Bilang ke teman kalau kamu bosen banget nungguin antrean yang lama.",
+        "answerEn": "I'm so bored waiting in this line."
+      },
+      {
+        "promptId": "Bilang kamu masih bingung mau pesan kopi susu atau matcha.",
+        "answerEn": "I still can't decide between the latte and the matcha."
+      }
+    ]
+  },
+  {
+    "id": "gram-13",
+    "title": "Indoglish Fix Pack 2: Join With, Wait a Minute, Follow Me, Eat Already?",
+    "category": "Indoglish Fixes",
+    "tagline": "Berhenti nerjemahin 'ikut aku', 'gabung sama kita', dan 'udah makan?' kata per kata.",
+    "whyItMatters": "Kebiasaan menerjemahkan struktur bahasa Indonesia langsung ke bahasa Inggris sering bikin kalimat yang secara kata-katanya benar tapi kolokasinya salah. Misalnya bilang 'join with us' padahal 'join' nggak pakai 'with', atau bilang 'follow me' pas ngajak orang naik mobil bareng. Di lesson ini kita beresin empat kesalahan paling sering muncul di obrolan harian.",
+    "textbookVsNative": [
+      {
+        "textbook": "Do you want to join with us?",
+        "native": "Wanna join us? / Wanna come with?",
+        "meaningId": "Mau gabung sama kita nggak?",
+        "why": "Kata kerja 'join' langsung ketemu objek orangnya ('join us'), nggak pernah pakai 'with'!"
+      },
+      {
+        "textbook": "Just follow me in my car!",
+        "native": "Just ride with me! / Hop in with me!",
+        "meaningId": "Bareng aku aja naik mobilku!",
+        "why": "Kalau kamu bilang 'follow me in my car', artinya dia naik mobilnya sendiri dan ngikutin mobilmu dari belakang!"
+      },
+      {
+        "textbook": "Wait a minute... (saat nyuruh orang sabar bentar)",
+        "native": "Hold on a sec. / Hang on.",
+        "meaningId": "Tunggu bentar ya.",
+        "why": "'Wait a minute!' sering terdengar agak kaget atau galak kayak ngeberhentiin orang. Pakai 'Hold on' atau 'Give me a sec' biar lebih ramah."
+      },
+      {
+        "textbook": "Have you eaten already?",
+        "native": "Have you eaten yet? / Grabbed lunch yet?",
+        "meaningId": "Udah makan belum?",
+        "why": "Dalam pertanyaan negatif/pengecekan ('udah ... belum?'), native hampir selalu pakai 'yet', bukan 'already'."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "join + [Someone] / tag along / come with (us)",
+        "explanationId": "Jangan tambahin 'with' setelah 'join'. Kalau mau pakai 'with', gunakan 'come with us' atau 'tag along'.",
+        "examples": [
+          {
+            "en": "We're grabbing tacos—feel free to join us!",
+            "id": "Kita mau makan taco nih—kalau mau ikutan gabung aja!"
+          },
+          {
+            "en": "Mind if I tag along to the bookstore?",
+            "id": "Boleh ikut nebeng ke toko buku nggak?"
+          }
+        ]
+      },
+      {
+        "formula": "Have you + [Verb 3] + yet? / Did you + [Verb 1] + yet?",
+        "explanationId": "Pakai 'yet' untuk nanya apakah sesuatu sudah terjadi sampai sekarang ('udah ... belum?'). Pakai 'already' hanya kalau kamu kaget karena kejadiannya terlalu cepat!",
+        "examples": [
+          {
+            "en": "Have you eaten yet? Let's grab something.",
+            "id": "Udah makan belum? Yuk beli makan."
+          },
+          {
+            "en": "Wait, you finished the whole report already?!",
+            "id": "Hah, kamu udah kelar laporan semuanya secepet ini?!"
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "Can I join with you guys?",
+        "natural": "Can I join you guys? / Mind if I tag along?",
+        "explanationId": "Hilangkan 'with' setelah 'join'. 'Join' itu langsung nyambung ke orang atau acaranya ('join the call', 'join us')."
+      },
+      {
+        "indoglish": "Follow me to the mall, I'll drive.",
+        "natural": "Come with me to the mall, I'll drive. / Ride with me.",
+        "explanationId": "'Follow me' berarti berjalan atau berkendara di belakangmu. Kalau mau semobil atau jalan bareng, pakai 'come with me' atau 'ride with me'."
+      },
+      {
+        "indoglish": "Wait a minute, I'm wearing my shoes.",
+        "natural": "Hang on a sec, I'm putting my shoes on.",
+        "explanationId": "Bonus fix: memakai pakaian/sepatu itu 'put on', bukan 'wear'! ('Wear' itu kondisi lagi dipakai)."
+      },
+      {
+        "indoglish": "Eat already?",
+        "natural": "Eaten yet? / Have you had lunch yet?",
+        "explanationId": "Terjemahan langsung 'udah makan?' jadi 'eat already?' memang dimengerti di Asia Tenggara, tapi ke native global pakainya 'Eaten yet?'."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Ajak rekan kerja baru buat gabung makan siang bareng timmu.",
+        "answerEn": "Hey, we're heading out for lunch—wanna join us?"
+      },
+      {
+        "promptId": "Tanya ke teman pas ketemu sore: 'Kamu udah makan malam belum?'",
+        "answerEn": "Have you had dinner yet?"
+      },
+      {
+        "promptId": "Minta teman nunggu bentar pas kamu lagi pakai jaket.",
+        "answerEn": "Hold on a sec, let me put my jacket on."
+      }
+    ]
+  },
+  {
+    "id": "gram-14",
+    "title": "Indoglish Fix Pack 3: Can I Ask Something?, No Problem vs No Worries, Too Much",
+    "category": "Indoglish Fixes",
+    "tagline": "Detail kecil yang langsung misahin penutur luwes dari terjemahan kaku.",
+    "whyItMatters": "Ada frasa yang secara grammar nggak salah, tapi bikin native tahu persis kamu menerjemahkan dari bahasa lain—atau bahkan bikin suasana terasa canggung. Contohnya bilang 'Can I ask something?' sebelum nanya hal sepele (bikin orang langsung deg-degan!), atau pakai 'too much' saat maksudnya 'banyak banget'. Yuk bereskan tiga kebiasaan ini.",
+    "textbookVsNative": [
+      {
+        "textbook": "Can I ask you something? (padahal cuma mau nanya harga kopi)",
+        "native": "Quick question—how much was that coffee?",
+        "meaningId": "Nanya bentar—kopi itu harganya berapa tadi?",
+        "why": "'Can I ask you something?' terdengar serius kayak mau ngajak ngobrol masalah berat atau nembak! Buat nanya ringan, pakai 'Quick question...'."
+      },
+      {
+        "textbook": "You are welcome. (setiap kali orang bilang makasih)",
+        "native": "No worries! / Anytime! / Of course!",
+        "meaningId": "Santai aja! / Sama-sama!",
+        "why": "'No worries' (santai/nggak masalah) dan 'Anytime' terasa jauh lebih hangat dan akrab daripada 'You're welcome' yang kadang kaku."
+      },
+      {
+        "textbook": "Thank you very much! / I eat too much today (maksudnya makan banyak dan seneng).",
+        "native": "Thanks a ton! / I ate so much today!",
+        "meaningId": "Makasih banyak ya! / Aku makan banyak banget hari ini!",
+        "why": "'Too much' selalu punya nada negatif ('kebanyakan / kelewatan'). Kalau maksudnya positif ('banyak banget'), pakai 'so much' atau 'a lot'."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Quick question: [Your Question]",
+        "explanationId": "Pembuka terbaik sebelum nanya hal praktis ke teman atau di Slack/WhatsApp kantor biar orang lain nggak panik duluan.",
+        "examples": [
+          {
+            "en": "Hey, quick question—is the Wi-Fi working for you?",
+            "id": "Eh nanya bentar—Wi-Fi di tempatmu nyala nggak?"
+          },
+          {
+            "en": "Quick question before you go: did you lock the back door?",
+            "id": "Nanya bentar sebelum pergi: pintu belakang udah dikunci?"
+          }
+        ]
+      },
+      {
+        "formula": "No worries / No problem / Don't mention it",
+        "explanationId": "Beda tipis antara 'No problem' dan 'No worries': keduanya santai, tapi 'No worries' sangat akrab dan bikin orang nggak merasa ngerepotin (bisa dipakai buat bales 'Thanks' maupun 'Sorry').",
+        "examples": [
+          {
+            "en": "A: Sorry I'm five minutes late! / B: No worries at all, I just got here too.",
+            "id": "A: Sori aku telat lima menit! / B: Santai aja, aku juga baru nyampe kok."
+          },
+          {
+            "en": "A: Thanks for covering for me! / B: Anytime! Happy to help.",
+            "id": "A: Makasih udah gantiin aku! / B: Sama-sama! Santai aja."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "I love my mom too much!",
+        "natural": "I love my mom so much!",
+        "explanationId": "'Too much' artinya 'berlebihan/sampai bikin rugi'. Untuk rasa sayang, terima kasih, atau pujian, selalu pakai 'so much', jangan 'too much'."
+      },
+      {
+        "indoglish": "Can I ask something? Where is the toilet?",
+        "natural": "Excuse me, do you know where the restroom is?",
+        "explanationId": "Nggak perlu minta izin 'Can I ask something?' sebelum pertanyaan sederhana—langsung aja tanya dengan sopan."
+      },
+      {
+        "indoglish": "Thank you. — No problem. (dengan nada datar)",
+        "natural": "Thank you. — Of course! / You got it!",
+        "explanationId": "Sebagian orang tua/generasi senior di negara berbahasa Inggris kadang nganggep 'No problem' menyiratkan pertolongannya hampir jadi masalah. 'Of course!' atau 'No worries!' selalu aman dan ramah."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Buka pertanyaan ringan ke rekan kerja soal password Wi-Fi kantor.",
+        "answerEn": "Hey, quick question—what's the Wi-Fi password again?"
+      },
+      {
+        "promptId": "Bilang ke teman kalau kamu suka banget sama lagu barunya (jangan pakai 'too much'!).",
+        "answerEn": "I love this new song so much!"
+      },
+      {
+        "promptId": "Jawab permintaan maaf teman yang nggak sengaja numpahin air sedikit di mejamu.",
+        "answerEn": "No worries at all, it's just water!"
+      }
+    ]
+  },
+  {
+    "id": "gram-15",
+    "title": "Vague Language Natives Love ('Or something', 'And stuff', 'Ish', 'Around')",
+    "category": "Tone & Nuance",
+    "tagline": "Nggak harus hafal detail persis—native juga sering ngomong 'sekitaran segitu' dan 'kayak gitu-gitu'.",
+    "whyItMatters": "Learner sering merasa harus ngomong super spesifik dalam bahasa Inggris, padahal di obrolan santai orang malah nggak suka detail yang terlalu kaku. Native speaker memakai 'vague language' seperti '-ish', 'or something', dan 'and stuff' supaya terdengar santai, fleksibel, dan nggak memaksakan kehendak. Plus, ini juga penyelamat saat kamu nggak hafal satu-dua kosakata spesifik!",
+    "textbookVsNative": [
+      {
+        "textbook": "Let's meet at approximately 7:00 PM.",
+        "native": "Let's meet around seven-ish.",
+        "meaningId": "Ketemuan jam tujuh-an aja yuk.",
+        "why": "Akhiran '-ish' atau kata 'around' bikin janji terasa fleksibel dan nggak kaku kayak jadwal kereta."
+      },
+      {
+        "textbook": "We talked about work, hobbies, and travel.",
+        "native": "We talked about work, travel, and stuff like that.",
+        "meaningId": "Kita ngobrolin kerjaan, liburan, dan gitu-gitu lah.",
+        "why": "Nggak perlu nyebut daftar lengkap; tutup saja pakai 'and stuff' atau 'and stuff like that'."
+      },
+      {
+        "textbook": "Do you want coffee, tea, or juice?",
+        "native": "Wanna grab coffee or something?",
+        "meaningId": "Mau ngopi atau apa gitu nggak?",
+        "why": "'Or something' ngasih sinyal kalau idenya masih terbuka—nggak harus kopi beneran."
+      },
+      {
+        "textbook": "It is green, slightly mixed with blue.",
+        "native": "It's kind of greenish-blue.",
+        "meaningId": "Warnanya tuh kayak hijau-hijau kebiruan gitu.",
+        "why": "Menempelkan '-ish' ke kata sifat ('tallish', 'coldish', 'greenish') artinya 'agak / semacam'."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "[Time / Number / Adjective] + -ish",
+        "explanationId": "Akhiran paling praktis! Tempelkan '-ish' ke jam, umur, atau warna untuk bilang 'sekitaran' atau 'agak'.",
+        "examples": [
+          {
+            "en": "I'll probably wrap up around five-ish.",
+            "id": "Kayaknya aku kelar jam lima-an deh."
+          },
+          {
+            "en": "He looked thirty-ish to me.",
+            "id": "Kelihatannya sih dia umur tiga puluhan."
+          },
+          {
+            "en": "A: Are you ready to go? / B: Ready-ish—just need my keys.",
+            "id": "A: Udah siap berangkat? / B: Setengah siap nih—tinggal ambil kunci."
+          }
+        ]
+      },
+      {
+        "formula": "[Idea/Item] + or something (like that)",
+        "explanationId": "Pakai saat ngasih saran santai supaya lawan bicara bebas milih alternatif lain, atau saat lupa nama pastinya.",
+        "examples": [
+          {
+            "en": "Should we order pizza or something?",
+            "id": "Kita pesen pizza atau apa gitu aja kali ya?"
+          },
+          {
+            "en": "I think she works in marketing or something like that.",
+            "id": "Kayaknya dia kerja di bagian marketing atau semacamnya deh."
+          }
+        ]
+      },
+      {
+        "formula": "[Item 1, Item 2] + and stuff / and things like that",
+        "explanationId": "Pengganti 'etcetera' (dan lain-lain) versi lisan. Jangan pernah bilang 'etcetera' pas lagi nongkrong santai—pakai 'and stuff'!",
+        "examples": [
+          {
+            "en": "I need to buy toothpaste, soap, and stuff.",
+            "id": "Aku perlu beli pasta gigi, sabun, dan keperluan gitu-gitu."
+          },
+          {
+            "en": "He's super into hiking, camping, and stuff like that.",
+            "id": "Dia hobi banget naik gunung, kemah, dan aktivitas alam gitu-gitu."
+          }
+        ]
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Janji datang ke rumah teman sekitaran jam 8 malam.",
+        "answerEn": "I'll be there around eight-ish."
+      },
+      {
+        "promptId": "Ajak teman nonton film atau ngapain kek buat ngisi malam Minggu.",
+        "answerEn": "Wanna catch a movie or something on Saturday?"
+      },
+      {
+        "promptId": "Cerita kalau tasmu isinya cuma charger, dompet, tisu, dan barang-barang gitu.",
+        "answerEn": "My bag just has my charger, wallet, tissues, and stuff."
+      }
+    ]
+  },
+  {
+    "id": "gram-16",
+    "title": "How Natives Use 'Get' for Almost Everything",
+    "category": "Natural Grammar",
+    "tagline": "Satu kata seribu fungsi: ganti puluhan kata kerja kaku pakai 'get' biar ngomong makin sat-set.",
+    "whyItMatters": "Di buku sekolah, kamu diajari pakai 'receive', 'arrive', 'become', atau 'understand' secara terpisah. Padahal di obrolan nyata, penutur asli memakai 'get' untuk hampir semua situasi itu karena jauh lebih ringkas dan mengalir. Menguasai variasi 'get' bikin bahasa Inggrismu langsung terdengar santai dan natural.",
+    "textbookVsNative": [
+      {
+        "textbook": "When did you arrive home last night?",
+        "native": "What time did you get home last night?",
+        "meaningId": "Jam berapa kamu sampai rumah semalam?",
+        "why": "'Arrive' terasa terlalu formal untuk tanya jam pulang ke teman; 'get home' adalah standar obrolan harian."
+      },
+      {
+        "textbook": "I did not understand what you meant.",
+        "native": "I didn't quite get what you meant.",
+        "meaningId": "Aku agak kurang nangkep maksudmu.",
+        "why": "'Get' untuk paham ('get it', 'get what you mean') jauh lebih ringan dan cepat diucapkan daripada 'understand'."
+      },
+      {
+        "textbook": "It is becoming dark outside.",
+        "native": "It's getting dark out.",
+        "meaningId": "Di luar udah mulai gelap nih.",
+        "why": "Untuk perubahan kondisi, 'get + adjective' selalu menang telak dibanding 'become' yang terkesan seperti narasi buku."
+      },
+      {
+        "textbook": "May I buy you a cup of coffee?",
+        "native": "Can I get you a coffee?",
+        "meaningId": "Mau aku beliin/ambilin kopi?",
+        "why": "Di kafe atau rumah teman, 'get someone something' terdengar hangat dan akrab."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "get + adjective (perubahan kondisi: menjadi / makin)",
+        "explanationId": "Dipakai setiap kali sesuatu berubah keadaan, perasaan, atau suasana, menggantikan 'become'.",
+        "examples": [
+          {
+            "en": "I'm getting kinda hungry. Wanna grab something?",
+            "id": "Aku udah mulai laper nih. Mau cari makan?"
+          },
+          {
+            "en": "Don't get mad, I can explain.",
+            "id": "Jangan marah dulu, aku bisa jelasin."
+          },
+          {
+            "en": "Work's been getting pretty hectic lately.",
+            "id": "Kerjaan belakangan lagi makin padat banget."
+          }
+        ]
+      },
+      {
+        "formula": "get + place / home / there (sampai di suatu tempat)",
+        "explanationId": "Menggantikan 'arrive at/in'. Ingat, untuk 'home', 'here', dan 'there' tidak perlu 'to'.",
+        "examples": [
+          {
+            "en": "Text me when you get there, okay?",
+            "id": "Kabarin aku pas udah nyampe sana ya."
+          },
+          {
+            "en": "We got to the airport just in time.",
+            "id": "Kami nyampe bandara pas banget waktunya."
+          }
+        ]
+      },
+      {
+        "formula": "get + noun / object (dapat, beli, ambil, atau paham)",
+        "explanationId": "Konteks yang menentukan artinya: bisa berarti menerima, membeli, mengambilkan, atau menangkap maksud.",
+        "examples": [
+          {
+            "en": "Did you get my message earlier?",
+            "id": "Kamu udah baca/terima chat aku tadi?"
+          },
+          {
+            "en": "Oh, I get it now! That makes sense.",
+            "id": "Oh, baru ngeh aku! Masuk akal sih."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "I already arrived at the office.",
+        "natural": "I just got to the office.",
+        "explanationId": "Orang Indonesia suka menerjemahkan 'sudah sampai' jadi 'already arrived'. Pakai 'just got to' terdengar jauh lebih luwes."
+      },
+      {
+        "indoglish": "Wait, I take my jacket first.",
+        "natural": "Hold on, let me go get my jacket.",
+        "explanationId": "Untuk 'mengambil barang sebentar', native lebih sering pakai 'get' atau 'grab' daripada 'take'."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Bilang ke teman: 'Aku mulai ngantuk nih, kayaknya aku balik duluan ya.'",
+        "answerEn": "I'm getting kinda sleepy, I think I'm gonna head out."
+      },
+      {
+        "promptId": "Tanya ke rekan kerja: 'Kamu udah dapet email dari klien belum?'",
+        "answerEn": "Did you get the email from the client yet?"
+      },
+      {
+        "promptId": "Bilang ke lawan bicara kalau kamu nggak nangkep leluconnya.",
+        "answerEn": "Wait, I didn't get the joke."
+      }
+    ]
+  },
+  {
+    "id": "gram-17",
+    "title": "How Natives Use 'Like' & 'I mean' Without Overdoing It",
+    "category": "Spoken Flow",
+    "tagline": "Bukan cuma kata sisipan kosong—pelajari fungsi asli 'like' dan 'I mean' biar ritme bicaramu hidup.",
+    "whyItMatters": "Banyak pelajar takut pakai 'like' atau 'I mean' karena dianggap kebiasaan buruk, padahal keduanya punya fungsi tata bahasa lisan yang jelas. Tanpa pengisi jeda alami ini, jeda bicaramu malah terisi 'eee...' yang kaku atau sunyi canggung. Kuncinya adalah tahu kapan memakainya untuk memperjelas maksud, bukan menempelkannya di setiap tiga kata.",
+    "textbookVsNative": [
+      {
+        "textbook": "He said, 'I do not want to go.'",
+        "native": "He was like, 'Yeah, I'm not really feeling it.'",
+        "meaningId": "Dia kayak bilang, 'Yah, gue lagi nggak mood nih.'",
+        "why": "'Be like' dipakai untuk menirukan ucapan, ekspresi, atau reaksi seseorang secara dramatis dan santai."
+      },
+      {
+        "textbook": "It costs approximately fifty dollars.",
+        "native": "It's like fifty bucks or something.",
+        "meaningId": "Harganya sekitar lima puluh dolaran gitulah.",
+        "why": "'Like' sebelum angka berarti 'kira-kira/sekitar', jauh lebih natural daripada 'approximately' saat ngobrol."
+      },
+      {
+        "textbook": "What I actually intend to say is that it is expensive.",
+        "native": "I mean, it's nice, just a bit pricey.",
+        "meaningId": "Maksudku sih bagus, cuma agak kemahalan aja.",
+        "why": "'I mean' dipakai untuk melunakkan pendapat, mengoreksi ucapan sendiri, atau menambahkan konteks."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Subject + be + like + quote/reaction",
+        "explanationId": "Cara paling populer buat cerita ulang reaksi atau omongan orang lain tanpa harus mengutip kata demi kata secara persis.",
+        "examples": [
+          {
+            "en": "When I heard the news, I was like, 'No way!'",
+            "id": "Pas denger kabarnya, aku langsung kayak, 'Masa sih?!'"
+          },
+          {
+            "en": "She looked at me and was like, 'Are you serious?'",
+            "id": "Dia ngeliatin aku terus kayak, 'Serius lu?'"
+          }
+        ]
+      },
+      {
+        "formula": "I mean, [clarification / softer opinion]",
+        "explanationId": "Pakai di awal kalimat saat mau meluruskan maksud, memberi alasan jujur, atau biar nggak terdengar terlalu menghakimi.",
+        "examples": [
+          {
+            "en": "I mean, you're not wrong, it's just bad timing.",
+            "id": "Maksudku kamu nggak salah sih, cuma waktunya aja yang kurang pas."
+          },
+          {
+            "en": "Let's take a cab—I mean, it's pouring outside.",
+            "id": "Naik taksi aja yuk—lagian di luar lagi hujan deres banget."
+          },
+          {
+            "en": "I like working from home. I mean, who doesn't?",
+            "id": "Aku suka WFH. Ya iyalah, siapa juga yang nggak suka?"
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "Yesterday, eee... I met my friend, eee... at the mall.",
+        "natural": "So yesterday I ran into a friend at, like, this random café near the mall.",
+        "explanationId": "Daripada bunyi 'eee...' panjang saat mikir nama tempat atau detail, jeda singkat pakai 'like' terdengar jauh lebih lancar."
+      },
+      {
+        "indoglish": "My meaning is we should leave early.",
+        "natural": "I mean, we should probably head out early.",
+        "explanationId": "Jangan terjemahkan 'maksud saya' menjadi 'my meaning is'. Gunakan 'I mean' atau 'What I mean is'."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Cerita ke teman kalau atasanmu kaget waktu kamu ngajuin cuti dadakan.",
+        "answerEn": "I asked for a day off and my boss was like, 'Tomorrow?!'"
+      },
+      {
+        "promptId": "Bilang kalau kamu butuh waktu sekitar 20 menit lagi buat siap-siap.",
+        "answerEn": "Give me like twenty more minutes to get ready."
+      },
+      {
+        "promptId": "Bela keputusan temanmu: 'Maksudku wajar sih dia marah, dia udah nunggu dua jam.'",
+        "answerEn": "I mean, it makes sense she's mad—she waited two hours."
+      }
+    ]
+  },
+  {
+    "id": "gram-18",
+    "title": "Giving Advice Without Sounding Bossy",
+    "category": "Tone & Nuance",
+    "tagline": "Berhenti nyuruh orang pakai 'You should' terus-terusan—kasih saran yang halus tapi tetap kena.",
+    "whyItMatters": "Di buku teks, saran selalu dimulai dengan 'You should...' atau 'You must...'. Dalam percakapan nyata, terlalu sering bilang 'You should' bisa terdengar menggurui atau bossy, terutama ke rekan kerja atau orang yang baru dikenal. Native speaker membungkus saran dengan frasa pelembut agar lawan bicara merasa dibantu, bukan diperintah.",
+    "textbookVsNative": [
+      {
+        "textbook": "You should talk to your manager about it.",
+        "native": "You might wanna bring it up with your manager.",
+        "meaningId": "Mungkin ada baiknya kamu obrolin ini sama manajermu.",
+        "why": "'You might wanna' (might want to) terdengar seperti opsi ringan, bukan perintah."
+      },
+      {
+        "textbook": "You must back up your files before updating.",
+        "native": "If I were you, I'd back up those files first.",
+        "meaningId": "Kalau aku jadi kamu sih, aku backup dulu filenya.",
+        "why": "'If I were you, I'd...' memosisikan dirimu sejajar dengan lawan bicara, jadi saran terasa empatik."
+      },
+      {
+        "textbook": "Why don't you rest for a while?",
+        "native": "Have you thought about taking a quick break?",
+        "meaningId": "Nggak kepikiran istirahat bentar dulu?",
+        "why": "Bertanya 'Have you thought about...' mengajak mereka berpikir sendiri tanpa memaksa."
+      },
+      {
+        "textbook": "You should not reply to that email now.",
+        "native": "I wouldn't reply to that right away if I were you.",
+        "meaningId": "Kalau aku sih mending nggak usah langsung bales dulu.",
+        "why": "Untuk melarang secara halus, 'I wouldn't...' jauh lebih ramah daripada 'You shouldn't...'."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "You might wanna + verb (base)",
+        "explanationId": "Reduksi dari 'You might want to'. Sangat ampuh untuk memberi peringatan halus atau tips praktis tanpa nada menggurui.",
+        "examples": [
+          {
+            "en": "You might wanna grab an umbrella—it looks like rain.",
+            "id": "Kayaknya mending bawa payung deh, mendung soalnya."
+          },
+          {
+            "en": "You might wanna double-check that number before sending.",
+            "id": "Mungkin cek ulang dulu angkanya sebelum dikirim."
+          }
+        ]
+      },
+      {
+        "formula": "If I were you, I'd + verb / I wouldn't + verb",
+        "explanationId": "Pola klasik yang paling hangat untuk berbagi sudut pandang pribadi saat teman sedang bingung.",
+        "examples": [
+          {
+            "en": "If I were you, I'd just ask them directly.",
+            "id": "Kalau aku jadi kamu, aku tanya langsung aja sih."
+          },
+          {
+            "en": "Honestly, I wouldn't stress too much about it.",
+            "id": "Jujur, aku sih nggak bakal terlalu mikirin itu."
+          }
+        ]
+      },
+      {
+        "formula": "Have you tried + verb-ing? / Maybe try + verb-ing",
+        "explanationId": "Cocok buat kasih solusi teknis atau ide baru saat seseorang lagi mentok.",
+        "examples": [
+          {
+            "en": "Have you tried restarting the app?",
+            "id": "Udah coba restart aplikasinya belum?"
+          },
+          {
+            "en": "Maybe try emailing them again tomorrow morning.",
+            "id": "Coba aja email ulang besok pagi."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "Better you go home now because it's late.",
+        "natural": "You should probably head home—it's getting late.",
+        "explanationId": "Penutur Indonesia sering menyingkat 'It's better if you...' jadi 'Better you...'. Dalam bahasa Inggris alami, gunakan 'You'd better' (agak mendesak) atau 'You should probably / might wanna' (lebih santai)."
+      },
+      {
+        "indoglish": "If I am you, I will take that job.",
+        "natural": "If I were you, I'd take that job.",
+        "explanationId": "Karena kamu bukan benar-benar dia (situasi imajiner), native selalu memakai 'If I were you, I'd...' bukan 'If I am you, I will...'."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Sarankan ke rekan kerja untuk nge-save filenya sebelum laptopnya nge-hang.",
+        "answerEn": "You might wanna save your work before your laptop freezes."
+      },
+      {
+        "promptId": "Kasih saran ke teman yang ragu-ragu mau nego gaji.",
+        "answerEn": "If I were you, I'd definitely ask for a higher offer."
+      },
+      {
+        "promptId": "Sarankan secara halus biar temanmu nggak usah baca komentar jahat di sosmed.",
+        "answerEn": "Honestly, I wouldn't even read the comments."
+      }
+    ]
+  },
+  {
+    "id": "gram-19",
+    "title": "Disagreeing Smoothly Without Killing the Vibe",
+    "category": "Tone & Nuance",
+    "tagline": "Cara bilang 'nggak setuju' yang elegan, tetap tegas, tapi nggak bikin suasana langsung beku.",
+    "whyItMatters": "Langsung bilang 'I disagree' atau 'You are wrong' di tengah diskusi kerja atau nongkrong bikin kamu terdengar konfrontatif dan kaku. Penutur asli hampir selalu memvalidasi poin lawan bicara terlebih dahulu sebelum memasukkan perbedaan pendapat. Trik ini bikin kamu terdengar dewasa, diplomatis, dan fasih secara sosial.",
+    "textbookVsNative": [
+      {
+        "textbook": "I disagree with your opinion.",
+        "native": "I see where you're coming from, though I feel a bit differently.",
+        "meaningId": "Aku paham maksudmu, cuma aku melihatnya agak beda sih.",
+        "why": "Memulai dengan pengakuan ('I see where you're coming from') meredam defensif lawan bicara sebelum kamu membantah."
+      },
+      {
+        "textbook": "No, that is not true.",
+        "native": "Actually, I'm not sure that's the case.",
+        "meaningId": "Hmm, kayaknya nggak gitu juga deh.",
+        "why": "'I'm not sure that's the case' terdengar sopan tapi tetap jelas menunjukkan fakta yang berbeda."
+      },
+      {
+        "textbook": "That is a bad idea.",
+        "native": "I get the idea, I just don't know if it'll work for us.",
+        "meaningId": "Idenya oke sih, cuma aku ragu itu cocok buat kita.",
+        "why": "Menolak ide tanpa menyerang orangnya bikin diskusi tetap produktif."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "I get that / Fair enough, but + [your point]",
+        "explanationId": "Formula cepat buat mengakui argumen teman ('masuk akal sih'), lalu belok ke pendapatmu sendiri.",
+        "examples": [
+          {
+            "en": "Fair enough, but we still have a deadline to hit.",
+            "id": "Masuk akal sih, tapi kita tetep ada deadline yang harus dikejar."
+          },
+          {
+            "en": "I get what you mean, it's just not realistic right now.",
+            "id": "Aku ngerti maksudmu, cuma sekarang belum realistis aja."
+          }
+        ]
+      },
+      {
+        "formula": "I'm not so sure about that + [reason]",
+        "explanationId": "Cara halus dan alami untuk meragukan sebuah klaim atau rencana tanpa bilang 'kamu salah'.",
+        "examples": [
+          {
+            "en": "Hmm, I'm not so sure about that—last time it didn't go well.",
+            "id": "Hmm, aku kurang yakin sih—terakhir kali nggak berjalan mulus soalnya."
+          },
+          {
+            "en": "I don't know about that. Have we checked the budget?",
+            "id": "Kurang tau juga ya. Kita udah cek anggarannya belum?"
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "No, I don't agree with you.",
+        "natural": "I hear you, I just see it a little differently.",
+        "explanationId": "Terlalu blak-blakan pakai 'No, I don't agree' di meeting atau obrolan santai sering dianggap agresif dalam budaya berbahasa Inggris."
+      },
+      {
+        "indoglish": "Yes, but you are wrong about the price.",
+        "natural": "Wait, I think the price might actually be a bit different.",
+        "explanationId": "Hindari frasa 'you are wrong' untuk fakta ringan; ganti dengan 'I think it might actually be...'."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Bilang ke rekan kerja kalau kamu ngerti ide desainnya keren, tapi waktunya nggak cukup.",
+        "answerEn": "I love the idea, I just don't think we have enough time for it."
+      },
+      {
+        "promptId": "Bantah temanmu yang bilang film barunya jelek, tapi dengan nada santai.",
+        "answerEn": "Really? I don't know, I actually kinda liked it."
+      },
+      {
+        "promptId": "Tanggapi pendapat atasan di meeting: 'Masuk akal sih, tapi mungkin kita perlu cek datanya dulu.'",
+        "answerEn": "Fair enough, though we might wanna check the data first."
+      }
+    ]
+  },
+  {
+    "id": "gram-20",
+    "title": "Negative Questions for Surprise or Confirmation",
+    "category": "Tone & Nuance",
+    "tagline": "Pakai 'Didn't you...?' dan 'Isn't it...?' buat nunjukin kaget, nyindir halus, atau mastiin info.",
+    "whyItMatters": "Di buku tata bahasa, pertanyaan negatif sering cuma dibahas sekilas dan bikin pelajar bingung cara jawabnya. Padahal dalam obrolan nyata, 'Didn't you...?' atau 'Aren't we...?' dipakai terus-menerus untuk mengekspresikan keterkejutan, mengecek ulang ingatan, atau meminta persetujuan biar obrolan terasa nyambung.",
+    "textbookVsNative": [
+      {
+        "textbook": "I thought you already ate lunch. Did you eat?",
+        "native": "Didn't you already grab lunch?",
+        "meaningId": "Lho, bukannya tadi kamu udah makan siang?",
+        "why": "Pertanyaan negatif langsung menangkap rasa kaget atau konfirmasi atas apa yang kamu kira sebelumnya."
+      },
+      {
+        "textbook": "This coffee is very good, right?",
+        "native": "Isn't this coffee amazing?",
+        "meaningId": "Enak banget kan kopinya?",
+        "why": "'Isn't it...?' mengajak lawan bicara ikut antusias dan setuju sama kamu."
+      },
+      {
+        "textbook": "Are you not coming to the party?",
+        "native": "Wait, aren't you coming tonight?",
+        "meaningId": "Eh, kamu nggak jadi dateng malem ini?",
+        "why": "Kontraksi 'aren't you' / 'didn't you' wajib di lisan; bentuk panjang 'are you not' terdengar seperti interogasi."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Didn't + subject + verb? (kaget / cek ulang hal lampau)",
+        "explanationId": "Dipakai waktu kamu mengira sesuatu sudah terjadi atau seseorang sudah tahu, tapi kenyataannya kelihatan beda.",
+        "examples": [
+          {
+            "en": "Didn't you tell me you were moving to Bali?",
+            "id": "Bukannya kemarin kamu bilang mau pindah ke Bali ya?"
+          },
+          {
+            "en": "Didn't we talk about this yesterday?",
+            "id": "Bukannya kita udah bahas ini kemarin ya?"
+          }
+        ]
+      },
+      {
+        "formula": "Isn't / Aren't + subject + adjective/noun? (minta persetujuan)",
+        "explanationId": "Dipakai buat memuji sesuatu bareng-bareng atau memastikan fakta ringan. Intonasinya naik atau turun santai.",
+        "examples": [
+          {
+            "en": "Isn't it way too hot today?",
+            "id": "Panas banget nggak sih hari ini?"
+          },
+          {
+            "en": "Aren't you supposed to be off today?",
+            "id": "Bukannya hari ini kamu harusnya libur ya?"
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "You didn't go to the office today, yes?",
+        "natural": "Wait, aren't you going into the office today?",
+        "explanationId": "Orang Indonesia sering menempelkan ', yes?' atau ', right?' di akhir kalimat negatif. Pakai 'Aren't you...' atau 'Didn't you...' jauh lebih natural."
+      },
+      {
+        "indoglish": "Q: Didn't you like it? A: Yes, I didn't like it.",
+        "natural": "Q: Didn't you like it? A: No, I didn't really like it. / Actually, I did!",
+        "explanationId": "Hati-hati! Dalam bahasa Inggris, jawab 'Yes' artinya 'Ya (suka)', bukan membenarkan kalimat negatif seperti di bahasa Indonesia ('Iya, nggak suka')."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Kaget lihat teman masih kerja di kantor padahal harusnya dia cuti.",
+        "answerEn": "Wait, aren't you on leave today?"
+      },
+      {
+        "promptId": "Pastikan ke teman apakah dia beneran belum nonton film yang lagi viral itu.",
+        "answerEn": "Wait, haven't you seen that movie yet?"
+      },
+      {
+        "promptId": "Ajak temanmu setuju kalau pemandangan dari kafe itu cakep banget.",
+        "answerEn": "Isn't the view from here incredible?"
+      }
+    ]
+  },
+  {
+    "id": "gram-21",
+    "title": "Emphasis With 'Do / Did' ('I DO like it!', 'That DID help')",
+    "category": "Natural Grammar",
+    "tagline": "Jangan cuma pakai kata 'very' atau 'really'—tekan pakai 'do/did' biar emosinya kerasa!",
+    "whyItMatters": "Di kelas bahasa Inggris, kita belajar 'do/does/did' cuma dipakai di kalimat tanya dan negatif. Padahal penutur asli menyelipkan 'do/did' di kalimat positif untuk memberi penekanan kuat, membantah dugaan salah, atau meyakinkan lawan bicara. Ini memberi warna emosi dan intonasi yang bikin bicaramu nggak terdengar datar.",
+    "textbookVsNative": [
+      {
+        "textbook": "I really like your presentation, honestly!",
+        "native": "No, I DO like your presentation!",
+        "meaningId": "Serius, aku beneran suka kok sama presentasimu!",
+        "why": "Menekan kata 'DO' langsung membantah keraguan lawan bicara bahwa kamu cuma basa-basi."
+      },
+      {
+        "textbook": "Your advice was very helpful yesterday.",
+        "native": "Your advice actually DID help a lot.",
+        "meaningId": "Saranmu kemarin beneran ngebantu banget lho.",
+        "why": "'DID help' menegaskan hasil nyata, apalagi kalau sebelumnya kamu sempat ragu itu bakal berhasil."
+      },
+      {
+        "textbook": "Please come to the dinner if you can.",
+        "native": "Do let me know if you can make it!",
+        "meaningId": "Kabarin aku banget ya kalau kamu bisa dateng!",
+        "why": "'Do + imperative' memberi kesan hangat dan sungguh-sungguh mengundang, bukan sekadar basa-basi."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Subject + DO / DOES / DID (ditekankan) + verb (base)",
+        "explanationId": "Ingat! Setelah 'did', kata kerjanya WAJIB kembali ke bentuk dasar (verb 1), dan ucapkan kata 'do/does/did' lebih jelas.",
+        "examples": [
+          {
+            "en": "I don't go out much, but I DO love a good concert.",
+            "id": "Aku jarang keluar sih, tapi aku beneran suka konser yang bagus."
+          },
+          {
+            "en": "She does look tired today, doesn't she?",
+            "id": "Dia emang keliatan capek banget ya hari ini."
+          },
+          {
+            "en": "Sorry I was late—I DID try to catch the earlier train.",
+            "id": "Maaf telat—aku beneran udah coba ngejar kereta yang lebih pagi kok."
+          }
+        ]
+      },
+      {
+        "formula": "Do + verb (base) — ajakan atau tawaran yang hangat",
+        "explanationId": "Menunjukkan kamu benar-benar tulus menyuruh atau mengundang seseorang tanpa kesan memerintah.",
+        "examples": [
+          {
+            "en": "Do come in! Make yourself at home.",
+            "id": "Ayo masuk dong! Anggap rumah sendiri ya."
+          },
+          {
+            "en": "If you need anything, do reach out.",
+            "id": "Kalau butuh apa-apa, jangan sungkan hubungi aku ya."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "I really-really like this song!",
+        "natural": "I DO really like this song!",
+        "explanationId": "Mengulang 'really-really' adalah terjemahan langsung dari 'bener-bener'. Native lebih sering menekankan 'do' atau pakai intonasi pada satu 'really'."
+      },
+      {
+        "indoglish": "I did told him yesterday!",
+        "natural": "I DID tell him yesterday!",
+        "explanationId": "Kesalahan klasik: setelah 'did', jangan pakai verb-2 lagi. Pakai bentuk dasar ('tell', bukan 'told')."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Yakinkan temanmu yang ngira kamu nggak suka masakannya: 'Nggak kok, aku beneran suka!'",
+        "answerEn": "No, seriously, I DO like it!"
+      },
+      {
+        "promptId": "Bela diri ke atasan kalau kamu beneran udah kirim filenya kemarin malam.",
+        "answerEn": "I DID send the file last night—let me check my sent folder."
+      },
+      {
+        "promptId": "Bilang ke klien dengan hangat agar mereka jangan ragu menghubungi kalau ada pertanyaan.",
+        "answerEn": "Do let me know if you have any questions."
+      }
+    ]
+  },
+  {
+    "id": "gram-22",
+    "title": "Using 'Supposed To' & 'Meant To' for Expectations & Failed Plans",
+    "category": "Natural Grammar",
+    "tagline": "Cara paling natural bilang 'harusnya sih...', 'rencananya tuh...', atau 'katanya sih...'.",
+    "whyItMatters": "Saat rencana gagal, jadwal meleset, atau ada aturan tak tertulis, pembelajar Indonesia sering mentok pakai 'must' atau 'should'. Di dunia nyata, penutur asli mengandalkan 'supposed to' dan 'meant to' untuk membicarakan ekspektasi, gosip/review, hingga rencana yang batal tanpa terdengar kaku.",
+    "textbookVsNative": [
+      {
+        "textbook": "According to the schedule, the meeting starts at nine.",
+        "native": "The meeting's supposed to start at nine.",
+        "meaningId": "Meetingnya harusnya mulai jam sembilan sih.",
+        "why": "'Supposed to' langsung menyiratkan jadwal resmi sekaligus sedikit tanda tanya kalau kenyataannya telat."
+      },
+      {
+        "textbook": "I intended to call you, but I forgot.",
+        "native": "I meant to call you earlier, totally slipped my mind!",
+        "meaningId": "Tadinya aku mau nelpon kamu, eh beneran kelupaan!",
+        "why": "'I meant to...' adalah frasa emas untuk minta maaf soal niat baik yang kelupaan atau gagal dilakukan."
+      },
+      {
+        "textbook": "People say that restaurant is very delicious.",
+        "native": "That place is supposed to be really good.",
+        "meaningId": "Katanya sih tempat itu enak banget.",
+        "why": "Native pakai 'supposed to be' untuk menyebut reputasi atau kata orang tentang film, resto, atau tempat baru."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "be + supposed to + verb (aturan, jadwal, atau rumor)",
+        "explanationId": "Dalam ucapan cepat, 'supposed to' sering terdengar seperti 'supposta'. Bisa dipakai untuk kewajiban ringan maupun ekspektasi.",
+        "examples": [
+          {
+            "en": "We're not supposed to park here.",
+            "id": "Kita nggak boleh parkir di sini nih harusnya."
+          },
+          {
+            "en": "It was supposed to rain today, right?",
+            "id": "Harusnya hari ini hujan nggak sih?"
+          },
+          {
+            "en": "How am I supposed to know that?",
+            "id": "Mana aku tau soal itu?"
+          }
+        ]
+      },
+      {
+        "formula": "was/were + meant to + verb / meant to + verb (niat atau rencana yang meleset)",
+        "explanationId": "Pakai 'I meant to...' buat niat pribadi yang lupa, dan 'was meant to' untuk sesuatu yang memang dirancang atau ditakdirkan begitu.",
+        "examples": [
+          {
+            "en": "Sorry, I meant to reply earlier—work got crazy.",
+            "id": "Maaf, tadinya mau bales lebih cepet—kerjaan lagi gila banget."
+          },
+          {
+            "en": "We were meant to meet at five, but traffic was awful.",
+            "id": "Harusnya kami ketemuan jam lima, tapi macetnya parah."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "Actually, I want to tell you yesterday, but I forgot.",
+        "natural": "I meant to tell you yesterday, but I completely forgot.",
+        "explanationId": "Pakai 'want to' untuk rencana kemarin bikin tenses dan maknanya janggal. Gunakan 'I meant to...'."
+      },
+      {
+        "indoglish": "They say the new café is good.",
+        "natural": "The new café's supposed to be pretty good.",
+        "explanationId": "'They say' tidak salah, tapi 'It's supposed to be...' terdengar jauh lebih modern dan nyantai."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Bilang ke teman kalau kamu sebenernya niat bawa cemilan, tapi kelupaan di meja rumah.",
+        "answerEn": "I meant to bring snacks, but I left them on the counter."
+      },
+      {
+        "promptId": "Komentar soal konser yang batal padahal harusnya mulai jam delapan.",
+        "answerEn": "The show was supposed to start at eight, what happened?"
+      },
+      {
+        "promptId": "Rekomendasikan film yang kamu belum nonton tapi review-nya bagus: 'Katanya sih filmnya bagus banget.'",
+        "answerEn": "That movie is supposed to be really good."
+      }
+    ]
+  },
+  {
+    "id": "gram-23",
+    "title": "Shoulda, Coulda, Woulda: Casual Regrets & Hindsight",
+    "category": "Natural Grammar",
+    "tagline": "Bunyi asli 'should have, could have, would have' saat penyesalan muncul di obrolan sehari-hari.",
+    "whyItMatters": "Secara teori kita kenal 'Past Modal + have + V3', tapi di lisan nyaris tidak ada yang mengucapkannya dengan artikulasi kaku 'should have taken'. Native meleburnya jadi 'shoulda', 'coulda', 'woulda' sehingga irama kalimatnya cepat dan emosional. Kalau kamu tidak terbiasa mendengar dan mengucapkannya, obrolan cepat bakal terasa asing.",
+    "textbookVsNative": [
+      {
+        "textbook": "I should have brought a jacket.",
+        "native": "Ugh, I shoulda brought a jacket.",
+        "meaningId": "Duh, tau gitu tadi aku bawa jaket.",
+        "why": "'Should have' melebur menjadi 'shoulda' (atau 'should've') sehingga penekanan jatuh di kata 'brought'."
+      },
+      {
+        "textbook": "You could have told me earlier.",
+        "native": "You coulda just told me earlier!",
+        "meaningId": "Kan kamu bisa bilang dari tadi sih!",
+        "why": "'Coulda' dipakai untuk protes ringan atau nunjukkin opsi yang sebenernya gampang dilakukan tadi."
+      },
+      {
+        "textbook": "I would have helped you if I had known.",
+        "native": "I woulda helped if I'd known!",
+        "meaningId": "Tau gitu tadi aku bantuin!",
+        "why": "Bentuk 'I woulda... if I'd...' jauh lebih mengalir daripada mengulang 'have' dan 'had' secara terpisah."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "I shoulda / shouldn't have + V3 (penyesalan pribadi)",
+        "explanationId": "Pakai untuk 'tau gitu...' atau 'nyesel deh tadi...'. Catatan: di tulisan formal tetap tulis 'should've' atau 'should have', sedangkan 'shoulda' untuk chat santai atau pelafalan.",
+        "examples": [
+          {
+            "en": "I shoulda listened to you—that traffic was insane.",
+            "id": "Tau gitu aku dengerin kamu—macetnya gila banget."
+          },
+          {
+            "en": "I shouldn't have drunk that second coffee.",
+            "id": "Nyesel deh minum kopi gelas kedua tadi."
+          }
+        ]
+      },
+      {
+        "formula": "coulda + V3 (peluang yang lewat) & woulda + V3 (andai kejadian)",
+        "explanationId": "Pasangan maut buat berandai-andai soal kejadian yang udah lewat.",
+        "examples": [
+          {
+            "en": "We coulda walked here—it's only five minutes away!",
+            "id": "Tadi kita bisa jalan kaki lho, cuma lima menit!"
+          },
+          {
+            "en": "If I hadn't overslept, I woulda caught the bus.",
+            "id": "Coba tadi nggak kesiangan, pasti udah dapet busnya."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "If I know earlier, I will help you.",
+        "natural": "If I'd known earlier, I woulda helped you.",
+        "explanationId": "Penutur Indonesia sering memakai present/future ('know / will') untuk kejadian yang sudah berlalu. Untuk penyesalan masa lalu, wajib geser ke 'woulda + V3'."
+      },
+      {
+        "indoglish": "You mustn't say that to him yesterday!",
+        "natural": "You shouldn't have said that to him yesterday!",
+        "explanationId": "'Mustn't' hanya dipakai untuk larangan saat ini, bukan mengkritik kesalahan yang sudah terlanjur terjadi kemarin. Pakai 'shouldn't have + V3'."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Menyesal nggak pesen makanan lebih banyak karena porsinya ternyata kecil.",
+        "answerEn": "Man, I shoulda ordered more food."
+      },
+      {
+        "promptId": "Bilang ke teman kalau sebenernya kalian bisa aja nonton konsernya kalau pesen tiket lebih cepet.",
+        "answerEn": "We coulda gotten tickets if we'd booked earlier."
+      },
+      {
+        "promptId": "Bilang ke rekan kerja: 'Coba kamu kabarin dari kemarin, pasti udah aku beresin.'",
+        "answerEn": "If you'd told me yesterday, I woulda finished it by now."
+      }
+    ]
+  },
+  {
+    "id": "gram-24",
+    "title": "Phrasal Verb Word Order Made Simple (Pick it up vs Pick up it)",
+    "category": "Natural Grammar",
+    "tagline": "Aturan satu detik biar nggak pernah salah naruh 'it', 'him', atau 'them' di tengah phrasal verb.",
+    "whyItMatters": "Salah satu kesalahan paling sering terdengar di speaker Indonesia adalah kalimat seperti 'Pick up it!' atau 'Turn off it!'. Penutur asli langsung sadar ada yang janggal karena aturan urutan kata untuk kata ganti (pronoun) sangat ketat di phrasal verb yang bisa dipisah. Untungnya, aturannya super singkat dan bisa langsung dipakai otomatis.",
+    "textbookVsNative": [
+      {
+        "textbook": "Please turn off the light. -> Please turn off it.",
+        "native": "Please turn it off.",
+        "meaningId": "Tolong matiin (lampunya).",
+        "why": "Kalau objeknya benda spesifik ('the light'), bisa di tengah atau belakang. Tapi begitu jadi kata ganti ('it'), WAJIB masuk tengah!"
+      },
+      {
+        "textbook": "I will pick up you at seven.",
+        "native": "I'll pick you up at seven.",
+        "meaningId": "Aku jemput kamu jam tujuh ya.",
+        "why": "Kata ganti orang ('you', 'him', 'her', 'them') juga wajib diselipkan di tengah 'pick ... up'."
+      },
+      {
+        "textbook": "Put down your phone and listen.",
+        "native": "Put it down for a sec and listen.",
+        "meaningId": "Taruh dulu HP-nya bentar, dengerin deh.",
+        "why": "Irama bahasa Inggris membuat partikel seperti 'down', 'up', 'off', 'out' mendarat kuat di akhir frasa."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Verb + [it / them / me / you / him / her] + Particle",
+        "explanationId": "Aturan emas: Pronoun pendek SELALU masuk ke tengah sandwich phrasal verb yang bisa dipisah (turn it on, put it down, figure it out, check it out).",
+        "examples": [
+          {
+            "en": "Don't worry, we'll figure it out.",
+            "id": "Tenang aja, nanti kita cari jalan keluarnya."
+          },
+          {
+            "en": "Wait, let me look it up real quick.",
+            "id": "Bentar, aku cari infonya dulu cepet."
+          },
+          {
+            "en": "Those shoes are cute—try them on!",
+            "id": "Sepatunya lucu tuh—coba pake deh!"
+          }
+        ]
+      },
+      {
+        "formula": "Verb + [panjang noun phrase] + Particle  ATAU  Verb + Particle + [panjang noun phrase]",
+        "explanationId": "Kalau objeknya panjang banget (lebih dari 3-4 kata), taruh saja di belakang supaya pendengar nggak lupa kata kerjanya.",
+        "examples": [
+          {
+            "en": "She called off the meeting we planned for Friday.",
+            "id": "Dia batalin meeting yang udah kita rencanain buat Jumat."
+          },
+          {
+            "en": "Fill out this form right here, please.",
+            "id": "Tolong isi formulir yang ini ya."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "Can you wake up me at six?",
+        "natural": "Can you wake me up at six?",
+        "explanationId": "Jangan pernah taruh 'me/it/them' di belakang 'wake up', 'pick up', 'turn on', atau 'turn off'. Selipkan tepat di tengah!"
+      },
+      {
+        "indoglish": "Just throw away it, it's broken.",
+        "natural": "Just throw it away, it's broken.",
+        "explanationId": "'Throw away it' terdengar sangat janggal di telinga native; 'throw it away' adalah satu-satunya urutan yang natural."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Minta temanmu ngecilin volume musiknya (pakai 'it').",
+        "answerEn": "Hey, could you turn it down a bit?"
+      },
+      {
+        "promptId": "Bilang ke adikmu kamu bakal jemput dia habis kerja (pakai 'you').",
+        "answerEn": "I'll pick you up right after work."
+      },
+      {
+        "promptId": "Bilang kalau kamu bakal cek masalahnya nanti sore (pakai 'check out' + 'it').",
+        "answerEn": "Leave it with me, I'll check it out this afternoon."
+      }
+    ]
+  },
+  {
+    "id": "gram-25",
+    "title": "Ending Sentences With Prepositions (Why It's Totally Natural!)",
+    "category": "Natural Grammar",
+    "tagline": "Lupakan mitos guru grammar lama—dalam obrolan nyata, preposisi di akhir kalimat justru wajib biar nggak kaku.",
+    "whyItMatters": "Banyak pelajar mati-matian menghindari mengakhiri kalimat dengan 'with', 'about', 'for', atau 'at' karena aturan kuno buku teks. Hasilnya, kalimat seperti 'With whom are you going?' terdengar seperti tokoh kerajaan abad ke-18. Di obrolan modern, preposisi di ujung kalimat adalah standar emas komunikasi alami.",
+    "textbookVsNative": [
+      {
+        "textbook": "About what are you talking?",
+        "native": "What are you talking about?",
+        "meaningId": "Kamu lagi ngomongin apaan sih?",
+        "why": "Memindahkan 'about' ke depan di pertanyaan lisan terdengar aneh; semua native menaruhnya di akhir."
+      },
+      {
+        "textbook": "With whom are you going to dinner?",
+        "native": "Who are you having dinner with?",
+        "meaningId": "Kamu mau makan malam sama siapa?",
+        "why": "'Whom' hampir punah di percakapan santai; gunakan 'Who ... with?'."
+      },
+      {
+        "textbook": "That is the friend about whom I told you.",
+        "native": "That's the friend I was telling you about.",
+        "meaningId": "Nah, itu temen yang kemarin aku ceritain.",
+        "why": "Membuang 'whom' dan meletakkan 'about' di belakang bikin alur cerita jauh lebih mulus."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Wh-word + ... + verb + preposition?",
+        "explanationId": "Untuk hampir semua pertanyaan santai (what, who, where), biarkan preposisinya tinggal di belakang.",
+        "examples": [
+          {
+            "en": "Where are you coming from?",
+            "id": "Kamu abis dari mana nih?"
+          },
+          {
+            "en": "What are you waiting for?",
+            "id": "Nungguin apa sih?"
+          },
+          {
+            "en": "Who's this package for?",
+            "id": "Paket ini buat siapa?"
+          }
+        ]
+      },
+      {
+        "formula": "Noun + (that) + subject + verb + preposition",
+        "explanationId": "Untuk menjelaskan benda atau orang dalam cerita tanpa perlu 'which' atau 'whom' yang kaku.",
+        "examples": [
+          {
+            "en": "Here's the pen I was looking for!",
+            "id": "Ini dia pulpen yang dari tadi aku cari!"
+          },
+          {
+            "en": "He's really easy to work with.",
+            "id": "Dia enak banget diajak kerja bareng."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "For what you bought this?",
+        "natural": "What did you buy this for?",
+        "explanationId": "Menerjemahkan 'Buat apa kamu beli ini?' secara kata per kata jadi 'For what...' terasa kaku. Taruh 'for' di paling belakang."
+      },
+      {
+        "indoglish": "With who did you go yesterday?",
+        "natural": "Who did you go with yesterday?",
+        "explanationId": "Jangan tiru struktur 'Dengan siapa...' di depan kalimat; geser 'with' ke setelah kata kerja."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Tanya ke teman yang lagi ketawa sendiri: 'Kamu lagi ngetawain apaan sih?'",
+        "answerEn": "What are you laughing at?"
+      },
+      {
+        "promptId": "Tunjuk kafe di seberang: 'Nah, itu kafe yang sering aku ceritain.'",
+        "answerEn": "That's the café I've been telling you about."
+      },
+      {
+        "promptId": "Tanya ke rekan kerja: 'Kamu lagi nyari berkas yang mana?'",
+        "answerEn": "Which file are you looking for?"
+      }
+    ]
+  },
+  {
+    "id": "gram-26",
+    "title": "How to Interrupt, Jump In, or Hold the Floor Politely",
+    "category": "Spoken Flow",
+    "tagline": "Jangan cuma diam pas meeting atau nongkrong—kuasai cara masuk ke obrolan tanpa terasa kasar.",
+    "whyItMatters": "Banyak pelajar Indonesia pasif di diskusi bahasa Inggris bukan karena tidak punya ide, tapi bingung cara memotong pembicaraan dengan sopan atau mempertahankan giliran bicara saat diinterupsi. Menunggu jeda hening total sering bikin momenmu lewat. Frasa pendek penjembatan giliran bicara adalah kunci biar suaramu didengar.",
+    "textbookVsNative": [
+      {
+        "textbook": "Excuse me, may I interrupt you for a second?",
+        "native": "Sorry to jump in—real quick, what about the budget?",
+        "meaningId": "Maaf nyela bentar—cepet aja, anggarannya gimana nih?",
+        "why": "'Sorry to jump in' lebih ringan dan kolaboratif dibanding kata 'interrupt' yang terasa formal."
+      },
+      {
+        "textbook": "I have not finished speaking yet.",
+        "native": "Hang on, let me just finish this thought.",
+        "meaningId": "Bentar, biar aku selesain dulu poin yang ini.",
+        "why": "Menahan giliran bicara ('hold the floor') dengan 'let me just finish this thought' terdengar tenang dan profesional."
+      },
+      {
+        "textbook": "I want to add something to what he said.",
+        "native": "Piggybacking off what Budi just said...",
+        "meaningId": "Nambahin sedikit dari yang barusan Budi bilang...",
+        "why": "'Piggybacking off' atau 'Building on that' membuat interupsimu terasa mendukung pembicara sebelumnya."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Sorry to jump in / Can I just add something real quick?",
+        "explanationId": "Pakai saat pembicara mulai melambat atau berpindah poin supaya transisimu mulus.",
+        "examples": [
+          {
+            "en": "Sorry to cut in, I just have to run in five minutes.",
+            "id": "Maaf motong bentar, aku harus cabut lima menit lagi soalnya."
+          },
+          {
+            "en": "Can I jump in for a second? I think we missed one detail.",
+            "id": "Boleh masuk bentar? Kayaknya ada satu detail yang kelewat."
+          }
+        ]
+      },
+      {
+        "formula": "Hold on, let me finish / Give me one sec to wrap this up",
+        "explanationId": "Untuk mempertahankan giliran bicaramu saat ada yang tiba-tiba memotong atau menyahut.",
+        "examples": [
+          {
+            "en": "Wait, wait—let me finish my point, then I wanna hear yours.",
+            "id": "Tunggu bentar—biar aku kelarin dulu poinku, habis itu aku dengerin punyamu."
+          },
+          {
+            "en": "Real quick before I lose my train of thought...",
+            "id": "Bentar aja sebelum aku lupa ideku barusan..."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "Permission to speak, Sir.",
+        "natural": "Sorry to jump in—could I share a quick thought?",
+        "explanationId": "'Permission to speak' terdengar seperti barak militer atau upacara. Di kantor modern, pakai 'Sorry to jump in' atau 'Can I add something?'."
+      },
+      {
+        "indoglish": "Wait, I'm not done yet!",
+        "natural": "Hang on, let me just finish this thought.",
+        "explanationId": "'I'm not done yet!' bernada agak defensif dan ketus. Menjelaskan bahwa kamu cuma butuh sebentar buat menyelesaikan satu ide bikin nada tetap tenang."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Potong obrolan meeting dengan sopan karena kamu mau nambahin info penting.",
+        "answerEn": "Sorry to jump in, can I add something real quick?"
+      },
+      {
+        "promptId": "Tahan teman yang motong ceritamu di tengah jalan.",
+        "answerEn": "Hold on, let me just finish this thought!"
+      },
+      {
+        "promptId": "Sambung ide rekan kerjamu dengan mulus saat diskusi.",
+        "answerEn": "Building on what she just said, we could also try..."
+      }
+    ]
+  },
+  {
+    "id": "gram-27",
+    "title": "Casual Conditionals ('If you wanna...', 'Unless you'd rather...')",
+    "category": "Spoken Flow",
+    "tagline": "Buat penawaran dan rencana bareng terasa fleksibel tanpa rumus 'If Clause Tipe 1-2-3' yang kaku.",
+    "whyItMatters": "Di kelas grammar, conditional sering diajarkan seperti rumus matematika yang kaku. Padahal di dunia nyata, fungsi utamanya adalah negosiasi santai: ngajak makan, nawarin alternatif, atau bikin rencana cadangan biar lawan bicara nggak merasa dipaksa.",
+    "textbookVsNative": [
+      {
+        "textbook": "If you want to go now, we can leave.",
+        "native": "If you wanna head out now, I'm good to go.",
+        "meaningId": "Kalau mau cabut sekarang, aku sih ayo aja.",
+        "why": "Kombinasi 'If you wanna...' dan 'I'm good to go' bikin ajakan terdengar enteng dan fleksibel."
+      },
+      {
+        "textbook": "We will order pizza, except if you prefer sushi.",
+        "native": "Let's just get pizza—unless you'd rather do sushi?",
+        "meaningId": "Pesen pizza aja yuk—kecuali kamu lebih pengen sushi?",
+        "why": "Menambahkan ', unless you'd rather...' di akhir kalimat langsung memberi ruang pilihan ke temanmu."
+      },
+      {
+        "textbook": "Should you need assistance, please inform me.",
+        "native": "If anything comes up, just shoot me a text.",
+        "meaningId": "Kalau ada apa-apa nanti, chat aku aja ya.",
+        "why": "'If anything comes up' jauh lebih alami daripada 'Should you need...'."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "[Plan], unless you'd rather + verb",
+        "explanationId": "Formula terbaik buat ngasih keputusan awal sekaligus nunjukin kamu terbuka sama selera lawan bicara.",
+        "examples": [
+          {
+            "en": "I'll book the 7 PM slot, unless you'd rather go earlier.",
+            "id": "Aku booking jam 7 malem ya, kecuali kamu mau lebih sore."
+          },
+          {
+            "en": "We can walk, unless you'd rather take a Grab.",
+            "id": "Kita bisa jalan aja sih, kecuali kamu lebih pengen naik Grab."
+          }
+        ]
+      },
+      {
+        "formula": "If you're down / If it works for you, + [suggestion]",
+        "explanationId": "Cara ngecek kesediaan teman atau rekan kerja tanpa terdengar memaksa.",
+        "examples": [
+          {
+            "en": "If you're down, we could check out that new ramen place.",
+            "id": "Kalau kamu mau, kita bisa nyobain tempat ramen baru itu."
+          },
+          {
+            "en": "Let's meet at two, if that works for you.",
+            "id": "Ketemuan jam dua aja yuk, kalau kamu bisa."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "If you no mind, we sit inside.",
+        "natural": "If you don't mind, let's sit inside.",
+        "explanationId": "Jangan hilangkan 'don't' pada 'If you don't mind'; itu frasa baku sopan yang sangat sering dipakai."
+      },
+      {
+        "indoglish": "Up to you, whatever you want.",
+        "natural": "I'm down for whatever—up to you!",
+        "explanationId": "Bilang 'Up to you' sendirian kadang terdengar pasif atau agak ketus. Tambahkan 'I'm down for whatever' biar terdengar antusias."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Ajak teman nonton jam 8, tapi kasih opsi kalau dia maunya besok aja.",
+        "answerEn": "Let's catch the 8 o'clock show—unless you'd rather go tomorrow?"
+      },
+      {
+        "promptId": "Tawarkan bantuan ke rekan kerja kalau nanti ada kendala mendadak.",
+        "answerEn": "If anything comes up, just ping me."
+      },
+      {
+        "promptId": "Setujui rencana teman sambil nunjukin kamu fleksibel.",
+        "answerEn": "Yeah, if that works for you, I'm totally down."
+      }
+    ]
+  },
+  {
+    "id": "gram-28",
+    "title": "Talking About Habits & Annoyances ('Always + -ing')",
+    "category": "Tone & Nuance",
+    "tagline": "Rahasia grammar curhat: pakai 'always + V-ing' pas ngeluhin kebiasaan nyebelin orang lain (atau diri sendiri).",
+    "whyItMatters": "Di buku sekolah, 'always' dipasangkan sama Simple Present ('He always loses his keys') untuk fakta netral. Tapi kalau kamu lagi kesal, gemas, atau mau bikin ceritamu terasa emosional dan hidup, native pakai 'be + always + verb-ing'. Perbedaan kecil ini langsung membawa rasa jengkel atau lucu yang pas ke kalimatmu.",
+    "textbookVsNative": [
+      {
+        "textbook": "He always leaves dirty dishes in the sink.",
+        "native": "Ugh, he's always leaving dirty dishes in the sink!",
+        "meaningId": "Duh, dia tuh ninggalin piring kotor di wastafel mulu!",
+        "why": "'Always leaving' menambahkan nada 'mulu deh, nggak kapok-kapok', persis seperti fungsi kata 'mulu' di bahasa Indonesia."
+      },
+      {
+        "textbook": "I frequently forget where I put my glasses.",
+        "native": "I'm always losing my glasses, it's ridiculous.",
+        "meaningId": "Aku tuh lupa mulu naruh kacamata di mana, heran deh.",
+        "why": "Bisa dipakai untuk menertawakan kebiasaan ceroboh diri sendiri dengan santai."
+      },
+      {
+        "textbook": "She complains every day about her job.",
+        "native": "She's constantly complaining about her job.",
+        "meaningId": "Dia ngeluh terus kerjaannya tiap hari.",
+        "why": "Variasi pakai 'constantly' atau 'forever' dengan -ing bikin keluhan terasa makin ekspresif."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Subject + be + always / constantly + verb-ing",
+        "explanationId": "Padanan paling pas untuk kata 'mulu' atau 'kerjaannya ... terus' dalam bahasa Indonesia gaul.",
+        "examples": [
+          {
+            "en": "Why are you always checking your phone during dinner?",
+            "id": "Kenapa sih kamu ngecek HP mulu pas lagi makan malem?"
+          },
+          {
+            "en": "My boss is always changing the brief last minute.",
+            "id": "Bosku tuh ngubah brief mendadak mulu."
+          },
+          {
+            "en": "She's always buying me coffee—she's the sweetest.",
+            "id": "Dia beliin aku kopi mulu—baik banget sih."
+          }
+        ]
+      },
+      {
+        "formula": "Subject + keep / keeps + verb-ing (kebiasaan berulang yang bikin gemas)",
+        "explanationId": "Pasangan akrab 'always + -ing' saat sesuatu terjadi berulang-ulang di luar kendali atau bikin frustrasi.",
+        "examples": [
+          {
+            "en": "I keep forgetting to charge my earbuds.",
+            "id": "Aku kelupaan ngecas earbuds mulu deh."
+          },
+          {
+            "en": "Why does this app keep crashing?",
+            "id": "Kenapa sih aplikasi ini nge-crash mulu?"
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "He is always late every time.",
+        "natural": "He's always running late!",
+        "explanationId": "Jangan menggabungkan 'always' dan 'every time' dalam satu kalimat (mubazir). Cukup 'always running late'."
+      },
+      {
+        "indoglish": "Why you always forget your umbrella?",
+        "natural": "Why are you always forgetting your umbrella?",
+        "explanationId": "Selain butuh 'are' setelah 'why', bentuk '-ing' bikin nadanya terdengar lebih natural seperti gregetan yang akrab."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Curhat soal teman sekamarmu yang lupa matiin AC mulu pas keluar.",
+        "answerEn": "My roommate is always leaving the AC on when she goes out!"
+      },
+      {
+        "promptId": "Tertawakan dirimu sendiri yang salah ngetik nama orang mulu.",
+        "answerEn": "I'm always misspelling people's names, I feel so bad."
+      },
+      {
+        "promptId": "Protes manja ke pasanganmu yang ngambil kentang gorengmu terus.",
+        "answerEn": "Hey, you're always stealing my fries!"
+      }
+    ]
+  },
+  {
+    "id": "gram-29",
+    "title": "Wrapping Up & Changing Subjects Smoothly",
+    "category": "Spoken Flow",
+    "tagline": "Trik pindah topik tanpa canggung dan pamitan yang nggak bikin obrolan putus mendadak.",
+    "whyItMatters": "Banyak percakapan bahasa Inggris terasa putus-nyambung karena penutur pindah topik tiba-tiba tanpa jembatan, atau bingung cara mengakhiri obrolan tanpa terkesan kabur. Frasa transisi seperti 'Speaking of...', 'Anyway...', dan kalimat penutup hangat bikin alur obrolanmu terasa mulus dari awal sampai pamit.",
+    "textbookVsNative": [
+      {
+        "textbook": "Let us change the topic to our weekend plans.",
+        "native": "Speaking of the weekend, what are you up to?",
+        "meaningId": "Ngomong-ngomong soal akhir pekan, kamu ada rencana apa?",
+        "why": "'Speaking of...' mengaitkan topik baru dengan kata yang barusan disebut, jadi perpindahannya terasa organik."
+      },
+      {
+        "textbook": "Returning to our main topic, we need to leave.",
+        "native": "Anyway, I should probably get going.",
+        "meaningId": "Ya udah deh, aku kayaknya harus jalan sekarang.",
+        "why": "'Anyway...' adalah sinyal universal untuk menutup cerita panjang atau bersiap pamit."
+      },
+      {
+        "textbook": "Thank you for the conversation, goodbye.",
+        "native": "It was so good catching up! Let's do this again soon.",
+        "meaningId": "Seneng banget bisa ngobrol lagi! Kapan-kapan ketemuan lagi ya.",
+        "why": "Menutup obrolan dengan apresiasi ringan meninggalkan kesan hangat dan terbuka."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Speaking of [topic/person], ... / That reminds me, ...",
+        "explanationId": "Jembatan tercepat buat nyambungin topik baru dari sesuatu yang baru aja dibahas.",
+        "examples": [
+          {
+            "en": "Speaking of coffee, have you tried that new spot downstairs?",
+            "id": "Ngomong-ngomong soal kopi, udah nyobain tempat baru di bawah belum?"
+          },
+          {
+            "en": "Oh, that reminds me—did you ever get that refund?",
+            "id": "Eh jadi inget—duit refund kamu akhirnya udah balik belum?"
+          }
+        ]
+      },
+      {
+        "formula": "Anyway, ... / Anyways, I'll let you get back to [activity]",
+        "explanationId": "Cara sopan bilang 'udah dulu ya' tanpa bikin lawan bicara merasa diusir atau buru-buru.",
+        "examples": [
+          {
+            "en": "Anyway, I won't keep you—thanks for the update!",
+            "id": "Ya udah, aku nggak ganggu lama-lama ya—makasih infonya!"
+          },
+          {
+            "en": "Alright, I'll let you get back to work. Talk soon!",
+            "id": "Oke deh, lanjut kerja lagi gih. Nanti ngobrol lagi!"
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "By the way, I want to go home first.",
+        "natural": "Anyway, I think I'm gonna head home now.",
+        "explanationId": "'By the way' dipakai buat selingan info baru di tengah obrolan, bukan buat nutup pembicaraan atau pamit. Untuk pamit, pakai 'Anyway' atau 'Alright then'."
+      },
+      {
+        "indoglish": "Okay, I go first ya.",
+        "natural": "Alright, I'm gonna take off. Catch you later!",
+        "explanationId": "'I go first' adalah terjemahan langsung dari 'Saya duluan ya'. Native biasanya bilang 'I'm gonna head out / take off'."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Temanmu nyebut soal liburan ke Jepang, kamu mau nyambung nanya soal tiket pesawat murah.",
+        "answerEn": "Speaking of Japan, how did you find cheap flights?"
+      },
+      {
+        "promptId": "Obrolan udah melebar terlalu jauh dari kerjaan, tarik balik ke topik rapat.",
+        "answerEn": "Anyway, back to what we were saying about the launch..."
+      },
+      {
+        "promptId": "Tutup telepon dengan rekan kerja secara hangat biar dia bisa lanjut kerja.",
+        "answerEn": "Alright, I'll let you get back to it. Catch you later!"
+      }
+    ]
+  },
+  {
+    "id": "gram-30",
+    "title": "Indoglish Fix Pack 4: Workplace & Chatting Traps",
+    "category": "Indoglish Fixes",
+    "tagline": "Bersihin frasa kantor jadul ala 'kindly revert' biar chat Slack, Teams, dan emailmu terdengar modern.",
+    "whyItMatters": "Di kantor atau chat kerja internasional, orang Indonesia sering memakai frasa template kaku warisan surat resmi lama seperti 'kindly revert', 'please be informed', atau 'noted with thanks'. Walaupun secara kata dimengerti, penutur asli menganggapnya terlalu kaku, berjarak, atau bahkan salah arti. Menggantinya dengan bahasa kerja modern bikin kamu terdengar profesional tapi tetap hangat dan approachable.",
+    "textbookVsNative": [
+      {
+        "textbook": "Please kindly revert back to me ASAP.",
+        "native": "Could you let me know by tomorrow? Thanks!",
+        "meaningId": "Boleh kabarin aku besok ya? Makasih!",
+        "why": "'Revert' artinya 'kembali ke kondisi semula', bukan 'membalas'. 'Let me know' atau 'get back to me' jauh lebih tepat."
+      },
+      {
+        "textbook": "Please be informed that the meeting is moved.",
+        "native": "Just a heads-up, we're moving the meeting to 3 PM.",
+        "meaningId": "Info aja ya, meetingnya kita geser ke jam 3 sore.",
+        "why": "'Please be informed' terdengar seperti surat peringatan resmi. 'Just a heads-up' ramah dan langsung ke inti."
+      },
+      {
+        "textbook": "Noted with thanks.",
+        "native": "Got it, thanks!",
+        "meaningId": "Siap, makasih ya!",
+        "why": "'Noted' sendirian kadang terasa dingin/pasif-agresif di chat. 'Got it, thanks!' atau 'Sounds good, thanks!' jauh lebih bersahabat."
+      },
+      {
+        "textbook": "Sorry for the late reply, I was busy.",
+        "native": "Sorry for the delay—just catching up on messages now!",
+        "meaningId": "Maaf baru sempet bales—baru buka-buka chat lagi nih!",
+        "why": "Fokus ke positif ('just catching up') terdengar lebih profesional daripada sekadar bilang sibuk."
+      }
+    ],
+    "patterns": [
+      {
+        "formula": "Just a heads-up, [update] / Quick update: [update]",
+        "explanationId": "Pengganti terbaik untuk 'Please be informed' atau 'For your information' yang sering terasa kaku.",
+        "examples": [
+          {
+            "en": "Just a heads-up, I'll be offline for an hour after lunch.",
+            "id": "Info aja ya, habis makan siang aku offline sejam dulu."
+          },
+          {
+            "en": "Quick update: the client approved the draft!",
+            "id": "Update cepet nih: klien udah setuju sama draft-nya!"
+          }
+        ]
+      },
+      {
+        "formula": "Get back to [person] / Follow up on [topic]",
+        "explanationId": "Cara kerja modern untuk minta balasan tanpa pakai kata 'revert'.",
+        "examples": [
+          {
+            "en": "I'll check with the team and get back to you this afternoon.",
+            "id": "Aku cek sama tim dulu, nanti sore aku kabarin lagi ya."
+          },
+          {
+            "en": "Just following up on the invoice I sent Tuesday.",
+            "id": "Mau follow up soal invoice yang aku kirim Selasa kemarin ya."
+          }
+        ]
+      }
+    ],
+    "indoglishFixes": [
+      {
+        "indoglish": "Kindly revert at your earliest convenience.",
+        "natural": "Let me know when you get a chance!",
+        "explanationId": "Hindari 'kindly' + 'revert'. Kombinasi keduanya terkesan kaku dan salah kaprah secara makna di telinga native."
+      },
+      {
+        "indoglish": "Dear all, please find attached the report.",
+        "natural": "Hey team, I've attached this week's report below.",
+        "explanationId": "Untuk chat Slack/Teams atau email internal ke rekan kerja, sapaan hangat lebih enak dibaca daripada gaya surat formal abad lalu."
+      },
+      {
+        "indoglish": "Noted with thanks, will do.",
+        "natural": "Got it, thanks! I'll jump on that right away.",
+        "explanationId": "Tambahkan aksi singkat setelah 'Got it, thanks!' biar rekan kerjamu tenang bahwa tugasnya benar-benar langsung dipegang."
+      },
+      {
+        "indoglish": "Thank you for your understanding and cooperation.",
+        "natural": "Thanks so much for bearing with us!",
+        "explanationId": "Saat minta maaf karena kendala atau keterlambatan, 'Thanks for bearing with us' atau 'Thanks for your patience' terdengar tulus dan manusiawi."
+      }
+    ],
+    "quickTry": [
+      {
+        "promptId": "Chat ke rekan kerja di Slack: kasih info kalau kamu bakal telat 10 menit gabung call.",
+        "answerEn": "Just a heads-up, I'm running about 10 minutes behind for the call!"
+      },
+      {
+        "promptId": "Minta klien ngabarin keputusannya sebelum Jumat dengan sopan tanpa kata 'revert'.",
+        "answerEn": "Could you get back to me by Friday so we can lock this in?"
+      },
+      {
+        "promptId": "Balas instruksi atasan di chat dengan nada sigap dan ramah (bukan 'Noted with thanks').",
+        "answerEn": "Got it, thanks! I'll take care of that today."
+      }
+    ]
+  }
+]

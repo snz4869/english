@@ -1,0 +1,655 @@
+[
+  {
+    "id": "quick-04-01",
+    "category": "Making & Canceling Plans",
+    "situation": "Asking a friend for spontaneous tacos right after work",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, you off work yet? I'm starving.", "id": "Hei, udah kelar kerja belum? Gue laper banget nih." },
+      { "speaker": "B", "en": "Just wrapping up now. Why, what's up?", "id": "Ini baru mau beres-beres. Kenapa emangnya?" },
+      { "speaker": "A", "en": "Down to grab tacos at that corner spot in like twenty?", "id": "Gas makan taco di tempat pojokan itu sekitar dua puluh menitan lagi nggak?" },
+      { "speaker": "B", "en": "Say less. Meet you there!", "id": "Gas pol. Ketemu di sana ya!" }
+    ],
+    "keyPhrase": "down to [verb]",
+    "keyMeaningId": "mau / gas untuk [melakukan sesuatu]"
+  },
+  {
+    "id": "quick-04-02",
+    "category": "Making & Canceling Plans",
+    "situation": "Taking a rain check on coffee due to a bad headache",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm so sorry, I think I gotta take a rain check on coffee today.", "id": "Hei, sorry banget ya, kayaknya gue harus undur dulu ngopi hari ini." },
+      { "speaker": "B", "en": "Aw, no worries at all! Everything okay?", "id": "Yah, santai aja! Semua aman kan?" },
+      { "speaker": "A", "en": "Yeah, just a killer headache. Can we do Thursday instead?", "id": "Aman kok, cuma kepala gue pusing banget. Bisa ganti hari Kamis aja nggak?" }
+    ],
+    "keyPhrase": "take a rain check on [X]",
+    "keyMeaningId": "menunda/mengundur [X] ke lain waktu"
+  },
+  {
+    "id": "quick-04-03",
+    "category": "Making & Canceling Plans",
+    "situation": "Confirming the exact time and place for Friday drinks",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "So we're still on for seven at Miller's tonight, right?", "id": "Jadi kita masih jadi jam tujuh di Miller's malam ini, kan?" },
+      { "speaker": "B", "en": "Yep, locked in! Wait, is it the downtown one or the one by the park?", "id": "Iya, udah fix! Eh bentar, yang cabang pusat kota apa yang deket taman?" },
+      { "speaker": "A", "en": "The one by the park—much easier to park there.", "id": "Yang deket taman—lebih gampang nyari parkir di situ." }
+    ],
+    "keyPhrase": "still on for [time/plan]",
+    "keyMeaningId": "masih jadi / masih sesuai jadwal untuk [waktu/rencana]"
+  },
+  {
+    "id": "quick-04-04",
+    "category": "Making & Canceling Plans",
+    "situation": "Pushing brunch back because you overslept",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, I literally just woke up. Slept right through my alarm.", "id": "Duh, gue beneran baru bangun. Kebablasan nggak denger alarm." },
+      { "speaker": "B", "en": "Haha, rough night? Want me to push brunch back an hour?", "id": "Haha, semalem begadang? Mau gue undurin brunch-nya sejam?" },
+      { "speaker": "A", "en": "You're a lifesaver. Twelve-thirty works way better.", "id": "Penyelamat banget sih lu. Jam setengah satu jauh lebih aman." }
+    ],
+    "keyPhrase": "push [X] back",
+    "keyMeaningId": "mengundur jadwal [X]"
+  },
+  {
+    "id": "quick-04-05",
+    "category": "Making & Canceling Plans",
+    "situation": "Politely flaking on a party because your social battery is empty",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm gonna have to bail on tonight—my social battery is completely dead.", "id": "Hei, gue kayaknya skip dulu ya buat malam ini—baterai sosial gue beneran udah habis." },
+      { "speaker": "B", "en": "Honestly, I feel that. Long week?", "id": "Jujur, gue ngerti banget sih. Minggu yang capek banget ya?" },
+      { "speaker": "A", "en": "Brutal. Have a drink for me and let's catch up soon!", "id": "Parah. Minum satu gelas buat gue ya, kapan-kapan kita ketemuan lagi!" }
+    ],
+    "keyPhrase": "social battery is dead",
+    "keyMeaningId": "energi buat bersosialisasi sudah habis"
+  },
+  {
+    "id": "quick-04-06",
+    "category": "Making & Canceling Plans",
+    "situation": "Spontaneously inviting a friend to catch a late movie",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Random thought—wanna catch the nine-fifteen showing of that new thriller?", "id": "Kepikiran dadakan nih—mau nonton film thriller baru itu yang jam sembilan lewat lima belas nggak?" },
+      { "speaker": "B", "en": "Wait, tonight? Let me check if I have anything early tomorrow.", "id": "Bentar, malam ini? Gue cek dulu besok ada jadwal pagi nggak." },
+      { "speaker": "A", "en": "Cool, grab your hoodie and let me know in five.", "id": "Sip, siapin jaket aja terus kabarin gue lima menit lagi." }
+    ],
+    "keyPhrase": "catch a showing",
+    "keyMeaningId": "nonton jadwal tayang (film)"
+  },
+  {
+    "id": "quick-04-07",
+    "category": "Making & Canceling Plans",
+    "situation": "Rescheduling a morning workout to the evening",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Any chance we can move our gym session to after work tomorrow?", "id": "Kira-kira bisa geser jadwal nge-gym kita ke abis pulang kerja besok nggak?" },
+      { "speaker": "B", "en": "Sure, morning wasn't looking great for me anyway. Six o'clock?", "id": "Boleh, besok pagi gue juga agak mepet sih. Jam enam?" },
+      { "speaker": "A", "en": "Six works! I'll see you by the squat racks.", "id": "Jam enam oke! Ketemu di deket alat squat ya." }
+    ],
+    "keyPhrase": "any chance we can [verb]",
+    "keyMeaningId": "kira-kira bisa nggak kalau kita [melakukan sesuatu]"
+  },
+  {
+    "id": "quick-04-08",
+    "category": "Making & Canceling Plans",
+    "situation": "Checking in to make sure dinner tonight is still happening",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Just checking in—are we still good for dinner at seven?", "id": "Cuma mau mastiin—kita masih aman buat makan malam jam tujuh kan?" },
+      { "speaker": "B", "en": "Yep, totally! I'm actually leaving my place in ten minutes.", "id": "Iya, aman banget! Ini gue malah mau jalan dari rumah sepuluh menit lagi." },
+      { "speaker": "A", "en": "Awesome, I'll grab us a table outside if it's not too windy.", "id": "Mantap, gue cariin meja di luar ya kalau nggak terlalu berangin." }
+    ],
+    "keyPhrase": "still good for [plan]",
+    "keyMeaningId": "masih oke / masih jadi untuk [rencana]"
+  },
+  {
+    "id": "quick-04-09",
+    "category": "Making & Canceling Plans",
+    "situation": "Asking a roommate to tag along on a quick grocery run",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I'm making a quick grocery run—wanna tag along?", "id": "Gue mau belanja bentar ke supermarket—mau ikut nggak?" },
+      { "speaker": "B", "en": "Oh yeah, actually I'm out of milk. Give me two minutes to throw on shoes.", "id": "Eh mau dong, susu gue juga abis kebetulan. Tunggu dua menit ya gue pake sepatu dulu." },
+      { "speaker": "A", "en": "No rush, I'll be waiting by the door.", "id": "Santai aja, gue tunggu di deket pintu." }
+    ],
+    "keyPhrase": "tag along",
+    "keyMeaningId": "ikut nebeng / ikut gabung"
+  },
+  {
+    "id": "quick-04-10",
+    "category": "Making & Canceling Plans",
+    "situation": "Canceling last minute because work blew up",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Dude, I'm so mad—work just blew up and I'm stuck here till nine.", "id": "Bro, kesel banget—kerjaan mendadak numpuk parah dan gue kejebak di kantor sampe jam sembilan." },
+      { "speaker": "B", "en": "Ugh, that sucks! So tonight's a no-go?", "id": "Yah, apes banget! Berarti malam ini batal nih?" },
+      { "speaker": "A", "en": "Yeah, sadly. Go ahead without me, I'll make it up to you this weekend.", "id": "Iya, sedih banget. Lu duluan aja tanpa gue, nanti akhir pekan gue ganti deh." }
+    ],
+    "keyPhrase": "make it up to someone",
+    "keyMeaningId": "menebus kesalahan / mengganti janji ke seseorang"
+  },
+  {
+    "id": "quick-04-11",
+    "category": "Making & Canceling Plans",
+    "situation": "Switching from a picnic to an indoor cafe because of rain",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Have you looked outside? It's pouring—think the picnic's rained out.", "id": "Udah liat keluar belum? Hujan deres nih—kayaknya pikniknya gagal gara-gara hujan." },
+      { "speaker": "B", "en": "Yeah, no way we're sitting on wet grass. Wanna pivot to that board game cafe?", "id": "Iya, nggak mungkin juga kita duduk di rumput basah. Mau pindah ke kafe board game itu aja nggak?" },
+      { "speaker": "A", "en": "Ooh, great call. Same time, just there instead!", "id": "Wah, ide bagus. Jamnya sama, cuma pindah ke sana aja ya!" }
+    ],
+    "keyPhrase": "pivot to [X]",
+    "keyMeaningId": "beralih / ganti rencana ke [X]"
+  },
+  {
+    "id": "quick-04-12",
+    "category": "Making & Canceling Plans",
+    "situation": "Inviting a coworker to lunch after a meeting gets canceled",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "My twelve o'clock just got canceled—you free for lunch right now?", "id": "Rapat gue jam dua belas baru aja dibatalin—lu kosong buat makan siang sekarang?" },
+      { "speaker": "B", "en": "Oh, perfect timing! I was just about to heat up leftovers, but I'd way rather go out.", "id": "Wah, pas banget! Gue baru aja mau ngangetin makanan sisa, tapi mending makan di luar sih." },
+      { "speaker": "A", "en": "Awesome, let's hit that ramen place before the rush.", "id": "Mantap, ayo ke tempat ramen itu sebelum rame." }
+    ],
+    "keyPhrase": "before the rush",
+    "keyMeaningId": "sebelum jam ramai / antrean panjang"
+  },
+  {
+    "id": "quick-04-13",
+    "category": "Making & Canceling Plans",
+    "situation": "Rescheduling a phone catch-up because of heavy traffic",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm stuck in gridlock—mind if I call you back once I'm home?", "id": "Hei, gue kejebak macet total nih—nggak papa kan kalau gue telepon balik pas udah nyampe rumah?" },
+      { "speaker": "B", "en": "Not at all! Drive safe, text me when you're settled.", "id": "Santai aja! Hati-hati nyetirnya, chat aja nanti kalau udah nyampe dan santai." },
+      { "speaker": "A", "en": "Will do. Probably around eight-ish!", "id": "Siap. Paling sekitar jam delapanan ya!" }
+    ],
+    "keyPhrase": "around [time]-ish",
+    "keyMeaningId": "sekitaran jam [waktu]"
+  },
+  {
+    "id": "quick-04-14",
+    "category": "Making & Canceling Plans",
+    "situation": "Declining expensive dinner plans politely until payday",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, a bunch of us are trying that new steakhouse Friday—you in?", "id": "Hei, anak-anak mau nyobain restoran steak baru hari Jumat—ikut nggak?" },
+      { "speaker": "B", "en": "Ah, I'm gonna have to sit this one out. Kinda broke till payday.", "id": "Duh, gue skip dulu deh yang ini. Lagi bokek banget sampe gajian." },
+      { "speaker": "A", "en": "Totally get it. Let's do cheap pizza next week once we're rich again!", "id": "Ngerti banget sih. Minggu depan kita makan pizza murah aja pas udah gajian lagi!" }
+    ],
+    "keyPhrase": "sit this one out",
+    "keyMeaningId": "absen dulu / nggak ikut untuk acara kali ini"
+  },
+  {
+    "id": "quick-04-15",
+    "category": "Making & Canceling Plans",
+    "situation": "Confirming carpool pickup details for a concert",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, who's driving to the show tonight? Are we carpooling?", "id": "Bentar, siapa yang bawa mobil ke konser malam ini? Kita barengan kan?" },
+      { "speaker": "B", "en": "Yeah, I'm driving! I'll swing by your place around six-fifteen.", "id": "Iya, gue yang nyetir! Gue mampir jemput ke rumah lu sekitar jam enam lewat lima belas." },
+      { "speaker": "A", "en": "Sweet, I'll be out front. Need me to pitch in for parking?", "id": "Sip, gue tunggu di depan. Perlu gue patungan buat parkir?" },
+      { "speaker": "B", "en": "Nah, you got snacks last time—we're even.", "id": "Nggak usah, kemarin lu udah beliin camilan—impas lah." }
+    ],
+    "keyPhrase": "swing by",
+    "keyMeaningId": "mampir sebentar (untuk menjemput/mengambil)"
+  },
+  {
+    "id": "quick-04-16",
+    "category": "Making & Canceling Plans",
+    "situation": "Suggesting a spontaneous afternoon boba walk",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I've been staring at my screen all day—wanna go grab boba?", "id": "Gue udah melototin layar seharian nih—mau jalan beli boba nggak?" },
+      { "speaker": "B", "en": "Yes, please. I need fresh air so bad.", "id": "Mau banget. Gue butuh udara segar parah." },
+      { "speaker": "A", "en": "Meet you downstairs in five?", "id": "Ketemu di bawah lima menit lagi ya?" }
+    ],
+    "keyPhrase": "need [X] so bad",
+    "keyMeaningId": "butuh banget [X]"
+  },
+  {
+    "id": "quick-04-17",
+    "category": "Making & Canceling Plans",
+    "situation": "Canceling hangout plans because you think you're getting sick",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, heads up—my throat's feeling super scratchy, so I don't wanna get you sick.", "id": "Hei, info aja—tenggorokan gue lagi nggak enak banget, jadi gue nggak mau nularin lu." },
+      { "speaker": "B", "en": "Oh no! Yeah, definitely stay in and rest up.", "id": "Yah! Iya sih, mending di rumah aja dan istirahat yang cukup." },
+      { "speaker": "A", "en": "Thanks for understanding. Rain check as soon as I'm back to a hundred percent!", "id": "Makasih ya udah ngertiin. Nanti kita atur ulang begitu gue fit seratus persen!" }
+    ],
+    "keyPhrase": "heads up",
+    "keyMeaningId": "pemberitahuan awal / info duluan"
+  },
+  {
+    "id": "quick-04-18",
+    "category": "Making & Canceling Plans",
+    "situation": "Moving Saturday plans to Sunday to catch up on sleep",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Any way we can bump Saturday to Sunday afternoon?", "id": "Bisa nggak kita geser rencana hari Sabtu ke Minggu siang aja?" },
+      { "speaker": "B", "en": "Honestly, Sunday works better for me too. Saturday's packed.", "id": "Jujur, hari Minggu juga lebih pas buat gue. Sabtu gue padet banget." },
+      { "speaker": "A", "en": "Oh thank goodness, I desperately need a lazy Saturday.", "id": "Syukurlah, gue butuh banget Sabtu yang santai buat rebahan." }
+    ],
+    "keyPhrase": "bump [plan] to [day/time]",
+    "keyMeaningId": "menggeser jadwal [rencana] ke [hari/jam]"
+  },
+  {
+    "id": "quick-04-19",
+    "category": "Making & Canceling Plans",
+    "situation": "Asking if it's okay to bring a friend along to game night",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, is it cool if my cousin tags along to game night?", "id": "Hei, nggak papa kan kalau sepupu gue ikut ke acara main bareng nanti malem?" },
+      { "speaker": "B", "en": "Of course! The more the merrier—just tell them to bring their A-game.", "id": "Boleh banget! Makin rame makin seru—bilangin aja suruh siapin strategi terbaiknya." },
+      { "speaker": "A", "en": "Haha, trust me, they're way too competitive.", "id": "Haha, percaya deh, dia tuh kompetitif banget orangnya." }
+    ],
+    "keyPhrase": "the more the merrier",
+    "keyMeaningId": "makin ramai makin seru"
+  },
+  {
+    "id": "quick-04-20",
+    "category": "Making & Canceling Plans",
+    "situation": "Pitching a spontaneous weekend beach trip",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Weather's gonna be crazy nice Saturday—what if we just drove up to the coast?", "id": "Cuaca hari Sabtu katanya bakal cerah banget—gimana kalau kita nyetir aja ke pantai?" },
+      { "speaker": "B", "en": "Wait, like a spontaneous day trip? I'm low-key obsessed with that idea.", "id": "Bentar, maksudnya jalan-jalan seharian dadakan gitu? Gue kok tertarik banget ya sama idenya." },
+      { "speaker": "A", "en": "Right?! Let's leave around nine so we beat the traffic.", "id": "Iya kan?! Kita berangkat jam sembilan aja biar nggak kena macet." }
+    ],
+    "keyPhrase": "beat the traffic",
+    "keyMeaningId": "berangkat lebih awal supaya terhindar dari macet"
+  },
+  {
+    "id": "quick-04-21",
+    "category": "Making & Canceling Plans",
+    "situation": "Texting/calling a friend to say you're running 15 minutes late",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, just missed the train—gonna be running about fifteen minutes behind.", "id": "Hei, barusan ketinggalan kereta—bakal telat sekitar lima belas menitan nih." },
+      { "speaker": "B", "en": "All good! I haven't even ordered yet, take your time.", "id": "Aman! Gue juga belum pesen kok, santai aja." },
+      { "speaker": "A", "en": "Appreciate you! Grab me an iced latte if you're already in line?", "id": "Makasih banget! Sekalian pesenin es latte dong kalau lu udah ngantre?" }
+    ],
+    "keyPhrase": "running behind",
+    "keyMeaningId": "terlambat dari jadwal"
+  },
+  {
+    "id": "quick-04-22",
+    "category": "Making & Canceling Plans",
+    "situation": "Bailing on the second bar politely to go home and sleep",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Alright, we're heading over to the rooftop bar next—you coming?", "id": "Oke, kita lanjut ke bar rooftop nih habis ini—lu ikut?" },
+      { "speaker": "B", "en": "I think I'm gonna call it a night, guys. My feet are killing me.", "id": "Kayaknya gue udahan dulu deh, guys. Kaki gue udah pegel banget." },
+      { "speaker": "A", "en": "Fair enough! Text us when you make it home safe.", "id": "Wajar sih! Kabarin ya kalau udah nyampe rumah dengan selamat." }
+    ],
+    "keyPhrase": "call it a night",
+    "keyMeaningId": "mengakhiri kegiatan malam ini dan pulang/istirahat"
+  },
+  {
+    "id": "quick-04-23",
+    "category": "Making & Canceling Plans",
+    "situation": "Locking in a time for a coworking/study session",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Still down to cowork at the library tomorrow morning?", "id": "Masih jadi kerja bareng di perpustakaan besok pagi?" },
+      { "speaker": "B", "en": "Yeah! What time are we thinking—ten-ish?", "id": "Jadi dong! Jam berapa enaknya—sekitar jam sepuluhan?" },
+      { "speaker": "A", "en": "Ten works. Let's aim for the third floor, it's way quieter up there.", "id": "Jam sepuluh pas. Kita ke lantai tiga aja ya, di atas jauh lebih tenang." }
+    ],
+    "keyPhrase": "aim for [place/time]",
+    "keyMeaningId": "mengincar / menargetkan [tempat/waktu]"
+  },
+  {
+    "id": "quick-04-24",
+    "category": "Making & Canceling Plans",
+    "situation": "Rescheduling dinner because you forgot about a family event",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh man, I'm the worst—I totally spaced on my mom's birthday dinner tonight.", "id": "Duh, nggak enak banget gue—beneran lupa kalau malam ini ada acara makan malam ultah nyokap." },
+      { "speaker": "B", "en": "Haha, don't even sweat it! Go celebrate with your mom.", "id": "Haha, santai aja kali! Sana rayain sama ibu lu." },
+      { "speaker": "A", "en": "Thanks for being chill about it. Let's reschedule for next Tuesday?", "id": "Makasih ya udah santai. Kita atur ulang ke Selasa depan gimana?" }
+    ],
+    "keyPhrase": "space on [X]",
+    "keyMeaningId": "lupa total soal [X]"
+  },
+  {
+    "id": "quick-04-25",
+    "category": "Making & Canceling Plans",
+    "situation": "Inviting a coworker to happy hour on a Thursday",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, a few of us are hitting happy hour after five—wanna join?", "id": "Hei, beberapa dari kita mau nongkrong happy hour abis jam lima—mau gabung?" },
+      { "speaker": "B", "en": "Ooh, tempting! Where are you guys going?", "id": "Wah, menggiurkan! Kalian mau ke mana?" },
+      { "speaker": "A", "en": "Just across the street. Come for one drink even if you can't stay long!", "id": "Di seberang jalan doang kok. Mampir minum satu gelas aja kalau nggak bisa lama!" }
+    ],
+    "keyPhrase": "hit [place/event]",
+    "keyMeaningId": "mampir / pergi ke [tempat/acara]"
+  },
+  {
+    "id": "quick-04-26",
+    "category": "Making & Canceling Plans",
+    "situation": "Turning vague 'we should hang out' talk into an actual plan",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Seriously, we keep saying we'll hang out and never do it. Pick a day!", "id": "Serius deh, kita bilang mau ketemuan mulu tapi nggak pernah jadi. Pilih hari gih!" },
+      { "speaker": "B", "en": "Okay, okay, you're right! How's next Wednesday after six?", "id": "Oke, oke, bener juga! Rabu depan abis jam enam gimana?" },
+      { "speaker": "A", "en": "Put it in my calendar. Now neither of us can flake!", "id": "Udah gue catet di kalender. Sekarang nggak ada yang boleh ngeles ya!" }
+    ],
+    "keyPhrase": "put it in my calendar",
+    "keyMeaningId": "mencatat jadwalnya biar fix"
+  },
+  {
+    "id": "quick-04-27",
+    "category": "Making & Canceling Plans",
+    "situation": "Confirming the dress code and vibe before heading out",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Quick question before I get ready—is tonight super casual or should I actually try?", "id": "Nanya bentar sebelum gue siap-siap—malam ini santai banget atau gue perlu dandan rapi?" },
+      { "speaker": "B", "en": "Somewhere in the middle? Jeans and a nice top is totally fine.", "id": "Tengah-tengah sih? Jeans sama atasan yang agak rapi udah aman banget." },
+      { "speaker": "A", "en": "Gotcha, no sweatpants. See you in an hour!", "id": "Oke paham, jangan pake celana training. Ketemu sejam lagi!" }
+    ],
+    "keyPhrase": "somewhere in the middle",
+    "keyMeaningId": "di tengah-tengah / nggak terlalu santai tapi nggak terlalu formal"
+  },
+  {
+    "id": "quick-04-28",
+    "category": "Making & Canceling Plans",
+    "situation": "Flaking on a morning hike because you stayed up way too late",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Please don't hate me, but there's zero chance I'm making this seven a.m. hike.", "id": "Jangan benci gue ya, tapi kayaknya mustahil banget gue ikut naik bukit jam tujuh pagi ini." },
+      { "speaker": "B", "en": "Haha, I saw that coming! Late night?", "id": "Haha, udah gue duga! Semalem tidur jam berapa?" },
+      { "speaker": "A", "en": "Didn't crash till three. Have fun without me, I'll catch the next one!", "id": "Baru tidur jam tiga. Selamat bersenang-senang tanpa gue, next time pasti ikut!" }
+    ],
+    "keyPhrase": "see that coming",
+    "keyMeaningId": "sudah menduga / sudah nebak bakal kejadian"
+  },
+  {
+    "id": "quick-04-29",
+    "category": "Making & Canceling Plans",
+    "situation": "Suggesting a spontaneous late-night ice cream run",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Weird question—is that gelato place still open right now?", "id": "Nanya random—toko gelato itu masih buka nggak ya jam segini?" },
+      { "speaker": "B", "en": "Till eleven, I think. Wait, are you trying to make an ice cream run?", "id": "Sampe jam sebelas kayaknya. Bentar, lu ngajakin jajan es krim nih?" },
+      { "speaker": "A", "en": "If you're down, I'm already putting my shoes on!", "id": "Kalau lu mau, gue udah pasang sepatu nih!" }
+    ],
+    "keyPhrase": "make a [X] run",
+    "keyMeaningId": "pergi sebentar khusus buat beli [X]"
+  },
+  {
+    "id": "quick-04-30",
+    "category": "Making & Canceling Plans",
+    "situation": "Confirming the restaurant reservation details with a friend",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I got to the restaurant early—what's the reservation under?", "id": "Hei, gue udah nyampe restoran duluan nih—reservasinya atas nama siapa?" },
+      { "speaker": "B", "en": "Under my last name, seven-thirty for four people.", "id": "Atas nama belakang gue, jam setengah delapan buat empat orang." },
+      { "speaker": "A", "en": "Sweet, they're seating me now. Text the group chat so nobody gets lost!", "id": "Sip, gue lagi dianter ke meja. Kabarin grup chat biar nggak ada yang nyasar!" }
+    ],
+    "keyPhrase": "what's it under?",
+    "keyMeaningId": "atas nama siapa (reservasinya)?"
+  },
+  {
+    "id": "quick-04-31",
+    "category": "Making & Canceling Plans",
+    "situation": "Asking to switch from going out to ordering takeout and chilling at home",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Okay, be honest—do you actually wanna go out tonight, or are we both exhausted?", "id": "Oke, jujur deh—lu beneran pengen keluar malam ini, atau kita berdua sebenernya sama-sama tepar?" },
+      { "speaker": "B", "en": "Oh thank God you asked. I was dreading putting on real pants.", "id": "Ya ampun untung lu nanya. Gue udah males banget bayangin harus ganti baju keluar." },
+      { "speaker": "A", "en": "Same! Come over in sweats, we'll order Thai and binge something.", "id": "Sama! Ke rumah gue aja pake baju santai, kita pesen makanan Thailand terus maraton nonton." }
+    ],
+    "keyPhrase": "dread [doing X]",
+    "keyMeaningId": "males banget / berat hati membayangkan [melakukan X]"
+  },
+  {
+    "id": "quick-04-32",
+    "category": "Making & Canceling Plans",
+    "situation": "Rescheduling a weekend errand buddy trip",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, my Saturday morning just got eaten up—still wanna hit IKEA on Sunday instead?", "id": "Hei, Sabtu pagi gue mendadak kepake nih—mau ke IKEA hari Minggu aja nggak?" },
+      { "speaker": "B", "en": "Ooh, Sunday's actually better, less crowded in the afternoon too.", "id": "Wah, Minggu malah lebih pas sih, sorenya juga nggak terlalu rame." },
+      { "speaker": "A", "en": "Perfect. Let's aim for two o'clock so we can grab meatballs after!", "id": "Sip. Kita ke sana jam dua aja biar abis itu bisa makan bakso!" }
+    ],
+    "keyPhrase": "get eaten up",
+    "keyMeaningId": "habis terpakai (waktu/jadwal)"
+  },
+  {
+    "id": "quick-04-33",
+    "category": "Making & Canceling Plans",
+    "situation": "Politely backing out of a work networking mixer",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Are you still heading to that networking mixer after five?", "id": "Lu masih jadi dateng ke acara networking itu abis jam lima?" },
+      { "speaker": "B", "en": "I think I'm gonna pass, honestly. I've got way too much on my plate this week.", "id": "Kayaknya gue skip dulu deh jujur. Kerjaan gue lagi numpuk banget minggu ini." },
+      { "speaker": "A", "en": "Totally fair—I'll just drop by for thirty minutes and sneak out.", "id": "Wajar sih—gue juga paling mampir tiga puluh menit doang terus cabut diem-diem." }
+    ],
+    "keyPhrase": "have too much on my plate",
+    "keyMeaningId": "punya terlalu banyak tanggung jawab/pekerjaan"
+  },
+  {
+    "id": "quick-04-34",
+    "category": "Making & Canceling Plans",
+    "situation": "Inviting a friend over to watch the finale of a show",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "The finale drops tonight—wanna come over and watch it together?", "id": "Episode terakhirnya tayang malam ini—mau ke rumah gue nonton bareng nggak?" },
+      { "speaker": "B", "en": "Uh, obviously! Should I bring anything?", "id": "Ya jelas mau lah! Gue perlu bawa apa?" },
+      { "speaker": "A", "en": "Just chips or whatever snacks you're craving. Come around eight!", "id": "Keripik atau camilan apa aja yang lagi lu pengen. Dateng jam delapanan ya!" }
+    ],
+    "keyPhrase": "come over",
+    "keyMeaningId": "mampir / main ke rumah"
+  },
+  {
+    "id": "quick-04-35",
+    "category": "Making & Canceling Plans",
+    "situation": "Checking if a friend wants to split a ride to a party",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, how are you getting to Sam's party later? Wanna split an Uber?", "id": "Hei, lu ke pestanya Sam naik apa nanti? Mau patungan naik Uber nggak?" },
+      { "speaker": "B", "en": "Yeah, that'd be way cheaper! Should I call it to my place or yours?", "id": "Boleh banget, jadi jauh lebih murah! Gue pesenin ke tempat lu atau ke tempat gue?" },
+      { "speaker": "A", "en": "Call it to yours—I'm literally five minutes away, I'll walk over.", "id": "Ke tempat lu aja—gue deket banget cuma lima menit jalan ke situ." }
+    ],
+    "keyPhrase": "split a ride / an Uber",
+    "keyMeaningId": "patungan ongkos kendaraan / taksi online"
+  },
+  {
+    "id": "quick-04-36",
+    "category": "Making & Canceling Plans",
+    "situation": "Delaying a meetup because you're waiting on a package delivery",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Sorry, can we meet at four-thirty instead? Still waiting on a delivery I have to sign for.", "id": "Sorry, kita ketemu jam setengah lima aja bisa nggak? Masih nunggu paket yang harus ditandatanganin nih." },
+      { "speaker": "B", "en": "No problem at all, gives me extra time to finish this email anyway.", "id": "Nggak masalah sama sekali, sekalian kasih gue waktu ekstra buat kelarin email ini." },
+      { "speaker": "A", "en": "Sweet, I'll text you the second the driver drops it off.", "id": "Sip, gue langsung chat begitu kurirnya nyampe." }
+    ],
+    "keyPhrase": "the second [something happens]",
+    "keyMeaningId": "begitu / tepat saat [sesuatu terjadi]"
+  },
+  {
+    "id": "quick-04-37",
+    "category": "Making & Canceling Plans",
+    "situation": "Setting up a spontaneous coffee when you realize you're nearby",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, I'm literally around the corner from your office right now—are you free?", "id": "Eh bentar, gue lagi di pengkolan deket kantor lu banget sekarang—lu lagi kosong nggak?" },
+      { "speaker": "B", "en": "No way! Yeah, I've got like twenty minutes before my next call.", "id": "Seriusan?! Iya, gue ada waktu dua puluh menitan sebelum rapat telepon berikutnya." },
+      { "speaker": "A", "en": "Meet me at the coffee cart downstairs, my treat!", "id": "Temuin gue di gerobak kopi bawah ya, gue yang traktir!" }
+    ],
+    "keyPhrase": "around the corner",
+    "keyMeaningId": "dekat sekali / di sekitar situ"
+  },
+  {
+    "id": "quick-04-38",
+    "category": "Making & Canceling Plans",
+    "situation": "Both friends feeling relieved about canceling plans (mutual flake)",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey, would you hate me if I asked to reschedule tonight? I'm wiped.", "id": "Hei, lu bakal kesel nggak kalau gue minta geser rencana malam ini? Gue capek banget." },
+      { "speaker": "B", "en": "Honestly? You just made my night. I've been staring at my couch debating the same thing.", "id": "Jujur? Lu malah bikin gue lega banget. Dari tadi gue ngeliatin sofa sambil mikir mau batalin juga." },
+      { "speaker": "A", "en": "Haha, mutual flake! Love it when we're on the same wavelength.", "id": "Haha, sama-sama batalin! Seneng banget kalau kita lagi sefrekuensi gini." }
+    ],
+    "keyPhrase": "on the same wavelength",
+    "keyMeaningId": "sefrekuensi / sepemikiran"
+  },
+  {
+    "id": "quick-04-39",
+    "category": "Making & Canceling Plans",
+    "situation": "Confirming what food or drinks to bring to a potluck hangout",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, what are we still short on for Saturday's cookout?", "id": "Hei, masih kurang apa aja buat acara bakar-bakaran hari Sabtu?" },
+      { "speaker": "B", "en": "We're set on meat, so maybe grab some drinks or paper plates?", "id": "Daging udah aman sih, jadi mungkin bawa minuman atau piring kertas aja?" },
+      { "speaker": "A", "en": "Got it, I'll swing by the store and bring ice and sodas.", "id": "Siap, nanti gue mampir toko buat beli es batu sama minuman soda." }
+    ],
+    "keyPhrase": "be set on [X]",
+    "keyMeaningId": "sudah cukup / aman soal [X]"
+  },
+  {
+    "id": "quick-04-40",
+    "category": "Making & Canceling Plans",
+    "situation": "Inviting a friend to a spontaneous karaoke night",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Okay, hear me out—karaoke tonight, eight-thirty. Yes or yes?", "id": "Oke, dengerin dulu—karaoke malam ini, jam setengah sembilan. Iya atau iya?" },
+      { "speaker": "B", "en": "Wait, who else is going? You know I can't sing to save my life.", "id": "Bentar, siapa aja yang ikut? Lu tau sendiri suara gue ancur banget." },
+      { "speaker": "A", "en": "Just our usual crew! That's literally the whole point, get over here!", "id": "Cuma geng kita yang biasa kok! Justru serunya di situ, buruan sini!" }
+    ],
+    "keyPhrase": "hear me out",
+    "keyMeaningId": "dengerin ide gue dulu"
+  },
+  {
+    "id": "quick-04-41",
+    "category": "Making & Canceling Plans",
+    "situation": "Moving a lunch plan earlier due to a dentist appointment",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I totally forgot I have a dentist appointment at two—can we do an early lunch?", "id": "Hei, gue lupa banget ada jadwal ke dokter gigi jam dua—bisa makan siang lebih awal nggak?" },
+      { "speaker": "B", "en": "Sure, how early are we talking? Eleven-thirty?", "id": "Bisa dong, seawal apa nih? Jam setengah dua belas?" },
+      { "speaker": "A", "en": "Eleven-thirty is perfect, gives me plenty of time to get across town.", "id": "Setengah dua belas pas banget, jadi gue masih sempet nyebrang ke sana." }
+    ],
+    "keyPhrase": "how [adj] are we talking?",
+    "keyMeaningId": "se[kata sifat] apa maksudnya?"
+  },
+  {
+    "id": "quick-04-42",
+    "category": "Making & Canceling Plans",
+    "situation": "Backing out of a weekend cabin trip due to unexpected car repairs",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm bummed, but I gotta pull out of the cabin trip next weekend.", "id": "Hei, sedih banget sih, tapi gue harus mundur dari rencana liburan ke vila akhir pekan depan." },
+      { "speaker": "B", "en": "Oh no, what happened? Everything alright?", "id": "Yah, kenapa emang? Semua baik-baik aja kan?" },
+      { "speaker": "A", "en": "My car just needed new brakes, so my budget's shot this month.", "id": "Mobil gue mendadak harus ganti rem, jadi budget bulan ini langsung ludes." }
+    ],
+    "keyPhrase": "pull out of [plan]",
+    "keyMeaningId": "mundur / membatalkan keikutsertaan di [rencana]"
+  },
+  {
+    "id": "quick-04-43",
+    "category": "Making & Canceling Plans",
+    "situation": "Confirming the exact meeting spot at a busy train station",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "This station is huge—where exactly are we meeting?", "id": "Stasiunnya gede banget—kita ketemu persisnya di sebelah mana nih?" },
+      { "speaker": "B", "en": "Right by the big clock near the north exit. Do you see the flower stand?", "id": "Persis di deket jam gede arah pintu keluar utara. Liat kios bunga nggak?" },
+      { "speaker": "A", "en": "Oh yeah, got my eyes on it! Walking over now.", "id": "Oh iya, keliatan tuh! Gue jalan ke situ sekarang." }
+    ],
+    "keyPhrase": "got my eyes on [X]",
+    "keyMeaningId": "sudah melihat / menemukan [X]"
+  },
+  {
+    "id": "quick-04-44",
+    "category": "Making & Canceling Plans",
+    "situation": "Inviting a friend to fill in for a pickup badminton/pickleball game",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, someone just flaked on pickleball—wanna fill in at six?", "id": "Hei, ada yang mendadak batalin main pickleball—mau gantiin jam enam nanti?" },
+      { "speaker": "B", "en": "Wait, I don't even have a paddle with me today.", "id": "Bentar, gue lagi nggak bawa raketnya hari ini." },
+      { "speaker": "A", "en": "I've got a spare in my trunk! Just wear sneakers and show up.", "id": "Gue ada cadangan di bagasi! Pake sepatu kets aja terus langsung dateng." }
+    ],
+    "keyPhrase": "fill in",
+    "keyMeaningId": "menggantikan posisi (orang yang absen)"
+  },
+  {
+    "id": "quick-04-45",
+    "category": "Making & Canceling Plans",
+    "situation": "Rescheduling because your dog got into something and needs the vet",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I have to cancel—my dog just ate half a sock and I'm taking him to the vet.", "id": "Hei, gue harus batalin—anjing gue barusan nelan setengah kaus kaki dan gue lagi mau bawa ke dokter hewan." },
+      { "speaker": "B", "en": "Oh my gosh, go take care of him! Keep me posted!", "id": "Ya ampun, buruan urus dia dulu! Kabarin terus ya perkembangannya!" },
+      { "speaker": "A", "en": "Will do, sorry again for the short notice!", "id": "Siap, maaf banget ya mendadak gini!" }
+    ],
+    "keyPhrase": "sorry for the short notice",
+    "keyMeaningId": "maaf mengabari / membatalkan secara mendadak"
+  },
+  {
+    "id": "quick-04-46",
+    "category": "Making & Canceling Plans",
+    "situation": "Checking in when the group chat goes quiet before plans",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Yo, the group chat went dead—are we still doing bowling tonight or what?", "id": "Bro, grup chat kok sepi banget—kita masih jadi main bowling malam ini nggak sih?" },
+      { "speaker": "B", "en": "I think everyone's waiting for someone else to confirm haha. I'm still in!", "id": "Kayaknya semua pada nunggu orang lain konfirmasi duluan haha. Gue masih ikut kok!" },
+      { "speaker": "A", "en": "Okay cool, I'll book the lane for eight so it's official.", "id": "Oke sip, gue pesen jalurnya buat jam delapan biar resmi jadi." }
+    ],
+    "keyPhrase": "go dead",
+    "keyMeaningId": "mendadak sepi / tidak ada respons"
+  },
+  {
+    "id": "quick-04-47",
+    "category": "Making & Canceling Plans",
+    "situation": "Inviting a friend to check out a new weekend pop-up market",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Did you see that new vintage market popping up this Saturday?", "id": "Liat ada pasar barang vintage baru yang buka hari Sabtu ini nggak?" },
+      { "speaker": "B", "en": "No! Where is it? Might be fun to browse around.", "id": "Belum! Di mana tuh? Kayaknya seru buat liat-liat." },
+      { "speaker": "A", "en": "Over by the old warehouse. Wanna go around eleven before it gets picked over?", "id": "Di deket gudang tua itu. Mau ke sana jam sebelasan sebelum barang bagusnya abis?" }
+    ],
+    "keyPhrase": "browse around",
+    "keyMeaningId": "lihat-lihat santai (di toko/pasar)"
+  },
+  {
+    "id": "quick-04-48",
+    "category": "Making & Canceling Plans",
+    "situation": "Apologizing and canceling because you accidentally double-booked yourself",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I am so dumb—I just realized I double-booked myself for Friday night.", "id": "Bego banget gue—baru sadar ternyata gue bikin dua janji tabrakan buat Jumat malam." },
+      { "speaker": "B", "en": "Oh no, haha! Which one do you actually have to go to?", "id": "Waduh, haha! Yang mana yang wajib lu datengin?" },
+      { "speaker": "A", "en": "My friend's goodbye party, unfortunately. Can I take you to lunch Saturday instead?", "id": "Acara perpisahan temen gue sih sayangnya. Gimana kalau gue ajak makan siang hari Sabtu aja sebagai gantinya?" }
+    ],
+    "keyPhrase": "double-book oneself",
+    "keyMeaningId": "membuat dua janji di waktu yang bersamaan"
+  },
+  {
+    "id": "quick-04-49",
+    "category": "Making & Canceling Plans",
+    "situation": "Spontaneously asking a friend to hang out longer instead of heading home",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, do you actually have to head straight home, or wanna hang out a bit longer?", "id": "Bentar, lu beneran harus langsung pulang, apa masih mau nongkrong bentar lagi?" },
+      { "speaker": "B", "en": "Hmm, I don't really have anything going on. What'd you have in mind?", "id": "Hmm, gue sebenernya lagi nggak ada acara apa-apa sih. Mau ke mana emang?" },
+      { "speaker": "A", "en": "Let's just grab fries at the diner and catch up properly.", "id": "Yuk makan kentang goreng aja di kafe itu sambil ngobrol yang bener." }
+    ],
+    "keyPhrase": "what'd you have in mind?",
+    "keyMeaningId": "rencananya mau ngapain / ke mana?"
+  },
+  {
+    "id": "quick-04-50",
+    "category": "Making & Canceling Plans",
+    "situation": "Locking in next weekend's plans while saying goodbye",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Tonight was so fun—let's not wait another three months to do this again.", "id": "Malam ini seru banget—jangan nunggu tiga bulan lagi baru ketemuan lagi ya." },
+      { "speaker": "B", "en": "For real! What are you up to next Sunday?", "id": "Bener banget! Minggu depan lu ada acara apa?" },
+      { "speaker": "A", "en": "Wide open so far! Pencil me in for brunch?", "id": "Sejauh ini kosong melompong! Catet nama gue buat brunch ya?" },
+      { "speaker": "B", "en": "Done. Text you Thursday to lock in a spot!", "id": "Sip. Hari Kamis gue chat buat fix-in tempatnya!" }
+    ],
+    "keyPhrase": "pencil someone in",
+    "keyMeaningId": "mencatat jadwal sementara untuk seseorang"
+  }
+]

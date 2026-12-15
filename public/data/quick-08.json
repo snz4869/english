@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "quick-08-01",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Ordering drinks with a friend on a freezing morning",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, you're seriously getting an iced latte when it's literally ten degrees out?",
+        "id": "Tunggu, kamu seriusan pesan iced latte pas suhu di luar sepuluh derajat gini?"
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, don't knock it till you try it. Iced coffee hits different year-round.",
+        "id": "Eh, jangan salah dulu sebelum coba. Es kopi tuh nikmatnya beda sepanjang tahun."
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, fair enough. I'll stick to my hot americano though—I can't feel my fingers.",
+        "id": "Haha, masuk akal sih. Tapi aku tetap americano panas aja deh—jariku udah mati rasa."
+      }
+    ],
+    "keyPhrase": "don't knock it till you try it",
+    "keyMeaningId": "jangan nge-judge sebelum nyoba sendiri"
+  },
+  {
+    "id": "quick-08-02",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Chatting with a coworker right after a Monday morning meeting",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Honestly, 9 AM Monday meetings should be illegal. Nobody's brain is even awake yet.",
+        "id": "Jujur ya, rapat Senin jam 9 pagi tuh harusnya dilarang. Otak orang-orang aja belum nyala."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, you're preaching to the choir. Half of that could've just been a three-line email.",
+        "id": "Wah, setuju banget sama kamu. Setengahnya tuh padahal cukup dikirim lewat email tiga baris."
+      },
+      {
+        "speaker": "A",
+        "en": "Right? Give us till at least ten-thirty before asking for big ideas.",
+        "id": "Iya kan? Kasih waktu minimal sampai jam setengah sebelas lah sebelum nanya ide besar."
+      }
+    ],
+    "keyPhrase": "preaching to the choir",
+    "keyMeaningId": "ngomong ke orang yang udah setuju banget"
+  },
+  {
+    "id": "quick-08-03",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Debating pizza toppings before placing a group order",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Alright, hot take—pineapple on pizza is actually elite, and I'm tired of pretending it's not.",
+        "id": "Oke, pendapat kontroversial dikit—nanas di atas pizza tuh sebenarnya enak banget, dan aku capek pura-pura nggak suka."
+      },
+      {
+        "speaker": "B",
+        "en": "I love you, man, but I'm gonna have to hard pass on warm fruit next to cheese.",
+        "id": "Aku sayang kamu sih, Bro, tapi aku skip dulu deh buah anget dicampur keju."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, tell you what—we'll go half-and-half so nobody suffers.",
+        "id": "Oke, gini aja—kita pesan setengah-setengah biar nggak ada yang tersiksa."
+      },
+      {
+        "speaker": "B",
+        "en": "Now that's a compromise I can get behind.",
+        "id": "Nah, itu baru kompromi yang aku setujui."
+      }
+    ],
+    "keyPhrase": "get behind [something]",
+    "keyMeaningId": "mendukung / setuju sama suatu hal"
+  },
+  {
+    "id": "quick-08-04",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Walking out of the cinema with a friend",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Please tell me I'm not the only one who thought that ending made zero sense.",
+        "id": "Tolong bilang bukan cuma aku doang yang ngerasa ending-nya nggak masuk akal sama sekali."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, thank goodness you said it! All that hype for two hours of gorgeous visuals and no plot.",
+        "id": "Eh, syukurlah kamu yang ngomong duluan! Hype-nya gede banget, tapi isinya dua jam visual bagus doang tanpa alur."
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly! Like, I wanted to love it, I really did, it just didn't land.",
+        "id": "Persis! Aku tuh pengin banget suka, beneran deh, cuma emang nggak kena aja."
+      }
+    ],
+    "keyPhrase": "it just didn't land",
+    "keyMeaningId": "eksekusinya kurang kena / nggak nyampe"
+  },
+  {
+    "id": "quick-08-05",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Roommates talking over a pile of clean laundry on the couch",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "You know, folding laundry the second it comes out of the dryer saves so much stress later.",
+        "id": "Tau nggak, langsung ngelipat baju begitu keluar dari pengering tuh bikin nggak stres belakangan."
+      },
+      {
+        "speaker": "B",
+        "en": "I hear you in theory, I really do. But after a ten-hour shift, the couch chair is winning every time.",
+        "id": "Secara teori aku paham banget, serius. Tapi abis kerja sepuluh jam, numpuk di kursi sofa selalu menang sih."
+      },
+      {
+        "speaker": "A",
+        "en": "Fair point. At least keep it in the basket instead of taking over the whole sofa?",
+        "id": "Ada benarnya juga. Minimal taruh di keranjang aja ya, jangan sampai nguasain satu sofa?"
+      },
+      {
+        "speaker": "B",
+        "en": "Deal. I can definitely meet you there.",
+        "id": "Oke, deal. Kalau gitu aku sanggup banget."
+      }
+    ],
+    "keyPhrase": "I hear you in theory",
+    "keyMeaningId": "secara teori aku paham/setuju, tapi..."
+  },
+  {
+    "id": "quick-08-06",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Two colleagues chatting over lunch about hybrid work",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Do you actually miss being in the office full-time, or are you team remote all the way?",
+        "id": "Kamu beneran kangen kerja di kantor penuh, atau tim WFH garis keras?"
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, I'm kinda torn. I love skipping the commute, but I do get cabin fever by Thursday.",
+        "id": "Jujur aku agak bingung milihnya. Aku suka nggak kena macet, tapi hari Kamis biasanya udah mulai bosen di rumah terus."
+      },
+      {
+        "speaker": "A",
+        "en": "Same! Two days in, three days home is kind of the sweet spot.",
+        "id": "Sama! Dua hari masuk, tiga hari di rumah tuh kayaknya titik paling pas."
+      }
+    ],
+    "keyPhrase": "the sweet spot",
+    "keyMeaningId": "titik keseimbangan yang paling pas"
+  },
+  {
+    "id": "quick-08-07",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends reacting to a three-minute voice note in a group chat",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Unpopular opinion: sending a four-minute voice note instead of texting is mildly chaotic.",
+        "id": "Pendapat agak beda nih: ngirim voice note empat menit daripada ngetik tuh agak nyusahin."
+      },
+      {
+        "speaker": "B",
+        "en": "Hold on, hear me out! Sometimes it's way faster than typing out a whole saga while walking.",
+        "id": "Eh bentar, dengerin dulu! Kadang itu jauh lebih cepat daripada ngetik cerita panjang sambil jalan."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, I'll give you that—for storytime, sure. Just don't bury an address in minute three!",
+        "id": "Oke, aku akui itu bener—kalau buat cerita sih oke. Asal jangan selipin alamat di menit ketiga aja!"
+      }
+    ],
+    "keyPhrase": "I'll give you that",
+    "keyMeaningId": "oke, soal yang itu aku akuin bener"
+  },
+  {
+    "id": "quick-08-08",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Siblings talking about a popular novel's TV adaptation",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Be honest—did the show ruin the book for you, or was it actually decent?",
+        "id": "Jujur deh—serialnya ngerusak bukunya menurutmu, atau sebenarnya lumayan?"
+      },
+      {
+        "speaker": "B",
+        "en": "Not gonna lie, I actually liked the show better. They tightened up the pacing a ton.",
+        "id": "Nggak bohong ya, aku malah lebih suka serialnya. Alurnya dibikin jauh lebih padat dan enak."
+      },
+      {
+        "speaker": "A",
+        "en": "Whoa, bold claim! I still prefer the book's ending, though I see what you mean about the pacing.",
+        "id": "Wah, berani juga ngomong gitu! Aku tetap lebih suka ending bukunya sih, tapi aku ngerti maksudmu soal ritme ceritanya."
+      }
+    ],
+    "keyPhrase": "not gonna lie",
+    "keyMeaningId": "jujur aja / nggak bohong"
+  },
+  {
+    "id": "quick-08-09",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Coworkers reacting when a calendar invite gets cancelled",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Did you just see the Friday sync got cancelled? Best feeling all week, hands down.",
+        "id": "Udah lihat belum meeting Jumat barusan dibatalin? Perasaan paling enak minggu ini sih, nggak ada lawan."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, 100 percent! An unexpected free hour on a Friday hits like a mini vacation.",
+        "id": "Oh, seratus persen setuju! Satu jam kosong mendadak di hari Jumat tuh rasanya kayak liburan mini."
+      },
+      {
+        "speaker": "A",
+        "en": "Couldn't agree more. I'm grabbing an early coffee before anyone finds me.",
+        "id": "Setuju banget. Aku mau buru-buru beli kopi sebelum ada yang nyariin."
+      }
+    ],
+    "keyPhrase": "hands down",
+    "keyMeaningId": "tanpa diragukan lagi / paling mutlak"
+  },
+  {
+    "id": "quick-08-10",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Two friends comparing morning vs. evening workout routines",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "I don't get how you hit the gym at 6 AM. Evening workouts are way better for letting off steam.",
+        "id": "Nggak ngerti deh gimana caranya kamu nge-gym jam 6 pagi. Olahraga sore tuh jauh lebih enak buat buang stres."
+      },
+      {
+        "speaker": "B",
+        "en": "I used to think that too, honestly. Then I realized if I wait till evening, I'll talk myself out of going.",
+        "id": "Dulu aku juga mikir gitu, jujur. Tapi terus sadar kalau nunggu sore, aku pasti cari alasan buat nggak jadi pergi."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, that actually makes a lot of sense. Maybe I'm just not built for alarms that early.",
+        "id": "Oke, itu masuk akal banget sih. Mungkin emang aku aja yang nggak kuat pasang alarm sepagi itu."
+      }
+    ],
+    "keyPhrase": "talk myself out of [something]",
+    "keyMeaningId": "bikin alasan sendiri sampai batal ngelakuin sesuatu"
+  },
+  {
+    "id": "quick-08-11",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "A couple deciding Friday night plans during a rainstorm",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "I know we said we'd try that new taco place, but look at that rain. Takeout and sweatpants?",
+        "id": "Aku tahu kita janji mau nyoba tempat taco baru itu, tapi lihat hujannya deh. Pesan makan sama celana santai aja?"
+      },
+      {
+        "speaker": "B",
+        "en": "Part of me still wants to get out of the house, though. What if we order in tonight and go tomorrow?",
+        "id": "Sebenarnya aku masih pengin keluar rumah dikit sih. Gimana kalau malam ini pesan aja, terus perginya besok?"
+      },
+      {
+        "speaker": "A",
+        "en": "You know what, that works for me. Best of both worlds.",
+        "id": "Tau nggak, boleh banget tuh. Dua-duanya dapet enaknya."
+      }
+    ],
+    "keyPhrase": "best of both worlds",
+    "keyMeaningId": "dapat untungnya dari dua sisi sekaligus"
+  },
+  {
+    "id": "quick-08-12",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends complaining at a self-checkout counter",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Why is the self-checkout screen asking me for a 20% tip when I literally scanned my own bagel?",
+        "id": "Kenapa layar kasir mandiri ini minta tip 20% padahal aku sendiri yang nge-scan roti bagel-ku?"
+      },
+      {
+        "speaker": "B",
+        "en": "Tell me about it! It's gotten completely out of hand lately.",
+        "id": "Bener banget! Belakangan ini udah kebangetan sih."
+      },
+      {
+        "speaker": "A",
+        "en": "Glad it's not just me feeling guilty tapping 'no tip' on a screen.",
+        "id": "Syukurlah bukan cuma aku yang ngerasa bersalah tiap mencet 'no tip' di layar."
+      }
+    ],
+    "keyPhrase": "tell me about it",
+    "keyMeaningId": "bener banget / aku juga ngerasain banget"
+  },
+  {
+    "id": "quick-08-13",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Coworkers whispering near noisy open-office desks",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Whoever invented open-plan offices clearly never had to concentrate with three calls going on behind them.",
+        "id": "Siapa pun yang nyiptain kantor konsep terbuka jelas nggak pernah harus fokus pas ada tiga orang teleponan di belakangnya."
+      },
+      {
+        "speaker": "B",
+        "en": "Preach. It looks great in brochures, awful in real life.",
+        "id": "Setuju pol. Kelihatannya bagus di brosur doang, aslinya menyiksa."
+      },
+      {
+        "speaker": "A",
+        "en": "Right? Noise-canceling headphones are basically a survival tool here.",
+        "id": "Iya kan? Headphone peredam suara udah jadi alat bertahan hidup di sini."
+      }
+    ],
+    "keyPhrase": "preach",
+    "keyMeaningId": "setuju banget / bener tuh!"
+  },
+  {
+    "id": "quick-08-14",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends scrolling through weekend brunch spots",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Don't hate me, but I think weekend brunch is massively overrated. Twenty bucks for two eggs?",
+        "id": "Jangan marah ya, tapi menurutku brunch akhir pekan tuh terlalu dilebih-lebihkan. Dua puluh dolar cuma buat dua telur?"
+      },
+      {
+        "speaker": "B",
+        "en": "I see where you're coming from on the price, totally. But you're paying for the vibe and not cooking!",
+        "id": "Aku paham maksudmu soal harganya, bener banget. Tapi kita tuh bayar suasananya sama biar nggak usah masak!"
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, fair. If someone else is doing the dishes, maybe I can look past the twenty-dollar toast.",
+        "id": "Oke, adil sih. Kalau orang lain yang nyuci piring, mungkin aku bisa maklumin roti bakar harga segitu."
+      }
+    ],
+    "keyPhrase": "I see where you're coming from",
+    "keyMeaningId": "aku paham sudut pandangmu"
+  },
+  {
+    "id": "quick-08-15",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Roommates negotiating the living room thermostat",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Babe, it feels like an igloo in here. Can we bump the AC up a couple degrees?",
+        "id": "Eh, di sini rasanya kayak kulkas banget. Bisa naikkin suhu AC-nya dua derajat nggak?"
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, really? I was just thinking it's finally comfortable. Any higher and it gets stuffy.",
+        "id": "Lho, seriusan? Aku baru aja mikir ini akhirnya adem enak. Kalau dinaikin lagi nanti pengap."
+      },
+      {
+        "speaker": "A",
+        "en": "How about twenty-three? Not freezing, not muggy.",
+        "id": "Gimana kalau dua puluh tiga? Nggak beku, nggak gerah juga."
+      },
+      {
+        "speaker": "B",
+        "en": "Twenty-three works. Let's leave it there.",
+        "id": "Dua puluh tiga oke sih. Biarin segitu aja."
+      }
+    ],
+    "keyPhrase": "that works",
+    "keyMeaningId": "oke, cocok / boleh juga tuh"
+  },
+  {
+    "id": "quick-08-16",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends arguing over spoiler rules after a big show finale",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "If the episode came out three days ago, spoilers are fair game on social media, right?",
+        "id": "Kalau episodenya udah tayang tiga hari lalu, bahas spoiler di medsos udah wajar dong ya?"
+      },
+      {
+        "speaker": "B",
+        "en": "Hard disagree! Give people at least the weekend before dropping plot twists in the timeline.",
+        "id": "Nggak setuju banget! Kasih orang waktu minimal sampai akhir pekan lah sebelum nyebar plot twist di linimasa."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, okay, you got me—a one-week buffer is probably only polite.",
+        "id": "Oke, oke, kamu menang—jeda seminggu kayaknya emang lebih sopan sih."
+      }
+    ],
+    "keyPhrase": "hard disagree",
+    "keyMeaningId": "sangat tidak setuju (tapi santai)"
+  },
+  {
+    "id": "quick-08-17",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Coworkers talking about passive-aggressive work emails",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Just got hit with a 'Per my last email.' That's basically corporate for 'learn to read,' isn't it?",
+        "id": "Barusan dikirimin kalimat 'Sesuai email saya sebelumnya.' Itu bahasa kantornya 'belajar baca dong,' ya kan?"
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, nailed it. Nothing good ever follows that phrase.",
+        "id": "Haha, tepat banget. Nggak pernah ada kabar baik setelah kalimat itu."
+      },
+      {
+        "speaker": "A",
+        "en": "To be fair though, I did miss the attachment the first time around.",
+        "id": "Tapi jujur aja sih, aku emang kelewatan lihat lampirannya pas email pertama."
+      },
+      {
+        "speaker": "B",
+        "en": "Oof, okay, then they kinda earned that one.",
+        "id": "Waduh, oke deh, kalau gitu mereka emang berhak ngomong gitu."
+      }
+    ],
+    "keyPhrase": "nailed it",
+    "keyMeaningId": "tepat banget / kena sasaran"
+  },
+  {
+    "id": "quick-08-18",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends shopping for shoes at the mall",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Why drop two hundred bucks on sneakers when the sixty-dollar pair looks almost identical?",
+        "id": "Ngapain keluar dua ratus dolar buat sepatu kalau yang enam puluh dolar modelnya hampir sama?"
+      },
+      {
+        "speaker": "B",
+        "en": "Look, they look the same on the shelf, sure. But after walking ten thousand steps, your knees will know the difference.",
+        "id": "Lihat deh, di rak emang mirip, bener. Tapi abis jalan sepuluh ribu langkah, lututmu bakal kerasa bedanya."
+      },
+      {
+        "speaker": "A",
+        "en": "Alright, that's a solid point. Comfort tax is real once you hit your late twenties.",
+        "id": "Oke, itu poin yang bagus sih. Biaya demi kenyamanan emang kerasa pas udah mau kepala tiga."
+      }
+    ],
+    "keyPhrase": "that's a solid point",
+    "keyMeaningId": "itu argumen yang bagus / masuk akal banget"
+  },
+  {
+    "id": "quick-08-19",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Two friends booking seats for a long-haul flight",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Window seat is non-negotiable for me. I need something to lean on if I'm gonna sleep.",
+        "id": "Kursi jendela nggak bisa ditawar buat aku. Aku butuh sandaran kalau mau tidur."
+      },
+      {
+        "speaker": "B",
+        "en": "Speak for yourself! I'd rather take the aisle so I don't have to climb over strangers to pee.",
+        "id": "Itu mah kamu doang! Aku mending ambil lorong biar nggak usah ngelangkahin orang asing pas mau ke toilet."
+      },
+      {
+        "speaker": "A",
+        "en": "Wait—if you want aisle and I want window, we're basically the dream travel team.",
+        "id": "Bentar—kalau kamu mau lorong dan aku mau jendela, kita tim traveling paling cocok dong."
+      }
+    ],
+    "keyPhrase": "speak for yourself",
+    "keyMeaningId": "itu sih menurutmu aja (aku nggak gitu)"
+  },
+  {
+    "id": "quick-08-20",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends looking at takeout containers after dinner",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Is it just me, or are restaurant portions getting tinier while the prices keep creeping up?",
+        "id": "Perasaanku aja, atau porsi restoran makin kecil sementara harganya makin naik pelan-pelan?"
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, it's definitely not just you. Half a bowl of pasta for eighteen bucks is wild.",
+        "id": "Oh, jelas bukan perasaanmu doang. Setengah mangkuk pasta harga delapan belas dolar tuh gila sih."
+      },
+      {
+        "speaker": "A",
+        "en": "Right? Makes me wanna actually learn how to cook properly.",
+        "id": "Iya kan? Jadi bikin aku pengin beneran belajar masak yang bener."
+      }
+    ],
+    "keyPhrase": "is it just me, or...",
+    "keyMeaningId": "perasaanku aja, atau memang..."
+  },
+  {
+    "id": "quick-08-21",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Coworkers talking about phone notifications after 7 PM",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Once it's past six, I mute Slack. If the building isn't on fire, it can wait till morning.",
+        "id": "Begitu lewat jam enam, Slack langsung aku mute. Kalau kantor nggak kebakaran, bisa nunggu besok pagi."
+      },
+      {
+        "speaker": "B",
+        "en": "Couldn't have said it better myself. Boundaries keep you sane in this job.",
+        "id": "Setuju banget, nggak bisa diungkapin lebih pas lagi. Batasan itu penting biar tetap waras di kerjaan ini."
+      },
+      {
+        "speaker": "A",
+        "en": "Yep. Plus, nobody actually thanks you for replying at 10 PM anyway.",
+        "id": "Iya. Lagian nggak ada juga yang berterima kasih kalau kita balas jam 10 malam."
+      }
+    ],
+    "keyPhrase": "couldn't have said it better myself",
+    "keyMeaningId": "bener banget, persis sama pikiranku"
+  },
+  {
+    "id": "quick-08-22",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends chatting about their reading goals for the year",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, don't get mad, but listening to an audiobook isn't quite the same as reading a book.",
+        "id": "Oke, jangan marah ya, tapi dengerin audiobook tuh rasanya nggak persis sama kayak baca buku."
+      },
+      {
+        "speaker": "B",
+        "en": "I get why people say that, honestly. It's a different experience, sure—but you're still absorbing the whole story.",
+        "id": "Aku ngerti kenapa orang bilang gitu, jujur. Pengalamannya beda sih, iya—tapi intinya tetap nyimak seluruh ceritanya."
+      },
+      {
+        "speaker": "A",
+        "en": "Fair enough. Both count toward finishing the story, just in different ways.",
+        "id": "Masuk akal sih. Dua-duanya kehitung namatin cerita, cuma beda caranya aja."
+      }
+    ],
+    "keyPhrase": "I get why people say that",
+    "keyMeaningId": "aku ngerti kenapa orang mikir gitu"
+  },
+  {
+    "id": "quick-08-23",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "A couple planning what time to leave for the airport",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "We have to leave three hours before boarding. I refuse to sprint through security.",
+        "id": "Kita harus berangkat tiga jam sebelum boarding. Aku nggak mau lari-larian di pemeriksaan keamanan."
+      },
+      {
+        "speaker": "B",
+        "en": "Three hours is kinda overkill for a domestic flight, babe. We'll just be sitting at the gate forever.",
+        "id": "Tiga jam agak berlebihan buat penerbangan domestik, Yang. Nanti kita cuma bengong kelamaan di gate."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, meet me halfway—two hours and fifteen minutes?",
+        "id": "Oke, kita ambil jalan tengah—dua jam lima belas menit gimana?"
+      },
+      {
+        "speaker": "B",
+        "en": "Two-fifteen is totally reasonable. I'll set the alarm.",
+        "id": "Dua jam lima belas masih masuk akal banget. Aku pasang alarm ya."
+      }
+    ],
+    "keyPhrase": "meet me halfway",
+    "keyMeaningId": "ambil jalan tengah / kompromi yuk"
+  },
+  {
+    "id": "quick-08-24",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends browsing Netflix on a lazy Sunday",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Sometimes I'd way rather rewatch a comfort sitcom for the fifth time than gamble on a brand-new show.",
+        "id": "Kadang aku jauh lebih milih nonton ulang sitkom favorit buat kelima kalinya daripada untung-untungan nyoba serial baru."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, I'm right there with you! New shows feel like homework when you're already tired.",
+        "id": "Wah, aku sama banget! Serial baru tuh berasa kayak PR kalau badan udah capek."
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. You already know the jokes land and nobody breaks your heart.",
+        "id": "Persis. Kita udah tahu lawakannya lucu dan nggak bakal dibikin kecewa."
+      }
+    ],
+    "keyPhrase": "I'm right there with you",
+    "keyMeaningId": "aku sepemikiran banget sama kamu"
+  },
+  {
+    "id": "quick-08-25",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Gym buddies warming up on treadmills",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Doing cardio before lifting weights makes way more sense—you get warmed up faster.",
+        "id": "Kardio sebelum angkat beban jauh lebih masuk akal—badan jadi lebih cepat panas."
+      },
+      {
+        "speaker": "B",
+        "en": "See, I actually do the opposite. If I run first, my legs are toast before I even touch a barbell.",
+        "id": "Nah, aku malah kebalikannya. Kalau lari duluan, kakiku udah lemes duluan sebelum nyentuh barbel."
+      },
+      {
+        "speaker": "A",
+        "en": "Good point, I guess it depends on what you're prioritizing that day.",
+        "id": "Poin bagus juga, kayaknya tergantung hari itu lagi fokus ke mana."
+      }
+    ],
+    "keyPhrase": "I guess it depends on [X]",
+    "keyMeaningId": "kayaknya tergantung sama [X] sih"
+  },
+  {
+    "id": "quick-08-26",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends glancing at each other's phone screens",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, you still use light mode on everything? My eyes hurt just looking at your phone.",
+        "id": "Bentar, kamu masih pakai light mode di semua aplikasi? Mataku sakit lihat layar HP-mu doang."
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, dark mode makes text look blurry to me! Light mode feels way cleaner during the day.",
+        "id": "Eh, dark mode bikin tulisan kelihatan burem buatku! Light mode kerasa jauh lebih bersih kalau siang."
+      },
+      {
+        "speaker": "A",
+        "en": "Fair, fair—at least tell me you turn the brightness down at night.",
+        "id": "Oke, oke—minimal bilang dong kamu nurunin kecerahannya kalau malam."
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, okay, yeah, I'm not a complete monster.",
+        "id": "Haha, iya kok, aku nggak sejahat itu."
+      }
+    ],
+    "keyPhrase": "fair, fair",
+    "keyMeaningId": "oke, masuk akal sih"
+  },
+  {
+    "id": "quick-08-27",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Coworkers talking in the office breakroom",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Bringing lunch from home saves so much money, it's kind of ridiculous how much we spend buying out.",
+        "id": "Bawa bekal dari rumah tuh hematnya gila-gilaan, agak konyol aja berapa banyak uang habis buat jajan di luar."
+      },
+      {
+        "speaker": "B",
+        "en": "True, I won't argue with the math. Still, stepping out for lunch is the only reason I survive the afternoon.",
+        "id": "Bener, nggak bisa bantah hitung-hitungannya sih. Tapi keluar makan siang tuh satu-satunya alasan aku kuat lanjut kerja sore."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, valid. Maybe the sweet spot is packing lunch most days and treating yourself on Fridays.",
+        "id": "Oke, valid. Mungkin paling pas bawa bekal hampir tiap hari terus jajan pas Jumat aja."
+      }
+    ],
+    "keyPhrase": "I won't argue with [that]",
+    "keyMeaningId": "aku nggak bakal bantah soal itu"
+  },
+  {
+    "id": "quick-08-28",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends leaving a packed live concert",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Am I becoming old, or is watching a whole concert through a sea of phone screens kinda depressing?",
+        "id": "Aku yang mulai tua, atau nonton konser penuh di balik lautan layar HP tuh agak menyedihkan ya?"
+      },
+      {
+        "speaker": "B",
+        "en": "No, you're spot on! Take one clip for memories and just be in the moment, right?",
+        "id": "Nggak, kamu bener banget! Rekam satu klip buat kenangan udah cukup, sisanya nikmatin momennya aja kan?"
+      },
+      {
+        "speaker": "A",
+        "en": "Seriously! Nobody ever watches those shaky 20-minute videos anyway.",
+        "id": "Serius! Nggak ada juga yang bakal nonton ulang video goyang durasi 20 menit itu."
+      }
+    ],
+    "keyPhrase": "you're spot on",
+    "keyMeaningId": "kamu tepat banget / bener 100%"
+  },
+  {
+    "id": "quick-08-29",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Siblings eating breakfast at the kitchen counter",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Think about it: cereal with milk is technically a cold soup. Change my mind.",
+        "id": "Pikirin deh: sereal pakai susu tuh secara teknis sup dingin. Coba bantah deh."
+      },
+      {
+        "speaker": "B",
+        "en": "Please stop. Soup requires broth and cooking—milk is not broth.",
+        "id": "Udah deh, stop. Sup itu butuh kaldu sama dimasak—susu bukan kaldu."
+      },
+      {
+        "speaker": "A",
+        "en": "Gazpacho isn't cooked either though! Just saying.",
+        "id": "Gazpacho juga nggak dimasak padahal! Cuma ngomong aja sih."
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, we're just gonna have to agree to disagree on that one.",
+        "id": "Udah lah, kita sepakat buat nggak sepakat aja soal yang itu."
+      }
+    ],
+    "keyPhrase": "agree to disagree",
+    "keyMeaningId": "sepakat untuk beda pendapat aja"
+  },
+  {
+    "id": "quick-08-30",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends navigating a crowded city sidewalk",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "People walking three-wide at half a mile an hour on a narrow sidewalk is my biggest pet peeve.",
+        "id": "Orang yang jalan sejajar bertiga pelan banget di trotoar sempit tuh hal paling nyebelin buatku."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, tell me about it. At least leave a little passing lane on the side!",
+        "id": "Wah, sama banget. Minimal sisain jalur buat orang lewat di pinggir dong!"
+      },
+      {
+        "speaker": "A",
+        "en": "Right? Like, zero spatial awareness.",
+        "id": "Iya kan? Kayaknya nggak punya kesadaran ruang sama sekali."
+      }
+    ],
+    "keyPhrase": "my biggest pet peeve",
+    "keyMeaningId": "hal kecil yang paling bikin aku kesal"
+  },
+  {
+    "id": "quick-08-31",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "A couple talking about adopting a pet",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "I really think we should get a dog. They actually get you outside and moving every day.",
+        "id": "Aku mikir serius kita mending adopsi anjing deh. Mereka bikin kita beneran keluar rumah dan gerak tiap hari."
+      },
+      {
+        "speaker": "B",
+        "en": "I love dogs too, don't get me wrong. It's just a huge daily commitment with our work hours—a cat might fit our schedule better right now.",
+        "id": "Aku juga suka anjing, jangan salah paham. Cuma komitmen hariannya gede banget sama jam kerja kita—kucing kayaknya lebih cocok sama jadwal kita sekarang."
+      },
+      {
+        "speaker": "A",
+        "en": "Hmm, you've got a point there. How about we foster a cat first and see how it feels?",
+        "id": "Hmm, bener juga kata kamu. Gimana kalau kita coba asuh sementara kucing dulu buat lihat cocok atau nggak?"
+      }
+    ],
+    "keyPhrase": "don't get me wrong",
+    "keyMeaningId": "jangan salah paham ya"
+  },
+  {
+    "id": "quick-08-32",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends trying each other's drinks at a cafe",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "I'm sorry, I tried to like matcha, I really did. To me it just tastes like fancy grass.",
+        "id": "Maaf nih, aku udah coba suka sama matcha, beneran. Tapi di lidahku rasanya kayak rumput mahal doang."
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, okay, to be fair, bad matcha totally tastes like lawn clippings. Good ceremonial grade is way smoother though!",
+        "id": "Haha, oke, jujur aja matcha yang kualitasnya jelek emang rasanya kayak rumput potong. Tapi yang kualitas bagus tuh jauh lebih lembut rasanya!"
+      },
+      {
+        "speaker": "A",
+        "en": "Alright, next time you're picking the spot, I'll give it one last shot.",
+        "id": "Oke deh, kapan-kapan pas kamu yang milih tempatnya, aku kasih kesempatan terakhir."
+      }
+    ],
+    "keyPhrase": "to be fair",
+    "keyMeaningId": "jujur aja / kalau mau adil"
+  },
+  {
+    "id": "quick-08-33",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Coworkers discussing a new project tracking app",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "What's your honest take on the new task tracker? Feels like extra clicks for no reason.",
+        "id": "Pendapat jujurmu soal aplikasi pelacak tugas baru itu gimana? Rasanya kayak nambah klik tanpa alasan."
+      },
+      {
+        "speaker": "B",
+        "en": "I'm kind of with you on the setup—it's clunky at first. Once the templates are built though, it actually saves time.",
+        "id": "Aku agak setuju soal pengaturannya—awalnya ribet. Tapi begitu template-nya udah jadi, sebenarnya lumayan hemat waktu kok."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, good to know. Maybe I just need to get past the learning curve.",
+        "id": "Oke, syukurlah kalau gitu. Mungkin aku cuma perlu ngelewatin masa adaptasinya aja."
+      }
+    ],
+    "keyPhrase": "I'm kind of with you on [X]",
+    "keyMeaningId": "aku agak sepakat sama kamu soal [X]"
+  },
+  {
+    "id": "quick-08-34",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends setting up a movie on the TV",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Leave the subtitles on, please! Audio mixing in movies lately is impossible to hear.",
+        "id": "Nyalain subtitle-nya dong! Mixing suara di film belakangan ini susah banget kedengaran."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, 100 percent yes for action movies. Just turn them off for stand-up comedy so it doesn't spoil the punchline.",
+        "id": "Oh, setuju banget kalau buat film laga. Cuma matiin aja kalau nonton stand-up comedy biar nggak ngebocorin punchline."
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, fair rule. Nothing ruins a joke faster than reading it two seconds early.",
+        "id": "Haha, aturan yang adil. Nggak ada yang lebih ngerusak lawakan daripada ngebacanya dua detik kecepetan."
+      }
+    ],
+    "keyPhrase": "fair rule",
+    "keyMeaningId": "aturan yang masuk akal / adil"
+  },
+  {
+    "id": "quick-08-35",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends comparing their upcoming weekend schedules",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "You have four plans this Saturday? Doing absolutely nothing on weekends is undefeated.",
+        "id": "Kamu ada empat agenda Sabtu ini? Nggak ngapa-ngapain sama sekali pas akhir pekan tuh nggak ada tandingannya."
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, I get the appeal! I just get restless if I stay indoors all weekend, so I pack it in.",
+        "id": "Haha, aku ngerti sih enaknya! Cuma aku gampang gelisah kalau di rumah terus seharian, jadi aku padatin jadwalnya."
+      },
+      {
+        "speaker": "A",
+        "en": "True, everybody recharges differently. One hangout Saturday and zero plans Sunday is probably my limit.",
+        "id": "Bener sih, cara orang nge-charge energi beda-beda. Satu acara Sabtu dan kosong total hari Minggu kayaknya batasku."
+      }
+    ],
+    "keyPhrase": "I get the appeal",
+    "keyMeaningId": "aku ngerti kenapa itu menarik"
+  },
+  {
+    "id": "quick-08-36",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Roommates standing near the kitchen sink",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Let's be real—'letting a pan soak overnight' is just code for not wanting to wash it.",
+        "id": "Jujur aja deh—'direndam semalaman' tuh cuma kode karena males nyuci kan?"
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, sometimes, yes! But burnt cheese genuinely needs backup, you can't deny that.",
+        "id": "Oke, kadang iya sih! Tapi keju gosong emang beneran butuh direndam dulu, kamu nggak bisa mungkir itu."
+      },
+      {
+        "speaker": "A",
+        "en": "True, burnt cheese is its own beast. Just rinse the plates right away and we're golden.",
+        "id": "Bener juga, keju gosong emang susah. Asal piring biasa langsung dibilas aja, aman lah kita."
+      }
+    ],
+    "keyPhrase": "let's be real",
+    "keyMeaningId": "jujur aja deh / ngaku aja"
+  },
+  {
+    "id": "quick-08-37",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends talking about taking a break from social media",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Deleting Instagram for a month makes your brain feel ten times clearer.",
+        "id": "Ngehapus Instagram sebulan bikin pikiran kerasa sepuluh kali lebih jernih."
+      },
+      {
+        "speaker": "B",
+        "en": "I don't doubt that at all. The hard part is sticking with it when all your friends send memes there.",
+        "id": "Aku nggak ragu sama sekali soal itu. Susahnya tuh konsisten pas semua teman masih ngirim meme lewat situ."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, tell me about it. That's literally why I caved after two weeks last time.",
+        "id": "Wah, jangan ditanya. Itu persis alasan aku nyerah setelah dua minggu kemarin."
+      }
+    ],
+    "keyPhrase": "I don't doubt that at all",
+    "keyMeaningId": "aku sama sekali nggak meragukan hal itu"
+  },
+  {
+    "id": "quick-08-38",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Coworkers messaging after a supposed 'quick call'",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "'Got time for a quick five-minute call?' is the biggest lie in corporate history.",
+        "id": "'Ada waktu buat telepon sebentar lima menit?' itu kebohongan terbesar dalam sejarah perkantoran."
+      },
+      {
+        "speaker": "B",
+        "en": "Facts! Forty-five minutes later and you're somehow owning a whole new project.",
+        "id": "Fakta banget! Empat puluh lima menit kemudian tau-tau kamu kebagian megang proyek baru."
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, every single time. Next time I'm asking for an agenda first.",
+        "id": "Haha, kejadian terus tiap kali. Lain kali aku mau minta agendanya dulu."
+      }
+    ],
+    "keyPhrase": "facts!",
+    "keyMeaningId": "fakta banget! / bener banget!"
+  },
+  {
+    "id": "quick-08-39",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends ordering at a Thai restaurant",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "If the food doesn't make you sweat a little, is it even worth eating?",
+        "id": "Kalau makanannya nggak bikin keringetan dikit, emang kerasa nikmat?"
+      },
+      {
+        "speaker": "B",
+        "en": "Whoa, slow down there. I actually like tasting my food instead of just feeling pain!",
+        "id": "Waduh, pelan-pelan dong. Aku masih pengin ngerasain bumbu makanannya, bukan ngerasain sakit doang!"
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, okay, fair. Let's order medium and I'll just ask for chili flakes on the side.",
+        "id": "Haha, oke, adil. Kita pesan level sedang aja, nanti aku minta bubuk cabai terpisah."
+      }
+    ],
+    "keyPhrase": "slow down there",
+    "keyMeaningId": "santai dulu / jangan terlalu ekstrem"
+  },
+  {
+    "id": "quick-08-40",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends chatting during a brisk autumn walk",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Fall is easily the best season. Crisp air, hoodies, no sweating—perfection.",
+        "id": "Musim gugur jelas musim paling enak. Udara segar, pakai hoodie, nggak keringetan—sempurna."
+      },
+      {
+        "speaker": "B",
+        "en": "I love fall fashion, I'll give you that. Only downside is it gets dark at five, which kinda bums me out.",
+        "id": "Aku suka gaya baju musim gugur sih, aku akuin itu. Kurangnya cuma jam lima udah gelap, agak bikin murung."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, yeah, the 5 PM sunset is rough. If we had summer daylight with October weather, nobody would complain.",
+        "id": "Oke, iya sih, matahari terbenam jam 5 sore emang berat. Kalau siangnya sepanjang musim panas tapi cuacanya kayak Oktober, nggak bakal ada yang komplain."
+      }
+    ],
+    "keyPhrase": "only downside is...",
+    "keyMeaningId": "satu-satunya kekurangannya cuma..."
+  },
+  {
+    "id": "quick-08-41",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "A couple decorating their new apartment",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "I want the living room super minimal—clean lines, zero clutter on the shelves.",
+        "id": "Aku pengin ruang tamunya super minimalis—rapi, nggak ada barang menumpuk di rak."
+      },
+      {
+        "speaker": "B",
+        "en": "Clean is nice, sure, I just don't want it feeling like a dentist's waiting room. Needs some warmth, you know?",
+        "id": "Rapi sih bagus, tapi aku nggak mau kesannya kayak ruang tunggu dokter gigi. Perlu ada sentuhan hangatnya gitu, ngerti kan?"
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, totally fair. Keep the surfaces clear, add plants and warm lamps?",
+        "id": "Oke, masuk akal banget. Meja-mejanya tetap bersih, terus tambahin tanaman sama lampu hangat?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes! Cozy minimalism. Now we're talking.",
+        "id": "Nah! Minimalis yang tetap nyaman. Baru bener tuh."
+      }
+    ],
+    "keyPhrase": "now we're talking",
+    "keyMeaningId": "nah gitu dong / baru sepakat!"
+  },
+  {
+    "id": "quick-08-42",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends looking at the bill after a big group dinner",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Should we just split the bill evenly? Way easier than doing math for twenty minutes.",
+        "id": "Kita bagi rata aja nggak tagihannya? Jauh lebih gampang daripada hitung-hitungan dua puluh menit."
+      },
+      {
+        "speaker": "B",
+        "en": "Normally I'm all for splitting evenly, honestly, just a couple people didn't order drinks tonight.",
+        "id": "Biasanya aku setuju aja bagi rata, jujur, cuma malam ini ada beberapa yang nggak pesan minum."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, good catch. Let's split food evenly and everyone covers their own drinks.",
+        "id": "Oh, untung kamu sadar. Makanan kita bagi rata aja, terus minumannya bayar masing-masing."
+      }
+    ],
+    "keyPhrase": "good catch",
+    "keyMeaningId": "untung kamu jeli / makasih udah diingetin"
+  },
+  {
+    "id": "quick-08-43",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Coworkers talking about how they get to work",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Driving in rush-hour traffic every day would drive me crazy. The train's way less stressful.",
+        "id": "Nyetir di tengah macet jam sibuk tiap hari bisa bikin aku gila. Naik kereta jauh lebih nggak bikin stres."
+      },
+      {
+        "speaker": "B",
+        "en": "True, you can read on the train. Though when it rains and there's a delay, having my own car feels pretty unbeatable.",
+        "id": "Bener, di kereta bisa sambil baca. Tapi pas hujan terus keretanya telat, punya mobil sendiri rasanya nggak terkalahkan."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, both have their moments. Guess we just pick our poison.",
+        "id": "Oke, dua-duanya ada enaknya masing-masing. Tinggal milih risiko mana yang sanggup ditanggung."
+      }
+    ],
+    "keyPhrase": "pick our poison",
+    "keyMeaningId": "milih mana yang lebih nggak nyusahin (sama-sama ada minusnya)"
+  },
+  {
+    "id": "quick-08-44",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends planning someone's upcoming birthday",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Everyone secretly loves a surprise party, right? It feels so thoughtful.",
+        "id": "Semua orang diam-diam suka pesta kejutan kan? Kerasa penuh perhatian banget gitu."
+      },
+      {
+        "speaker": "B",
+        "en": "Mmm, I wouldn't say everyone! Some people hate being put on the spot—especially Sam.",
+        "id": "Mmm, nggak semua orang sih! Ada juga yang nggak suka jadi pusat perhatian dadakan—apalagi Sam."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, true. Better to give him a heads-up about dinner and just surprise him with the cake.",
+        "id": "Oh, bener juga. Mending kasih tahu dulu soal makan malamnya, terus kejutannya pas bawa kue aja."
+      }
+    ],
+    "keyPhrase": "put on the spot",
+    "keyMeaningId": "dibikin kaget / jadi pusat perhatian mendadak"
+  },
+  {
+    "id": "quick-08-45",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends grabbing drinks from a convenience store cooler",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Sparkling water literally tastes like TV static. How do people drink this on purpose?",
+        "id": "Air soda tawar tuh rasanya kayak semut di layar TV. Kok bisa orang sengaja beli ini?"
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, okay, that description is hilarious, I'll admit. Still, it hits the spot when you're trying to quit soda.",
+        "id": "Haha, oke, perumpamaannya kocak sih, aku akuin. Tapi ini pas banget kalau lagi ngurangin minuman bersoda manis."
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, actually, that's a pretty decent hack. Still tastes wild without juice in it though.",
+        "id": "Eh, sebenernya itu trik yang lumayan juga sih. Cuma tetap aneh rasanya kalau nggak dicampur jus."
+      }
+    ],
+    "keyPhrase": "hits the spot",
+    "keyMeaningId": "pas banget / nyegerin banget sesuai kebutuhan"
+  },
+  {
+    "id": "quick-08-46",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Coworkers catching up after a long all-hands webinar",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Be honest: does anyone actually pay full attention on hour-long Zoom calls without checking emails?",
+        "id": "Jujur deh: ada nggak sih orang yang beneran fokus penuh di Zoom satu jam tanpa ngecek email?"
+      },
+      {
+        "speaker": "B",
+        "en": "Zero chance. Unless I'm presenting, I'm definitely clearing my inbox in the background.",
+        "id": "Mustahil sih. Kecuali pas aku yang presentasi, aku pasti sambil beresin inbox di belakang."
+      },
+      {
+        "speaker": "A",
+        "en": "Same page. Cameras-off meetings were invented for multitasking.",
+        "id": "Sepemikiran. Rapat matiin kamera tuh emang diciptain buat multitasking."
+      }
+    ],
+    "keyPhrase": "same page",
+    "keyMeaningId": "sepaham / satu pemikiran"
+  },
+  {
+    "id": "quick-08-47",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends browsing racks at a vintage clothing market",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Thrifting is way better than fast fashion—better quality and you don't look like everyone else.",
+        "id": "Thrifting tuh jauh lebih oke daripada fast fashion—kualitasnya lebih bagus dan gayamu nggak kembaran sama semua orang."
+      },
+      {
+        "speaker": "B",
+        "en": "Totally with you on jackets and denim. For plain tees and basics though, buying new just saves so much digging.",
+        "id": "Setuju banget kalau buat jaket sama denim. Tapi kalau buat kaos polos biasa, beli baru lebih hemat waktu daripada ngubek-ngubek rak."
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, fair—spend the energy hunting for statement pieces, keep the basics simple.",
+        "id": "Iya juga sih—habisin tenaga buat nyari barang unik aja, yang basic beli gampangnya."
+      }
+    ],
+    "keyPhrase": "totally with you on [X]",
+    "keyMeaningId": "aku setuju banget soal [X]"
+  },
+  {
+    "id": "quick-08-48",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends deciding what to cook for dinner at 9 PM",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hear me out: breakfast food tastes ten times better at dinner than it does at 8 AM.",
+        "id": "Dengerin dulu deh: menu sarapan tuh rasanya sepuluh kali lebih enak pas makan malam daripada jam 8 pagi."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, you will get zero argument from me! Pancakes and eggs at 9 PM is top-tier.",
+        "id": "Oh, aku nggak bakal debat soal itu! Pancake sama telur jam 9 malam tuh level dewa."
+      },
+      {
+        "speaker": "A",
+        "en": "Done. I'll grab the batter, you handle the bacon.",
+        "id": "Beres. Aku siapin adonannya, kamu yang goreng dagingnya."
+      }
+    ],
+    "keyPhrase": "zero argument from me",
+    "keyMeaningId": "aku nggak ada bantahan sama sekali / setuju total"
+  },
+  {
+    "id": "quick-08-49",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "A couple walking past the cinema concession stand",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Theater popcorn is overpriced, sure, but watching a movie without it just feels wrong.",
+        "id": "Popcorn bioskop emang kemahalan, bener, tapi nonton film tanpa itu rasanya ada yang kurang."
+      },
+      {
+        "speaker": "B",
+        "en": "I won't even fight you on that—it's part of the ritual. Let's just grab a small to share though.",
+        "id": "Aku nggak bakal ngebantah soal itu—udah jadi ritualnya. Tapi beli ukuran kecil aja buat berdua ya."
+      },
+      {
+        "speaker": "A",
+        "en": "Deal. Halfway through the trailers it'll be gone anyway.",
+        "id": "Deal. Lagian pas trailer belum kelar juga pasti udah habis."
+      }
+    ],
+    "keyPhrase": "I won't even fight you on that",
+    "keyMeaningId": "aku bahkan nggak mau ngebantah itu / setuju aja"
+  },
+  {
+    "id": "quick-08-50",
+    "category": "Agreeing & Disagreeing Smoothly",
+    "situation": "Friends chatting at a cafe about AI tools at work",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Honestly, I feel like AI tools are making people kinda lazy at writing their own stuff.",
+        "id": "Jujur ya, aku ngerasa alat AI bikin orang-orang agak males nulis idenya sendiri."
+      },
+      {
+        "speaker": "B",
+        "en": "I see why it looks like that when people copy-paste blindly. At the same time, if you use it to brainstorm or fix rough drafts, it's just a massive time-saver.",
+        "id": "Aku ngerti kenapa kelihatannya gitu kalau orang cuma asal salin-tempel. Tapi di sisi lain, kalau dipakai buat nyari ide atau ngerapiin draf kasar, itu ngebantu banget hemat waktu."
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, okay, both can be true. Guess it comes down to how you use it.",
+        "id": "Iya sih, dua-duanya bisa bener. Kayaknya balik lagi ke cara orang makainya."
+      }
+    ],
+    "keyPhrase": "both can be true",
+    "keyMeaningId": "dua sudut pandang itu sama-sama bisa bener"
+  }
+]

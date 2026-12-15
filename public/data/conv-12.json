@@ -1,0 +1,980 @@
+[
+  {
+    "id": "conv-12-1",
+    "title": "Catching Up With Mom on a Sunday Phone Call",
+    "subtitle": "A daughter and her mom trade life updates over a cozy Sunday afternoon call",
+    "category": "Family, Parents & Siblings",
+    "level": "Everyday",
+    "setting": "A relaxed Sunday afternoon phone call while Claire folds laundry and Mom is in the kitchen",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Claire", "role": "Daughter living in another city", "voiceGender": "female" },
+      { "id": "B", "name": "Mom", "role": "Mother", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hey, sweetie! Finally got a hold of you. How's my favorite girl doing?",
+        "id": "Hai, sayang! Akhirnya nyambung juga teleponnya. Gimana kabar anak kesayangan Mama?",
+        "note": "'Got a hold of you' artinya akhirnya berhasil menghubungi atau nyambung teleponnya.",
+        "chunks": ["got a hold of you"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, Mom! Sorry I missed your call yesterday — I was knocked out by nine.",
+        "id": "Hai, Ma! Maaf ya kemarin nggak keangkat teleponnya — aku udah tepar dari jam sembilan.",
+        "note": "'Knocked out' di sini artinya langsung tidur pulas karena kecapekan.",
+        "chunks": ["missed your call", "knocked out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, don't even worry about it. Have you been running yourself ragged at work again?",
+        "id": "Oh, nggak usah dipikirin. Kamu kecapekan banget ya di kantor lagi?",
+        "note": "'Running yourself ragged' artinya memaksakan diri kerja sampai kelelahan banget.",
+        "chunks": ["don't even worry about it", "running yourself ragged"]
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, it's been kinda crazy with this new project, yeah. But things are finally slowing down a bit.",
+        "id": "Jujur ya, emang agak sibuk banget sih sama proyek baru ini. Tapi untungnya udah mulai agak santai kok.",
+        "note": "'Slowing down a bit' dipakai pas kesibukan mulai reda.",
+        "chunks": ["kinda crazy", "slowing down a bit"]
+      },
+      {
+        "speaker": "B",
+        "en": "Good, because you need a breather. Tell me the truth though — are you actually eating real meals?",
+        "id": "Syukurlah, soalnya kamu butuh istirahat juga. Tapi jujur ya — kamu beneran makan makanan yang bener nggak nih?",
+        "note": "'Need a breather' artinya butuh napas/istirahat sejenak dari rutinitas padat.",
+        "chunks": ["need a breather", "Tell me the truth"]
+      },
+      {
+        "speaker": "A",
+        "en": "Define 'real meals.' Does reheating leftover pasta at eleven p.m. count?",
+        "id": "Tergantung definisi 'makanan bener' nih. Ngehangetin sisa pasta jam sebelas malem keitung nggak?",
+        "note": "Memulai jawaban dengan 'Define...' itu cara bercanda yang sering dipakai buat ngeles halus.",
+        "chunks": ["Define", "reheating leftover"]
+      },
+      {
+        "speaker": "B",
+        "en": "Claire, I knew it! You can't live off takeout and leftovers forever, kiddo.",
+        "id": "Claire, bener kan dugaan Mama! Kamu nggak bisa hidup dari makanan pesan antar sama sisaan terus, nak.",
+        "note": "'Live off...' artinya mengandalkan sesuatu sebagai makanan atau kebutuhan utama sehari-hari.",
+        "chunks": ["I knew it", "live off"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, I made soup from scratch on Wednesday! Well, I added carrots to canned soup, so basically the same thing.",
+        "id": "Eh, hari Rabu aku bikin sup sendiri dari awal lho! Ya, aku tambahin wortel ke sup kalengan sih, tapi sama aja kan.",
+        "note": "'From scratch' artinya bikin dari nol/bahan mentah, bukan instan.",
+        "chunks": ["from scratch", "basically the same thing"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nice try. Look, I'm making a huge batch of chili tonight. Want me to freeze some for you?",
+        "id": "Boleh juga ngelesnya. Gini deh, malem ini Mama masak chili banyak banget. Mau Mama bekuin sebagian buat kamu?",
+        "note": "'Nice try' dipakai buat nanggepin alasan yang lucu atau ketahuan bohongnya dengan santai.",
+        "chunks": ["Nice try", "a huge batch of"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, really? I'm definitely not gonna turn down free homemade food.",
+        "id": "Eh, beneran? Mana mungkin aku nolak masakan rumah gratis.",
+        "note": "'Turn down' di sini artinya menolak tawaran, lebih natural daripada 'refuse'.",
+        "chunks": ["Wait, really", "turn down"]
+      },
+      {
+        "speaker": "B",
+        "en": "Thought so. Anyway, how's the apartment? Did your landlord ever fix that leaky sink?",
+        "id": "Sudah kuduga. Oh iya, apartemen gimana? Pemiliknya udah benerin wastafel yang bocor itu belum?",
+        "note": "'Thought so' berarti 'tuh kan bener dugaanku', ringkas dan hangat.",
+        "chunks": ["Thought so", "leaky sink"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yep, he finally sent someone over on Friday. Thank goodness, because the dripping was driving me nuts.",
+        "id": "Udah, akhirnya dia kirim tukang hari Jumat kemarin. Untung deh, soalnya suara tetesannya bikin aku stres banget.",
+        "note": "'Driving me nuts' ungkapan kasual buat sesuatu yang bikin jengkel atau nggak tahan.",
+        "chunks": ["sent someone over", "driving me nuts"]
+      },
+      {
+        "speaker": "B",
+        "en": "I bet. So, any chance you're swinging by next weekend? Dad's been asking about you.",
+        "id": "Pasti lah. Jadi, ada rencana mampir nggak akhir minggu depan? Papa nanyain kamu terus tuh.",
+        "note": "'Swinging by' berarti mampir sebentar atau berkunjung santai.",
+        "chunks": ["I bet", "swinging by"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, I was actually gonna bring that up! I can head down Saturday morning if you guys are free.",
+        "id": "Iya, aku sebenernya baru mau ngomongin itu! Aku bisa ke sana Sabtu pagi kalau Mama sama Papa santai.",
+        "note": "'Bring that up' artinya mengangkat atau mulai ngebahas suatu topik.",
+        "chunks": ["bring that up", "head down"]
+      },
+      {
+        "speaker": "B",
+        "en": "For you? We're always free. Get some rest tonight, okay? Love you, sweetheart.",
+        "id": "Buat kamu? Selalu ada waktu dong. Istirahat yang cukup ya malem ini, oke? Sayang kamu, nak.",
+        "note": "Penutup telepon keluarga di bahasa Inggris hampir selalu diakhiri dengan 'Love you' yang hangat tanpa terasa canggung.",
+        "chunks": ["Get some rest"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "get a hold of someone",
+        "meaningId": "berhasil menghubungi seseorang (lewat telepon/chat)",
+        "textbookAlt": "successfully contact someone",
+        "tip": "Sangat umum dipakai pas akhirnya telepon nyambung setelah beberapa kali coba."
+      },
+      {
+        "phrase": "run yourself ragged",
+        "meaningId": "kerja atau beraktivitas sampai kelelahan banget",
+        "textbookAlt": "exhaust yourself by working too hard",
+        "tip": "Sering diucapin orang tua atau teman dekat yang khawatir kita kecapekan."
+      },
+      {
+        "phrase": "need a breather",
+        "meaningId": "butuh istirahat sejenak / ambil napas",
+        "textbookAlt": "need a short rest",
+        "tip": "Cocok buat situasi kerjaan numpuk atau lagi capek mental."
+      },
+      {
+        "phrase": "live off",
+        "meaningId": "mengandalkan sesuatu sebagai asupan/makanan utama",
+        "textbookAlt": "survive primarily by eating",
+        "tip": "Contoh lain: 'I lived off instant noodles in college.'"
+      },
+      {
+        "phrase": "from scratch",
+        "meaningId": "dari nol / pakai bahan mentah sendiri",
+        "textbookAlt": "from the very beginning without pre-made ingredients",
+        "tip": "Bisa dipakai buat masak, bikin kode program, atau mulai proyek."
+      },
+      {
+        "phrase": "driving me nuts",
+        "meaningId": "bikin aku kesel / pusing banget",
+        "textbookAlt": "making me very annoyed",
+        "tip": "Lebih santai dan akrab daripada 'making me angry'."
+      },
+      {
+        "phrase": "swing by",
+        "meaningId": "mampir sebentar",
+        "textbookAlt": "visit briefly",
+        "tip": "Menunjukkan kunjungan yang nggak ribet dan santai."
+      }
+    ],
+    "culturalNote": "Di budaya keluarga berbahasa Inggris, telepon rutin hari Minggu ('Sunday check-in call') itu momen wajib buat anak yang udah merantau. Orang tua sering nunjukin rasa sayang lewat pertanyaan soal makan dan istirahat, sementara anak sering membalas dengan candaan ringan supaya suasana nggak terasa kayak diinterogasi."
+  },
+  {
+    "id": "conv-12-2",
+    "title": "Teasing a Sibling About Borrowing Clothes",
+    "subtitle": "An older brother catches his sister sneaking out in his favorite hoodie",
+    "category": "Family, Parents & Siblings",
+    "level": "Casual",
+    "setting": "The front hallway right as Mia is putting on her shoes to go out",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Noah", "role": "Older brother", "voiceGender": "male" },
+      { "id": "B", "name": "Mia", "role": "Younger sister", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hold on, hold on — don't move a muscle. Is that my gray hoodie?",
+        "id": "Tahan, tahan — jangan gerak dulu. Itu hoodie abu-abuku bukan sih?",
+        "note": "'Don't move a muscle' cara dramatis tapi bercanda buat nyuruh orang berhenti di tempat.",
+        "chunks": ["Hold on", "don't move a muscle"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, uh... hey, Noah! I didn't see you standing there.",
+        "id": "Eh, hmm... hai, Noah! Nggak nyadar kamu lagi berdiri di situ.",
+        "note": "Jeda 'Oh, uh...' langsung nunjukin posisi ketahuan basah.",
+        "chunks": ["didn't see you standing there"]
+      },
+      {
+        "speaker": "A",
+        "en": "Nice deflection. I've been tearing my room apart looking for that thing since Tuesday!",
+        "id": "Pinter banget ngalihinnya. Aku udah ngacak-ngacak kamar nyariin hoodie itu dari hari Selasa tau nggak!",
+        "note": "'Tearing my room apart' artinya nyari sesuatu ke mana-mana sampai kamarnya berantakan.",
+        "chunks": ["Nice deflection", "tearing my room apart"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, first of all, you left it on the couch, so technically it was fair game.",
+        "id": "Oke, pertama ya, kamu ninggalinnya di sofa, jadi secara teknis boleh dipake siapa aja dong.",
+        "note": "'Fair game' berarti bebas diambil/dipakai karena nggak ada yang jaga atau punya klaim jelas.",
+        "chunks": ["first of all", "fair game"]
+      },
+      {
+        "speaker": "A",
+        "en": "That is not how laundry works, Mia! You have an entire closet full of your own stuff.",
+        "id": "Nggak gitu konsepnya, Mia! Lemari kamu tuh udah penuh sama baju kamu sendiri.",
+        "note": "Penekanan 'That is not how ... works' sering dipakai pas berdebat lucu soal aturan tak tertulis.",
+        "chunks": ["not how laundry works", "an entire closet full of"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, but yours is way cozier. Plus, oversized hoodies are kinda my whole vibe right now.",
+        "id": "Iya sih, tapi punya kamu jauh lebih nyaman. Lagian hoodie kegedean tuh lagi jadi gayaku banget sekarang.",
+        "note": "'My whole vibe' ungkapan modern buat gaya atau suasana yang lagi disukai.",
+        "chunks": ["way cozier", "my whole vibe"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right, and just like my charger and my favorite beanie, I'm never gonna see it again, am I?",
+        "id": "Iya deh, terus kayak charger sama kupluk favoritku kemarin, nggak bakal balik lagi kan?",
+        "note": "Pertanyaan penutup ', am I?' dipakai buat sindiran halus karena udah tahu jawabannya.",
+        "chunks": ["never gonna see it again"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, I gave your charger back! Eventually. Come on, you're not even wearing this today.",
+        "id": "Eh, charger kamu kan udah aku balikin! Pada akhirnya. Ayolah, kamu juga nggak lagi mau pake ini hari ini kan.",
+        "note": "Menambahkan 'Eventually' sebagai kalimat terpisah bikin efek komedi karena ngaku telat balikinnya.",
+        "chunks": ["gave your charger back", "Come on"]
+      },
+      {
+        "speaker": "A",
+        "en": "That's beside the point. At least ask before you raid my wardrobe.",
+        "id": "Bukan itu intinya. Minimal izin dulu kek sebelum ngejarah lemari aku.",
+        "note": "'Beside the point' artinya nggak nyambung sama inti masalahnya; 'raid' berarti nyerbu/ngambil seenaknya.",
+        "chunks": ["beside the point", "raid my wardrobe"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fair enough, my bad. Wait — if I take it off right now, I'm gonna have to change my whole outfit.",
+        "id": "Oke deh, salahku. Bentar — kalau aku lepas sekarang, aku harus ganti semua baju dong.",
+        "note": "'Fair enough' tanda setuju atau menerima argumen orang lain tanpa lanjut debat.",
+        "chunks": ["Fair enough", "my bad"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hmm. What's in it for me if I let you slide this one time?",
+        "id": "Hmm. Aku dapet apa nih kalau kali ini aku loloskan?",
+        "note": "'What's in it for me?' artinya 'untungnya buat aku apa?'; 'let you slide' berarti membiarkan lolos tanpa sanksi.",
+        "chunks": ["What's in it for me", "let you slide"]
+      },
+      {
+        "speaker": "B",
+        "en": "Name your price. Just make it quick, my Uber's like three minutes away.",
+        "id": "Sebut aja maumu apa. Tapi cepetan ya, Uber-ku kayaknya tiga menit lagi nyampe.",
+        "note": "'Name your price' cara bercanda pas lagi nawar kesepakatan sama saudara atau teman.",
+        "chunks": ["Name your price", "make it quick"]
+      },
+      {
+        "speaker": "A",
+        "en": "Bring me back an iced caramel macchiato on your way home, and we'll call it even.",
+        "id": "Bawain aku iced caramel macchiato pas kamu pulang nanti, terus kita impas.",
+        "note": "'Call it even' artinya sepakat impas, nggak ada utang atau masalah lagi.",
+        "chunks": ["on your way home", "call it even"]
+      },
+      {
+        "speaker": "B",
+        "en": "Deal! You're a lifesaver. And I promise I won't spill anything on it!",
+        "id": "Sepakat! Kamu emang penyelamat banget. Aku janji nggak bakal numpahin apa-apa di hoodie-nya!",
+        "note": "'You're a lifesaver' pujian hiperbolis tapi hangat kalau seseorang nolong di saat mepet.",
+        "chunks": ["Deal", "You're a lifesaver"]
+      },
+      {
+        "speaker": "A",
+        "en": "You'd better not — or next time I'm charging interest!",
+        "id": "Awas aja kalau sampai kotor — lain kali aku kasih bunga lho!",
+        "note": "'You'd better not' peringatan setengah bercanda biar orangnya hati-hati.",
+        "chunks": ["You'd better not", "charging interest"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "tear a room apart",
+        "meaningId": "ngubek-ngubek kamar buat nyari sesuatu sampai berantakan",
+        "textbookAlt": "search a room thoroughly",
+        "tip": "Bisa dipakai untuk tempat lain juga, misalnya 'I tore my bag apart looking for my keys.'"
+      },
+      {
+        "phrase": "fair game",
+        "meaningId": "bebas diambil/dipakai siapa aja (atau sah jadi bahan candaan)",
+        "textbookAlt": "acceptable to take or target",
+        "tip": "Sering dipakai di keluarga atau tongkrongan buat barang yang tergeletak di ruang tamu."
+      },
+      {
+        "phrase": "beside the point",
+        "meaningId": "bukan itu intinya / di luar topik utama",
+        "textbookAlt": "irrelevant to the main issue",
+        "tip": "Enak banget dipakai pas lawan bicara ngeles pakai alasan lain."
+      },
+      {
+        "phrase": "what's in it for me",
+        "meaningId": "aku dapet untung apa nih?",
+        "textbookAlt": "how do I benefit from this",
+        "tip": "Nada suaranya biasanya santai dan bercanda pas lagi tawar-menawar."
+      },
+      {
+        "phrase": "let someone slide",
+        "meaningId": "ngebiarin lolos sekali ini aja tanpa dimarahin",
+        "textbookAlt": "allow someone to avoid consequences",
+        "tip": "Sangat umum dipakai kalau ada aturan kecil yang dilanggar."
+      },
+      {
+        "phrase": "call it even",
+        "meaningId": "anggap impas / lunas",
+        "textbookAlt": "consider the debt settled",
+        "tip": "Dipakai buat nyelesaiin utang budi, traktiran, atau ganti rugi kecil."
+      }
+    ],
+    "culturalNote": "Saling ledek soal pinjam baju tanpa izin itu dinamika klasik antar saudara di negara mana pun. Di bahasa Inggris kasual, saudara sering pakai istilah transaksi bercanda kayak 'name your price', 'call it even', atau 'charging interest' biar teguran nggak terdengar serius atau baper."
+  },
+  {
+    "id": "conv-12-3",
+    "title": "Surviving Nosy Questions at a Family Gathering",
+    "subtitle": "Two siblings hide in the kitchen to dodge awkward questions from their relatives",
+    "category": "Family, Parents & Siblings",
+    "level": "Expressive",
+    "setting": "Hiding by the kitchen island during a loud extended-family dinner",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Hannah", "role": "Older sister", "voiceGender": "female" },
+      { "id": "B", "name": "Ethan", "role": "Younger brother", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Quick, grab a plate and pretend we're helping Mom with dessert. Aunt Linda just locked eyes with me.",
+        "id": "Cepetan, ambil piring terus pura-pura kita lagi bantuin Mama nyiapin dessert. Tante Linda barusan udah ngeliatin aku.",
+        "note": "'Locked eyes with me' artinya tatapannya langsung ketemu dan ngunci target.",
+        "chunks": ["grab a plate", "locked eyes with me"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh no. Did she hit you with the 'So, still single?' question yet?",
+        "id": "Waduh. Beliau udah nembak pertanyaan 'Jadi, masih jomblo nih?' belum?",
+        "note": "'Hit you with...' artinya tiba-tiba melontarkan pertanyaan atau kabar yang bikin kaget/malas.",
+        "chunks": ["hit you with"]
+      },
+      {
+        "speaker": "A",
+        "en": "Worse! She asked why I haven't settled down yet and then tried to set me up with her neighbor's dentist.",
+        "id": "Lebih parah! Dia nanya kenapa aku belum nikah juga, terus langsung mau ngejodohin aku sama dokter gigi tetangganya.",
+        "note": "'Settle down' berarti mulai hidup mapan dan berkeluarga; 'set someone up with' artinya ngejodohin.",
+        "chunks": ["settled down", "set me up with"]
+      },
+      {
+        "speaker": "B",
+        "en": "No way! Wait, isn't that the guy who breeds tarantulas or something?",
+        "id": "Seriusan?! Bentar, itu bukan sih cowok yang ternak tarantula itu?",
+        "note": "'No way!' reaksi kaget bercampur nggak percaya yang super sering dipakai.",
+        "chunks": ["No way", "or something"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yes! I just smiled and nodded like my life depended on it, then bolted for the kitchen.",
+        "id": "Iya! Aku cuma senyum-senyum sambil ngangguk seolah hidupku bergantung sama itu, terus langsung kabur ke dapur.",
+        "note": "'Bolted for...' berarti langsung lari atau kabur cepat menuju suatu tempat.",
+        "chunks": ["like my life depended on it", "bolted for"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, smart move. Uncle Greg's been cornering people in the living room for twenty minutes straight.",
+        "id": "Jujur, langkah pinter sih. Om Greg udah nyudutin orang-orang di ruang tamu dua puluh menit nonstop.",
+        "note": "'Cornering people' artinya nyegat dan ngajak ngobrol orang sampai susah kabur.",
+        "chunks": ["smart move", "cornering people"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, let me guess — grilling you about your major and how much money you're gonna make?",
+        "id": "Duh, biar kutebak — nyerocos nanyain jurusan kuliah kamu sama nanti gajinya berapa?",
+        "note": "'Grilling someone' berarti menginterogasi bertubi-tubi dengan pertanyaan susah atau bikin nggak nyaman.",
+        "chunks": ["let me guess", "grilling you about"]
+      },
+      {
+        "speaker": "B",
+        "en": "Bingo. He asked if my degree actually pays the bills, and I just froze and muttered something about freelance work.",
+        "id": "Tepat banget. Dia nanya gelar kuliahku nanti cukup nggak buat bayar tagihan, aku cuma bengong dan gumam soal kerjaan freelance.",
+        "note": "'Pays the bills' artinya cukup menghasilkan uang buat nutup biaya hidup.",
+        "chunks": ["Bingo", "pays the bills"]
+      },
+      {
+        "speaker": "A",
+        "en": "Why do relatives always act like dinner is a job interview?",
+        "id": "Kenapa sih keluarga besar selalu bersikap kayak makan malam tuh sesi wawancara kerja?",
+        "note": "Pertanyaan retoris santai buat melampiaskan kekesalan yang sama-sama dirasain.",
+        "chunks": ["act like"]
+      },
+      {
+        "speaker": "B",
+        "en": "Beats me. I swear they mean well, though — they just have zero filter.",
+        "id": "Nggak ngerti juga deh. Kayak-nya sih niat mereka baik — cuma beneran nggak ada filternya aja kalau ngomong.",
+        "note": "'Beats me' berarti 'entah ya / aku juga nggak tahu'; 'zero filter' artinya ngomong ceplas-ceplos tanpa disaring.",
+        "chunks": ["Beats me", "mean well", "zero filter"]
+      },
+      {
+        "speaker": "A",
+        "en": "True. Still, if Grandma asks me one more time when I'm giving her great-grandkids, I'm faking a stomachache.",
+        "id": "Bener juga sih. Tetep aja, kalau Nenek nanya sekali lagi kapan aku ngasih cicit, aku bakal pura-pura sakit perut.",
+        "note": "'Faking a stomachache' pura-pura sakit perut sebagai alasan klasik buat kabur.",
+        "chunks": ["faking a stomachache"]
+      },
+      {
+        "speaker": "B",
+        "en": "Deal — and if Uncle Greg traps me again, you come over and say Mom needs help with the dishes, okay?",
+        "id": "Oke — dan kalau Om Greg nyegat aku lagi, kamu samperin terus bilang Mama butuh bantuan nyuci piring, ya?",
+        "note": "'Traps me' menggambarkan kondisi terjebak obrolan yang susah ditinggal.",
+        "chunks": ["traps me", "come over"]
+      },
+      {
+        "speaker": "A",
+        "en": "Got your back. Just give me the secret signal — tug your left ear or something.",
+        "id": "Aman, aku jagain. Kasih aja kode rahasia — tarik kuping kiri kamu atau apa kek.",
+        "note": "'Got your back' artinya aku siap bantu dan lindungi kamu.",
+        "chunks": ["Got your back", "secret signal"]
+      },
+      {
+        "speaker": "B",
+        "en": "Watch me be tugging my ear every five minutes. Wait — heads up, Aunt Linda's heading this way!",
+        "id": "Liat aja nanti aku narik kuping tiap lima menit. Eh — awas, Tante Linda jalan ke arah sini!",
+        "note": "'Heads up' dipakai buat ngasih peringatan cepat supaya lawan bicara siap-siap.",
+        "chunks": ["heads up", "heading this way"]
+      },
+      {
+        "speaker": "A",
+        "en": "Abandon ship! Grab the pie and act super busy!",
+        "id": "Kabur! Ambil pai-nya terus akting lagi sibuk banget!",
+        "note": "'Abandon ship!' ungkapan bercanda dari dunia kapal yang artinya 'selamatkan diri / bubar jalan!'",
+        "chunks": ["Abandon ship", "act super busy"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "hit someone with",
+        "meaningId": "tiba-tiba melontarkan (pertanyaan/kabar) ke seseorang",
+        "textbookAlt": "suddenly ask or tell someone something",
+        "tip": "Sering dipakai buat pertanyaan menohok atau berita mengejutkan."
+      },
+      {
+        "phrase": "settle down",
+        "meaningId": "menikah / hidup tenang dan menetap",
+        "textbookAlt": "get married and establish a stable life",
+        "tip": "Topik langganan kalau ketemu tante atau om pas acara keluarga."
+      },
+      {
+        "phrase": "grill someone",
+        "meaningId": "mencecar / menginterogasi seseorang terus-terusan",
+        "textbookAlt": "question someone intensely",
+        "tip": "Asalnya dari memanggang di atas api, menggambarkan pertanyaan yang bikin gerah."
+      },
+      {
+        "phrase": "pay the bills",
+        "meaningId": "cukup buat nutup biaya hidup sehari-hari",
+        "textbookAlt": "provide enough income to cover living expenses",
+        "tip": "Contoh: 'Writing is fun, but it doesn't always pay the bills.'"
+      },
+      {
+        "phrase": "Beats me",
+        "meaningId": "Entah deh / aku juga nggak tahu",
+        "textbookAlt": "I have no idea",
+        "tip": "Jauh lebih hidup dan santai daripada cuma bilang 'I don't know.'"
+      },
+      {
+        "phrase": "zero filter",
+        "meaningId": "ceplas-ceplos / ngomong tanpa disaring dulu",
+        "textbookAlt": "speaking bluntly without tact",
+        "tip": "Bisa dipakai buat ngomentarin orang yang terlalu jujur sampai agak canggung."
+      },
+      {
+        "phrase": "Got your back",
+        "meaningId": "Aku siap backup / dukung kamu",
+        "textbookAlt": "I will support and protect you",
+        "tip": "Menunjukkan solidaritas tinggi antar saudara atau teman."
+      }
+    ],
+    "culturalNote": "Sama seperti di Indonesia pas momen kumpul keluarga besar, acara kayak Thanksgiving atau makan malam keluarga di negara Barat juga sering diwarnai pertanyaan soal pasangan, kerjaan, dan gaji. Istilah kayak 'mean well' (niatnya sebenarnya baik) sering dipakai anak muda di sana buat maklum sambil tetap bercanda soal betapa canggungnya situasi itu."
+  },
+  {
+    "id": "conv-12-4",
+    "title": "Planning a Surprise Birthday Dinner for Dad",
+    "subtitle": "Two siblings coordinate secret dinner plans before their dad gets back home",
+    "category": "Family, Parents & Siblings",
+    "level": "Everyday",
+    "setting": "Whispering in the living room while Dad is out running errands",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Chloe", "role": "Sister", "voiceGender": "female" },
+      { "id": "B", "name": "Ryan", "role": "Brother", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, Dad just pulled out of the driveway. We have maybe forty minutes to lock this down.",
+        "id": "Oke, Papa barusan keluar garasi. Kita punya waktu paling empat puluh menit buat beresin rencana ini.",
+        "note": "'Lock this down' artinya memastikan dan memfinalkan semua detail rencana.",
+        "chunks": ["pulled out of the driveway", "lock this down"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, hit me. Did you manage to book the back room at that steakhouse he loves?",
+        "id": "Siap, jelasin aja. Kamu udah berhasil booking ruangan belakang di restoran steak favorit Papa belum?",
+        "note": "'Hit me' di sini artinya 'ayo langsung kasih tahu / mulai aja'.",
+        "chunks": ["hit me", "manage to book"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yep, locked it in for seven p.m. Saturday! Twelve people, right?",
+        "id": "Udah, aman buat jam tujuh malem hari Sabtu! Dua belas orang kan?",
+        "note": "'Locked it in' artinya reservasi atau jadwalnya udah fix dikunci.",
+        "chunks": ["locked it in"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, make it thirteen — Uncle Dan texted saying he's flying in last minute.",
+        "id": "Bentar, jadiin tiga belas deh — Om Dan barusan chat katanya dia mendadak jadi terbang ke sini.",
+        "note": "'Flying in last minute' artinya beli tiket dan datang secara mendadak di saat-saat terakhir.",
+        "chunks": ["make it thirteen", "last minute"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, awesome! Dad's gonna flip out when he sees Dan there. I'll call the restaurant later to tweak the headcount.",
+        "id": "Wah, keren banget! Papa pasti kaget senang banget pas liat Om Dan dateng. Nanti aku telepon restorannya buat ubah jumlah tamunya.",
+        "note": "'Flip out' bisa berarti marah, tapi di konteks kejutan ini artinya kaget kegirangan; 'headcount' berarti jumlah orang.",
+        "chunks": ["flip out", "tweak the headcount"]
+      },
+      {
+        "speaker": "B",
+        "en": "Cool. Now, the tricky part — how do we get Dad there without tipping him off?",
+        "id": "Sip. Nah, bagian susahnya nih — gimana cara bawa Papa ke sana tanpa bikin beliau curiga?",
+        "note": "'Tipping him off' artinya tanpa sengaja ngasih petunjuk atau bocorin rahasia.",
+        "chunks": ["the tricky part", "tipping him off"]
+      },
+      {
+        "speaker": "A",
+        "en": "Mom's got a cover story ready. She's gonna tell him it's just the four of us grabbing a low-key birthday bite.",
+        "id": "Mama udah nyiapin alasan kok. Mama bakal bilang cuma kita berempat doang yang mau makan malam ulang tahun santai.",
+        "note": "'Cover story' adalah cerita bohongan yang disiapkan buat nutupin kejutan; 'low-key' berarti santai dan nggak heboh.",
+        "chunks": ["cover story", "low-key"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait — Mom's keeping a secret? Are we sure she's not gonna spill the beans by accident?",
+        "id": "Bentar — Mama yang nyimpan rahasia? Yakin beliau nggak bakal keceplosan?",
+        "note": "'Spill the beans' ungkapan super populer buat keceplosan atau membocorkan rahasia.",
+        "chunks": ["spill the beans", "by accident"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, fair concern. I told her to act natural and stop dropping weird hints like 'Wear your nice shirt Saturday!'",
+        "id": "Haha, kekhawatiran yang masuk akal. Aku udah bilang ke Mama buat akting biasa aja dan jangan ngasih kode aneh kayak 'Sabtu nanti pake baju bagus ya!'",
+        "note": "'Dropping hints' artinya ngasih kode atau petunjuk halus.",
+        "chunks": ["fair concern", "dropping weird hints"]
+      },
+      {
+        "speaker": "B",
+        "en": "Good call. Oh, what are we doing about the cake and the gift? Want me to pick up the cake?",
+        "id": "Keputusan tepat. Oh iya, soal kue sama kado gimana? Mau aku yang ambil kuenya?",
+        "note": "'Good call' pujian singkat untuk ide atau langkah yang bagus.",
+        "chunks": ["Good call", "pick up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, please! Grab his favorite chocolate fudge one from the bakery on Oak Street. I already ordered that watch he's been eyeing.",
+        "id": "Iya, tolong banget! Beli aja kue cokelat fudge favoritnya di toko roti Oak Street. Aku udah mesen jam tangan yang udah lama dia incer.",
+        "note": "'He's been eyeing' artinya barang yang udah lama diincar atau dilirik-lirik.",
+        "chunks": ["he's been eyeing"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, you got the watch? Nice! Just text me how much I owe you so we can split it.",
+        "id": "Serius kamu dapet jamnya? Keren! Chat aku aja berapa bagianku biar kita patungan.",
+        "note": "'How much I owe you' dan 'split it' cara natural ngomongin patungan antar saudara.",
+        "chunks": ["how much I owe you", "split it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Will do. Shh — I think I hear his car! Quick, act like we were just arguing over what to watch.",
+        "id": "Siap. Sst — kayaknya aku denger suara mobilnya! Cepetan, akting kita barusan lagi debat mau nonton apa.",
+        "note": "'Will do' jawaban singkat yang ramah untuk 'iya, nanti aku lakuin'.",
+        "chunks": ["Will do", "act like"]
+      },
+      {
+        "speaker": "B",
+        "en": "Got it. 'No, Chloe, we are NOT watching another baking show!'",
+        "id": "Paham. 'Nggak, Chloe, kita NGGAK bakal nonton acara masak kue lagi!'",
+        "note": "Langsung masuk ke peran dengan suara agak keras biar kedengaran natural pas pintu dibuka.",
+        "chunks": ["Got it"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "lock something down",
+        "meaningId": "memastikan dan memfinalkan detail rencana",
+        "textbookAlt": "finalize the arrangements",
+        "tip": "Sering dipakai pas merencanakan acara, jadwal, atau reservasi."
+      },
+      {
+        "phrase": "last minute",
+        "meaningId": "mendadak / di saat-saat terakhir",
+        "textbookAlt": "at the latest possible time",
+        "tip": "Bisa jadi kata keterangan atau kata sifat, misalnya 'a last-minute change'."
+      },
+      {
+        "phrase": "tip someone off",
+        "meaningId": "ngasih bocoran atau bikin seseorang curiga soal kejutan",
+        "textbookAlt": "give someone a secret warning or hint",
+        "tip": "Kalau mau nyembunyiin kejutan, hindari 'tipping them off'."
+      },
+      {
+        "phrase": "low-key",
+        "meaningId": "santai / nggak berlebihan / sederhana",
+        "textbookAlt": "casual and understated",
+        "tip": "Super populer di bahasa sehari-hari untuk acara kecil tanpa heboh."
+      },
+      {
+        "phrase": "spill the beans",
+        "meaningId": "keceplosan / bocorin rahasia",
+        "textbookAlt": "accidentally reveal a secret",
+        "tip": "Idiom klasik yang tetap sering banget dipakai di percakapan modern."
+      },
+      {
+        "phrase": "eyeing something",
+        "meaningId": "ngincer / udah lama ngelirik suatu barang",
+        "textbookAlt": "looking at something with desire to buy it",
+        "tip": "Pas banget buat bahas ide kado ulang tahun."
+      }
+    ],
+    "culturalNote": "Pas nyiapin pesta kejutan ('surprise party'), hal paling umum adalah bikin 'cover story' (alasan palsu yang meyakinkan) supaya orang yang ulang tahun nggak curiga tapi tetap mau dandan rapi dan datang tepat waktu. Selain itu, anak-anak biasanya langsung inisiatif patungan ('split the bill') untuk kado orang tua tanpa perlu diminta."
+  },
+  {
+    "id": "conv-12-5",
+    "title": "Helping a Parent Troubleshoot Their Phone",
+    "subtitle": "A daughter patiently solves her dad's mysterious smartphone 'crisis' over breakfast",
+    "category": "Family, Parents & Siblings",
+    "level": "Casual",
+    "setting": "At the kitchen table on Saturday morning with coffee and Dad's smartphone",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Dad", "role": "Father", "voiceGender": "male" },
+      { "id": "B", "name": "Tessa", "role": "Daughter", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Tess, thank goodness you're up. My phone's totally busted — the screen's pitch black and it won't do anything.",
+        "id": "Tess, syukurlah kamu udah bangun. HP Papa beneran rusak total — layarnya gelap gulita dan nggak bisa ngapa-ngapain.",
+        "note": "'Totally busted' bahasa santai untuk 'rusak parah'; 'pitch black' berarti gelap pekat.",
+        "chunks": ["thank goodness", "totally busted", "pitch black"]
+      },
+      {
+        "speaker": "B",
+        "en": "Uh-oh, let me take a look. Wait — did you drop it or something?",
+        "id": "Waduh, sini aku liat dulu. Bentar — emang HP-nya sempet jatoh atau kenapa?",
+        "note": "'Take a look' jauh lebih natural daripada 'inspect it'.",
+        "chunks": ["take a look"]
+      },
+      {
+        "speaker": "A",
+        "en": "No! I barely touched it. One second it was fine, and the next second it just died on me.",
+        "id": "Nggak! Papa hampir nggak nyentuh apa-apa. Tadi masih baik-baik aja, eh sedetik kemudian langsung mati gitu aja.",
+        "note": "'Died on me' dipakai pas gadget atau mobil tiba-tiba mati di tengah pemakaian.",
+        "chunks": ["barely touched it", "died on me"]
+      },
+      {
+        "speaker": "B",
+        "en": "Dad... it's not broken. Look, you just dragged the brightness slider all the way down.",
+        "id": "Pa... ini nggak rusak. Liat nih, Papa cuma nggak sengaja ngegeser pengatur kecerahan layarnya sampai mentok ke bawah.",
+        "note": "'All the way down' artinya sampai titik paling bawah/habis.",
+        "chunks": ["all the way down"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh. Well, how the heck did I manage that? Must've happened in my pocket.",
+        "id": "Oh. Lah, kok bisa-bisanya Papa ngelakuin itu? Pasti kepencet di kantong deh.",
+        "note": "'How the heck' ekspresi heran yang sopan tapi ekspresif (lebih halus dari kata kasar).",
+        "chunks": ["how the heck", "Must've happened"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, probably. Oh, and by the way, your flashlight's been on this whole time too.",
+        "id": "Iya, kayaknya gitu. Oh iya, ngomong-ngomong, senternya dari tadi juga nyala terus nih.",
+        "note": "'This whole time' artinya dari tadi sepanjang waktu tanpa disadari.",
+        "chunks": ["by the way", "this whole time"]
+      },
+      {
+        "speaker": "A",
+        "en": "No wonder my battery's been draining like crazy! Wait, while I have you here, why is this thing so sluggish?",
+        "id": "Pantesan baterainya boros banget! Eh, mumpung kamu di sini, kenapa sih HP ini lemot banget?",
+        "note": "'No wonder' artinya 'pantesan aja'; 'sluggish' berarti lemot atau lambat merespons.",
+        "chunks": ["No wonder", "like crazy", "while I have you here", "sluggish"]
+      },
+      {
+        "speaker": "B",
+        "en": "Let's see... Dad, please don't tell me you have eighty browser tabs open again.",
+        "id": "Coba aku cek... Pa, tolong jangan bilang Papa buka delapan puluh tab browser lagi.",
+        "note": "Nada gemas tapi sayang saat anak ngecek HP orang tua yang jarang nutup tab.",
+        "chunks": ["Let's see"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, I might need those recipes later! You never know.",
+        "id": "Eh, siapa tahu nanti Papa butuh resep-resep itu lagi! Nggak ada yang tahu kan.",
+        "note": "'You never know' alasan klasik buat nyimpan sesuatu yang sebenernya nggak perlu.",
+        "chunks": ["You never know"]
+      },
+      {
+        "speaker": "B",
+        "en": "Dad, half of these are from 2024. You can just bookmark them instead of keeping them open forever.",
+        "id": "Pa, setengahnya aja dari tahun 2024. Bisa di-bookmark aja kali, nggak usah dibuka terus selamanya.",
+        "note": "Kontras lucu antara kebiasaan orang tua dan solusi simpel anak muda.",
+        "chunks": ["instead of"]
+      },
+      {
+        "speaker": "A",
+        "en": "Alright, alright, close 'em out. Just don't delete that video of your cousin's dog — I still laugh at that.",
+        "id": "Iya deh, iya, tutupin aja semuanya. Asal jangan hapus video anjingnya sepupu kamu — Papa masih suka ngakak liat itu.",
+        "note": "Penulisan ''em' meniru pengucapan lisan cepat dari 'them'.",
+        "chunks": ["close 'em out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Don't worry, the dog video is safe. Oh, and let me turn off all caps lock on your keyboard — you yelled at me in the family group chat yesterday.",
+        "id": "Tenang, video anjingnya aman. Oh, sekalian aku matiin caps lock di keyboard Papa ya — kemarin Papa ngegas huruf gede semua ke aku di grup keluarga.",
+        "note": "Huruf kapital semua ('all caps') di chat sering dianggap kayak lagi teriak ('yelling').",
+        "chunks": ["Don't worry", "yelled at me"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, I did? I just thought the bigger letters made it easier to read!",
+        "id": "Lah, masa sih? Papa pikir huruf gede tuh cuma biar lebih gampang dibaca aja!",
+        "note": "Salah paham khas orang tua soal etika teks digital yang bikin percakapan terasa hangat.",
+        "chunks": ["made it easier to read"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, I can just bump up your font size in settings instead. Here — way easier on the eyes, right?",
+        "id": "Haha, aku gedein aja ukuran font-nya di pengaturan ya. Nih — jauh lebih enak di mata kan?",
+        "note": "'Bump up' artinya naikin sedikit; 'easier on the eyes' artinya lebih nyaman dilihat.",
+        "chunks": ["bump up", "easier on the eyes"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, man, that's crystal clear. What would I do without my personal tech support?",
+        "id": "Wah, jelas banget sekarang. Apa jadinya Papa tanpa tim IT pribadi Papa ini?",
+        "note": "'Crystal clear' berarti jernih dan jelas banget; candaan 'personal tech support' sangat umum di keluarga.",
+        "chunks": ["crystal clear", "personal tech support"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "died on me",
+        "meaningId": "tiba-tiba mati pas lagi dipakai (untuk HP, laptop, kendaraan)",
+        "textbookAlt": "stopped working unexpectedly",
+        "tip": "Contoh: 'My laptop died on me right before the meeting.'"
+      },
+      {
+        "phrase": "all the way down",
+        "meaningId": "sampai mentok ke bawah / habis",
+        "textbookAlt": "to the lowest possible level",
+        "tip": "Lawan katanya 'all the way up', misalnya buat volume atau AC."
+      },
+      {
+        "phrase": "No wonder",
+        "meaningId": "pantesan aja",
+        "textbookAlt": "it is not surprising that",
+        "tip": "Langsung dipakai di awal kalimat begitu akhirnya tahu penyebab suatu masalah."
+      },
+      {
+        "phrase": "while I have you here",
+        "meaningId": "mumpung kamu lagi di sini",
+        "textbookAlt": "since you are already available right now",
+        "tip": "Dipakai pas mau nanya atau minta tolong hal lain mumpung orangnya belum pergi."
+      },
+      {
+        "phrase": "bump up",
+        "meaningId": "naikin / tambahin sedikit (ukuran, volume, angka)",
+        "textbookAlt": "increase slightly",
+        "tip": "Sangat natural buat ngomongin setting HP, suhu ruangan, atau jadwal."
+      },
+      {
+        "phrase": "easier on the eyes",
+        "meaningId": "lebih nyaman / enak dilihat mata",
+        "textbookAlt": "more comfortable to look at",
+        "tip": "Bisa untuk ukuran teks, pencahayaan ruangan, atau desain."
+      },
+      {
+        "phrase": "crystal clear",
+        "meaningId": "jelas banget / bening tanpa buram",
+        "textbookAlt": "completely clear and easy to see or understand",
+        "tip": "Bisa dipakai buat layar, suara telepon, atau penjelasan."
+      }
+    ],
+    "culturalNote": "Jadi 'personal tech support' buat orang tua itu pengalaman universal! Biasanya orang tua bakal langsung bilang 'I didn't touch anything' (aku nggak mencet apa-apa) pas HP-nya bermasalah, dan anak-anak memakai humor ringan untuk ngejelasin aturan internet seperti menulis dengan huruf kapital semua ('all caps') yang dianggap berteriak di dunia chat."
+  },
+  {
+    "id": "conv-12-6",
+    "title": "Reminiscing About Funny Childhood Memories",
+    "subtitle": "Brother and sister flip through an old photo album and roast their childhood selves",
+    "category": "Family, Parents & Siblings",
+    "level": "Expressive",
+    "setting": "Sitting on the back porch after dinner with an old dusty photo album",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Owen", "role": "Older brother", "voiceGender": "male" },
+      { "id": "B", "name": "Lily", "role": "Younger sister", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Wait a second — hold everything. Look at this picture of you in third grade. What happened to your bangs?",
+        "id": "Bentar dulu — stop semuanya. Liat nih foto kamu pas kelas tiga SD. Poni kamu kenapa tuh?",
+        "note": "'Hold everything' ekspresi dramatis bercanda pas nemu sesuatu yang bikin ngakak.",
+        "chunks": ["hold everything", "third grade"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, my gosh, put that away! Don't remind me — I gave myself a haircut with kitchen scissors the night before picture day.",
+        "id": "Ya ampun, simpen nggak! Jangan diingetin — itu aku potong rambut sendiri pakai gunting dapur malem sebelum hari foto sekolah.",
+        "note": "'Picture day' tradisi hari foto tahunan di sekolah Amerika, jadi momen potong poni gagal itu makin ikonik.",
+        "chunks": ["put that away", "Don't remind me"]
+      },
+      {
+        "speaker": "A",
+        "en": "Kitchen scissors?! No wonder Mom looked like she was trying not to cry in this photo!",
+        "id": "Gunting dapur?! Pantesan muka Mama di foto ini keliatan kayak nahan nangis!",
+        "note": "Mengulang kata aneh dengan tanda tanya dan seru ('Kitchen scissors?!') bikin reaksi makin ekspresif.",
+        "chunks": ["No wonder", "trying not to cry"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, don't act like you're innocent! Flip the page — there's literally a photo of your cursed bowl cut.",
+        "id": "Eh, jangan sok suci ya! Balik halamannya — ada foto potongan rambut mangkok kamu yang terkutuk itu.",
+        "note": "'Don't act like you're innocent' artinya jangan pura-pura nggak punya aib juga; 'cursed' bercanda untuk sesuatu yang aneh banget.",
+        "chunks": ["don't act like", "bowl cut"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, touché. We really went through an awkward phase together, huh?",
+        "id": "Oke, kena deh. Kita beneran ngelewatin fase canggung itu bareng-bareng ya?",
+        "note": "'Touché' kata serapan dari Prancis yang sering dipakai pas kena balasan telak tapi lucu.",
+        "chunks": ["touché", "awkward phase"]
+      },
+      {
+        "speaker": "B",
+        "en": "For sure. Wait, do you remember when you convinced me I could breathe underwater in the kiddie pool?",
+        "id": "Banget. Eh, inget nggak pas kamu ngeyakinin aku kalau aku bisa napas di dalam air di kolam anak-anak?",
+        "note": "'Convinced me' artinya berhasil ngeyakinin atau ngebohongin sampai percaya.",
+        "chunks": ["For sure", "convinced me"]
+      },
+      {
+        "speaker": "A",
+        "en": "I did NOT! Wait... okay, maybe I told you it was a superpower if you held your nose.",
+        "id": "Nggak pernah! Bentar... oke, mungkin aku pernah bilang itu kekuatan super kalau kamu sambil nutup hidung.",
+        "note": "Transisi cepat dari nyangkal ke ngaku itu khas gaya bercanda antar saudara.",
+        "chunks": ["held your nose"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, and I swallowed half the pool! Mom grounded you from cartoons for a whole week.",
+        "id": "Iya, terus aku ketelan setengah kolam! Mama langsung hukum kamu nggak boleh nonton kartun seminggu penuh.",
+        "note": "'Grounded you from...' artinya dikasih hukuman nggak boleh ngelakuin hal favorit.",
+        "chunks": ["grounded you from"]
+      },
+      {
+        "speaker": "A",
+        "en": "Worth it, honestly. What about the time we broke Dad's favorite lamp playing indoor soccer?",
+        "id": "Sebenernya sepadan sih. Gimana sama pas kita mecahin lampu favorit Papa gara-gara main bola di dalem rumah?",
+        "note": "'Worth it' artinya sepadan sama risikonya; 'What about the time...' pembuka enak buat bahas kenangan lain.",
+        "chunks": ["Worth it", "What about the time"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, man, I totally forgot about that! You tried to glue it back together with school glue!",
+        "id": "Ya ampun, aku lupa banget soal itu! Kamu sempet nyoba ngelem lagi pakai lem kertas sekolah!",
+        "note": "'Glue it back together' artinya nyambungin barang pecah pakai lem supaya nggak ketahuan.",
+        "chunks": ["totally forgot about that", "glue it back together"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, it held up for like three days until Mom went to dust it and the whole shade fell right off.",
+        "id": "Eh, lumayan tahan tiga hari lho sampai Mama mau ngelap debu terus tudung lampunya langsung copot.",
+        "note": "'Held up' berarti bertahan atau nggak copot sementara waktu; 'fell right off' berarti langsung copot seketika.",
+        "chunks": ["held up", "fell right off"]
+      },
+      {
+        "speaker": "B",
+        "en": "And neither of us would fess up! We literally blamed it on the cat — and we didn't even have a cat!",
+        "id": "Dan nggak ada satu pun dari kita yang mau ngaku! Kita beneran nyalahin kucing — padahal kita bahkan nggak punya kucing!",
+        "note": "'Fess up' singkatan gaul dari 'confess', artinya ngaku salah.",
+        "chunks": ["fess up", "blamed it on"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, really?! Oh my gosh, I'm crying laughing right now. How did we survive childhood?",
+        "id": "Seriusan?! Ya ampun, aku ngakak sampai keluar air mata nih. Gimana ceritanya kita bisa selamet lewatin masa kecil?",
+        "note": "'Crying laughing' artinya ketawa terbahak-bahak sampai berair mata.",
+        "chunks": ["crying laughing"]
+      },
+      {
+        "speaker": "B",
+        "en": "Pure luck, honestly. And probably a whole lot of patience from Mom and Dad.",
+        "id": "Murni hoki aja sih jujur. Sama kayaknya gara-gara stok sabar Mama dan Papa yang nggak habis-habis.",
+        "note": "'Pure luck' artinya murni keberuntungan.",
+        "chunks": ["Pure luck", "a whole lot of"]
+      },
+      {
+        "speaker": "A",
+        "en": "Truer words were never spoken. Come on, let's snap a photo of this bowl cut and send it to the family chat.",
+        "id": "Kalimat paling bener sedunia tuh. Ayo, kita foto aja potongan mangkok ini terus kirim ke grup keluarga.",
+        "note": "'Truer words were never spoken' ungkapan agak dramatis buat bilang 'itu bener banget seratus persen!'.",
+        "chunks": ["Truer words were never spoken", "snap a photo"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, Mom's gonna lose it when she sees this! Do it!",
+        "id": "Wah, Mama pasti ngakak parah pas liat ini! Kirim aja!",
+        "note": "'Lose it' di konteks lucu artinya langsung pecah ketawanya nggak ketahan.",
+        "chunks": ["lose it"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "hold everything",
+        "meaningId": "tunggu dulu / berhenti semuanya",
+        "textbookAlt": "wait a moment",
+        "tip": "Dipakai buat menghentikan obrolan secara dramatis pas nemu sesuatu yang seru atau konyol."
+      },
+      {
+        "phrase": "touché",
+        "meaningId": "kena deh / balesan yang telak",
+        "textbookAlt": "you made a good point against me",
+        "tip": "Cara elegan tapi santai buat ngakuin ejekan lawan bicara itu bener."
+      },
+      {
+        "phrase": "grounded from",
+        "meaningId": "dihukum nggak boleh main/nonton sesuatu (oleh orang tua)",
+        "textbookAlt": "forbidden from doing something as punishment",
+        "tip": "Istilah wajib soal masa kecil di keluarga berbahasa Inggris."
+      },
+      {
+        "phrase": "fess up",
+        "meaningId": "ngaku (biasanya setelah bikin salah)",
+        "textbookAlt": "confess or admit guilt",
+        "tip": "Lebih ringan dan santai daripada 'confess', sering dipakai antar saudara."
+      },
+      {
+        "phrase": "crying laughing",
+        "meaningId": "ngakak sampai nangis / keluar air mata",
+        "textbookAlt": "laughing uncontrollably",
+        "tip": "Ekspresi lisan yang menggambarkan emoji ketawa keluar air mata."
+      },
+      {
+        "phrase": "Truer words were never spoken",
+        "meaningId": "Bener banget seratus persen / nggak ada yang lebih bener dari itu",
+        "textbookAlt": "I completely agree with that statement",
+        "tip": "Dipakai buat nyetujuin pernyataan lucu tapi bener banget."
+      },
+      {
+        "phrase": "lose it",
+        "meaningId": "langsung pecah ketawanya (atau emosinya meledak, tergantung konteks)",
+        "textbookAlt": "burst out laughing (or lose self-control)",
+        "tip": "Di suasana bercanda, 'she's gonna lose it' artinya bakal ketawa terbahak-bahak."
+      }
+    ],
+    "culturalNote": "Saat nostalgia bareng saudara ('reminiscing'), topik klasik di keluarga Amerika dan Inggris biasanya soal 'picture day' (hari foto tahunan sekolah yang sering jadi aib) dan hukuman 'grounded' (nggak boleh keluar rumah atau nonton TV). Mengirim foto lama yang konyol ke grup chat keluarga adalah cara akrab buat bikin orang tua ikut ketawa."
+  }
+]

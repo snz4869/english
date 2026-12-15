@@ -1,0 +1,655 @@
+[
+  {
+    "id": "quick-06-01",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a stranger at a coffee shop to watch your laptop for a minute",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, sorry to bother you—could you keep an eye on my stuff just for two minutes while I hit the restroom?", "id": "Permisi, maaf ganggu—boleh minta tolong jagain barangku dua menit aja nggak? Aku mau ke toilet bentar." },
+      { "speaker": "B", "en": "Yeah, of course! Go right ahead, I'm not going anywhere.", "id": "Iya, tentu aja! Silakan aja, aku juga nggak ke mana-mana kok." },
+      { "speaker": "A", "en": "Awesome, appreciate it so much. Back in a flash.", "id": "Mantap, makasih banget ya. Aku balik cepet kok." }
+    ],
+    "keyPhrase": "keep an eye on [something]",
+    "keyMeaningId": "mengawasi / jagain [sesuatu] sebentar"
+  },
+  {
+    "id": "quick-06-02",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a friend to borrow their phone charger",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, my phone's at like two percent. Any chance you've got a USB-C cable I could borrow for a bit?", "id": "Eh, bateraiku tinggal dua persen nih. Ada kabel USB-C yang bisa kupinjem bentar nggak?" },
+      { "speaker": "B", "en": "Oh yeah, totally. Let me dig it out of my bag—here you go.", "id": "Oh iya, ada kok. Bentar aku cari di tas dulu—nih, pake aja." },
+      { "speaker": "A", "en": "You're a lifesaver, seriously. I'll hand it right back once I hit twenty.", "id": "Penyelamat banget sih lu, serius. Nanti begitu nyampe dua puluh persen langsung kubalikin." }
+    ],
+    "keyPhrase": "you're a lifesaver",
+    "keyMeaningId": "kamu penyelamat banget / penolong di saat genting"
+  },
+  {
+    "id": "quick-06-03",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking someone in line to hold your spot briefly",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, super quick favor—forgot my wallet in the car. Mind holding my spot for literally thirty seconds?", "id": "Hei, minta tolong bentar dong—dompetku ketinggalan di mobil. Boleh nitip jagain antrean tiga puluh detik aja nggak?" },
+      { "speaker": "B", "en": "Sure thing, go grab it. Line's barely moving anyway.", "id": "Boleh banget, ambil aja sana. Antreannya juga lagi nggak jalan kok." },
+      { "speaker": "A", "en": "Thanks a ton! I'll jog.", "id": "Makasih banyak ya! Aku lari deh biar cepet." }
+    ],
+    "keyPhrase": "hold my spot",
+    "keyMeaningId": "jagain posisi antreanku sebentar"
+  },
+  {
+    "id": "quick-06-04",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a taller shopper to reach an item on the top shelf",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Sorry to bug you—do you mind grabbing that olive oil on the top shelf for me? I just can't quite reach.", "id": "Maaf ganggu—boleh minta tolong ambilin minyak zaitun di rak paling atas nggak? Tanganku nggak nyampe nih." },
+      { "speaker": "B", "en": "Not at all! This green bottle right here?", "id": "Nggak masalah sama sekali! Botol hijau yang ini ya?" },
+      { "speaker": "A", "en": "Yes, that exact one. Thank you so much!", "id": "Iya, pas banget yang itu. Makasih banyak ya!" }
+    ],
+    "keyPhrase": "sorry to bug you",
+    "keyMeaningId": "maaf mengganggu sebentar"
+  },
+  {
+    "id": "quick-06-05",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a tourist or passerby to take a group photo",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, could we bother you to snap a quick picture of us? Just press the white button right there.", "id": "Permisi, boleh minta tolong fotoin kami bentar nggak? Tinggal pencet tombol putih yang di situ aja." },
+      { "speaker": "B", "en": "Sure, happy to! Everyone squeeze in—okay, one, two, three!", "id": "Boleh, dengan senang hati! Semuanya rapetan dikit—oke, satu, dua, tiga!" },
+      { "speaker": "A", "en": "Oh, that came out great! Thanks a bunch.", "id": "Wah, hasilnya cakep! Makasih banyak ya." }
+    ],
+    "keyPhrase": "snap a quick picture",
+    "keyMeaningId": "fotoin sebentar / jepret cepat"
+  },
+  {
+    "id": "quick-06-06",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a coworker to proofread a sensitive email",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, got two minutes to give this email a quick once-over? I wanna make sure I don't sound too blunt.", "id": "Eh, ada waktu dua menit buat baca sekilas email ini nggak? Aku pengen mastiin nadanya nggak kedengeran ketus." },
+      { "speaker": "B", "en": "Yeah, send it over. Actually, let me just read it over your shoulder.", "id": "Iya, kirim aja. Eh, udah deh aku baca dari belakang bahumu aja langsung." },
+      { "speaker": "A", "en": "Cool, thanks. Especially that last line—tell me if it's weird.", "id": "Sip, makasih. Terutama kalimat terakhir tuh—kasih tahu ya kalau agak aneh." },
+      { "speaker": "B", "en": "Honestly, it's super polite. Maybe just soften 'ASAP' to 'whenever you get a chance' and you're golden.", "id": "Jujur itu udah sopan banget sih. Paling ganti aja 'ASAP' jadi 'kalau udah sempat', abis itu beres deh." }
+    ],
+    "keyPhrase": "give [something] a quick once-over",
+    "keyMeaningId": "cek / baca sekilas dengan cepat"
+  },
+  {
+    "id": "quick-06-07",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a neighbor to bring in a delivered package while you're away",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm stuck out of town till tomorrow—if a package shows up at my door today, could you possibly toss it inside your place?", "id": "Hei, aku masih ketahan di luar kota sampe besok—kalau hari ini ada paket nyampe di depan pintuku, bisa tolong masukin ke tempatmu dulu nggak?" },
+      { "speaker": "B", "en": "Oh, easy. I'm working from home all day anyway, so I'll grab it as soon as it drops.", "id": "Oh, gampang. Aku juga WFH seharian kok, nanti begitu kurirnya naro langsung kuambilin." },
+      { "speaker": "A", "en": "Amazing, owe you one! Let me know if you need anything from the city.", "id": "Mantap, utang budi nih! Bilang aja kalau butuh titipan apa-apa dari kota." }
+    ],
+    "keyPhrase": "owe you one",
+    "keyMeaningId": "aku utang budi sama kamu"
+  },
+  {
+    "id": "quick-06-08",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a friend to share their mobile hotspot at a cafe with bad Wi-Fi",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, the café Wi-Fi just died on me mid-upload. Can I leach off your hotspot for like five minutes?", "id": "Duh, Wi-Fi kafe malah mati pas lagi upload. Boleh nebeng hotspot kamu lima menitan nggak?" },
+      { "speaker": "B", "en": "Yeah, go for it. I'll turn it on now—password's still the same.", "id": "Iya, pake aja. Kunyalain sekarang ya—password-nya masih sama kok." },
+      { "speaker": "A", "en": "Got it, connecting now. I'll hop right off once this file goes through.", "id": "Oke dapat, lagi nyambungin. Nanti begitu file-nya kekirim langsung kuputus." }
+    ],
+    "keyPhrase": "leach off [someone's hotspot]",
+    "keyMeaningId": "nebeng / numpang [hotspot seseorang]"
+  },
+  {
+    "id": "quick-06-09",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking someone on a train to swap seats so you can sit with your partner",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi there, sorry to ask—would you be open to swapping seats with me? My partner's right next to you, and mine's a window seat two rows up.", "id": "Halo, maaf nanya—kira-kira berkenan tukeran kursi sama aku nggak? Pasanganku duduk persis di sebelahmu, kursiku di dekat jendela dua baris di depan." },
+      { "speaker": "B", "en": "Oh, window seat? Honestly, I'd love that. Let's do it!", "id": "Oh, kursi jendela? Jujur aku malah seneng banget. Yuk tukeran!" },
+      { "speaker": "A", "en": "Oh, awesome! Thank you so much for being cool about it.", "id": "Wah, asyik! Makasih banyak ya udah mau diajak tukeran." }
+    ],
+    "keyPhrase": "would you be open to [doing X]",
+    "keyMeaningId": "kira-kira kamu bersedia / mau nggak [melakukan X]"
+  },
+  {
+    "id": "quick-06-10",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a colleague who's going for a coffee run to grab you one too",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, are you heading down to the coffee place? Mind grabbing me an iced oat latte if it's not a hassle?", "id": "Eh, kamu mau turun ke kedai kopi ya? Boleh titip es oat latte satu nggak kalau nggak ngerepotin?" },
+      { "speaker": "B", "en": "Not a hassle at all! Same usual spot? I'll just Venmo-request you later.", "id": "Nggak ngerepotin sama sekali! Tempat langganan yang sama kan? Nanti kutagih via transfer aja ya." },
+      { "speaker": "A", "en": "Yep, regular size, no sugar. Thanks, you're the best!", "id": "Iya, ukuran reguler, tanpa gula. Makasih ya, kamu emang terbaik!" }
+    ],
+    "keyPhrase": "if it's not a hassle",
+    "keyMeaningId": "kalau nggak ngerepotin"
+  },
+  {
+    "id": "quick-06-11",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking someone to hold the elevator door for a few seconds",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hold the door, please! Coming right up!", "id": "Tahan pintunya dong, tolong! Bentar lagi nyampe!" },
+      { "speaker": "B", "en": "Got my hand on it—take your time, no rush.", "id": "Udah kutahan kok—santai aja, nggak usah buru-buru." },
+      { "speaker": "A", "en": "Whew, made it. Thanks for waiting up!", "id": "Huh, keburu juga. Makasih udah nungguin!" }
+    ],
+    "keyPhrase": "thanks for waiting up",
+    "keyMeaningId": "makasih udah nungguin"
+  },
+  {
+    "id": "quick-06-12",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a friend for a quick ride to the subway station in the rain",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, it's totally pouring out there—any chance you could drop me at the station on your way out?", "id": "Eh, di luar lagi hujan deres banget nih—bisa nebeng turunin aku di stasiun nggak sekalian kamu berangkat?" },
+      { "speaker": "B", "en": "Yeah, hop in! It's literally on my route anyway.", "id": "Iya, naik aja! Searah banget sama jalanku juga kok." },
+      { "speaker": "A", "en": "Clutch! Let me just grab my backpack and I'm right behind you.", "id": "Pas banget! Bentar kuambil ransel dulu, langsung nyusul di belakangmu." }
+    ],
+    "keyPhrase": "on your way out",
+    "keyMeaningId": "sekalian pas kamu jalan keluar / berangkat"
+  },
+  {
+    "id": "quick-06-13",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a roommate to water your plants while you're away for the weekend",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, since I'm gonna be gone Friday to Sunday, could you splash a little water on the ferns on Saturday morning?", "id": "Eh, mumpung aku pergi Jumat sampe Minggu, bisa tolong siram dikit tanaman pakisnya Sabtu pagi nggak?" },
+      { "speaker": "B", "en": "Oh, sure. Just a light splash, right? I always manage to drown plants.", "id": "Oh, boleh. Siram dikit aja kan? Soalnya aku sering kelewatan bikin tanaman kebanjiran." },
+      { "speaker": "A", "en": "Haha yeah, just half a cup each. I'll leave the watering can right by the sink.", "id": "Haha iya, setengah gelas aja masing-masing. Tempat siramnya kutaruh di sebelah wastafel ya." }
+    ],
+    "keyPhrase": "splash a little water on [something]",
+    "keyMeaningId": "nyiram air sedikit ke [tanaman]"
+  },
+  {
+    "id": "quick-06-14",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking someone holding heavy groceries if they need help with the building door",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oof, looks like your hands are full—let me get the door for you. Which floor?", "id": "Waduh, kayaknya tanganmu penuh banget tuh—sini kubukain pintunya. Lantai berapa?" },
+      { "speaker": "B", "en": "Oh, thank you so much! Four, please—my arm was about to give out.", "id": "Oh, makasih banyak ya! Lantai empat ya—tanganku udah hampir nggak kuat nih." },
+      { "speaker": "A", "en": "No problem at all. Want me to carry one of those bags up?", "id": "Santai aja. Mau kubantuin bawain satu kantong ke atas sekalian?" },
+      { "speaker": "B", "en": "Aw, I'm good from here, really. Appreciate you!", "id": "Wah, dari sini udah aman kok, serius. Makasih banyak ya!" }
+    ],
+    "keyPhrase": "my arm was about to give out",
+    "keyMeaningId": "tanganku hampir nggak kuat lagi / mau lepas"
+  },
+  {
+    "id": "quick-06-15",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a coworker to cover a 15-minute call because of a dentist appointment",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, total long shot, but my dentist pushed my appointment back—could you possibly hop on the 3 PM check-in for me?", "id": "Hei, coba nanya aja nih, jadwal dokter gigiku dimundurin—kira-kira kamu bisa gantiin aku masuk rapat singkat jam tiga nanti nggak?" },
+      { "speaker": "B", "en": "Let me check my calendar... yeah, I'm free at three. Anything specific I should flag?", "id": "Coba kucek kalender dulu... iya, jam tiga aku kosong kok. Ada hal khusus yang harus kusampaiin?" },
+      { "speaker": "A", "en": "Just tell them the mockups are wrapped and I'll drop the link tonight. Seriously owe you for this!", "id": "Bilang aja mockup-nya udah beres dan nanti malam kukirim link-nya. Serius utang budi banget ini!" }
+    ],
+    "keyPhrase": "total long shot",
+    "keyMeaningId": "peluangnya kecil sih / coba-coba nanya aja"
+  },
+  {
+    "id": "quick-06-16",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a neighbor to borrow a screwdriver to tighten a loose chair",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry to knock out of nowhere—do you happen to have a Phillips screwdriver I could borrow for like ten minutes?", "id": "Hei, maaf tiba-tiba ngetuk—kebetulan punya obeng kembang yang bisa kupinjem sepuluh menitan nggak?" },
+      { "speaker": "B", "en": "Yeah, I've got a whole kit in the hall closet. Gimme two seconds.", "id": "Iya, aku punya satu set lengkap di lemari lorong. Tunggu dua detik ya." },
+      { "speaker": "A", "en": "Awesome, my desk chair's wobbling like crazy. I'll bring it right back.", "id": "Mantap, kursi kerjaku goyang parah nih. Nanti langsung kubalikin." }
+    ],
+    "keyPhrase": "do you happen to have [X]",
+    "keyMeaningId": "kebetulan kamu punya [X] nggak"
+  },
+  {
+    "id": "quick-06-17",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a friend to borrow a few bucks in cash for a cash-only food truck",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, this taco truck is cash-only? Ugh, spot me ten bucks? I'll Zelle you literally right now.", "id": "Lah, food truck taco ini cuma nerima tunai? Duh, talangin sepuluh dolar dulu dong? Kutransfer balik sekarang juga nih." },
+      { "speaker": "B", "en": "Haha, yeah I gotchu. Here's a ten—no rush on the transfer.", "id": "Haha, iya aman ada nih. Nih sepuluh—transfernya santai aja nggak usah buru-buru." },
+      { "speaker": "A", "en": "Sent it already! Thanks, man, I was starving.", "id": "Udah kukirim barusan! Makasih bro, udah laper banget soalnya." }
+    ],
+    "keyPhrase": "spot me [amount]",
+    "keyMeaningId": "talangin / pinjemin aku uang [jumlah]"
+  },
+  {
+    "id": "quick-06-18",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking to borrow a friend's spare hoodie because the AC is freezing",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Why is it literally Arctic in here? Do you have a spare hoodie in your car or something I can steal for the night?", "id": "Kok di sini dinginnya udah kayak kutub sih? Kamu ada hoodie cadangan di mobil nggak yang bisa kupake malem ini?" },
+      { "speaker": "B", "en": "I think there's a grey fleece in the backseat. Wanna go grab it?", "id": "Kayaknya ada jaket fleece abu-abu di jok belakang. Mau kuambilin?" },
+      { "speaker": "A", "en": "Yes, please! You're saving me from freezing to death.", "id": "Mau banget, tolong! Kamu nyelametin aku dari kedinginan nih." }
+    ],
+    "keyPhrase": "steal [something] for the night",
+    "keyMeaningId": "pinjem pakai [sesuatu] buat malam ini (gaya santai)"
+  },
+  {
+    "id": "quick-06-19",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking your next-door neighbor for a single egg while baking",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, quick kitchen emergency—I'm halfway through pancake batter and realized I'm one egg short. Could I bum one off you?", "id": "Hei, darurat dapur bentar—aku udah setengah jalan bikin adonan panekuk dan baru sadar kurang satu telur. Boleh minta satu nggak?" },
+      { "speaker": "B", "en": "Hahaha, been there! Come on in, I just bought a carton yesterday.", "id": "Hahaha, pernah banget kayak gitu! Masuk aja, aku baru beli satu kotak kemarin." },
+      { "speaker": "A", "en": "Lifesaver! I'll bring a plate of pancakes over in twenty.", "id": "Penyelamat! Dua puluh menit lagi kuantein sepiring panekuk ya." }
+    ],
+    "keyPhrase": "bum [something] off someone",
+    "keyMeaningId": "minta / pinjem gratis [sesuatu] dari orang"
+  },
+  {
+    "id": "quick-06-20",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Borrowing a coworker's pen and promising to return it",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, can I swipe your pen just to sign this delivery slip? Promise I won't accidentally pocket it.", "id": "Hei, pinjem pulpenmu bentar ya buat tanda tangan resi ini? Janji nggak bakal kebawa masuk saku." },
+      { "speaker": "B", "en": "Haha, I'm watching you—that's my good gel pen.", "id": "Haha, kuawasin lho—itu pulpen gel kesayanganku." },
+      { "speaker": "A", "en": "And... right back on your desk. Safe and sound!", "id": "Dan... balik lagi ke mejamu. Aman sentosa!" }
+    ],
+    "keyPhrase": "accidentally pocket it",
+    "keyMeaningId": "nggak sengaja kebawa / masuk saku sendiri"
+  },
+  {
+    "id": "quick-06-21",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Borrowing an HDMI adapter right before a presentation",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, this room only has HDMI and my Mac only has USB-C—does anyone have a dongle I can borrow real quick?", "id": "Eh, ruangan ini cuma ada kabel HDMI dan Mac-ku cuma USB-C—ada yang punya adapter yang bisa dipinjem bentar nggak?" },
+      { "speaker": "B", "en": "Oh, yeah, I always keep one in my sleeve. Catch!", "id": "Oh, ada kok, aku selalu nyimpen satu di tas laptop. Tangkap nih!" },
+      { "speaker": "A", "en": "Nice catch—and boom, we're up on the screen. Thank you!", "id": "Tangkapan mantap—dan jreng, langsung muncul di layar. Makasih ya!" }
+    ],
+    "keyPhrase": "borrow [something] real quick",
+    "keyMeaningId": "pinjem [sesuatu] sebentar banget"
+  },
+  {
+    "id": "quick-06-22",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Borrowing an umbrella at work because of a sudden downpour",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, look at that rain. Hey, do you happen to have a spare umbrella in your locker? I didn't check the forecast.", "id": "Wah, lihat deh hujannya. Eh, kamu kebetulan ada payung cadangan di loker nggak? Tadi pagi aku nggak cek ramalan cuaca." },
+      { "speaker": "B", "en": "Actually, yeah! I keep a folding one at my desk. Just bring it back whenever.", "id": "Kebetulan ada nih! Aku nyimpen payung lipat di meja. Balikinnya kapan aja nggak apa-apa." },
+      { "speaker": "A", "en": "You're awesome. I'll leave it on your chair first thing tomorrow.", "id": "Keren banget kamu. Besok pagi-pagi langsung kutaruh di kursimu ya." }
+    ],
+    "keyPhrase": "bring it back whenever",
+    "keyMeaningId": "balikinnya kapan aja santai"
+  },
+  {
+    "id": "quick-06-23",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a classmate if you can borrow their notes from a missed lecture",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I totally slept through the morning lecture—mind if I snap a quick photo of your notes?", "id": "Eh, aku ketiduran parah pas kuliah pagi tadi—boleh fotoin catatanmu bentar nggak?" },
+      { "speaker": "B", "en": "Sure, knock yourself out. Just fair warning, my handwriting gets real messy around page three.", "id": "Boleh, ambil aja. Cuma ngasih tahu dulu, tulisanku mulai berantakan pas masuk halaman tiga." },
+      { "speaker": "A", "en": "Still way better than nothing. Thanks a bunch!", "id": "Tetep jauh lebih mending daripada nggak ada sama sekali. Makasih banyak ya!" }
+    ],
+    "keyPhrase": "knock yourself out",
+    "keyMeaningId": "silakan aja / ambil aja sepuasnya"
+  },
+  {
+    "id": "quick-06-24",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a friend for an ibuprofen or hair tie before an outing",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, random question—you wouldn't happen to have an Advil on you, would you? My head's starting to throb.", "id": "Hei, nanya random nih—kamu kebetulan bawa obat sakit kepala nggak? Kepalaku mulai nyut-nyutan nih." },
+      { "speaker": "B", "en": "Let me check my little pouch... yep, got two left! Want some water too?", "id": "Coba kucek dompet kecilku dulu... ada nih, sisa dua! Mau air minum juga nggak?" },
+      { "speaker": "A", "en": "Yes, please. You literally always come prepared, I love it.", "id": "Mau banget, tolong. Kamu tuh selalu sedia segalanya ya, salut deh." }
+    ],
+    "keyPhrase": "have [something] on you",
+    "keyMeaningId": "lagi bawa [sesuatu] nggak sekarang"
+  },
+  {
+    "id": "quick-06-25",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking to borrow a friend's camping chair for a backyard barbecue",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, we're having a few people over for a cookout Saturday—could we borrow two of your folding chairs? We're a little short on seating.", "id": "Eh, Sabtu nanti kami ngundang beberapa temen buat bakar-bakar—boleh pinjem dua kursi lipatmu nggak? Kursi kami agak kurang nih." },
+      { "speaker": "B", "en": "Yeah, totally! They're just sitting in the garage collecting dust anyway.", "id": "Iya, boleh banget! Lagi nganggur berdebu di garasi juga kok." },
+      { "speaker": "A", "en": "Sweet! I'll swing by Friday after work to grab them—and obviously you're invited too.", "id": "Asyik! Jumat pulang kerja aku mampir ambil ya—dan pastinya kamu juga diundang kok." }
+    ],
+    "keyPhrase": "short on [something]",
+    "keyMeaningId": "kekurangan [sesuatu]"
+  },
+  {
+    "id": "quick-06-26",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Politely declining a coworker's request to take on an extra project",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, any chance you could take over the Q3 deck? Everyone else is slammed.", "id": "Hei, kira-kira kamu bisa handle presentasi Q3 nggak? Yang lain lagi keteteran semua soalnya." },
+      { "speaker": "B", "en": "I really wish I could help out, honestly, but my plate's completely full with the client launch till Friday.", "id": "Aku pengen banget bantu sih jujur, tapi kerjaanku udah penuh banget sama peluncuran klien sampe Jumat." },
+      { "speaker": "A", "en": "Ah, totally fair—didn't realize you were still on the launch. I'll ask Sam.", "id": "Oh, masuk akal banget—nggak ngeh kamu masih pegang peluncuran itu. Aku tanya Sam aja deh." }
+    ],
+    "keyPhrase": "my plate's completely full",
+    "keyMeaningId": "kerjaanku lagi penuh banget / nggak muat lagi"
+  },
+  {
+    "id": "quick-06-27",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Turning down a Friday night hangout because your social battery is dead",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Yo, a bunch of us are grabbing drinks at Miller's at eight—you coming through?", "id": "Bro, anak-anak mau nongkrong minum di Miller's jam delapan—ikut merapat nggak?" },
+      { "speaker": "B", "en": "Honestly, I'm gonna have to pass tonight. My social battery is at like zero percent after this week.", "id": "Jujur aku skip dulu deh malem ini. Baterai sosialku udah nol persen banget abis minggu ini." },
+      { "speaker": "A", "en": "Haha, heard that. Go rot on the couch, we'll catch you next weekend!", "id": "Haha, paham banget. Udah sana rebahan puas-puasin, ketemu minggu depan aja!" }
+    ],
+    "keyPhrase": "I'm gonna have to pass",
+    "keyMeaningId": "aku kayaknya skip / nggak ikut dulu deh"
+  },
+  {
+    "id": "quick-06-28",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Gracefully saying no to lending a friend a large amount of money",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, hate to ask this, but could you float me five hundred until payday? Rent's due tomorrow.", "id": "Hei, nggak enak sebenernya nanya ini, tapi bisa pinjemin aku lima ratus dolar sampe gajian nggak? Besok jatuh tempo sewa nih." },
+      { "speaker": "B", "en": "Ugh, I'm really sorry you're in a tight spot, man, I just have a rule about not lending money right now—my own budget's super tight too.", "id": "Duh, aku turut prihatin denger kamu lagi mepet banget, cuma sekarang aku lagi ada aturan pribadi nggak minjemin uang—anggaran pribadiku juga lagi ketat banget soalnya." },
+      { "speaker": "A", "en": "Yeah, no worries at all, I get it. Thanks for being upfront.", "id": "Iya, santai aja kok, aku ngerti. Makasih udah terus terang." }
+    ],
+    "keyPhrase": "in a tight spot",
+    "keyMeaningId": "lagi dalam kondisi kepepet / sulit"
+  },
+  {
+    "id": "quick-06-29",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Declining to share your streaming account password",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, you have the ad-free plan? Any chance you'd share your login so I can binge that new show?", "id": "Eh, kamu langganan paket yang bebas iklan? Boleh bagi login-nya nggak biar aku bisa maraton serial baru itu?" },
+      { "speaker": "B", "en": "Ooh, I'd love to, except they started locking out extra households and kicking me off my own TV.", "id": "Wah, sebenernya mau aja, cuma sekarang udah dibatesin per rumah dan akunnya suka nendang aku keluar dari TV sendiri." },
+      { "speaker": "A", "en": "Ugh, they're so strict now! All good, maybe I'll just do the free trial.", "id": "Duh, makin ketat aja ya sekarang! Oke deh nggak apa-apa, paling aku coba free trial aja." }
+    ],
+    "keyPhrase": "all good",
+    "keyMeaningId": "nggak apa-apa / aman kok"
+  },
+  {
+    "id": "quick-06-30",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Saying no to driving a coworker home because you're heading the opposite way",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, are you driving? Think I could catch a ride with you toward Oakwood?", "id": "Hei, kamu bawa mobil? Kira-kira aku bisa nebeng ke arah Oakwood nggak?" },
+      { "speaker": "B", "en": "Ah, I would totally take you, but I'm actually heading straight up north to pick up my kid—completely the wrong direction.", "id": "Yah, padahal mau banget anterin, tapi aku langsung ke arah utara buat jemput anakku—arahnya kebalik banget nih." },
+      { "speaker": "A", "en": "Oh, gotcha! Don't even worry about it, I'll just grab a bus.", "id": "Oh, gitu! Nggak usah dipikirin sama sekali, aku naik bus aja." }
+    ],
+    "keyPhrase": "completely the wrong direction",
+    "keyMeaningId": "arahnya berlawanan banget"
+  },
+  {
+    "id": "quick-06-31",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Declining to swap weekend shifts with a colleague",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, any chance you'd wanna trade your Sunday off for my Wednesday? Something came up.", "id": "Hei, kira-kira kamu mau tuker libur hari Minggumu sama hari Rabuku nggak? Ada keperluan mendadak nih." },
+      { "speaker": "B", "en": "Oof, I'd swap if I could, I really would, but I already promised my family I'd be at my niece's birthday Sunday.", "id": "Duh, kalau bisa udah kutuker beneran deh, tapi aku udah janji ke keluarga mau datang ke ulang tahun keponakanku hari Minggu." },
+      { "speaker": "A", "en": "Oh yeah, definitely don't miss that. I'll check the group chat!", "id": "Oh iya, jangan sampe kelewat dong itu. Aku coba tanya di grup chat deh!" }
+    ],
+    "keyPhrase": "something came up",
+    "keyMeaningId": "ada urusan mendadak"
+  },
+  {
+    "id": "quick-06-32",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Declining to watch a friend's energetic dog for the weekend",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, we're flying out Friday—would you mind watching Milo till Sunday night?", "id": "Hei, kami mau terbang hari Jumat—kira-kira bisa nitip jagain Milo sampe Minggu malem nggak?" },
+      { "speaker": "B", "en": "Aw, I love Milo, you know I do, I just don't think I can give him the walks he needs right now with how crazy work's been.", "id": "Yah, aku sayang banget sama Milo, kamu tahu sendiri, cuma kayaknya sekarang aku nggak bakal sanggup ajak dia jalan rutin soalnya kerjaan lagi gila banget." },
+      { "speaker": "A", "en": "Totally fair, he is a handful! No worries, I'll check Rover.", "id": "Masuk akal banget sih, dia emang heboh banget! Aman kok, aku cari lewat Rover aja." }
+    ],
+    "keyPhrase": "he is a handful",
+    "keyMeaningId": "dia agak repot / butuh banyak perhatian"
+  },
+  {
+    "id": "quick-06-33",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Politely turning down a friend's offer to split a pricey bill evenly",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Should we just split the whole check down the middle? Makes the math way easier.", "id": "Gimana kalau total tagihannya kita bagi rata aja? Biar ngitungnya jauh lebih gampang." },
+      { "speaker": "B", "en": "Actually, would you guys mind if I just throw in for my salad and iced tea? I skipped the cocktails and appetizers tonight.", "id": "Eh, sebenernya kalian keberatan nggak kalau aku bayar buat salad sama es tehku aja? Soalnya malem ini aku nggak pesen koktail sama hidangan pembuka." },
+      { "speaker": "A", "en": "Oh, duh, of course! My bad, let's just itemize it—that's way fairer.", "id": "Oh, iya dong tentu aja! Maaf nggak kepikiran, kita hitung per item aja—itu jauh lebih adil." }
+    ],
+    "keyPhrase": "split [the check] down the middle",
+    "keyMeaningId": "bagi rata tagihan sama rata"
+  },
+  {
+    "id": "quick-06-34",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Politely declining to do free design/tech work for an acquaintance",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Since you're so good at websites, could you whip up a quick landing page for my bakery? Shouldn't take you long!", "id": "Mumpung kamu jago bikin website, bisa bikinin halaman web simpel buat toko rotiku nggak? Harusnya bentar doang kan!" },
+      { "speaker": "B", "en": "I'm flattered you thought of me! Right now I'm only taking on paid client projects since my evenings are booked, though I can send you my rate card or a couple great templates.", "id": "Seneng banget kamu kepikiran aku! Cuma sekarang aku lagi nerima proyek berbayar aja soalnya waktu malamku udah penuh, tapi aku bisa kirimin daftar harga atau beberapa template bagus kalau mau." },
+      { "speaker": "A", "en": "Oh, totally understand! Send over the templates, that'd actually help a lot.", "id": "Oh, ngerti banget kok! Kirimin template-nya aja, itu udah ngebantu banget sih." }
+    ],
+    "keyPhrase": "whip up [something]",
+    "keyMeaningId": "bikin [sesuatu] dengan cepat / gampang"
+  },
+  {
+    "id": "quick-06-35",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Declining a coworker's charity/fundraiser cookie sale politely",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! My daughter's troop is selling cookies again—want me to put you down for a couple boxes?", "id": "Hei! Regu anakku lagi jualan kue lagi nih—mau kucatet pesen beberapa kotak?" },
+      { "speaker": "B", "en": "Oh, that's super sweet, thank you, I'm actually trying to cut way back on sugar this month so I'll sit this one out.", "id": "Wah, makasih udah ditawarin ya, cuma bulan ini aku lagi ngurangin gula banget jadi aku skip dulu ya kali ini." },
+      { "speaker": "A", "en": "Haha, good for you! More for the breakroom anyway, no pressure at all.", "id": "Haha, keren banget niatnya! Santai aja sama sekali nggak maksa kok." }
+    ],
+    "keyPhrase": "sit this one out",
+    "keyMeaningId": "absen dulu / nggak ikut kali ini"
+  },
+  {
+    "id": "quick-06-36",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Turning down a last-minute request to host an out-of-town acquaintance",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Just landed early—any chance I could crash on your couch tonight instead of booking a hotel?", "id": "Hei! Baru aja mendarat lebih awal—bisa numpang tidur di sofamu malem ini nggak daripada pesan hotel?" },
+      { "speaker": "B", "en": "Oh man, I wish I'd known sooner! Our place is a total wreck right now and I've got an early morning, so hosting tonight just isn't gonna work.", "id": "Yah bro, coba tahu lebih awal! Apartemenku lagi berantakan parah dan besok pagi aku harus bangun awal, jadi nerima tamu malem ini kayaknya nggak bisa." },
+      { "speaker": "A", "en": "Gotcha, no sweat at all—totally my bad for asking last minute. There's a motel down the street anyway.", "id": "Siap, santai banget kok—salahku juga nanya mepet banget. Di ujung jalan ada penginapan juga kok." }
+    ],
+    "keyPhrase": "no sweat at all",
+    "keyMeaningId": "nggak masalah sama sekali / santai aja"
+  },
+  {
+    "id": "quick-06-37",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Declining an invitation to a big wedding or party due to budget/schedule",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Did you RSVP for Jake's destination bachelor weekend yet? Everyone's booking flights!", "id": "Udah konfirmasi hadir buat acara bujangan Jake di luar kota belum? Anak-anak udah pada pesen tiket pesawat nih!" },
+      { "speaker": "B", "en": "Yeah, I actually texted him this morning—I can't swing the trip financially right now, so I'm taking him out for dinner here instead.", "id": "Iya, tadi pagi aku udah chat dia sih—secara bujet aku lagi nggak masuk buat ikut trip itu sekarang, jadi gantinya aku traktir dia makan malam di sini aja." },
+      { "speaker": "A", "en": "Oh, that's super thoughtful. Flights are kinda insane right now anyway.", "id": "Oh, perhatian banget sih itu. Harga tiket pesawat juga lagi gila-gilaan sekarang." }
+    ],
+    "keyPhrase": "can't swing [something]",
+    "keyMeaningId": "nggak sanggup / nggak keburu secara biaya atau waktu"
+  },
+  {
+    "id": "quick-06-38",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Politely refusing a pushy street promoter or flyer distributor",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey boss, got thirty seconds to hear about our new gym membership? Huge promo today!", "id": "Hei bos, ada waktu tiga puluh detik buat dengerin promo keanggotaan gym baru kami? Diskon gede hari ini!" },
+      { "speaker": "B", "en": "Appreciate it, man, I'm all set—have a good one!", "id": "Makasih ya mas, aku nggak dulu—semangat ya!" },
+      { "speaker": "A", "en": "All good, you too!", "id": "Siap, makasih juga!" }
+    ],
+    "keyPhrase": "I'm all set",
+    "keyMeaningId": "udah cukup / nggak perlu, makasih"
+  },
+  {
+    "id": "quick-06-39",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Setting a boundary with a manager or client about weekend messaging",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry I didn't see your Slack till Monday morning—did the slide numbers get sorted out?", "id": "Hei, maaf baru lihat pesan Slack-mu Senin pagi—angka-angka di slide akhirnya udah beres?" },
+      { "speaker": "B", "en": "Oh yeah, no, that wasn't urgent at all! Wait—did my Saturday message wake you up or anything?", "id": "Oh iya udah aman, itu nggak mendesak kok! Eh—pesanku hari Sabtu kemarin bikin kamu keganggu nggak?" },
+      { "speaker": "A", "en": "No, I actually mute notifications over the weekend so I can unplug. Feel free to send stuff whenever, I'll just always catch it Monday!", "id": "Nggak kok, aku emang matiin notifikasi pas akhir pekan biar bisa istirahat total. Kirim aja kapan aja nggak apa-apa, cuma emang pasti kubalesnya Senin ya!" }
+    ],
+    "keyPhrase": "so I can unplug",
+    "keyMeaningId": "biar bisa istirahat total dari kerjaan / layar"
+  },
+  {
+    "id": "quick-06-40",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a friend not to spoil the ending of a show you're still watching",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Oh my god, did you see what happened to the main guy in the finale?! I couldn't believe—", "id": "Ya ampun, kamu udah lihat apa yang kejadian sama tokoh utamanya di episode terakhir?! Aku nggak nyangka banget—" },
+      { "speaker": "B", "en": "Whoa, whoa, freeze! I'm literally only on episode four—zero spoilers, please!", "id": "Eits, stop dulu, tahan! Aku baru sampe episode empat nih—jangan ada spoiler sama sekali ya, tolong!" },
+      { "speaker": "A", "en": "My bad, my lips are sealed! Text me the second you finish it though.", "id": "Sori-sori, mulutku terkunci! Tapi langsung chat aku begitu kamu kelar nonton ya." }
+    ],
+    "keyPhrase": "my lips are sealed",
+    "keyMeaningId": "aku bakal diem seribu bahasa / nggak bocorin"
+  },
+  {
+    "id": "quick-06-41",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a roommate to wash their dishes instead of leaving them in the sink",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, quick heads-up—I'm gonna cook dinner in a bit, any chance you could clear your pans out of the sink before then?", "id": "Eh, info bentar ya—bentar lagi aku mau masak makan malem, bisa tolong beresin wajanmu dari wastafel sebelum itu nggak?" },
+      { "speaker": "B", "en": "Oh shoot, yeah, I left those soaking and totally spaced. I'll wash 'em right now.", "id": "Oh iya ya ampun, tadi kurendem terus kelupaan banget. Kucuci sekarang deh." },
+      { "speaker": "A", "en": "Thanks, man. Just tough to rinse veggies when it's stacked up.", "id": "Makasih bro. Soalnya susah nyuci sayur kalau udah numpuk gitu." }
+    ],
+    "keyPhrase": "totally spaced",
+    "keyMeaningId": "bener-bener kelupaan / ngeblank"
+  },
+  {
+    "id": "quick-06-42",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Telling a friend politely that you need a text before they drop by",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Surprise! I was in the neighborhood so I figured I'd swing by and say hi.", "id": "Kejutan! Aku lagi lewat sekitar sini jadi kepikiran mampir nyapa aja." },
+      { "speaker": "B", "en": "Oh! Hey! Come on in for a sec—though next time, shoot me a quick text first? Sometimes I'm mid-call or looking like a total gremlin.", "id": "Eh! Hai! Masuk dulu bentar—cuma lain kali kabarin lewat chat dulu ya sebelum mampir? Soalnya kadang aku lagi di tengah telepon atau tampangku lagi berantakan banget." },
+      { "speaker": "A", "en": "Haha, totally fair! Noted, I'll text ahead from now on.", "id": "Haha, masuk akal banget! Siap dicatet, mulai sekarang aku chat dulu sebelumnya." }
+    ],
+    "keyPhrase": "shoot me a quick text first",
+    "keyMeaningId": "kabarin / chat aku dulu sebentar sebelumnya"
+  },
+  {
+    "id": "quick-06-43",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a coworker not to interrupt when you have headphones on",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry to tap your shoulder—got a quick question about the invoice?", "id": "Hei, maaf nepuk bahumu—ada pertanyaan cepet soal tagihan nih, boleh?" },
+      { "speaker": "B", "en": "All good for a quick one! Just for future reference, if I've got the big headphones on, I'm usually in deep focus—ping me on Teams and I'll walk right over once I wrap.", "id": "Kalau cepet aman kok! Cuma buat ke depannya, kalau aku lagi pake headphone gede gini berarti lagi fokus penuh—chat aja di Teams nanti begitu kelar aku langsung nyamperin." },
+      { "speaker": "A", "en": "Oh, got it, makes total sense. I'll message you on Teams next time!", "id": "Oh, oke ngerti, masuk akal banget. Lain kali aku chat lewat Teams aja!" }
+    ],
+    "keyPhrase": "for future reference",
+    "keyMeaningId": "buat catatan / panduan ke depannya"
+  },
+  {
+    "id": "quick-06-44",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking someone on a quiet train car to use earbuds for their phone video",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, sorry—would you mind popping in headphones or turning the volume down a little? It's pretty loud over here.", "id": "Permisi, maaf—boleh tolong pake earphone atau kecilin dikit volumenya nggak? Di sebelah sini kedengeran cukup kenceng soalnya." },
+      { "speaker": "B", "en": "Oh, shoot, I didn't realize my Bluetooth disconnected! My bad, turning it down right now.", "id": "Oh, waduh, nggak ngeh Bluetooth-ku keputus! Maaf banget, langsung kukecilin sekarang." },
+      { "speaker": "A", "en": "No worries at all, happens to the best of us. Thanks!", "id": "Nggak masalah sama sekali, sering kejadian kok. Makasih ya!" }
+    ],
+    "keyPhrase": "happens to the best of us",
+    "keyMeaningId": "hal wajar yang bisa kejadian ke siapa aja"
+  },
+  {
+    "id": "quick-06-45",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Pushing back politely on last-minute scope creep from a client",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Love the mockups! While you're in there, could we also add three more pages and a custom animations section before tomorrow?", "id": "Suka banget sama desainnya! Sekalian lagi ngerjain, bisa tambahin tiga halaman lagi sama bagian animasi khusus nggak sebelum besok?" },
+      { "speaker": "B", "en": "Glad you're happy with it! Those additions actually sit outside our current scope, so to hit tomorrow's deadline we'd need to stick to the original pages—or we can quote those as a phase two next week.", "id": "Seneng dengernya kalau suka! Tambahan itu sebenernya udah di luar kesepakatan awal kita, jadi biar tenggat besok tetap aman, kita fokus di halaman awal dulu ya—atau bisa kita bikinin penawaran buat tahap dua minggu depan." },
+      { "speaker": "A", "en": "Oh, fair enough—let's keep tomorrow on track and talk phase two on Monday.", "id": "Oh, masuk akal sih—kita amankan dulu yang buat besok dan bahas tahap duanya hari Senin." }
+    ],
+    "keyPhrase": "sit outside our current scope",
+    "keyMeaningId": "berada di luar cakupan kerja yang disepakati"
+  },
+  {
+    "id": "quick-06-46",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Politely deflecting nosy personal questions from a relative at a gathering",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "So, when are you finally settling down? Your cousin just got engaged, you know!", "id": "Jadi, kapan nih akhirnya mau serius nikah? Sepupumu aja baru tunangan lho!" },
+      { "speaker": "B", "en": "Haha, good for her! Honestly, I'm super happy just focusing on work and travel right now—love life's off the table for dinner conversation today.", "id": "Haha, ikut seneng buat dia! Jujur sekarang aku lagi nyaman banget fokus kerja sama jalan-jalan aja—topik asmara kita liburin dulu ya dari obrolan makan malem hari ini." },
+      { "speaker": "A", "en": "Fair enough, fair enough! Pass the potatoes, then?", "id": "Oke deh, adil! Tolong oper kentangnya aja kalau gitu ya?" }
+    ],
+    "keyPhrase": "off the table",
+    "keyMeaningId": "nggak dibahas / di luar opsi dulu"
+  },
+  {
+    "id": "quick-06-47",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Setting a boundary about borrowing your things without asking first",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, did you use my good kitchen shears to open cardboard boxes?", "id": "Eh, kamu tadi pake gunting dapurku yang bagus buat buka kardus ya?" },
+      { "speaker": "B", "en": "Uh, yeah, just for a second—couldn't find the box cutter. Did I dull them?", "id": "Eh, iya, bentar doang—soalnya cutter-nya nggak ketemu. Jadi tumpul ya?" },
+      { "speaker": "A", "en": "They're fine, just please ask before grabbing my kitchen stuff—or use the utility scissors in the junk drawer instead.", "id": "Masih aman sih, cuma tolong izin dulu ya sebelum pake barang dapurku—atau pake gunting biasa yang di laci serbaguna aja." },
+      { "speaker": "B", "en": "Gotcha, my bad. Won't happen again.", "id": "Siap, salahku. Nggak bakal keulang lagi." }
+    ],
+    "keyPhrase": "won't happen again",
+    "keyMeaningId": "nggak bakal keulang lagi"
+  },
+  {
+    "id": "quick-06-48",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Politely ending a phone call or chat when someone keeps talking and you have to leave",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "—and then the plumber told me the whole pipe had to be replaced, which reminded me of last summer when—", "id": "—terus tukang ledengnya bilang seluruh pipanya harus diganti, yang bikin aku inget musim panas lalu pas—" },
+      { "speaker": "B", "en": "Wait, I'm so sorry to cut you off—I actually have to jump on another call in two minutes. Can we pick this back up tonight?", "id": "Bentar, maaf banget aku potong—aku harus masuk telepon lain dua menit lagi nih. Boleh kita lanjutin lagi malem ini nggak?" },
+      { "speaker": "A", "en": "Oh gosh, yeah, go ahead! I totally lost track of time—talk tonight!", "id": "Ya ampun, iya, lanjut sana! Aku keasyikan ngobrol sampe lupa waktu—ngobrol lagi nanti malem ya!" }
+    ],
+    "keyPhrase": "sorry to cut you off",
+    "keyMeaningId": "maaf banget memotong pembicaraanmu"
+  },
+  {
+    "id": "quick-06-49",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a friend who calls unannounced to text before calling",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Saw you missed my call—everything okay?", "id": "Hei! Tadi kulihat teleponku nggak keangkat—aman semua kan?" },
+      { "speaker": "B", "en": "Yeah, all good! I'm just terrible with surprise phone calls during the workday—shoot me a quick 'got a sec?' text first and I'll always hop on when I'm free.", "id": "Iya, aman kok! Aku cuma kurang bisa nerima telepon mendadak pas jam kerja—chat dulu aja 'ada waktu bentar nggak?' nanti pas senggang pasti langsung kuangkat." },
+      { "speaker": "A", "en": "Oh, easy fix! Will definitely text first next time.", "id": "Oh, gampang itu! Lain kali pasti chat dulu sebelumnya." }
+    ],
+    "keyPhrase": "easy fix",
+    "keyMeaningId": "gampang diatasi / solusinya simpel"
+  },
+  {
+    "id": "quick-06-50",
+    "category": "Asking Favors & Polite Pushback",
+    "situation": "Asking a neighbor politely to move their car blocking part of your driveway",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry to bother you—I think your guest's bumper is sticking out a tiny bit over our driveway, and I can't quite squeeze out.", "id": "Hei, maaf ganggu ya—kayaknya bemper mobil tamumu agak makan jalan keluar garasi kami dikit, jadi mobilku agak susah lewat." },
+      { "speaker": "B", "en": "Oh man, I'm so sorry about that! Let me grab my brother right now so he can pull forward.", "id": "Waduh, maaf banget soal itu! Bentar kupanggilin adikku sekarang biar langsung dimajuin mobilnya." },
+      { "speaker": "A", "en": "Thanks so much, really appreciate it!", "id": "Makasih banyak ya, sangat ngebantu!" }
+    ],
+    "keyPhrase": "can't quite squeeze out",
+    "keyMeaningId": "agak nggak muat / susah nyelip keluar"
+  }
+]

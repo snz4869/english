@@ -1,0 +1,972 @@
+[
+  {
+    "id": "conv-14-1",
+    "title": "That Ending Made Zero Sense (No Spoilers!)",
+    "subtitle": "Two friends playfully debate a polarizing movie finale on the walk to the car",
+    "category": "Movies, Music & Gaming",
+    "level": "Expressive",
+    "setting": "Walking out of a packed cinema into the cool night air after a late-night screening",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Maya", "role": "Film buff friend", "voiceGender": "female" },
+      { "id": "B", "name": "Leo", "role": "Casual moviegoer", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, hold up—before you even say anything, please tell me you didn't actually buy that ending.",
+        "id": "Oke, bentar—sebelum kamu ngomong apa-apa, bilang dong kalau kamu nggak beneran nerima ending kayak gitu.",
+        "note": "'Buy' di sini bukan membeli, tapi 'percaya' atau 'terima masuk akal' terhadap suatu cerita atau alasan.",
+        "chunks": ["hold up", "didn't actually buy"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, are you kidding? I thought it was bold! Like, it totally caught me off guard in the best way.",
+        "id": "Bentar, kamu bercanda ya? Menurutku itu berani banget lho! Beneran bikin aku kaget tapi justru keren gitu.",
+        "note": "'Caught me off guard' artinya bikin kaget atau nggak nyangka sama sekali.",
+        "chunks": ["caught me off guard", "in the best way"]
+      },
+      {
+        "speaker": "A",
+        "en": "No way! It felt like the writers painted themselves into a corner and just went, 'Eh, let's leave it ambiguous.'",
+        "id": "Nggak mungkin ah! Rasanya tuh kayak penulisnya udah mentok banget, terus ya udah deh bilang, 'Ah, bikin menggantung aja sekalian.'",
+        "note": "'Paint oneself into a corner' adalah idiom yang berarti kejebak sama pilihan sendiri sampai susah cari jalan keluar.",
+        "chunks": ["No way", "painted themselves into a corner"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, come on, don't do them dirty like that! The whole point was that you're supposed to sit with the mystery.",
+        "id": "Ayolah, jangan sekejam itu dong sama mereka! Poin utamanya kan memang biar penonton mikir dan ngerasain misterinya.",
+        "note": "'Do someone dirty' adalah slang santai yang berarti ngejelekin atau memperlakukan seseorang dengan nggak adil.",
+        "chunks": ["don't do them dirty", "sit with the mystery"]
+      },
+      {
+        "speaker": "A",
+        "en": "I don't wanna sit with anything at 11:30 at night! I paid eighteen bucks for closure, Leo.",
+        "id": "Aku nggak mau mikir berat-berat jam setengah dua belas malem! Aku bayar tiket mahal-mahal buat dapet kejelasan, Leo.",
+        "note": "'Closure' di konteks film atau hubungan artinya penutup yang jelas dan bikin lega.",
+        "chunks": ["don't wanna", "paid eighteen bucks for closure"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, fair enough. Wait—quiet down a sec, those folks behind us haven't seen it yet. Don't accidentally drop a clue.",
+        "id": "Haha, masuk akal sih. Eh—pelanin dikit suaranya, orang-orang di belakang kita belum nonton kayaknya. Jangan sampe keceplosan ngasih petunjuk.",
+        "note": "'Fair enough' dipakai buat mengakui argumen lawan bicara masuk akal; 'folks' itu sebutan santai untuk orang-orang.",
+        "chunks": ["fair enough", "quiet down a sec"]
+      },
+      {
+        "speaker": "A",
+        "en": "Good catch. Okay, keeping it spoiler-free: the final ten minutes felt super rushed compared to the first two hours.",
+        "id": "Untung diingetin. Oke, aman tanpa spoiler: sepuluh menit terakhirnya berasa buru-buru banget dibanding dua jam awalnya.",
+        "note": "'Good catch' dipakai buat muji orang yang sigap ngeh sama sesuatu yang hampir kelewat.",
+        "chunks": ["Good catch", "felt super rushed"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, I'll give you that—the pacing kinda spiked out of nowhere. Still, the cinematography during that last scene? Chef's kiss.",
+        "id": "Oke, soal itu aku akuin deh—temponya agak ngebut tiba-tiba. Tapi sinematografi pas adegan terakhir itu? Juara banget.",
+        "note": "'I'll give you that' artinya 'oke, poin itu aku setuju'; 'Chef's kiss' adalah ekspresi pop buat memuji sesuatu yang sempurna.",
+        "chunks": ["I'll give you that", "Chef's kiss"]
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, yeah, the visuals carried hard. If it hadn't looked that gorgeous, I'd be way saltier right now.",
+        "id": "Jujur, iya sih, visualnya ngebantu banget. Kalau nggak secakep itu, aku pasti udah jauh lebih kesel sekarang.",
+        "note": "'Carried hard' (dari bahasa game/internet) berarti satu elemen menopang kualitas keseluruhan; 'salty' artinya kesal atau bete.",
+        "chunks": ["carried hard", "way saltier"]
+      },
+      {
+        "speaker": "B",
+        "en": "See? You don't hate it as much as you're letting on. Give it a day to marinate—you're gonna text me tomorrow saying it's genius.",
+        "id": "Tuh kan? Kamu nggak sebenci itu sebenernya. Kasih waktu sehari buat ngendap—besok pasti kamu nge-chat aku bilang itu jenius.",
+        "note": "'Let on' artinya nunjukin perasaan sebenarnya; 'let it marinate' dipakai secara kiasan untuk mencerna sesuatu pelan-pelan.",
+        "chunks": ["as much as you're letting on", "Give it a day to marinate"]
+      },
+      {
+        "speaker": "A",
+        "en": "Don't hold your breath. Though I might actually watch a breakdown video when I get home just to see what I missed.",
+        "id": "Jangan terlalu berharap deh. Tapi mungkin pas nyampe rumah aku bakal nonton video analisisnya sih, cuma pengen tau ada yang kelewat nggak.",
+        "note": "'Don't hold your breath' artinya jangan terlalu berharap hal itu bakal kejadian dalam waktu dekat.",
+        "chunks": ["Don't hold your breath", "breakdown video"]
+      },
+      {
+        "speaker": "B",
+        "en": "Aha! That's literally stage one of turning into a fan. Next thing you know, you're defending it in the group chat.",
+        "id": "Aha! Itu persis tahap pertama jadi fans garis keras. Tau-tau besok kamu udah belain filmnya di grup chat.",
+        "note": "'Next thing you know' dipakai buat nggambarin hal yang terjadi cepat tanpa disadari.",
+        "chunks": ["stage one", "Next thing you know"]
+      },
+      {
+        "speaker": "A",
+        "en": "I mean, if there's a secret detail that ties everything together, I'll happily eat my words.",
+        "id": "Maksudku, kalau emang ada detail tersembunyi yang nyambungin semuanya, aku rela kok narik kata-kataku lagi.",
+        "note": "'Eat my words' artinya mengakui kalau omongan atau kritik kita sebelumnya ternyata salah.",
+        "chunks": ["ties everything together", "eat my words"]
+      },
+      {
+        "speaker": "B",
+        "en": "Deal. And if it turns out to be a total plot hole, next round of tacos is on me.",
+        "id": "Sepakat. Dan kalau ternyata itu beneran plot hole, traktiran taco berikutnya aku yang bayarin.",
+        "note": "'Is on me' artinya 'aku yang traktir/bayar'.",
+        "chunks": ["turns out to be", "is on me"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, now you're talking. Let's grab food before everywhere closes and I start analyzing the soundtrack too.",
+        "id": "Wah, nah gitu dong. Ayo cari makan sebelum semuanya tutup dan sebelum aku mulai ngebahas soundtrack-nya juga.",
+        "note": "'Now you're talking' adalah reaksi antusias pas denger tawaran yang menarik.",
+        "chunks": ["now you're talking", "grab food"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "didn't buy it",
+        "meaningId": "nggak percaya / nggak ngerasa masuk akal",
+        "textbookAlt": "did not find it believable",
+        "tip": "Super sering dipakai pas bahas alur film, alasan temen, atau teori yang terasa maksa."
+      },
+      {
+        "phrase": "catch someone off guard",
+        "meaningId": "bikin kaget / nggak nyangka",
+        "textbookAlt": "surprise someone unexpectedly",
+        "tip": "Bisa positif atau negatif; tambah 'in the best way' kalau maksudnya kejutan yang keren."
+      },
+      {
+        "phrase": "paint oneself into a corner",
+        "meaningId": "kejebak situasi sulit akibat pilihan sendiri",
+        "textbookAlt": "create an unavoidable dilemma for oneself",
+        "tip": "Gambaran orang ngecat lantai sampai ke pojokan dan nggak bisa keluar tanpa nginjek cat."
+      },
+      {
+        "phrase": "fair enough",
+        "meaningId": "masuk akal juga / oke deh, setuju",
+        "textbookAlt": "that is a reasonable point",
+        "tip": "Cara paling natural buat nerima argumen orang lain saat lagi debat santai."
+      },
+      {
+        "phrase": "I'll give you that",
+        "meaningId": "oke, soal itu aku akuin / setuju",
+        "textbookAlt": "I concede that point to you",
+        "tip": "Dipakai buat ngakuin satu poin lawan debat itu bener, meski kita masih beda pendapat secara umum."
+      },
+      {
+        "phrase": "don't hold your breath",
+        "meaningId": "jangan terlalu berharap deh",
+        "textbookAlt": "do not expect that to happen soon",
+        "tip": "Ungkapan bercanda tapi tegas buat bilang sesuatu hampir nggak mungkin kejadian."
+      },
+      {
+        "phrase": "eat my words",
+        "meaningId": "narik kata-kata / ngaku salah setelah ngekritik",
+        "textbookAlt": "retract my previous statement",
+        "tip": "Enak dipakai pas mau bilang kita siap ngaku salah kalau nanti terbukti sebaliknya."
+      }
+    ],
+    "culturalNote": "Di budaya nonton bareng di negara berbahasa Inggris, etika 'no spoilers' dianggap serius banget—apalagi di area lobi atau parkiran bioskop di mana penonton sesi berikutnya lagi antre. Kalimat seperti 'keeping it spoiler-free' atau 'quiet down, folks haven't seen it' sangat wajar diucapkan secara langsung."
+  },
+  {
+    "id": "conv-14-2",
+    "title": "Hands Off the Aux Cord!",
+    "subtitle": "Two friends swap Spotify playlists and judge each other's road-trip music taste",
+    "category": "Movies, Music & Gaming",
+    "level": "Casual",
+    "setting": "Cruising down an open highway two hours into a weekend road trip",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Jordan", "role": "Driver and playlist gatekeeper", "voiceGender": "male" },
+      { "id": "B", "name": "Chloe", "role": "Co-pilot and DJ", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Alright, we've been listening to my highway mix for two hours—you wanna take over the queue for a bit?",
+        "id": "Oke, kita udah dengerin playlist jalan tol-ku dua jam nih—kamu mau gantian atur antrean lagunya sebentar?",
+        "note": "'Take over the queue' artinya ngambil alih giliran ngatur daftar putar lagu di Spotify/Bluetooth.",
+        "chunks": ["take over the queue", "for a bit"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, thank goodness. No offense, Jordan, but your last three tracks were basically sad acoustic songs for rainy Tuesdays.",
+        "id": "Ya ampun, akhirnya. Bukan bermaksud nyinggung ya, Jordan, tapi tiga lagu terakhirmu tuh beneran kayak lagu galau akustik buat hari Selasa hujan.",
+        "note": "'No offense' sering dipakai sebelum ngasih kritik becanda ke selera temen.",
+        "chunks": ["thank goodness", "No offense"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, those are certified classics! Plus they keep me chill in traffic. Let's see what you've got then, DJ Chloe.",
+        "id": "Hei, itu lagu klasik bersertifikat tau! Lagian bikin aku tenang pas macet. Coba deh lihat kamu punya apa, DJ Chloe.",
+        "note": "'Certified classics' adalah cara lebay nan lucu buat bilang lagu favorit kita udah teruji kualitasnya.",
+        "chunks": ["certified classics", "keep me chill"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hold on, let me connect. I made a whole 'Windows Down' playlist specifically for this drive.",
+        "id": "Bentar, aku sambungin dulu. Aku bikin satu playlist khusus judulnya 'Windows Down' buat perjalanan ini.",
+        "note": "'Windows down' nggambarin suasana nyetir santai buka kaca jendela sambil nikmatin angin.",
+        "chunks": ["Hold on", "specifically for this drive"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, bold name. Better live up to the hype or I'm revoking your aux privileges.",
+        "id": "Wih, namanya pede banget. Awas ya kalau nggak sesuai ekspektasi, hak akses musikmu langsung aku cabut.",
+        "note": "'Aux privileges' masih sering dipakai sebagai istilah becanda untuk hak memutar lagu di mobil meski sekarang pakainya Bluetooth.",
+        "chunks": ["live up to the hype", "aux privileges"]
+      },
+      {
+        "speaker": "B",
+        "en": "Relax, you're gonna love this. Wait—hit play... okay, how's that opener?",
+        "id": "Santai aja, kamu pasti suka kok. Bentar—pencet play... oke, gimana lagu pembukanya?",
+        "note": "'Opener' di sini berarti lagu pertama yang dipasang buat ngebuka suasana playlist.",
+        "chunks": ["you're gonna love this", "how's that opener"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, wait a second—this bassline actually slaps! Who is this?",
+        "id": "Oke, bentar deh—bassline lagu ini beneran enak banget! Siapa nih yang nyanyi?",
+        "note": "'Slaps' adalah slang modern yang berarti lagu atau beat-nya kedengeran keren dan nendang banget.",
+        "chunks": ["wait a second", "actually slaps"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right?! It's an indie funk band I stumbled on at 2 a.m. last month. Wait till the chorus kicks in.",
+        "id": "Kan?! Ini band funk indie yang nggak sengaja aku temuin jam dua pagi bulan lalu. Tunggu deh pas bagian reff-nya masuk.",
+        "note": "'Stumbled on' artinya nggak sengaja nemu; 'kicks in' artinya mulai masuk dan kerasa efeknya.",
+        "chunks": ["stumbled on", "kicks in"]
+      },
+      {
+        "speaker": "A",
+        "en": "Alright, I'm sold. Send me the link when we stop for gas—I'm definitely stealing half of these for my gym mix.",
+        "id": "Oke, aku langsung suka. Kirimin link-nya pas kita berhenti isi bensin nanti—pasti aku comot setengahnya buat playlist nge-gym.",
+        "note": "'I'm sold' artinya langsung yakin atau setuju tanpa perlu dibujuk lagi.",
+        "chunks": ["I'm sold", "stop for gas"]
+      },
+      {
+        "speaker": "B",
+        "en": "Go for it! Oh, fair warning though: around track twelve there's a random 2000s pop throwback I refuse to apologize for.",
+        "id": "Ambil aja! Eh, tapi aku kasih tau dulu nih: sekitar lagu kedua belas ada lagu pop jadul tahun 2000-an yang aku ogah minta maaf soal itu.",
+        "note": "'Fair warning' dipakai buat ngasih peringatan santai sebelumnya; 'throwback' berarti lagu lama yang bikin nostalgia.",
+        "chunks": ["Go for it", "fair warning"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, is it guilty-pleasure territory, or are we talking full-volume sing-along?",
+        "id": "Haha, ini masuk kategori lagu yang sebenernya agak malu-maluin, atau yang langsung kita nyanyiin bareng sekenceng-kencengnya?",
+        "note": "'Guilty pleasure' adalah sesuatu yang kita suka banget padahal agak malu ngakuinya ke orang lain.",
+        "chunks": ["guilty-pleasure territory", "full-volume sing-along"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, full-volume sing-along, zero shame. If you don't hit the high note with me, I'm turning the AC off.",
+        "id": "Wah, nyanyi sekenceng-kencengnya tanpa rasa malu dong. Kalau kamu nggak ikut narik nada tingginya bareng aku, AC-nya aku matiin.",
+        "note": "'Zero shame' artinya nggak pake jaim atau malu sama sekali.",
+        "chunks": ["zero shame", "hit the high note"]
+      },
+      {
+        "speaker": "A",
+        "en": "Whoa, threatening the AC is brutal. Better make it a Collaborative Playlist so I can sneak some rock anthems in too.",
+        "id": "Waduh, ngancem matiin AC tuh kejam banget. Mending bikin Collaborative Playlist aja deh biar aku bisa nyelipin beberapa lagu rock seru juga.",
+        "note": "'Sneak something in' artinya nyelipin sesuatu diam-diam atau secara halus.",
+        "chunks": ["is brutal", "sneak some rock anthems in"]
+      },
+      {
+        "speaker": "B",
+        "en": "Done, just added you. Just don't throw any twenty-minute guitar solos on there while I'm trying to nap later.",
+        "id": "Beres, udah aku tambahin. Asal jangan masukin lagu dengan solo gitar dua puluh menit pas aku lagi mau tidur siang nanti ya.",
+        "note": "'Throw something on there' berarti masukin atau tambahin sesuatu ke daftar/playlist.",
+        "chunks": ["Done, just added you", "throw any twenty-minute guitar solos on there"]
+      },
+      {
+        "speaker": "A",
+        "en": "Cross my heart. Only certified road-trip bangers from here on out.",
+        "id": "Sumpah deh. Mulai sekarang isinya cuma lagu road-trip yang dijamin bikin semangat.",
+        "note": "'Cross my heart' artinya 'aku janji/sumpah'; 'banger' adalah slang buat lagu yang energik dan enak banget.",
+        "chunks": ["Cross my heart", "from here on out"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "live up to the hype",
+        "meaningId": "sesuai dengan ekspektasi / hebohnya",
+        "textbookAlt": "meet the high expectations",
+        "tip": "Sering banget dipakai buat film, konser, restoran viral, atau playlist baru."
+      },
+      {
+        "phrase": "actually slaps",
+        "meaningId": "beneran enak / keren banget (khusus musik/makanan)",
+        "textbookAlt": "sounds surprisingly great",
+        "tip": "Slang populer anak muda buat lagu dengan beat atau melodi yang nendang."
+      },
+      {
+        "phrase": "stumble on",
+        "meaningId": "nggak sengaja nemu",
+        "textbookAlt": "discover by chance",
+        "tip": "Lebih natural daripada 'find accidentally' pas cerita nemu lagu, video, atau kafe baru."
+      },
+      {
+        "phrase": "I'm sold",
+        "meaningId": "aku langsung suka / setuju banget",
+        "textbookAlt": "you have convinced me",
+        "tip": "Ekspresi singkat yang nunjukin kamu langsung tertarik tanpa perlu dijelasin panjang lagi."
+      },
+      {
+        "phrase": "fair warning",
+        "meaningId": "peringatan dulu ya / ngasih tau di awal",
+        "textbookAlt": "just to let you know in advance",
+        "tip": "Enak dipakai sebelum ngasih kejutan kecil yang mungkin bikin temen kaget atau protes."
+      },
+      {
+        "phrase": "guilty pleasure",
+        "meaningId": "kesukaan pribadi yang agak malu-maluin tapi tetep dinikmati",
+        "textbookAlt": "something enjoyable despite feeling slightly embarrassed",
+        "tip": "Cocok banget pas bahas lagu pop lawas, reality show, atau camilan favorit."
+      },
+      {
+        "phrase": "from here on out",
+        "meaningId": "mulai dari sekarang dan seterusnya",
+        "textbookAlt": "from this moment forward",
+        "tip": "Kasual tapi mantap buat nandain kesepakatan atau aturan baru."
+      }
+    ],
+    "culturalNote": "Istilah 'passing the aux' (ngoper kabel audio) masih jadi lelucon budaya pop di Amerika meskipun hampir semua mobil sekarang pakai Bluetooth atau CarPlay. Di road trip bareng teman, jadi DJ mobil itu dianggap tanggung jawab besar—kalau lagunya bikin ngantuk, teman lain pasti langsung protes becanda."
+  },
+  {
+    "id": "conv-14-3",
+    "title": "Wait, Who Pulled the Boss?!",
+    "subtitle": "Two teammates trade chaotic voice-chat banter during a tough co-op dungeon run",
+    "category": "Movies, Music & Gaming",
+    "level": "Casual",
+    "setting": "Late evening on Discord voice chat while playing an online co-op RPG together",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Tyler", "role": "Tank player who rushes in", "voiceGender": "male" },
+      { "id": "B", "name": "Nadia", "role": "Healer trying to keep everyone alive", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Alright, everybody topped up on health? Don't rush the doorway yet, I'm checking for traps.",
+        "id": "Oke, darah semua orang udah penuh kan? Jangan langsung nerobos pintunya dulu, aku cek jebakan bentar.",
+        "note": "'Topped up' di game artinya keisi penuh lagi (darah/mana/amunisi).",
+        "chunks": ["topped up", "Don't rush"]
+      },
+      {
+        "speaker": "B",
+        "en": "Uh, Tyler? Why is the boss health bar already on my screen?!",
+        "id": "Eh, Tyler? Kenapa bar darah bosnya udah muncul di layarku sih?!",
+        "note": "Nada panik becanda saat musuh besar tiba-tiba aktif padahal tim belum siap.",
+        "chunks": ["already on my screen"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, don't panic—my finger might've slipped on the dash button. Tiny oopsie.",
+        "id": "Oke, jangan panik—jariku kayaknya kepeleset pencet tombol dash. Kesalahan teknis dikit.",
+        "note": "'My finger slipped' dan 'tiny oopsie' dipakai buat meremehkan kesalahan fatal secara lucu.",
+        "chunks": ["finger might've slipped", "Tiny oopsie"]
+      },
+      {
+        "speaker": "B",
+        "en": "Bro, 'tiny oopsie'?! You literally face-pulled a level-fifty dragon while I'm still reloading my spells!",
+        "id": "Bro, 'kesalahan dikit'?! Kamu barusan beneran nyelonong mancing naga level lima puluh pas aku masih ngisi ulang spell!",
+        "note": "'Face-pull' adalah istilah gaming saat pemain terlalu deket ke musuh sampai musuhnya nyerang sebelum tim siap.",
+        "chunks": ["face-pulled", "still reloading"]
+      },
+      {
+        "speaker": "A",
+        "en": "I know, I know, my bad! Just kite him toward the pillars and buy me five seconds!",
+        "id": "Iya, iya, salahku deh! Pancing aja dia muter ke arah pilar terus tahan lima detik buat aku!",
+        "note": "'Kite' di game berarti lari sambil jaga jarak supaya musuh ngejar tanpa kena pukul; 'buy me five seconds' artinya kasih aku waktu sebentar.",
+        "chunks": ["my bad", "buy me five seconds"]
+      },
+      {
+        "speaker": "B",
+        "en": "Working on it! Watch out—there's an AoE ring right under your feet! Move, move, move!",
+        "id": "Lagi diusahain! Awas—ada lingkaran serangan area persis di bawah kakimu! Minggir, minggir, minggir!",
+        "note": "'AoE' (Area of Effect) adalah istilah wajib gamer untuk serangan yang mencakup area luas.",
+        "chunks": ["Working on it", "Watch out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Whoa, that was way too close! I'm at like three HP—save me, Nadia, I'm begging you!",
+        "id": "Waduh, hampir aja mampus! Darahku tinggal sekitar tiga doang—tolongin aku, Nadia, sumpah deh!",
+        "note": "'Way too close' artinya nyaris banget kena celaka atau kalah.",
+        "chunks": ["way too close", "I'm begging you"]
+      },
+      {
+        "speaker": "B",
+        "en": "Gotcha, popping my big heal right now. Stay in the green circle and stop jumping around like a maniac!",
+        "id": "Aman, aku keluarin heal besarku sekarang. Tetep di lingkaran ijo dan berhenti loncat-loncat kayak orang kesetanan!",
+        "note": "'Popping' di game artinya langsung ngaktifin skill atau item penting.",
+        "chunks": ["Gotcha", "popping my big heal"]
+      },
+      {
+        "speaker": "A",
+        "en": "Nice! Okay, his shield's down—dump everything you've got! Let's burn him down before phase two!",
+        "id": "Mantap! Oke, perisainya pecah—keluarin semua skill yang kamu punya! Ayo habisin cepet sebelum masuk fase dua!",
+        "note": "'Dump everything' / 'burn him down' di game berarti nyerang habis-habisan secepat mungkin.",
+        "chunks": ["dump everything you've got", "burn him down"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, I'm lagging for half a second—did we get him? Please tell me we got him!",
+        "id": "Bentar, koneksiku nge-lag setengah detik—berhasil nggak nih? Bilang dong kalau udah tumbang!",
+        "note": "'Lagging' artinya koneksi patah-patah atau telat respons pas lagi main online.",
+        "chunks": ["lagging for half a second", "did we get him"]
+      },
+      {
+        "speaker": "A",
+        "en": "WE GOT HIM! Let's gooo! Dude, zero deaths on that scuffed pull—that was pure miracle energy.",
+        "id": "BERHASIL! Mantap jiwa! Gila, nggak ada yang mati sama sekali padahal awalnya kacau balau—itu beneran hoki tingkat dewa.",
+        "note": "'Let's go!' adalah teriakan selebrasi; 'scuffed' adalah slang gaming untuk sesuatu yang berantakan atau kurang rapi tapi tetap jalan.",
+        "chunks": ["Let's gooo", "scuffed pull"]
+      },
+      {
+        "speaker": "B",
+        "en": "I literally aged five years in ninety seconds. Never pull that stunt on me again, Tyler.",
+        "id": "Aku berasa menua lima tahun dalam sembilan puluh detik sumpah. Jangan pernah bikin ulah kayak gitu lagi ke aku, Tyler.",
+        "note": "'Pull that stunt' artinya ngelakuin aksi nekat atau konyol yang bikin orang lain kerepotan.",
+        "chunks": ["aged five years", "pull that stunt"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, we walked away with legendary boots, didn't we? Totally worth the heart attack.",
+        "id": "Hei, kita pulang bawa sepatu legendary kan? Worth it banget lah sama serangan jantungnya.",
+        "note": "'Walked away with' artinya dapet hasil atau hadiah di akhir sesuatu.",
+        "chunks": ["walked away with", "Totally worth"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, you actually got the rare drop? Okay, now I'm mad. All I got was twenty gold and a rusty shield.",
+        "id": "Bentar, kamu beneran dapet drop langka? Oke, sekarang aku kesel beneran. Aku cuma dapet dua puluh koin emas sama tameng karatan.",
+        "note": "'Drop' di game artinya item hadiah yang jatuh atau didapat setelah ngalahin bos.",
+        "chunks": ["rare drop", "All I got was"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, healer tax! Here, I'll trade you half my crafting mats—queue up for one more run?",
+        "id": "Haha, pajak healer! Nih, aku kasih setengah bahan crafting-ku—gas antre satu ronde lagi?",
+        "note": "'Queue up' artinya masuk antrean matchmaking lagi buat main ronde berikutnya.",
+        "chunks": ["queue up", "one more run"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "my bad",
+        "meaningId": "salahku deh / maaf ya (santai)",
+        "textbookAlt": "that was my mistake",
+        "tip": "Cara paling cepat dan kasual buat ngaku salah tanpa bikin suasana jadi kaku."
+      },
+      {
+        "phrase": "buy me some time",
+        "meaningId": "ulur waktu sebentar buat aku",
+        "textbookAlt": "delay them so I have time",
+        "tip": "Bisa dipakai di game saat nunggu skill siap, atau di dunia nyata pas lagi ngerjain sesuatu yang mepet."
+      },
+      {
+        "phrase": "way too close",
+        "meaningId": "nyaris banget / bahaya banget hampir kena",
+        "textbookAlt": "dangerously near",
+        "tip": "Ekspresi spontan pas baru aja lolos dari kekalahan, kecelakaan kecil, atau deadline."
+      },
+      {
+        "phrase": "scuffed",
+        "meaningId": "berantakan / kurang rapi / asal jalan tapi untung berhasil",
+        "textbookAlt": "disorganized or messy",
+        "tip": "Slang populer di Discord dan Twitch buat strategi atau setup yang jauh dari sempurna."
+      },
+      {
+        "phrase": "pull that stunt",
+        "meaningId": "ngelakuin aksi nekat atau ulah konyol",
+        "textbookAlt": "do something reckless like that",
+        "tip": "Dipakai pas temen bikin kejutan nekat yang bikin kita ikut deg-degan."
+      },
+      {
+        "phrase": "walked away with",
+        "meaningId": "berhasil dapetin / bawa pulang hasil",
+        "textbookAlt": "ended up winning or receiving",
+        "tip": "Cocok buat cerita hasil akhir pertandingan, negosiasi, atau dungeon run."
+      }
+    ],
+    "culturalNote": "Di voice chat gaming bahasa Inggris (seperti Discord), komunikasi harus super cepat dan ringkas. Pemain sering menyingkat kalimat panjang jadi panggilan pendek kayak 'My bad!', 'Popping heal', atau 'Let's go!'—dan bercanda saling menyalahkan ('healer tax', 'tiny oopsie') justru jadi tanda kedekatan tim."
+  },
+  {
+    "id": "conv-14-4",
+    "title": "Just Give It Three Episodes!",
+    "subtitle": "A friend desperately pitches their favorite comfort show to a skeptical listener",
+    "category": "Movies, Music & Gaming",
+    "level": "Everyday",
+    "setting": "Sitting at a kitchen island eating takeout noodles after work",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Priya", "role": "Passionate series recommender", "voiceGender": "female" },
+      { "id": "B", "name": "Ben", "role": "Friend with a huge watchlist", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, don't roll your eyes, but did you ever start that sci-fi show I texted you about last month?",
+        "id": "Oke, jangan muter bola mata dulu, tapi kamu jadi mulai nonton serial sci-fi yang aku chat bulan lalu nggak?",
+        "note": "'Roll your eyes' artinya muter bola mata tanda males atau bosen dengerin hal yang sama terus.",
+        "chunks": ["don't roll your eyes", "did you ever start"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, I knew this was coming. Honestly, I watched half of episode one and kinda zoned out.",
+        "id": "Aduh, udah ketebak pasti nanyain ini. Jujur, aku sempat nonton setengah episode satu tapi terus agak nggak fokus gitu.",
+        "note": "'Zoned out' artinya ngelamun atau pikirannya melayang karena kurang ketarik.",
+        "chunks": ["I knew this was coming", "zoned out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Nooo, you stopped right before the twist! You can't judge the whole show off twenty minutes of world-building.",
+        "id": "Yah jangan gitu dong, kamu berhentinya pas banget sebelum twist-nya! Kamu nggak bisa nilai satu serial cuma dari dua puluh menit pengenalan dunia.",
+        "note": "'World-building' adalah bagian awal cerita yang ngenalin latar, aturan, dan karakter sebelum konflik utama mulai.",
+        "chunks": ["right before the twist", "judge the whole show off"]
+      },
+      {
+        "speaker": "B",
+        "en": "I mean, my watchlist is already out of control, Priya. Why does every show nowadays need homework before it gets good?",
+        "id": "Maksudku, daftar tontonanku tuh udah nggak keurus, Priya. Kenapa sih sekarang tiap serial harus butuh 'PR' dulu sebelum jadi seru?",
+        "note": "'Out of control' artinya udah kebanyakan sampai susah diatur; 'homework' di sini sindiran lucu buat tontonan yang awalnya berat.",
+        "chunks": ["out of control", "before it gets good"]
+      },
+      {
+        "speaker": "A",
+        "en": "Fair point, the pilot is a little slow-burn. Look, I'm not asking for a whole weekend—just give it till episode three.",
+        "id": "Masuk akal sih, episode perdananya emang agak lambat alurnya. Gini deh, aku nggak minta waktumu seharian—kasih kesempatan sampai episode tiga aja.",
+        "note": "'Pilot' adalah sebutan industri TV untuk episode pertama; 'slow-burn' artinya cerita yang dibangun pelan tapi makin panas.",
+        "chunks": ["Fair point", "slow-burn"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, how long are the episodes? Please don't say an hour and twenty minutes each.",
+        "id": "Bentar, durasi per episodenya berapa lama? Tolong jangan bilang sejam dua puluh menit per episode ya.",
+        "note": "Pertanyaan khas sebelum berkomitmen nonton serial baru.",
+        "chunks": ["how long are the episodes", "Please don't say"]
+      },
+      {
+        "speaker": "A",
+        "en": "Thirty-five minutes tops! You can literally breeze through three of them while folding laundry.",
+        "id": "Paling lama tiga puluh lima menit! Kamu beneran bisa ngabisin tiga episode santai sambil ngelipet baju.",
+        "note": "'Tops' di akhir angka berarti 'maksimal'; 'breeze through' artinya ngelewatin atau nyelesaiin sesuatu dengan gampang dan cepet.",
+        "chunks": ["Thirty-five minutes tops", "breeze through"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, thirty-five minutes isn't bad. What's even the vibe though? Is it super bleak like everything else right now?",
+        "id": "Oke, tiga puluh lima menit masih aman sih. Tapi suasananya gimana? Gelap dan bikin stres banget kayak tontonan zaman sekarang nggak?",
+        "note": "'Bleak' artinya suram, gelap, atau bikin pesimis.",
+        "chunks": ["What's even the vibe", "super bleak"]
+      },
+      {
+        "speaker": "A",
+        "en": "Not at all! That's the best part—it's weirdly heartwarming, and the banter between the crew is hilarious.",
+        "id": "Sama sekali nggak! Justru itu bagian terbaiknya—anehnya malah menghangatkan hati, dan celetukan antar kru-nya kocak banget.",
+        "note": "'Heartwarming' artinya bikin hati hangat/terharu senang; 'banter' adalah obrolan saling ledek yang akrab.",
+        "chunks": ["Not at all", "weirdly heartwarming"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, you're actually making a pretty solid case here. Does it end on a brutal cliffhanger, or did it actually get renewed?",
+        "id": "Oke, argumenmu mulai meyakinkan nih. Tapi ending musimnya gantung banget nggak, atau udah pasti dapet season lanjutannya?",
+        "note": "'Making a solid case' artinya ngasih alasan yang kuat; 'cliffhanger' artinya akhir episode/musim yang dibikin penasaran banget.",
+        "chunks": ["making a pretty solid case", "brutal cliffhanger"]
+      },
+      {
+        "speaker": "A",
+        "en": "Season two drops next Friday! Which is literally why I need someone to freak out about it with me.",
+        "id": "Season duanya rilis Jumat depan! Makanya itu aku butuh banget temen buat heboh bareng ngebahasnya.",
+        "note": "'Drops' sering dipakai buat tanggal rilis film, serial, atau album; 'freak out' di sini artinya heboh antusias.",
+        "chunks": ["drops next Friday", "freak out about it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Aha, so this isn't out of the goodness of your heart—you just need a co-conspirator.",
+        "id": "Aha, jadi ini bukan semata-mata karena kebaikan hatimu ya—kamu cuma butuh temen seperjuangan buat nge-fangirl.",
+        "note": "'Out of the goodness of your heart' adalah ungkapan bercanda untuk 'tulus tanpa pamrih'.",
+        "chunks": ["out of the goodness of your heart", "co-conspirator"]
+      },
+      {
+        "speaker": "A",
+        "en": "Guilty as charged! Seriously though, if episode three doesn't hook you, I'll never pitch you another show again.",
+        "id": "Ngaku deh! Tapi serius ya, kalau episode tiga nggak bikin kamu ketagihan, aku janji nggak bakal nyaranin serial lagi ke kamu selamanya.",
+        "note": "'Guilty as charged' artinya ngaku bersalah sambil ketawa; 'hook you' artinya bikin langsung ketagihan.",
+        "chunks": ["Guilty as charged", "hook you"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, high stakes. Fine, I'm putting it on tonight—and I'm holding you to that promise.",
+        "id": "Wih, taruhannya gede juga nih. Oke deh, malam ini aku tonton—dan aku pegang janji kamu itu ya.",
+        "note": "'High stakes' artinya taruhannya besar; 'putting it on' berarti mulai muter tontonan di TV/laptop.",
+        "chunks": ["high stakes", "putting it on tonight"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "zone out",
+        "meaningId": "ngelamun / pikiran melayang nggak fokus",
+        "textbookAlt": "lose concentration",
+        "tip": "Dipakai pas lagi bosen nonton, ikut rapat panjang, atau dengerin penjelasan yang kepanjangan."
+      },
+      {
+        "phrase": "slow-burn",
+        "meaningId": "cerita yang alurnya dibangun pelan tapi makin seru",
+        "textbookAlt": "gradually developing plot",
+        "tip": "Istilah standar banget pas ngereview serial, buku, atau film yang butuh kesabaran di awal."
+      },
+      {
+        "phrase": "tops",
+        "meaningId": "paling lama / maksimal (di akhir durasi atau harga)",
+        "textbookAlt": "at the absolute maximum",
+        "tip": "Taruh di akhir kalimat, misalnya 'Twenty minutes tops' atau 'Fifty bucks tops'."
+      },
+      {
+        "phrase": "breeze through",
+        "meaningId": "nyelesaiin dengan gampang dan cepet",
+        "textbookAlt": "finish effortlessly",
+        "tip": "Cocok buat maraton episode, ngerjain ujian gampang, atau baca buku ringan."
+      },
+      {
+        "phrase": "make a solid case",
+        "meaningId": "ngasih argumen yang kuat dan masuk akal",
+        "textbookAlt": "present a convincing argument",
+        "tip": "Dipakai pas seseorang hampir berhasil ngebujuk kita."
+      },
+      {
+        "phrase": "guilty as charged",
+        "meaningId": "iya deh ngaku salah / ketauan deh",
+        "textbookAlt": "I admit that you are right about me",
+        "tip": "Respons santai dan jenaka pas temen berhasil nebak motif tersembunyi kita."
+      },
+      {
+        "phrase": "hook someone",
+        "meaningId": "bikin ketagihan atau penasaran banget dari awal",
+        "textbookAlt": "captivate someone's interest",
+        "tip": "Sering muncul dalam bentuk pasif juga: 'I was hooked from episode one.'"
+      }
+    ],
+    "culturalNote": "Di era streaming, rekomendasi serial biasanya datang dengan syarat jumlah episode ('Wait till episode three') dan durasi ('Thirty-five minutes tops'), karena orang sekarang kewalahan sama banyaknya pilihan tontonan. Bertanya apakah sebuah serial 'got renewed' (dilanjut season baru) juga sangat wajar karena banyak penonton ogah nonton kalau ceritanya keburu dibatalkan di tengah jalan."
+  },
+  {
+    "id": "conv-14-5",
+    "title": "My Ears Are Still Ringing!",
+    "subtitle": "Gushing over last night's unforgettable live concert over morning coffee",
+    "category": "Movies, Music & Gaming",
+    "level": "Expressive",
+    "setting": "Sitting at a sunny corner cafe the morning after a stadium concert",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Elena", "role": "Concertgoer with a hoarse voice", "voiceGender": "female" },
+      { "id": "B", "name": "Marcus", "role": "Friend who couldn't get tickets", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Good morning... sorry, I sound like a frog right now. I pretty much screamed my lungs out last night.",
+        "id": "Pagi... maaf ya, suaraku kayak kodok sekarang. Semalem aku beneran teriak sampai mau copot paru-paru.",
+        "note": "'Screamed my lungs out' adalah hiperbola ekspresif untuk teriak atau nyanyi sekenceng-kencengnya di konser.",
+        "chunks": ["sound like a frog", "screamed my lungs out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, I can tell! Here, I grabbed you a hot honey tea. Okay, spill everything—was it worth the ticket price?",
+        "id": "Haha, kelihatan kok! Nih, aku pesenin teh madu anget buat kamu. Oke, ceritain semuanya—worth it nggak sama harga tiketnya?",
+        "note": "'Spill everything' artinya buruan ceritain detailnya tanpa ada yang ditutup-tutupi.",
+        "chunks": ["I can tell", "spill everything"]
+      },
+      {
+        "speaker": "A",
+        "en": "Worth every single penny. Honestly, the moment the lights dropped and the crowd roared, I got instant chills.",
+        "id": "Worth it sampai ke sen terakhir. Jujur, pas lampu panggung dimatiin terus penonton langsung teriak gemuruh, aku langsung merinding seketika.",
+        "note": "'Worth every single penny' artinya nggak rugi sama sekali biarpun mahal; 'got instant chills' artinya langsung merinding kagum.",
+        "chunks": ["Worth every single penny", "got instant chills"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, I'm so jealous! How was the setlist? Did they actually play their old deep cuts or just the new album?",
+        "id": "Aduh, iri banget aku! Setlist-nya gimana? Mereka beneran bawain lagu-lagu lama yang jarang dibawain, atau cuma album barunya aja?",
+        "note": "'Deep cuts' adalah lagu-lagu dari sebuah album yang bukan single utama, biasanya jadi favorit fans lama.",
+        "chunks": ["How was the setlist", "deep cuts"]
+      },
+      {
+        "speaker": "A",
+        "en": "Both! They opened with three bangers back-to-back, and then halfway through they stripped it down for an acoustic set.",
+        "id": "Dua-duanya! Mereka buka pake tiga lagu hits berturut-turut, terus di tengah acara dibikin simpel banget buat sesi akustik.",
+        "note": "'Back-to-back' artinya berturut-turut tanpa jeda; 'stripped it down' di musik berarti nge-bawain lagu tanpa efek ramai atau cuma pakai instrumen dasar.",
+        "chunks": ["back-to-back", "stripped it down"]
+      },
+      {
+        "speaker": "B",
+        "en": "No way! How were the vocals live? Sometimes bands sound amazing in the studio and totally fall flat on stage.",
+        "id": "Seriusan?! Vokal live-nya gimana? Kadang ada band yang di rekaman studio bagus banget tapi pas di panggung malah melempem.",
+        "note": "'Fall flat' artinya gagal ngasih kesan bagus atau nggak sesuai harapan.",
+        "chunks": ["fall flat", "on stage"]
+      },
+      {
+        "speaker": "A",
+        "en": "Dude, she sounded even better live—it was unreal. Like, the whole stadium went dead silent during her bridge, and then just erupted.",
+        "id": "Gila, suara dia malah jauh lebih bagus pas live—nggak masuk akal kerennya. Satu stadion tuh beneran hening total pas bagian bridge, terus langsung meledak sorak-sorai.",
+        "note": "'Dead silent' artinya sunyi senyap total; 'erupted' dipakai buat nggambarin sorakan penonton yang meledak tiba-tiba.",
+        "chunks": ["sounded even better live", "went dead silent"]
+      },
+      {
+        "speaker": "B",
+        "en": "Man, those moments give me goosebumps just hearing about them. Where were your seats, by the way?",
+        "id": "Wah, momen kayak gitu denger ceritanya aja udah bikin merinding. Eh ngomong-ngomong, kursimu dapet di sebelah mana?",
+        "note": "'Give me goosebumps' artinya bikin merinding karena terharu atau takjub.",
+        "chunks": ["give me goosebumps", "by the way"]
+      },
+      {
+        "speaker": "A",
+        "en": "Lower bowl, side stage! We weren't in the pit getting squished, and we still had a killer view of the band.",
+        "id": "Tribun bawah, samping panggung! Kami nggak di area festival yang desek-desekan, tapi tetep dapet pemandangan panggung yang cakep banget.",
+        "note": "'The pit' adalah area berdiri paling depan di dekat panggung; 'killer view' artinya pemandangan yang super bagus.",
+        "chunks": ["getting squished", "killer view"]
+      },
+      {
+        "speaker": "B",
+        "en": "Smart move. Wait—did they do an encore? Please tell me they closed with 'Midnight Static.'",
+        "id": "Pilihan cerdas tuh. Eh—mereka ada encore-nya nggak? Bilang dong mereka nutup acara pake lagu 'Midnight Static.'",
+        "note": "'Encore' adalah penampilan tambahan di akhir konser setelah band pamit sebentar dan penonton teriak minta tambah.",
+        "chunks": ["Smart move", "did they do an encore"]
+      },
+      {
+        "speaker": "A",
+        "en": "YES! With confetti cannons and everything! I swear, fifty thousand people singing that chorus together felt like a religious experience.",
+        "id": "IYA! Pake meriam konfeti segala lagi! Sumpah ya, lima puluh ribu orang nyanyi reff itu bareng-bareng rasanya udah kayak pengalaman spiritual.",
+        "note": "'A religious experience' adalah hiperbola populer buat konser yang terasa magis dan nyentuh jiwa.",
+        "chunks": ["confetti cannons", "felt like a religious experience"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, you're officially making me regret passing on resale tickets. Did you get any good clips?",
+        "id": "Oke, kamu resmi bikin aku nyesel dulu ngelewatin tiket resale-nya. Kamu sempet ngerekam video bagus nggak?",
+        "note": "'Passing on' artinya memutuskan buat nggak ngambil tawaran/kesempatan.",
+        "chunks": ["regret passing on", "get any good clips"]
+      },
+      {
+        "speaker": "A",
+        "en": "A few short ones, yeah, mostly shaky footage of me crying and singing off-key—I tried to stay in the moment.",
+        "id": "Ada beberapa yang pendek sih, iya, kebanyakan video goyang isinya aku nangis sambil nyanyi fals—aku nyoba buat beneran nikmatin momennya aja.",
+        "note": "'Singing off-key' artinya nyanyi fals/nada meleset; 'stay in the moment' artinya fokus nikmatin suasana tanpa kebanyakan main HP.",
+        "chunks": ["singing off-key", "stay in the moment"]
+      },
+      {
+        "speaker": "B",
+        "en": "Respect. Next time they tour, we're camping out on the presale site together—no excuses.",
+        "id": "Salut sih. Lain kali mereka tur lagi, kita mantengin website presale bareng-bareng—nggak ada alesan lagi.",
+        "note": "'Camping out' di sini artinya standby nungguin antrean tiket online sebelum jam buka.",
+        "chunks": ["camping out", "no excuses"]
+      },
+      {
+        "speaker": "A",
+        "en": "Deal! Just remind me to bring earplugs next time—my ears are still buzzing like crazy.",
+        "id": "Sepakat! Ingetin aku bawa earplug aja lain kali—telingaku masih berdenging parah nih sampai sekarang.",
+        "note": "'Buzzing' atau 'ringing' dipakai buat telinga yang masih berdenging setelah denger suara konser yang super keras.",
+        "chunks": ["bring earplugs", "buzzing like crazy"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "scream one's lungs out",
+        "meaningId": "teriak atau nyanyi sekenceng-kencengnya sampai suara habis",
+        "textbookAlt": "shout as loudly as possible",
+        "tip": "Hiperbola yang pas banget buat cerita habis nonton konser atau pertandingan seru."
+      },
+      {
+        "phrase": "worth every penny",
+        "meaningId": "sepadan banget sama uang yang dikeluarin",
+        "textbookAlt": "completely worth the cost",
+        "tip": "Ungkapan klasik buat barang, pengalaman, atau tiket mahal yang hasilnya memuaskan banget."
+      },
+      {
+        "phrase": "deep cuts",
+        "meaningId": "lagu lama / lagu non-single yang disukai fans berat",
+        "textbookAlt": "lesser-known album tracks",
+        "tip": "Istilah musik keren yang juga sering dipakai di luar musik untuk referensi budaya pop yang agak niche."
+      },
+      {
+        "phrase": "fall flat",
+        "meaningId": "gagal berkesan / terasa hambar atau mengecewakan",
+        "textbookAlt": "fail to impress or succeed",
+        "tip": "Bisa dipakai buat penampilan panggung, lelucon yang garing, atau rencana yang kurang greget."
+      },
+      {
+        "phrase": "go dead silent",
+        "meaningId": "mendadak hening total",
+        "textbookAlt": "become completely quiet",
+        "tip": "Kata 'dead' di sini fungsinya ngasih penekanan maksimal biar dramatis."
+      },
+      {
+        "phrase": "pass on something",
+        "meaningId": "ngelewatin / nolak tawaran atau kesempatan",
+        "textbookAlt": "decline or skip an opportunity",
+        "tip": "Lebih sopan dan santai daripada 'reject', misalnya 'I'll pass on dessert, thanks'."
+      },
+      {
+        "phrase": "stay in the moment",
+        "meaningId": "fokus nikmatin momen sekarang tanpa distraksi",
+        "textbookAlt": "be fully present",
+        "tip": "Sering dipakai pas bahas liburan atau konser biar nggak melulu lihat layar HP."
+      }
+    ],
+    "culturalNote": "Istilah seperti 'lower bowl' (tribun bawah stadion), 'the pit' (area berdiri paling depan), 'deep cuts', dan 'encore' sangat akrab di budaya konser barat. Selain itu, makin banyak penonton konser sekarang yang pakai 'concert earplugs' khusus biar suara tetap jernih tanpa bikin telinga berdenging keesokan harinya."
+  },
+  {
+    "id": "conv-14-6",
+    "title": "Wait, We Used to Blast This in High School!",
+    "subtitle": "Two old friends bond over embarrassing and iconic songs from their teenage years",
+    "category": "Movies, Music & Gaming",
+    "level": "Everyday",
+    "setting": "Unpacking boxes in a new apartment with a Bluetooth speaker playing in the background",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Hannah", "role": "High school best friend", "voiceGender": "female" },
+      { "id": "B", "name": "Devon", "role": "Friend helping her move", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Wait a minute... pause right there. Is that the track from our sophomore year homecoming?",
+        "id": "Bentar dulu... stop dulu gerakannya. Itu lagu pas acara sekolah kita waktu kelas sepuluh bukan sih?",
+        "note": "'Sophomore year' adalah kelas 10 di SMA AS (atau tahun kedua); 'homecoming' adalah pesta dansa/acara tahunan sekolah.",
+        "chunks": ["pause right there", "sophomore year"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, yes! It just popped up on my throwback mix. Admit it—you still know every single word.",
+        "id": "Haha, iya! Barusan nongol di playlist nostalgia-ku. Ngaku aja—kamu pasti masih hafal tiap kata liriknya.",
+        "note": "'Popped up' artinya muncul tiba-tiba; 'every single word' buat menekankan hafal luar kepala.",
+        "chunks": ["popped up", "every single word"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, don't test me, it's literally burned into my brain. We used to blast this in your beat-up Honda after soccer practice!",
+        "id": "Eh jangan nantangin ya, lagu ini beneran udah nempel permanen di otakku. Dulu kita sering nyetel ini kenceng-kenceng di mobil Honda bututmu habis latihan bola!",
+        "note": "'Burned into my brain' artinya tertanam kuat di ingatan; 'blast' artinya muter musik dengan volume keras.",
+        "chunks": ["burned into my brain", "blast this"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, watch it—that beat-up Honda got us everywhere! Though the speakers definitely rattled whenever the bass hit.",
+        "id": "Hei, jaga omonganmu—mobil Honda butut itu yang nganter kita ke mana-mana! Meski speakernya emang pasti geter-geter tiap suara bass-nya keluar.",
+        "note": "'Watch it' di sini peringatan becanda biar nggak ngejek mobil lamanya.",
+        "chunks": ["watch it", "rattled whenever the bass hit"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, remember how dramatic we were back then? I had the angstiest lyrics from this album as my away message.",
+        "id": "Eh, inget nggak betapa lebaynya kita dulu? Aku pernah masang lirik paling galau dari album ini buat status pesan pribadiku.",
+        "note": "'Angsty' berasal dari kata 'angst', artinya penuh kegelisahan atau kegalauan khas remaja.",
+        "chunks": ["remember how dramatic", "angstiest lyrics"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, I remember! You thought you were the main character in an indie movie every time it rained on the school bus.",
+        "id": "Wah, aku inget banget! Kamu berasa jadi pemeran utama film indie tiap kali hujan turun di bus sekolah.",
+        "note": "'Main character' sering dipakai buat bercanda soal orang yang lagi mendramatisasi momen hidupnya sendiri.",
+        "chunks": ["main character", "every time it rained"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, don't act like you didn't have your own phase, Devon. Didn't you burn custom CDs for your crushes?",
+        "id": "Oke, jangan sok-sokan kayak kamu nggak punya fase alay juga ya, Devon. Bukannya dulu kamu sering bikin CD kompilasi khusus buat gebetanmu?",
+        "note": "'Burn a CD' artinya merekam lagu ke CD kosong; 'crush' artinya gebetan atau orang yang disuka.",
+        "chunks": ["don't act like", "burn custom CDs"]
+      },
+      {
+        "speaker": "B",
+        "en": "Whoa, low blow! You promised we'd take that secret to the grave.",
+        "id": "Waduh, serangan telak tuh! Kamu janji kita bakal bawa rahasia itu sampai mati.",
+        "note": "'Low blow' adalah ungkapan dari tinju yang berarti serangan nggak adil atau buka aib lama secara becanda.",
+        "chunks": ["low blow", "take that secret to the grave"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, sorry, had to bring it up! Honestly though, music just hits different when it's tied to memories like that.",
+        "id": "Haha, maaf, kegatelan pengen bahas! Tapi jujur ya, musik tuh rasanya beda banget kalau udah nyambung sama kenangan kayak gitu.",
+        "note": "'Hits different' adalah frasa modern super populer untuk bilang sesuatu terasa jauh lebih ngena atau spesial.",
+        "chunks": ["bring it up", "hits different"]
+      },
+      {
+        "speaker": "B",
+        "en": "For real. One second you're taping up moving boxes, and the next you're seventeen again with zero bills to pay.",
+        "id": "Bener banget. Sedetik yang lalu lagi ngelakban kardus pindahan, sedetik kemudian berasa umur tujuh belas lagi tanpa ada tagihan yang harus dibayar.",
+        "note": "'For real' artinya 'serius/setuju banget'; 'zero bills to pay' sindiran lucu tentang enaknya masa remaja.",
+        "chunks": ["For real", "zero bills to pay"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh man, take me back. Do you ever listen to those bands now and realize how cheesy the lyrics actually were?",
+        "id": "Aduh, pengen balik ke masa itu deh. Kamu pernah nggak sih dengerin band-band itu sekarang terus baru sadar betapa alaynya lirik mereka sebenernya?",
+        "note": "'Cheesy' artinya norak, klise, atau terlalu gombal/alay.",
+        "chunks": ["take me back", "how cheesy"]
+      },
+      {
+        "speaker": "B",
+        "en": "Totally, half of them make me cringe a little—and yet I still turn them all the way up when I'm driving solo.",
+        "id": "Banget, setengahnya bikin aku agak geli sendiri—tapi tetep aja aku gedein volumenya mentok kalau lagi nyetir sendirian.",
+        "note": "'Make me cringe' artinya bikin malu/geli sendiri; 'turn it all the way up' artinya naikin volume sampai maksimal.",
+        "chunks": ["make me cringe", "turn them all the way up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Same here! Hey, queue up that one pop-punk song next—I bet we can still nail the chorus while we unpack the kitchen.",
+        "id": "Sama dong! Eh, masukin lagu pop-punk yang satu itu ke antrean berikutnya dong—taruhan deh kita masih bisa nyanyiin reff-nya pas lagi bongkar barang dapur.",
+        "note": "'Nail' di sini artinya berhasil ngebawain atau nyanyiin sesuatu dengan tepat.",
+        "chunks": ["queue up", "nail the chorus"]
+      },
+      {
+        "speaker": "B",
+        "en": "Already on it. Moving day just turned into a full-blown nostalgia party.",
+        "id": "Udah aku pasang nih. Hari pindahan mendadak berubah jadi pesta nostalgia beneran.",
+        "note": "'Already on it' artinya lagi langsung dikerjain; 'full-blown' artinya beneran total/seutuhnya.",
+        "chunks": ["Already on it", "full-blown nostalgia party"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "burned into my brain",
+        "meaningId": "nempel kuat banget di ingatan / nggak bakal lupa",
+        "textbookAlt": "permanently memorized",
+        "tip": "Dipakai buat lagu, adegan film, atau kejadian memalukan yang susah dilupain."
+      },
+      {
+        "phrase": "low blow",
+        "meaningId": "serangan nggak adil / ungkit aib lama",
+        "textbookAlt": "an unfair remark",
+        "tip": "Sering diucapin sambil ketawa pas temen ngebuka cerita memalukan kita zaman dulu."
+      },
+      {
+        "phrase": "take a secret to the grave",
+        "meaningId": "nyimpen rahasia rapat-rapat sampai mati",
+        "textbookAlt": "never reveal a secret",
+        "tip": "Idiom dramatis tapi sering dipakai bercanda bareng sahabat dekat."
+      },
+      {
+        "phrase": "hits different",
+        "meaningId": "rasanya beda / jauh lebih ngena dan spesial",
+        "textbookAlt": "feels uniquely impactful",
+        "tip": "Frasa populer banget sekarang, misalnya 'Coffee on rainy mornings just hits different.'"
+      },
+      {
+        "phrase": "cheesy",
+        "meaningId": "norak / klise / terlalu gombal",
+        "textbookAlt": "overly sentimental or corny",
+        "tip": "Kata sifat wajib buat ngejek lirik lagu jadul, dialog film romantis, atau candaan bapak-bapak."
+      },
+      {
+        "phrase": "make someone cringe",
+        "meaningId": "bikin geli / malu sendiri pas ngingetnya",
+        "textbookAlt": "feel embarrassed on reflection",
+        "tip": "Sangat natural buat ngomongin foto lama, status medsos jadul, atau tingkah zaman SMA."
+      },
+      {
+        "phrase": "full-blown",
+        "meaningId": "beneran total / udah jadi besar sepenuhnya",
+        "textbookAlt": "complete and fully developed",
+        "tip": "Dipakai sebelum kata benda untuk menekankan skalanya, misalnya 'full-blown concert' atau 'full-blown debate'."
+      }
+    ],
+    "culturalNote": "Di percakapan nostalgia remaja di Amerika, kenangan sering berputar di sekitar 'homecoming', nyetir mobil bekas pertama bareng teman sepulang sekolah, dan bikin CD kompilasi atau playlist buat gebetan. Mengaku sesuatu itu 'cheesy' atau bikin 'cringe' tapi tetap bangga menyanyikannya adalah cara umum orang dewasa menertawakan masa muda mereka dengan hangat."
+  }
+]

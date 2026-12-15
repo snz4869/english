@@ -1,0 +1,658 @@
+[
+  {
+    "id": "quick-14-01",
+    "category": "Gym, Health & Energy",
+    "situation": "Asking someone if they're almost done with a gym machine",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry—do you have many sets left on this?", "id": "Hei, maaf—masih banyak set lagi di alat ini?" },
+      { "speaker": "B", "en": "Just one more! Wanna work in, or are you good to wait a sec?", "id": "Tinggal satu lagi kok! Mau gantian, atau nggak apa-apa nunggu bentar?" },
+      { "speaker": "A", "en": "Oh, I'm good to wait. Take your time!", "id": "Oh, aku tunggu aja nggak apa-apa. Santai aja!" }
+    ],
+    "keyPhrase": "work in",
+    "keyMeaningId": "pakai alat gym bergantian di sela-sela set"
+  },
+  {
+    "id": "quick-14-02",
+    "category": "Gym, Health & Energy",
+    "situation": "Asking a stranger at the gym for a quick spot",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, mind spotting me for a quick set?", "id": "Permisi, bisa tolong jagain aku buat satu set bentar nggak?" },
+      { "speaker": "B", "en": "Yeah, for sure. How many reps you going for?", "id": "Iya, boleh banget. Mau target berapa repetisi?" },
+      { "speaker": "A", "en": "Aiming for six, maybe eight if I don't gas out.", "id": "Nargetin enam sih, mungkin delapan kalau tenaga masih kuat." },
+      { "speaker": "B", "en": "Gotcha. Just yell if you need a lift.", "id": "Siap. Teriak aja kalau butuh dibantu angkat." }
+    ],
+    "keyPhrase": "gas out",
+    "keyMeaningId": "kehabisan tenaga di tengah latihan"
+  },
+  {
+    "id": "quick-14-03",
+    "category": "Gym, Health & Energy",
+    "situation": "Reacting to how packed the gym is after work",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, it is packed in here tonight.", "id": "Wah, rame banget ya malam ini." },
+      { "speaker": "B", "en": "Right? Everyone decided to hit the gym at 6 PM sharp.", "id": "Iya kan? Semua orang mutusin ke gym jam 6 sore pas banget." },
+      { "speaker": "A", "en": "Guess I'm improvising my whole routine today.", "id": "Kayaknya aku bakal ngasal ganti urutan latihan hari ini." }
+    ],
+    "keyPhrase": "packed in here",
+    "keyMeaningId": "penuh sesak banget di dalam sini"
+  },
+  {
+    "id": "quick-14-04",
+    "category": "Gym, Health & Energy",
+    "situation": "Realizing you forgot your earbuds before a workout",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "No way... I left my earbuds on my desk.", "id": "Nggak mungkin... Earbuds-ku ketinggalan di meja." },
+      { "speaker": "B", "en": "Oof, raw-dogging a treadmill run? That's brutal.", "id": "Aduh, lari di treadmill tanpa musik? Sadis sih itu." },
+      { "speaker": "A", "en": "Tell me about it. Looks like I'm stuck listening to gym pop.", "id": "Bener banget. Kayaknya aku terpaksa dengerin lagu pop gym nih." }
+    ],
+    "keyPhrase": "tell me about it",
+    "keyMeaningId": "bener banget / aku ngerasain banget (tanda setuju)"
+  },
+  {
+    "id": "quick-14-05",
+    "category": "Gym, Health & Energy",
+    "situation": "Celebrating hitting a personal best on a lift",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Dude, did you just hit a new PR?", "id": "Bro, kamu barusan pecahin rekor pribadi?" },
+      { "speaker": "B", "en": "I think I did! Barely locked it out, my legs were shaking.", "id": "Kayaknya iya! Nyaris nggak keangkat, kaki sampai gemeteran." },
+      { "speaker": "A", "en": "Hey, a clean rep's a clean rep. Congrats, man!", "id": "Hei, yang penting sah angkatannya. Selamat ya, bro!" }
+    ],
+    "keyPhrase": "hit a new PR",
+    "keyMeaningId": "mencapai rekor pribadi baru (Personal Record)"
+  },
+  {
+    "id": "quick-14-06",
+    "category": "Gym, Health & Energy",
+    "situation": "Struggling on the stairmaster next to a friend",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "How are you making this look so easy?", "id": "Kok kamu bisa kelihatan santai banget sih?" },
+      { "speaker": "B", "en": "Trust me, I'm dying inside. Five minutes feels like an hour.", "id": "Percaya deh, aku udah sekarat di dalam. Lima menit rasanya kayak sejam." },
+      { "speaker": "A", "en": "Okay good, thought it was just me.", "id": "Oke bagus deh, kirain cuma aku doang." }
+    ],
+    "keyPhrase": "dying inside",
+    "keyMeaningId": "capek/menderita banget meski kelihatannya tenang"
+  },
+  {
+    "id": "quick-14-07",
+    "category": "Gym, Health & Energy",
+    "situation": "Bumping into a friend at a 6 AM gym session",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, since when are you a morning gym person?", "id": "Eh, sejak kapan kamu jadi anak gym pagi?" },
+      { "speaker": "B", "en": "Since my evenings got crazy. Honestly, I'm still half asleep.", "id": "Sejak jadwal soreku berantakan. Jujur, ini juga masih setengah ngantuk." },
+      { "speaker": "A", "en": "Respect for showing up anyway.", "id": "Salut sih udah bela-belain datang." }
+    ],
+    "keyPhrase": "since when are you [X]",
+    "keyMeaningId": "sejak kapan kamu jadi [X]"
+  },
+  {
+    "id": "quick-14-08",
+    "category": "Gym, Health & Energy",
+    "situation": "Chatting at the water fountain between sets",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Man, I am sweating buckets today.", "id": "Gila, keringetku bercucuran banget hari ini." },
+      { "speaker": "B", "en": "Did they turn the AC down or is it just humid in here?", "id": "AC-nya dikecilin atau emang lembap ya di sini?" },
+      { "speaker": "A", "en": "Probably both. Make sure you chug some water.", "id": "Kayaknya dua-duanya. Jangan lupa banyakin minum air tuh." }
+    ],
+    "keyPhrase": "sweating buckets",
+    "keyMeaningId": "berkeringat deras banget"
+  },
+  {
+    "id": "quick-14-09",
+    "category": "Gym, Health & Energy",
+    "situation": "Admitting you've been skipping the gym lately",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, long time no see! Thought you switched gyms.", "id": "Hei, lama nggak kelihatan! Kirain udah pindah gym." },
+      { "speaker": "B", "en": "Nah, I just fell off the wagon for a couple weeks. Work got intense.", "id": "Nggak kok, cuma sempet bolong beberapa minggu. Kerjaaan lagi padat banget." },
+      { "speaker": "A", "en": "Happens to the best of us. Glad you're back at it!", "id": "Wajar banget itu. Senang lihat kamu mulai latihan lagi!" }
+    ],
+    "keyPhrase": "fell off the wagon",
+    "keyMeaningId": "sempat berhenti dari rutinitas baik yang sedang dijalani"
+  },
+  {
+    "id": "quick-14-10",
+    "category": "Gym, Health & Energy",
+    "situation": "Checking if someone is using a nearby bench",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, is anyone using this bench?", "id": "Hei, ada yang lagi pakai bangku ini nggak?" },
+      { "speaker": "B", "en": "Oh, someone left their towel there, then walked off a minute ago.", "id": "Oh, tadi ada yang naruh handuknya di situ, terus pergi semenit lalu." },
+      { "speaker": "A", "en": "Got it, I'll grab the one by the window instead. Thanks!", "id": "Oke sip, aku ambil yang dekat jendela aja deh. Makasih!" }
+    ],
+    "keyPhrase": "walked off",
+    "keyMeaningId": "pergi meninggalkan tempat"
+  },
+  {
+    "id": "quick-14-11",
+    "category": "Gym, Health & Energy",
+    "situation": "Finishing a brutal workout and heading out",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Heading out already? You barely broke a sweat!", "id": "Udah mau pulang aja? Keringetan aja kayaknya belum!" },
+      { "speaker": "B", "en": "Are you kidding? My arms feel like jelly right now.", "id": "Bercanda kali? Tanganku udah kayak jeli lemes banget nih." },
+      { "speaker": "A", "en": "Haha, fair enough. Go get some protein in you.", "id": "Haha, oke deh masuk akal. Sana buruan asupin protein." }
+    ],
+    "keyPhrase": "feel like jelly",
+    "keyMeaningId": "terasa lemas banget kayak agar-agar"
+  },
+  {
+    "id": "quick-14-12",
+    "category": "Gym, Health & Energy",
+    "situation": "Talking about trying a new group fitness class",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "So, how was that spin class you tried?", "id": "Gimana kelas spin yang kemarin kamu coba?" },
+      { "speaker": "B", "en": "Honestly, the instructor had zero chill, but the music kept me going.", "id": "Jujur, instrukturnya nggak ada ampun, tapi musiknya bikin aku tetep lanjut." },
+      { "speaker": "A", "en": "You going back next week?", "id": "Minggu depan ikut lagi?" },
+      { "speaker": "B", "en": "Ask me again once my thighs stop burning.", "id": "Tanya lagi nanti pas pahaku udah nggak perih ya." }
+    ],
+    "keyPhrase": "had zero chill",
+    "keyMeaningId": "nggak ada ampun / intens banget"
+  },
+  {
+    "id": "quick-14-13",
+    "category": "Gym, Health & Energy",
+    "situation": "Walking slowly down the stairs after leg day",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, why are you walking down the stairs sideways?", "id": "Weh, kenapa kamu turun tangganya miring gitu?" },
+      { "speaker": "B", "en": "Leg day yesterday. My quads are completely wrecked.", "id": "Kemarin latihan kaki. Paha depanku ancur banget rasanya." },
+      { "speaker": "A", "en": "Oh man, day-two soreness is no joke.", "id": "Waduh, pegal hari kedua tuh emang nggak main-main." }
+    ],
+    "keyPhrase": "completely wrecked",
+    "keyMeaningId": "pegal parah / remuk banget"
+  },
+  {
+    "id": "quick-14-14",
+    "category": "Gym, Health & Energy",
+    "situation": "Complaining about waking up with a stiff neck",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "You okay? You keep rubbing your neck.", "id": "Kamu nggak apa-apa? Dari tadi megangin leher terus." },
+      { "speaker": "B", "en": "Yeah, I must've slept on it weird. Can barely turn my head left.", "id": "Iya, kayaknya tadi malam salah posisi tidur. Nengok ke kiri aja susah banget." },
+      { "speaker": "A", "en": "Ugh, that's the worst. Try throwing a warm towel on it tonight.", "id": "Duh, nggak enak banget tuh. Coba kompres pakai handuk hangat nanti malam." }
+    ],
+    "keyPhrase": "slept on it weird",
+    "keyMeaningId": "salah bantal / tidur dengan posisi yang bikin pegal"
+  },
+  {
+    "id": "quick-14-15",
+    "category": "Gym, Health & Energy",
+    "situation": "Groaning when standing up from a desk chair",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Did your knees just crack from across the room?", "id": "Lututmu barusan bunyi krek kedengeran sampai sini lho?" },
+      { "speaker": "B", "en": "Don't remind me. Sitting for four hours straight locks everything up.", "id": "Jangan diingetin deh. Duduk empat jam nonstop bikin badan kaku semua." },
+      { "speaker": "A", "en": "Let's go grab coffee just for an excuse to stretch our legs.", "id": "Yuk beli kopi biar ada alasan buat ngelurusin kaki." }
+    ],
+    "keyPhrase": "locks everything up",
+    "keyMeaningId": "bikin sendi dan otot jadi kaku semua"
+  },
+  {
+    "id": "quick-14-16",
+    "category": "Gym, Health & Energy",
+    "situation": "Dealing with lower back tightness from sitting all week",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "How's your lower back holding up today?", "id": "Punggung bawahmu gimana hari ini, mendingan?" },
+      { "speaker": "B", "en": "A little tight still, especially when I bend over.", "id": "Masih agak ketarik sih, apalagi kalau pas ngebungkuk." },
+      { "speaker": "A", "en": "Take it easy on the heavy lifting until it loosens up.", "id": "Jangan angkat beban berat dulu deh sampai agak lemes lagi." }
+    ],
+    "keyPhrase": "until it loosens up",
+    "keyMeaningId": "sampai ototnya nggak kaku lagi"
+  },
+  {
+    "id": "quick-14-17",
+    "category": "Gym, Health & Energy",
+    "situation": "Using a foam roller and wincing in pain",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "You sound like you're being tortured over there.", "id": "Suaramu udah kayak lagi disiksa di situ." },
+      { "speaker": "B", "en": "I found a massive knot in my calf. It hurts so good, though.", "id": "Nemu bagian otot yang kaku banget di betis nih. Tapi sakitnya bikin lega." },
+      { "speaker": "A", "en": "Haha, yeah, foam rolling is pure love-hate.", "id": "Haha, iya, pakai foam roller tuh emang antara benci dan cinta." }
+    ],
+    "keyPhrase": "hurts so good",
+    "keyMeaningId": "sakit tapi bikin otot terasa lega"
+  },
+  {
+    "id": "quick-14-18",
+    "category": "Gym, Health & Energy",
+    "situation": "Struggling to lift arms to grab something from a high shelf",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, can you pass me that binder on the top shelf?", "id": "Hei, tolong ambilin map di rak atas dong?" },
+      { "speaker": "B", "en": "Honestly, I don't think my shoulders can go that high today.", "id": "Jujur, kayaknya bahuku nggak sanggup naik setinggi itu hari ini." },
+      { "speaker": "A", "en": "Oof, heavy shoulder day?", "id": "Waduh, habis latihan bahu berat?" },
+      { "speaker": "B", "en": "Yeah, washing my hair this morning was a whole battle.", "id": "Iya, keramas pagi tadi aja rasanya udah kayak perang." }
+    ],
+    "keyPhrase": "a whole battle",
+    "keyMeaningId": "perjuangan berat banget"
+  },
+  {
+    "id": "quick-14-19",
+    "category": "Gym, Health & Energy",
+    "situation": "Getting a sudden charley horse cramp while stretching",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Ow, ow, ow! Hold on, my foot's cramping up!", "id": "Aduh, aduh, aduh! Bentar, kakiku kram nih!" },
+      { "speaker": "B", "en": "Whoa, flex your toes back toward you! Breathe through it.", "id": "Eh, tarik jari kakimu ke arah badan! Tarik napas pelan." },
+      { "speaker": "A", "en": "Okay, okay, it's letting up. Man, that caught me off guard.", "id": "Oke, oke, udah mulai reda. Gila, ngagetin banget." }
+    ],
+    "keyPhrase": "cramping up",
+    "keyMeaningId": "mulai kena kram otot"
+  },
+  {
+    "id": "quick-14-20",
+    "category": "Gym, Health & Energy",
+    "situation": "Asking a friend if a massage gun actually helps",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Is that massage gun actually worth it, or just hype?", "id": "Massage gun itu beneran ngefek nggak sih, apa cuma tren doang?" },
+      { "speaker": "B", "en": "Honestly, it's a lifesaver after a long run.", "id": "Jujur, itu ngebantu banget sih habis lari jauh." },
+      { "speaker": "A", "en": "Nice, maybe I'll finally cave and order one.", "id": "Mantap, kayaknya aku bakal nyerah dan beli satu juga deh." }
+    ],
+    "keyPhrase": "a lifesaver",
+    "keyMeaningId": "penyelamat / sangat membantu"
+  },
+  {
+    "id": "quick-14-21",
+    "category": "Gym, Health & Energy",
+    "situation": "Deciding between ice or heat for a tweaked ankle",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Twisted my ankle a bit jogging—should I ice it or use heat?", "id": "Kakiku agak keseleo tadi pas joging—kompres es atau hangat ya?" },
+      { "speaker": "B", "en": "If it just happened and looks puffy, stick with ice first.", "id": "Kalau baru banget kejadian dan agak bengkak, pakai es dulu aja." },
+      { "speaker": "A", "en": "Got it. Gonna prop it up on the couch for the night.", "id": "Sip. Mau aku ganjel ke atas di sofa deh malam ini." }
+    ],
+    "keyPhrase": "prop it up",
+    "keyMeaningId": "menyangga / meletakkan bagian tubuh lebih tinggi"
+  },
+  {
+    "id": "quick-14-22",
+    "category": "Gym, Health & Energy",
+    "situation": "Checking in on a friend's sore hamstrings before a hike",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Still good for the trail tomorrow, or are your legs still toast?", "id": "Masih aman buat naik bukit besok, atau kakimu masih remuk?" },
+      { "speaker": "B", "en": "They're way better than yesterday, just a tiny bit sore.", "id": "Udah jauh mendingan dari kemarin sih, tinggal pegal dikit aja." },
+      { "speaker": "A", "en": "Cool, we'll keep it at a chill pace then.", "id": "Oke sip, kita jalan santai aja kalau gitu." }
+    ],
+    "keyPhrase": "still toast",
+    "keyMeaningId": "masih habis-habisan / nggak bertenaga lagi"
+  },
+  {
+    "id": "quick-14-23",
+    "category": "Gym, Health & Energy",
+    "situation": "Catching a coworker yawning during an afternoon catch-up",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Rough night, or is the 3 PM slump hitting hard?", "id": "Semalam kurang tidur, atau jam ngantuk jam 3 sore lagi nyerang nih?" },
+      { "speaker": "B", "en": "Both. My brain basically clocked out twenty minutes ago.", "id": "Dua-duanya. Otakku rasanya udah pulang kerja dari dua puluh menit lalu." },
+      { "speaker": "A", "en": "Haha, go splash some cold water on your face, it helps.", "id": "Haha, sana cuci muka pakai air dingin, lumayan ngebantu lho." }
+    ],
+    "keyPhrase": "the 3 PM slump",
+    "keyMeaningId": "rasa lemas dan ngantuk berat di sore hari"
+  },
+  {
+    "id": "quick-14-24",
+    "category": "Gym, Health & Energy",
+    "situation": "Explaining why you're exhausted after barely sleeping",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "You look beat. Everything alright?", "id": "Kelihatan capek banget. Semua aman?" },
+      { "speaker": "B", "en": "Yeah, just running on fumes. Neighbor's dog barked till 2 AM.", "id": "Aman, cuma sisa-sisa tenaga aja. Anjing tetangga gonggong terus sampai jam 2 pagi." },
+      { "speaker": "A", "en": "Ugh, nothing ruins a day faster than broken sleep.", "id": "Duh, nggak ada yang lebih bikin hari berantakan selain tidur kebangun-bangun." }
+    ],
+    "keyPhrase": "running on fumes",
+    "keyMeaningId": "beraktivitas dengan sisa tenaga yang hampir habis"
+  },
+  {
+    "id": "quick-14-25",
+    "category": "Gym, Health & Energy",
+    "situation": "Debating whether to grab a late afternoon espresso",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Talk me out of getting a double espresso at 4:30.", "id": "Larang aku beli double espresso jam setengah lima sore dong." },
+      { "speaker": "B", "en": "Don't do it—you'll be staring at the ceiling at midnight.", "id": "Jangan deh—nanti tengah malam kamu malah melek natap langit-langit." },
+      { "speaker": "A", "en": "You're right. Green tea it is, I guess.", "id": "Bener juga. Teh hijau aja deh kalau gitu." }
+    ],
+    "keyPhrase": "talk me out of [X]",
+    "keyMeaningId": "bujuk aku supaya nggak jadi melakukan [X]"
+  },
+  {
+    "id": "quick-14-26",
+    "category": "Gym, Health & Energy",
+    "situation": "Talking about taking a quick power nap on the weekend",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Texted you earlier—were you out?", "id": "Tadi aku chat—lagi keluar ya?" },
+      { "speaker": "B", "en": "Nope, laid down for a twenty-minute power nap and woke up two hours later.", "id": "Nggak, niatnya tidur siang dua puluh menit eh malah kebablasan dua jam." },
+      { "speaker": "A", "en": "Haha, classic. Do you feel better or way groggier?", "id": "Haha, klasik banget. Jadi segeran atau malah makin puyeng?" },
+      { "speaker": "B", "en": "Honestly, I don't even know what year it is.", "id": "Jujur, aku bahkan lupa sekarang tahun berapa." }
+    ],
+    "keyPhrase": "power nap",
+    "keyMeaningId": "tidur singkat untuk memulihkan tenaga"
+  },
+  {
+    "id": "quick-14-27",
+    "category": "Gym, Health & Energy",
+    "situation": "Feeling a sudden burst of energy right before bedtime",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, why are you cleaning the kitchen at 11 PM?", "id": "Eh, kok malah beres-beres dapur jam 11 malam?" },
+      { "speaker": "B", "en": "I was exhausted all day, and now I randomly got a second wind.", "id": "Seharian tadi lemes banget, eh sekarang tiba-tiba dapet tenaga tambahan." },
+      { "speaker": "A", "en": "Why does our brain always do that right before bed?", "id": "Kenapa sih otak kita selalu gitu pas mau tidur?" }
+    ],
+    "keyPhrase": "got a second wind",
+    "keyMeaningId": "tiba-tiba kembali bertenaga setelah capek"
+  },
+  {
+    "id": "quick-14-28",
+    "category": "Gym, Health & Energy",
+    "situation": "Having tired eyes after staring at screens all day",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "My eyes feel so dry right now.", "id": "Mataku kerasa kering banget nih sekarang." },
+      { "speaker": "B", "en": "Same, staring at spreadsheets since 9 AM will do that.", "id": "Sama, melototin spreadsheet dari jam 9 pagi ya efeknya gitu." },
+      { "speaker": "A", "en": "I'm officially unplugging the second it hits five.", "id": "Aku fix langsung tutup laptop pas jam lima teng." }
+    ],
+    "keyPhrase": "unplugging",
+    "keyMeaningId": "berhenti dari layar/pekerjaan untuk istirahat"
+  },
+  {
+    "id": "quick-14-29",
+    "category": "Gym, Health & Energy",
+    "situation": "Explaining why you're skipping Friday night plans",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, still down for dinner tonight?", "id": "Hei, jadi makan malam bareng nanti?" },
+      { "speaker": "B", "en": "Ugh, I think I'm gonna bail. My social battery is completely dead.", "id": "Duh, kayaknya aku skip dulu deh. Baterai sosialku udah habis total." },
+      { "speaker": "A", "en": "Totally get it. Go crash early and recharge!", "id": "Paham banget kok. Istirahat cepat gih biar pulih lagi!" }
+    ],
+    "keyPhrase": "crash early",
+    "keyMeaningId": "tidur lebih awal karena kecapekan"
+  },
+  {
+    "id": "quick-14-30",
+    "category": "Gym, Health & Energy",
+    "situation": "Comparing sleep schedules with a friend",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, how are you so wired this early?", "id": "Eh, kok pagi-pagi gini kamu udah seger banget?" },
+      { "speaker": "B", "en": "I actually got a solid eight hours for once.", "id": "Akhirnya semalam tidur nyenyak delapan jam penuh." },
+      { "speaker": "A", "en": "Must be nice. Teach me your ways!", "id": "Enak banget. Bagi ilmunya dong!" }
+    ],
+    "keyPhrase": "a solid eight hours",
+    "keyMeaningId": "tidur penuh selama delapan jam tanpa gangguan"
+  },
+  {
+    "id": "quick-14-31",
+    "category": "Gym, Health & Energy",
+    "situation": "Feeling wiped out after spending hours in the sun",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "That outdoor market really took it out of me.", "id": "Jalan di pasar outdoor tadi beneran nguras tenaga banget." },
+      { "speaker": "B", "en": "Yeah, the heat makes you twice as tired. Drink up!", "id": "Iya, panasnya bikin capeknya dua kali lipat. Minum yang banyak tuh!" },
+      { "speaker": "A", "en": "Seriously, I'm about to chug this whole bottle.", "id": "Serius, ini aku mau langsung abisin sebotol penuh." }
+    ],
+    "keyPhrase": "took it out of me",
+    "keyMeaningId": "bikin aku kehabisan tenaga"
+  },
+  {
+    "id": "quick-14-32",
+    "category": "Gym, Health & Energy",
+    "situation": "Realizing you feel way better after eating lunch",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Okay, you look way more alive than you did an hour ago.", "id": "Oke, kamu kelihatan jauh lebih hidup dibanding sejam lalu." },
+      { "speaker": "B", "en": "Turns out I wasn't even tired—just super hangry.", "id": "Ternyata aku bukan ngantuk—cuma laper berat sampai lemes." },
+      { "speaker": "A", "en": "Haha, food fixes like ninety percent of my problems too.", "id": "Haha, makanan juga nyelesaiin sembilan puluh persen masalahku kok." }
+    ],
+    "keyPhrase": "super hangry",
+    "keyMeaningId": "lapar banget sampai gampang bad mood"
+  },
+  {
+    "id": "quick-14-33",
+    "category": "Gym, Health & Energy",
+    "situation": "Noticing a friend's voice sounds scratchy",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, your voice sounds rough. Coming down with something?", "id": "Eh, suaramu serak gitu. Mau kena flu ya?" },
+      { "speaker": "B", "en": "I hope not, just woke up with a super scratchy throat.", "id": "Semoga nggak deh, cuma bangun tidur tenggorokan kerasa gatal banget." },
+      { "speaker": "A", "en": "Better start sipping warm tea now before it gets worse.", "id": "Mending minum teh hangat dari sekarang deh sebelum makin parah." }
+    ],
+    "keyPhrase": "coming down with something",
+    "keyMeaningId": "mulai ngerasa mau sakit (misalnya flu/demam)"
+  },
+  {
+    "id": "quick-14-34",
+    "category": "Gym, Health & Energy",
+    "situation": "Sneezing three times in a row at the office",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Bless you! Again! Okay, are you okay?", "id": "Eh, sehat! Lagi! Oke, kamu nggak apa-apa kan?" },
+      { "speaker": "B", "en": "Excuse me—yeah, either allergies are acting up or I caught a cold.", "id": "Maaf—iya nih, antara alergiku kumat atau ketularan pilek." },
+      { "speaker": "A", "en": "Here, grab a tissue. Keep your distance if it's contagious, haha.", "id": "Nih, ambil tisu. Jaga jarak dulu kalau nular ya, haha." }
+    ],
+    "keyPhrase": "acting up",
+    "keyMeaningId": "lagi kumat / kambuh"
+  },
+  {
+    "id": "quick-14-35",
+    "category": "Gym, Health & Energy",
+    "situation": "Sounding totally stuffed up on a quick phone call",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, you sound completely plugged up.", "id": "Hei, suaramu kedengeran bindeng banget." },
+      { "speaker": "B", "en": "Ugh, yeah, my nose is totally blocked. Can't taste a thing either.", "id": "Duh, iya, hidungku mampet total. Makan juga nggak kerasa apa-apa." },
+      { "speaker": "A", "en": "Take the day off and rest up, seriously.", "id": "Izin libur aja dulu dan istirahat, serius deh." }
+    ],
+    "keyPhrase": "plugged up",
+    "keyMeaningId": "hidung mampet / tersumbat"
+  },
+  {
+    "id": "quick-14-36",
+    "category": "Gym, Health & Energy",
+    "situation": "Feeling sudden chills while everyone else is warm",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Why do you have a hoodie on? It's pretty warm in here.", "id": "Kok pakai hoodie sih? Di dalam sini lumayan hangat lho." },
+      { "speaker": "B", "en": "I don't know, I've got the chills and my whole body aches.", "id": "Nggak tahu nih, badanku meriang dan pegal semua." },
+      { "speaker": "A", "en": "Oh no, sounds like a fever's kicking in. Go home and check your temp.", "id": "Waduh, kayaknya mau demam tuh. Pulang gih terus cek suhu badan." }
+    ],
+    "keyPhrase": "got the chills",
+    "keyMeaningId": "meriang / badan terasa dingin menggigil"
+  },
+  {
+    "id": "quick-14-37",
+    "category": "Gym, Health & Energy",
+    "situation": "Talking about a bug going around the workplace",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Half the team called out sick today. Did you see that?", "id": "Setengah tim izin sakit hari ini. Kamu lihat nggak?" },
+      { "speaker": "B", "en": "Yeah, there's definitely a nasty bug going around.", "id": "Iya, jelas lagi ada virus penyakit yang nyebar nih." },
+      { "speaker": "A", "en": "Time to start chugging vitamin C like it's my job.", "id": "Waktunya minum vitamin C rutin biar nggak ikutan tumbang." }
+    ],
+    "keyPhrase": "a bug going around",
+    "keyMeaningId": "penyakit/virus ringan yang lagi nular ke banyak orang"
+  },
+  {
+    "id": "quick-14-38",
+    "category": "Gym, Health & Energy",
+    "situation": "Checking on a sick roommate from the doorway",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, just checking in. Need anything from the kitchen?", "id": "Hei, cuma ngecek aja. Butuh apa-apa dari dapur nggak?" },
+      { "speaker": "B", "en": "Could you heat up some soup? Moving feels like too much work.", "id": "Boleh tolong angetin sup nggak? Buat gerak aja rasanya berat banget." },
+      { "speaker": "A", "en": "On it. Stay under the blankets.", "id": "Siap, aku buatin. Di balik selimut aja dulu." }
+    ],
+    "keyPhrase": "just checking in",
+    "keyMeaningId": "cuma mau ngecek kabar / kondisi"
+  },
+  {
+    "id": "quick-14-39",
+    "category": "Gym, Health & Energy",
+    "situation": "Almost losing your voice completely after a cold",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait—can you even talk right now?", "id": "Eh—kamu masih bisa ngomong nggak sih sekarang?" },
+      { "speaker": "B", "en": "Barely. My voice is pretty much gone.", "id": "Nyaris nggak bisa. Suaraku udah hampir ilang." },
+      { "speaker": "A", "en": "Okay, stop talking! Just text me what you need.", "id": "Oke, berhenti ngomong! Chat aja kalau butuh apa-apa." }
+    ],
+    "keyPhrase": "pretty much gone",
+    "keyMeaningId": "hampir hilang total"
+  },
+  {
+    "id": "quick-14-40",
+    "category": "Gym, Health & Energy",
+    "situation": "Describing the annoying tail end of a cold",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Feeling better finally?", "id": "Akhirnya udah enakan?" },
+      { "speaker": "B", "en": "Mostly, yeah, just can't shake this nagging cough.", "id": "Sebagian besar udah sih, cuma batuknya yang bandel banget nggak ilang-ilang." },
+      { "speaker": "A", "en": "Ugh, that cough always lingers for like two extra weeks.", "id": "Duh, batuk sisa flu emang selalu awet sampai dua mingguan lagi." }
+    ],
+    "keyPhrase": "can't shake [X]",
+    "keyMeaningId": "susah sembuh / nggak bisa lepas dari [X]"
+  },
+  {
+    "id": "quick-14-41",
+    "category": "Gym, Health & Energy",
+    "situation": "Realizing you finally turned the corner on a cold",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Look who's finally out of bed!", "id": "Lihat siapa yang akhirnya keluar dari kasur!" },
+      { "speaker": "B", "en": "I think I finally turned the corner this morning. Fever broke last night.", "id": "Kayaknya tadi pagi udah mulai membaik. Demamnya turun semalam." },
+      { "speaker": "A", "en": "Awesome! Don't overdo it today though.", "id": "Mantap! Tapi jangan langsung capek-capek dulu hari ini ya." }
+    ],
+    "keyPhrase": "turned the corner",
+    "keyMeaningId": "mulai membaik melewati masa kritis/terparah"
+  },
+  {
+    "id": "quick-14-42",
+    "category": "Gym, Health & Energy",
+    "situation": "Trying to tell if it's seasonal allergies or a real cold",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Think you're catching a cold, or is it just the pollen?", "id": "Menurutmu ini mau pilek, atau cuma gara-gara serbuk sari doang?" },
+      { "speaker": "B", "en": "My eyes are super itchy, so I'm betting on allergies.", "id": "Mataku gatel banget sih, jadi kayaknya lebih ke alergi deh." },
+      { "speaker": "A", "en": "Pop an antihistamine and see if it clears up.", "id": "Minum obat alergi aja dulu, lihat mereda apa nggak." }
+    ],
+    "keyPhrase": "if it clears up",
+    "keyMeaningId": "kalau gejalanya membaik / hilang"
+  },
+  {
+    "id": "quick-14-43",
+    "category": "Gym, Health & Energy",
+    "situation": "Asking a pharmacist for daytime cold medicine",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi, could you point me to something for a stuffy nose that won't knock me out?", "id": "Halo, ada rekomendasi obat hidung mampet yang nggak bikin ngantuk banget?" },
+      { "speaker": "B", "en": "Sure! You'll want a non-drowsy decongestant—right here on the second shelf.", "id": "Ada! Cari dekongestan yang non-drowsy ya—ada di rak kedua ini." },
+      { "speaker": "A", "en": "Perfect, I have a meeting in an hour so I definitely need to stay awake.", "id": "Pas banget, sejam lagi ada rapat soalnya jadi wajib melek." }
+    ],
+    "keyPhrase": "knock me out",
+    "keyMeaningId": "bikin ngantuk berat sampai ketiduran"
+  },
+  {
+    "id": "quick-14-44",
+    "category": "Gym, Health & Energy",
+    "situation": "Picking up a prescription at the pharmacy counter",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi, picking up a prescription for Maya Lin?", "id": "Halo, mau ambil resep obat atas nama Maya Lin?" },
+      { "speaker": "B", "en": "Let me check... Yep, it's ready. Quick question—have you taken this one before?", "id": "Sebentar saya cek... Ya, sudah siap. Tanya sebentar—sebelumnya sudah pernah minum obat ini?" },
+      { "speaker": "A", "en": "Nope, first time.", "id": "Belum, baru pertama kali." },
+      { "speaker": "B", "en": "Okay, just make sure you take it with food so it doesn't upset your stomach.", "id": "Oke, pastiin minumnya sesudah makan ya biar nggak perih di lambung." }
+    ],
+    "keyPhrase": "upset your stomach",
+    "keyMeaningId": "bikin perut nggak nyaman / perih"
+  },
+  {
+    "id": "quick-14-45",
+    "category": "Gym, Health & Energy",
+    "situation": "Asking the pharmacist about throat lozenges",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, which throat drops actually numb the pain a bit?", "id": "Permisi, permen pelega tenggorokan mana ya yang lumayan ngurangin sakit?" },
+      { "speaker": "B", "en": "These menthol ones with benzocaine work pretty fast.", "id": "Yang rasa mentol dengan kandungan benzocaine ini lumayan cepat kerjanya." },
+      { "speaker": "A", "en": "Awesome, I'll grab two packs just in case.", "id": "Sip, aku ambil dua bungkus buat jaga-jaga." }
+    ],
+    "keyPhrase": "just in case",
+    "keyMeaningId": "buat jaga-jaga"
+  },
+  {
+    "id": "quick-14-46",
+    "category": "Gym, Health & Energy",
+    "situation": "Chatting with a nurse while getting blood pressure checked",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Alright, deep breath and relax your arm for me.", "id": "Oke, tarik napas dan lemesin tangannya ya." },
+      { "speaker": "B", "en": "Sorry if it's high—I literally sprinted here from the bus stop.", "id": "Maaf kalau agak tinggi—tadi aku beneran lari dari halte bus ke sini." },
+      { "speaker": "A", "en": "Haha, we'll give you a minute to catch your breath first.", "id": "Haha, kita tunggu semenit dulu biar napasmu teratur ya." }
+    ],
+    "keyPhrase": "catch your breath",
+    "keyMeaningId": "mengatur napas setelah ngos-ngosan"
+  },
+  {
+    "id": "quick-14-47",
+    "category": "Gym, Health & Energy",
+    "situation": "Asking the clinic receptionist about the wait time",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, any idea how far behind Dr. Patel is running?", "id": "Permisi, kira-kira antrean dr. Patel masih lama nggak ya?" },
+      { "speaker": "B", "en": "Looks like about twenty minutes right now. You good to hang tight?", "id": "Kelihatannya sekitar dua puluh menitan lagi sih. Nggak apa-apa nunggu?" },
+      { "speaker": "A", "en": "Yeah, no rush. Just wanted to know if I had time to grab water.", "id": "Iya, santai aja. Cuma mau mastiin sempat beli minum apa nggak." }
+    ],
+    "keyPhrase": "hang tight",
+    "keyMeaningId": "tunggu sebentar dengan sabar"
+  },
+  {
+    "id": "quick-14-48",
+    "category": "Gym, Health & Energy",
+    "situation": "Double-checking medication dosage with a friend or partner",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, can you read the back of this bottle? The print's tiny.", "id": "Eh, tolong bacain belakang botol ini dong? Tulisannya kecil banget." },
+      { "speaker": "B", "en": "It says two tablets every six hours, and don't exceed six in a day.", "id": "Katanya dua tablet tiap enam jam, dan jangan lebih dari enam dalam sehari." },
+      { "speaker": "A", "en": "Got it. Let me set an alarm so I don't space out and double-dose.", "id": "Sip. Aku pasang alarm dulu biar nggak lupa terus minum dua kali." }
+    ],
+    "keyPhrase": "space out",
+    "keyMeaningId": "bengong / lupa karena nggak fokus"
+  },
+  {
+    "id": "quick-14-49",
+    "category": "Gym, Health & Energy",
+    "situation": "Grabbing electrolyte packets at the pharmacy after a stomach bug",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "What's good for rehydrating fast? Been wiped out since yesterday.", "id": "Apa ya yang bagus buat balikin cairan cepat? Dari kemarin lemes banget." },
+      { "speaker": "B", "en": "Grab these electrolyte packets—just mix one into cold water.", "id": "Ambil bubuk elektrolit ini aja—tinggal campur ke air dingin." },
+      { "speaker": "A", "en": "Nice, do they taste decent or like salty chalk?", "id": "Mantap, rasanya lumayan enak atau kayak kapur asin?" },
+      { "speaker": "B", "en": "The berry one actually tastes pretty good!", "id": "Yang rasa beri lumayan enak kok!" }
+    ],
+    "keyPhrase": "wiped out",
+    "keyMeaningId": "lemas banget / terkuras energinya"
+  },
+  {
+    "id": "quick-14-50",
+    "category": "Gym, Health & Energy",
+    "situation": "Getting blister bandages at the drugstore after breaking in running shoes",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Do you carry those hydrocolloid bandages for blisters?", "id": "Ada jual plester hydrocolloid buat kaki lecet nggak?" },
+      { "speaker": "B", "en": "Yep, right in aisle four by the foot care stuff. New shoes?", "id": "Ada, di lorong empat dekat produk perawatan kaki. Sepatu baru ya?" },
+      { "speaker": "A", "en": "New running shoes. Tore my heels right up on the first mile.", "id": "Sepatu lari baru. Baru satu mil tumitku udah lecet parah." }
+    ],
+    "keyPhrase": "tore [X] right up",
+    "keyMeaningId": "bikin [X] lecet/luka parah"
+  }
+]

@@ -1,0 +1,959 @@
+[
+  {
+    "id": "conv-24-1",
+    "title": "Admitting You Procrastinated All Afternoon",
+    "subtitle": "Two roommates confess how little work actually got done before dinner",
+    "category": "Productivity, Habits & Growth",
+    "level": "Casual",
+    "setting": "A shared apartment kitchen around 6 p.m. as dinner is being prepped",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Chloe", "role": "Freelance copywriter", "voiceGender": "female" },
+      { "id": "B", "name": "Marcus", "role": "Data analyst", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, be honest—did you actually finish that report, or did you just stare at the doc?",
+        "id": "Oke, jujur aja deh—kamu beneran nyelesain laporan itu, atau cuma melototin dokumennya doang?",
+        "note": "'Be honest' dipakai pas lagi nanyain hal yang kita udah nebak jawabannya dengan nada bercanda.",
+        "chunks": ["be honest", "stare at the doc"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oof. Why are you coming for me like that right when I walk in?",
+        "id": "Aduh. Kenapa sih baru masuk udah langsung nyerang gitu?",
+        "note": "'Coming for me' adalah slang santai yang artinya nyerang atau nyindir secara langsung.",
+        "chunks": ["coming for me"]
+      },
+      {
+        "speaker": "A",
+        "en": "Because I know that look! That's the 'I cleaned my entire desk instead of working' face.",
+        "id": "Soalnya aku hafal tampang itu! Itu muka orang yang 'malah beresin meja seharian daripada kerja'.",
+        "note": "'I know that look' sering dipakai ke teman dekat waktu ekspresi mukanya gampang banget ketebak.",
+        "chunks": ["I know that look"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, fine, guilty as charged. I literally spent two hours color-coding my folders.",
+        "id": "Yaudah iya, ketahuan deh. Aku beneran ngabisin dua jam cuma buat ngasih warna ke folder-folderku.",
+        "note": "'Guilty as charged' ungkapan lucu buat ngaku salah sepenuhnya tanpa banyak alasan.",
+        "chunks": ["guilty as charged", "color-coding"]
+      },
+      {
+        "speaker": "A",
+        "en": "No way. Wait—did you at least write the intro?",
+        "id": "Seriusan? Bentar—setidaknya bagian pembukanya udah kamu tulis, kan?",
+        "note": "'Wait—did you at least...' dipakai buat ngecek apakah ada sedikit aja progres yang berhasil dibuat.",
+        "chunks": ["No way", "at least"]
+      },
+      {
+        "speaker": "B",
+        "en": "I wrote the title, bolded it, and then somehow ended up watching videos on how pencils are made.",
+        "id": "Aku nulis judulnya, aku bold, terus entah gimana malah nyasar nonton video cara bikin pensil.",
+        "note": "'Somehow ended up' pas banget buat nyeritain distraksi yang kejadiannya nggak sadar.",
+        "chunks": ["somehow ended up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ha! Classic. Honestly, I can't even judge you—I had a whole meltdown over a three-line email.",
+        "id": "Ha! Klasik banget. Jujur aku nggak bisa nge-judge juga sih—tadi aku sempat stres sendiri cuma gara-gara email tiga baris.",
+        "note": "'Can't even judge you' artinya aku juga sama parahnya, jadi nggak berhak ngejek.",
+        "chunks": ["Honestly", "can't even judge you", "had a whole meltdown"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, really? You seemed super locked in when I walked past your door at two.",
+        "id": "Eh, beneran? Padahal pas aku lewat depan kamarmu jam dua tadi kamu kelihatan fokus banget.",
+        "note": "'Locked in' lagi populer banget buat bilang seseorang kelihatan fokus total.",
+        "chunks": ["super locked in"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, that was pure theater. I was online shopping for ceramic mugs I definitely don't need.",
+        "id": "Oh, itu cuma akting doang. Aku lagi belanja online nyari gelas keramik yang jelas-jelas nggak aku butuhin.",
+        "note": "'Pure theater' di sini maksudnya cuma pura-pura sibuk biar kelihatan produktif.",
+        "chunks": ["pure theater", "definitely don't need"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, that makes me feel way better. What is it about afternoons that just kills our brains?",
+        "id": "Oke, itu bikin aku jauh lebih lega. Kenapa ya tiap siang menjelang sore otak kita tuh kayak langsung mati?",
+        "note": "'Makes me feel way better' ekspresi natural saat lega ternyata nggak sendirian ngalamin hal konyol.",
+        "chunks": ["makes me feel way better", "kills our brains"]
+      },
+      {
+        "speaker": "A",
+        "en": "I think it's the post-lunch slump, plus zero accountability when we're both working from home.",
+        "id": "Kayaknya gara-gara ngantuk abis makan siang, ditambah nggak ada yang ngawasin pas kita sama-sama WFH.",
+        "note": "'Post-lunch slump' itu istilah umum buat rasa lemas dan males kerja setelah makan siang.",
+        "chunks": ["post-lunch slump", "zero accountability"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fair enough. Wanna do a quick power hour after dinner so we're not scrambling tomorrow morning?",
+        "id": "Masuk akal sih. Mau bikin sesi fokus sejam abis makan malem nggak biar besok pagi kita nggak kelabakan?",
+        "note": "'Not scrambling' berarti nggak panik ngejar kerjaan di menit-menit terakhir.",
+        "chunks": ["Fair enough", "power hour", "scrambling"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, yes, please. Put my phone in a drawer if you catch me scrolling.",
+        "id": "Wah, mau banget. Taruh aja HP-ku di laci kalau kamu liat aku mulai scroll-scroll lagi.",
+        "note": "'If you catch me...' dipakai buat minta teman bantu ngingetin atau negur pas kita lengah.",
+        "chunks": ["yes, please", "catch me scrolling"]
+      },
+      {
+        "speaker": "B",
+        "en": "Deal. Twenty-five minutes on, five minutes off—and zero pencil factory videos allowed.",
+        "id": "Sepakat. Dua puluh lima menit kerja, lima menit istirahat—dan dilarang keras nonton video pabrik pensil.",
+        "note": "'Deal' adalah cara singkat dan antusias buat menyetujui kesepakatan santai.",
+        "chunks": ["Deal", "twenty-five minutes on, five minutes off"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "coming for me",
+        "meaningId": "nyerang / nyindir aku (biasanya nada bercanda)",
+        "textbookAlt": "criticizing me directly",
+        "tip": "Dipakai santai antar teman saat ada yang tiba-tiba melontarkan pertanyaan tajam."
+      },
+      {
+        "phrase": "guilty as charged",
+        "meaningId": "iya deh salahku / ketahuan deh",
+        "textbookAlt": "I admit that I am guilty of that",
+        "tip": "Kedengaran jauh lebih ringan dan humoris daripada cuma bilang 'Yes, I did that'."
+      },
+      {
+        "phrase": "somehow ended up",
+        "meaningId": "entah gimana malah berujung...",
+        "textbookAlt": "eventually found myself doing",
+        "tip": "Pas banget buat cerita saat niatnya A tapi malah nyasar ngerjain B."
+      },
+      {
+        "phrase": "locked in",
+        "meaningId": "fokus banget / serius ngerjain sesuatu",
+        "textbookAlt": "deeply concentrated",
+        "tip": "Istilah gaul yang sering dipakai buat kerja, belajar, atau main game."
+      },
+      {
+        "phrase": "post-lunch slump",
+        "meaningId": "rasa lemas atau ngantuk setelah makan siang",
+        "textbookAlt": "afternoon fatigue after eating",
+        "tip": "Frasa umum banget di obrolan kerja atau kampus untuk alasan kenapa sore jadi lemot."
+      },
+      {
+        "phrase": "power hour",
+        "meaningId": "sejam penuh kerja super fokus tanpa gangguan",
+        "textbookAlt": "one hour of intensive work",
+        "tip": "Sering dipakai buat ngajak teman 'ayo ngebut sejam biar kelar'."
+      }
+    ],
+    "culturalNote": "Di lingkungan kerja atau pertemanan berbahasa Inggris, ngaku jujur soal procrastination (menunda kerjaan) dengan nada self-deprecating humor (ngeledek diri sendiri) itu wajar banget dan sering bikin suasana cair. Istilah seperti 'body doubling' atau ngajak teman bikin 'power hour' bareng juga populer banget buat ngatasin rasa malas pas lagi kerja dari rumah."
+  },
+  {
+    "id": "conv-24-2",
+    "title": "Sharing What Actually Helped You Learn a New Skill",
+    "subtitle": "Two coworkers trade honest advice on sticking with video editing after quitting twice",
+    "category": "Productivity, Habits & Growth",
+    "level": "Everyday",
+    "setting": "An office break room over afternoon tea",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Tari", "role": "Marketing coordinator", "voiceGender": "female" },
+      { "id": "B", "name": "Ben", "role": "Operations specialist", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Wait, you edited that whole recap video yourself? It looks crazy good!",
+        "id": "Eh, bentar, kamu ngedit seluruh video rekap itu sendiri? Keren banget hasilnya!",
+        "note": "'Crazy good' adalah pujian kasual yang artinya bagus banget di luar dugaan.",
+        "chunks": ["Wait, you", "crazy good"]
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks! Honestly, I'm kinda shocked it turned out decent. I've quit editing like twice before.",
+        "id": "Makasih! Jujur aku juga agak kaget hasilnya lumayan. Aku tuh udah sempat nyerah belajar ngedit dua kali sebelumnya.",
+        "note": "'Turned out decent' artinya hasilnya ternyata cukup bagus, cara merendah yang natural.",
+        "chunks": ["kinda shocked", "turned out decent"]
+      },
+      {
+        "speaker": "A",
+        "en": "No kidding? What made it finally click this time around?",
+        "id": "Masa sih? Apa yang bikin kali ini akhirnya nyambung dan berhasil?",
+        "note": "'Finally click' dipakai pas sesuatu yang tadinya susah tiba-tiba kerasa masuk akal dan jalan.",
+        "chunks": ["No kidding?", "finally click", "this time around"]
+      },
+      {
+        "speaker": "B",
+        "en": "I stopped watching four-hour tutorials and just picked one tiny project to mess around with.",
+        "id": "Aku berhenti nonton tutorial empat jam dan langsung milih satu proyek kecil aja buat diutak-atik.",
+        "note": "'Mess around with' berarti nyoba-nyoba santai tanpa takut salah.",
+        "chunks": ["mess around with"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, I always fall into the tutorial trap! Like, I'll save thirty playlists and never open the app.",
+        "id": "Wah, aku selalu kejebak perangkap tutorial tuh! Kayak nyimpen tiga puluh playlist tapi aplikasinya nggak pernah dibuka.",
+        "note": "'Fall into the ... trap' artinya gampang kejebak pola kebiasaan yang sama.",
+        "chunks": ["fall into the tutorial trap"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right?! You feel productive just watching someone else do it, and then you open a blank screen and freeze.",
+        "id": "Kan?! Rasanya udah produktif cuma gara-gara nonton orang lain ngerjain, eh pas buka layar kosong langsung bengong.",
+        "note": "'Right?!' dengan tanda seru dan tanya dipakai buat nyetujuin banget omongan lawan bicara.",
+        "chunks": ["Right?!", "blank screen", "freeze"]
+      },
+      {
+        "speaker": "A",
+        "en": "Every single time. So how'd you push past that awkward beginner phase?",
+        "id": "Selalu gitu tiap kali. Terus gimana caranya kamu ngelewatin fase awal yang kaku itu?",
+        "note": "'Push past' artinya terus jalan ngelewatin masa-masa nggak nyaman di awal belajar.",
+        "chunks": ["Every single time", "push past"]
+      },
+      {
+        "speaker": "B",
+        "en": "I gave myself permission to make total garbage for the first two weeks.",
+        "id": "Aku ngasih izin ke diri sendiri buat bikin hasil yang beneran jelek selama dua minggu pertama.",
+        "note": "'Gave myself permission to...' cara keren buat bilang nggak terlalu perfeksionis ke diri sendiri.",
+        "chunks": ["gave myself permission to", "total garbage"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ha, I love that. Lowering the bar is honestly underrated.",
+        "id": "Ha, suka banget sama konsep itu. Nurunin ekspektasi tuh jujur sering diremehin padahal ampuh.",
+        "note": "'Lowering the bar' artinya sengaja bikin target awal lebih gampang biar nggak gampang nyerah.",
+        "chunks": ["Lowering the bar", "underrated"]
+      },
+      {
+        "speaker": "B",
+        "en": "Seriously! Once I wasn't trying to make a masterpiece, I actually had fun experimenting.",
+        "id": "Beneran! Begitu aku nggak maksain bikin mahakarya, aku malah jadi seru sendiri bereksperimen.",
+        "note": "'Once I wasn't...' nunjukin titik balik perubahan sikap pas lagi belajar.",
+        "chunks": ["Once I wasn't", "had fun experimenting"]
+      },
+      {
+        "speaker": "A",
+        "en": "Did you practice every day, or just whenever you had the energy?",
+        "id": "Kamu latihan tiap hari, atau cuma pas lagi ada tenaga aja?",
+        "note": "'Whenever you had the energy' lebih santai dan manusiawi daripada nanya soal jadwal kaku.",
+        "chunks": ["whenever you had the energy"]
+      },
+      {
+        "speaker": "B",
+        "en": "Just fifteen minutes right after lunch—nothing intense. It kept the momentum going without burning me out.",
+        "id": "Cuma lima belas menit abis makan siang—nggak yang berat-berat amat. Itu bikin momentumnya jalan terus tanpa bikin aku capek mental.",
+        "note": "'Burning me out' berarti bikin kelelahan mental sampai hilang motivasi.",
+        "chunks": ["nothing intense", "kept the momentum going", "burning me out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, you just convinced me to finally touch that Python course sitting in my bookmarks.",
+        "id": "Oke, kamu baru aja berhasil ngeyakinin aku buat akhirnya nyentuh kursus Python yang nganggur di bookmark-ku.",
+        "note": "'Sitting in my bookmarks' menggambarkan hal yang udah lama disimpan tapi nggak pernah dibuka.",
+        "chunks": ["convinced me to", "sitting in my bookmarks"]
+      },
+      {
+        "speaker": "B",
+        "en": "Do it! Start with something dumb and fun—like a script that picks where you're getting lunch.",
+        "id": "Gas aja! Mulai dari hal yang receh tapi seru—kayak bikin skrip buat milihin kamu makan siang di mana.",
+        "note": "'Something dumb and fun' maksudnya proyek kecil yang nggak serius tapi asyik dikerjain.",
+        "chunks": ["Do it!", "something dumb and fun"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, I actually need that because I waste twenty minutes deciding every day. Deal!",
+        "id": "Eh, aku beneran butuh itu sih soalnya aku buang dua puluh menit tiap hari cuma buat mikir makan apa. Gas!",
+        "note": "'I actually need that' respon spontan pas sadar saran temannya beneran kepake.",
+        "chunks": ["I actually need that", "Deal!"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "finally click",
+        "meaningId": "akhirnya nyambung / paham polanya",
+        "textbookAlt": "finally make sense",
+        "tip": "Dipakai saat sesuatu yang awalnya bikin bingung tiba-tiba jadi jelas."
+      },
+      {
+        "phrase": "mess around with",
+        "meaningId": "nyoba-nyoba / ngutak-atik santai",
+        "textbookAlt": "experiment casually with",
+        "tip": "Bikin proses belajar kerasa kayak main-main yang seru, bukan beban."
+      },
+      {
+        "phrase": "push past",
+        "meaningId": "bertahan dan ngelewatin masa sulitnya",
+        "textbookAlt": "overcome the difficulty of",
+        "tip": "Cocok buat nyeritain cara melewati fase bosan atau kaku saat belajar hal baru."
+      },
+      {
+        "phrase": "lowering the bar",
+        "meaningId": "nurutin / nurunin standar awal biar lebih realistis",
+        "textbookAlt": "setting easier expectations",
+        "tip": "Di dunia produktivitas, frasa ini sering dipakai secara positif biar nggak kena perfeksionisme."
+      },
+      {
+        "phrase": "kept the momentum going",
+        "meaningId": "ngejaga ritmenya biar tetap jalan terus",
+        "textbookAlt": "maintained consistent progress",
+        "tip": "Lebih hidup daripada 'stayed consistent' di obrolan sehari-hari."
+      },
+      {
+        "phrase": "burning me out",
+        "meaningId": "bikin aku capek fisik dan mental sampai kapok",
+        "textbookAlt": "causing me exhaustion",
+        "tip": "Kata kerja 'burn out' sering dipakai untuk kelelahan akibat terlalu memaksakan diri."
+      },
+      {
+        "phrase": "No kidding?",
+        "meaningId": "Seriusan? / Beneran nih?",
+        "textbookAlt": "Really? Are you serious?",
+        "tip": "Respon terkejut yang ramah dan super umum di percakapan Amerika."
+      }
+    ],
+    "culturalNote": "Istilah 'tutorial hell' atau 'tutorial trap' populer banget di komunitas pembelajar mandiri (coding, desain, editing) berbahasa Inggris. Orang biasanya nyaranin belajar lewat proyek mini yang receh tapi personal daripada menamatkan video teori berjam-jam tanpa praktik."
+  },
+  {
+    "id": "conv-24-3",
+    "title": "Talking About Digital Detox and Screen Time",
+    "subtitle": "Two friends compare horrifying screen-time stats and try out phone boundaries",
+    "category": "Productivity, Habits & Growth",
+    "level": "Expressive",
+    "setting": "Sitting on a park bench after a weekend walk",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Nadia", "role": "UX researcher", "voiceGender": "female" },
+      { "id": "B", "name": "Evan", "role": "High school teacher", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, don't laugh, but I got my weekly screen-time alert this morning and nearly threw my phone in the sink.",
+        "id": "Oke, jangan ketawa ya, tapi tadi pagi aku dapet notif laporan screen-time mingguan dan hampir ngelempar HP ke wastafel.",
+        "note": "'Nearly threw my phone...' itu hiperbola lucu buat nunjukin betapa kagetnya lihat angka pemakaian HP.",
+        "chunks": ["don't laugh", "screen-time alert"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh no, how bad are we talking? Seven hours a day?",
+        "id": "Waduh, separah apa tuh? Tujuh jam sehari?",
+        "note": "'How bad are we talking?' cara santai buat nanya angka atau tingkat keparahan sesuatu.",
+        "chunks": ["how bad are we talking"]
+      },
+      {
+        "speaker": "A",
+        "en": "Try nine and a half! Like, what am I even doing with my life—staring at a glowing rectangle?",
+        "id": "Coba tebak: sembilan setengah jam! Kayak, ngapain aja sih aku hidup—melototin kotak bercahaya doang?",
+        "note": "'Try nine and a half!' dipakai buat ngoreksi tebakan lawan bicara dengan angka yang lebih gila.",
+        "chunks": ["Try nine and a half", "glowing rectangle"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yikes, okay, you beat me. Mine was six hours, and I still felt gross about it.",
+        "id": "Aduh, oke, kamu menang deh. Punyaku enam jam aja rasanya udah enek banget.",
+        "note": "'Felt gross about it' di sini bukan jijik secara fisik, tapi ngerasa nggak enak hati atau bersalah.",
+        "chunks": ["Yikes", "you beat me", "felt gross about it"]
+      },
+      {
+        "speaker": "A",
+        "en": "It's the mindless scrolling before bed that gets me. I'll say 'five more minutes' and suddenly it's one a.m.",
+        "id": "Scroll tanpa mikir sebelum tidur itu yang bikin kena. Bilangnya 'lima menit lagi' eh tau-tau udah jam satu pagi.",
+        "note": "'That gets me' berarti bagian itu yang paling sering bikin aku kejebak atau kalah.",
+        "chunks": ["mindless scrolling", "that gets me"]
+      },
+      {
+        "speaker": "B",
+        "en": "Tell me about it. Those short-form videos basically hijack your brain before you even notice.",
+        "id": "Jangan ditanya lagi. Video-video pendek itu beneran ngebajak otak kita sebelum kita sadar.",
+        "note": "'Hijack your brain' ungkapan ekspresif buat algoritma medsos yang bikin ketagihan.",
+        "chunks": ["Tell me about it", "hijack your brain"]
+      },
+      {
+        "speaker": "A",
+        "en": "Seriously! So I'm trying this mini digital detox starting tonight—no phone in the bedroom at all.",
+        "id": "Seriusan! Jadi mulai malam ini aku mau nyoba detoks digital mini—nggak boleh ada HP di kamar tidur sama sekali.",
+        "note": "'Not ... at all' ngasih penekanan aturan yang tegas.",
+        "chunks": ["digital detox", "at all"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, then what are you using as an alarm? Don't tell me you bought an actual alarm clock.",
+        "id": "Bentar, terus kamu pake apa buat alarm? Jangan bilang kamu beli jam weker beneran.",
+        "note": "'Don't tell me...' nada bercanda kaget sekaligus kagum pas teman ngelakuin hal old-school.",
+        "chunks": ["Don't tell me"]
+      },
+      {
+        "speaker": "A",
+        "en": "I literally did! Found a cute retro one for twelve bucks. Desperate times, man.",
+        "id": "Beneran beli dong! Nemu yang model retro lucu harganya dua belas dolar. Keadaan darurat, Bro.",
+        "note": "'Desperate times' kependekan dari 'desperate times call for desperate measures' (kondisi kepepet).",
+        "chunks": ["I literally did", "Desperate times"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, I respect the commitment. Let me know if it actually works, because I might copy you.",
+        "id": "Jujur aku salut sih sama komitmenmu. Kabarin kalau beneran mempan, soalnya aku mungkin bakal nyontek.",
+        "note": "'I respect the commitment' cara keren buat muji usaha teman yang niat banget.",
+        "chunks": ["respect the commitment", "might copy you"]
+      },
+      {
+        "speaker": "A",
+        "en": "I also turned my screen to grayscale yesterday, and oh man, Instagram looks so boring now.",
+        "id": "Kemarin aku juga ubah layar HP jadi hitam-putih, dan ya ampun, Instagram sekarang kelihatan ngebosenin banget.",
+        "note": "'Oh man' seruan santai buat nunjukin efeknya beneran kerasa.",
+        "chunks": ["turned my screen to grayscale", "oh man"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, does that actually help? I feel like I'd just turn the color back on after ten minutes.",
+        "id": "Eh, itu beneran ngefek? Kayaknya kalau aku baru sepuluh menit udah langsung nyalain warnanya lagi deh.",
+        "note": "'I feel like I'd...' dipakai buat ngebayangin kelakuan diri sendiri yang kurang disiplin.",
+        "chunks": ["does that actually help", "turn the color back on"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ha, fair point! The trick is hiding the setting deep in shortcuts so you're too lazy to undo it.",
+        "id": "Ha, bener juga! Triknya taruh pengaturannya agak ribet di shortcut biar kita mager ngebatalinnya.",
+        "note": "'The trick is...' dipakai pas lagi bagiin life hack atau trik kecil.",
+        "chunks": ["fair point", "The trick is", "too lazy to undo it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Using laziness to fight phone addiction? That's actually genius.",
+        "id": "Pake rasa malas buat ngelawan kecanduan HP? Itu jenius banget sih.",
+        "note": "'That's actually genius' pujian spontan buat ide yang terdengar kocak tapi masuk akal.",
+        "chunks": ["That's actually genius"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right? Work smarter, not harder. Check back with me Friday—let's see if I survive.",
+        "id": "Iya kan? Kerja cerdas, bukan kerja keras. Tanya lagi hari Jumat nanti—liat aja aku kuat bertahan apa nggak.",
+        "note": "'Check back with me' artinya nanti tanyain lagi perkembangannya ya.",
+        "chunks": ["Work smarter, not harder", "Check back with me"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "how bad are we talking",
+        "meaningId": "separah apa nih angkanya / kondisinya",
+        "textbookAlt": "how severe is the situation",
+        "tip": "Pertanyaan santai buat minta kepastian detail sebelum kaget."
+      },
+      {
+        "phrase": "mindless scrolling",
+        "meaningId": "scroll HP terus-terusan tanpa sadar dan tanpa tujuan",
+        "textbookAlt": "scrolling aimlessly on a phone",
+        "tip": "Istilah standar masa kini buat kebiasaan buka medsos karena refleks atau bosan."
+      },
+      {
+        "phrase": "hijack your brain",
+        "meaningId": "ngebajak fokus / bikin otak ketagihan tanpa sadar",
+        "textbookAlt": "capture your attention involuntarily",
+        "tip": "Ekspresif dan dramatis, sering dipakai saat bahas algoritma atau notifikasi."
+      },
+      {
+        "phrase": "Desperate times",
+        "meaningId": "namanya juga kepepet / kondisi darurat",
+        "textbookAlt": "it is an urgent situation",
+        "tip": "Versi singkat dari pepatah 'desperate times call for desperate measures', sering dipakai bercanda."
+      },
+      {
+        "phrase": "fair point",
+        "meaningId": "bener juga sih / poin yang masuk akal",
+        "textbookAlt": "that is a valid argument",
+        "tip": "Cara singkat dan ramah buat mengakui argumen teman ada benarnya."
+      },
+      {
+        "phrase": "The trick is",
+        "meaningId": "triknya tuh / rahasianya adalah",
+        "textbookAlt": "the effective method is",
+        "tip": "Pembuka yang natural banget sebelum ngasih tips praktis."
+      },
+      {
+        "phrase": "Check back with me",
+        "meaningId": "nanti tanya / cek lagi ke aku ya",
+        "textbookAlt": "follow up with me later",
+        "tip": "Jauh lebih santai daripada 'follow up with me' untuk urusan antar teman."
+      }
+    ],
+    "culturalNote": "Mengubah layar ponsel jadi mode 'grayscale' (hitam-putih) dan beli jam weker fisik biar HP nggak masuk kamar tidur adalah dua tren digital detox yang lagi banyak dibahas di podcast dan artikel produktivitas Barat. Tujuannya bukan melarang teknologi, tapi nambahin sedikit 'friction' (hambatan kecil) biar nggak gampang kebablasan."
+  },
+  {
+    "id": "conv-24-4",
+    "title": "Setting Realistic Goals for the Next Six Months",
+    "subtitle": "Two friends trim down an overly ambitious checklist at a neighborhood diner",
+    "category": "Productivity, Habits & Growth",
+    "level": "Everyday",
+    "setting": "A quiet booth at a neighborhood diner on a Sunday afternoon",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Owen", "role": "Product manager", "voiceGender": "male" },
+      { "id": "B", "name": "Hannah", "role": "Physical therapist", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Alright, roast my list—I'm trying to map out my goals for the next six months.",
+        "id": "Oke, kritikin daftar ini dong—aku lagi nyoba nyusun target buat enam bulan ke depan.",
+        "note": "'Roast my list' maksudnya minta teman ngecek dan ngasih komentar jujur tanpa perlu basa-basi.",
+        "chunks": ["roast my list", "map out my goals"]
+      },
+      {
+        "speaker": "B",
+        "en": "Let's see... Wait. Run a half marathon, read twenty books, AND launch a side hustle? All by June?",
+        "id": "Coba lihat... Bentar. Lari half marathon, baca dua puluh buku, PLUS bikin usaha sampingan? Semuanya sebelum Juni?",
+        "note": "Penekanan di kata 'AND' dipakai untuk nunjukin targetnya kedengaran kebanyakan buat satu waktu.",
+        "chunks": ["Let's see", "side hustle"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, when you read it out loud like that, it sounds a little unhinged.",
+        "id": "Oke, pas kamu bacain keras-keras gitu, kedengarannya emang agak nggak masuk akal sih.",
+        "note": "'Unhinged' dalam bahasa gaul berarti terlalu ekstrem atau nggak realistis (secara bercanda).",
+        "chunks": ["read it out loud", "a little unhinged"]
+      },
+      {
+        "speaker": "B",
+        "en": "Just a tiny bit! I love the ambition, but you're still working fifty hours a week, Owen.",
+        "id": "Dikit doang kok! Aku suka ambisimu, tapi kamu masih kerja lima puluh jam seminggu lho, Owen.",
+        "note": "'Just a tiny bit!' adalah sindiran halus yang hangat biar temannya nggak tersinggung.",
+        "chunks": ["Just a tiny bit", "love the ambition"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, true. Every January I write this epic wishlist and crash by week three.",
+        "id": "Iya juga sih. Tiap Januari aku bikin daftar keinginan yang megah banget terus tumbang di minggu ketiga.",
+        "note": "'Crash by week three' berarti kehabisan tenaga dan berhenti total di minggu ketiga.",
+        "chunks": ["epic wishlist", "crash by week three"]
+      },
+      {
+        "speaker": "B",
+        "en": "Been there. What actually helped me last year was picking just two big things—max.",
+        "id": "Pernah ngalamin tuh. Yang beneran nolong aku tahun lalu tuh milih dua hal besar aja—maksimal.",
+        "note": "Menambahkan '—max' di akhir kalimat memberi batas yang jelas dan santai.",
+        "chunks": ["Been there", "two big things—max"]
+      },
+      {
+        "speaker": "A",
+        "en": "Only two? Wait, how do you choose without feeling like you're neglecting everything else?",
+        "id": "Cuma dua? Bentar, gimana cara milihnya biar nggak ngerasa kayak ngabaikan hal-hal lainnya?",
+        "note": "'Without feeling like...' cara natural buat ngungkapin keraguan atau FOMO soal target lain.",
+        "chunks": ["without feeling like"]
+      },
+      {
+        "speaker": "B",
+        "en": "I ask myself, 'If I only pull off one of these, which one changes my day-to-day life the most?'",
+        "id": "Aku tanya ke diri sendiri, 'Kalau cuma satu aja yang berhasil aku capai, mana yang paling ngubah hidupku sehari-hari?'",
+        "note": "'Pull off' artinya berhasil menyelesaikan sesuatu yang menantang.",
+        "chunks": ["pull off", "day-to-day life"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, that's a good filter. Probably the running thing—my sleep's been trash lately.",
+        "id": "Wah, saringan yang bagus tuh. Kayaknya yang lari deh—tidurku belakangan berantakan banget.",
+        "note": "'Been trash' adalah cara kasual banget buat bilang kondisinya lagi buruk banget.",
+        "chunks": ["good filter", "sleep's been trash"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, solid pick. And instead of twenty books, maybe just ten minutes of reading before bed?",
+        "id": "Oke, pilihan mantap. Terus daripada target dua puluh buku, gimana kalau sepuluh menit baca sebelum tidur aja?",
+        "note": "'Solid pick' berarti pilihan yang bagus dan masuk akal.",
+        "chunks": ["solid pick", "instead of"]
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, ten minutes feels doable. Like, I can actually stick to that even on a chaotic Tuesday.",
+        "id": "Jujur, sepuluh menit kerasa sanggup dijalanin sih. Kayak, aku beneran bisa konsisten bahkan pas hari Selasa lagi riweuh.",
+        "note": "'Feels doable' artinya kerasa realistis dan sanggup dikerjain.",
+        "chunks": ["feels doable", "stick to that"]
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly! Habits stick when they survive your worst days, not just your best ones.",
+        "id": "Persis! Kebiasaan tuh nempel kalau bisa bertahan di hari terburukmu, bukan cuma di hari terbaikmu aja.",
+        "note": "'Habits stick' artinya kebiasaan tersebut benar-benar bertahan jadi rutinitas.",
+        "chunks": ["Habits stick"]
+      },
+      {
+        "speaker": "A",
+        "en": "Whoa, write that down. Are you secretly a life coach?",
+        "id": "Wih, catet tuh kalimatnya. Kamu diem-diem kerja jadi life coach ya?",
+        "note": "'Write that down' pujian bercanda pas teman baru aja ngomong kalimat yang bijak banget.",
+        "chunks": ["write that down", "secretly a life coach"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, definitely not—I just learned the hard way after failing my own mega-lists.",
+        "id": "Haha, jelas bukan—aku cuma belajar dari pengalaman pahit gara-gara gagal melulu di daftar targetku sendiri.",
+        "note": "'Learned the hard way' artinya belajar setelah ngalamin gagal atau susahnya langsung.",
+        "chunks": ["learned the hard way"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "map out",
+        "meaningId": "nyusun rencana / memetakan langkah",
+        "textbookAlt": "plan in detail",
+        "tip": "Lebih visual dan kasual dibanding 'plan' saat lagi bahas target jangka menengah."
+      },
+      {
+        "phrase": "side hustle",
+        "meaningId": "pekerjaan atau usaha sampingan",
+        "textbookAlt": "secondary source of income",
+        "tip": "Istilah wajib yang super umum buat proyek atau bisnis di luar kerjaan utama."
+      },
+      {
+        "phrase": "pull off",
+        "meaningId": "berhasil nyelesain sesuatu yang susah",
+        "textbookAlt": "successfully achieve",
+        "tip": "Sering dipakai untuk target yang butuh usaha ekstra atau agak menantang."
+      },
+      {
+        "phrase": "solid pick",
+        "meaningId": "pilihan yang tepat / mantap",
+        "textbookAlt": "a very good choice",
+        "tip": "Bisa dipakai untuk muji pilihan teman soal target, menu makanan, sampai film."
+      },
+      {
+        "phrase": "feels doable",
+        "meaningId": "kerasa sanggup / realistis buat dikerjain",
+        "textbookAlt": "seems achievable",
+        "tip": "Kata 'doable' praktis banget buat ngecek apakah rencana itu masuk akal atau nggak."
+      },
+      {
+        "phrase": "learned the hard way",
+        "meaningId": "belajar dari pengalaman pahit / setelah gagal dulu",
+        "textbookAlt": "learned through difficult experience",
+        "tip": "Ungkapan klasik yang nunjukin kamu ngerti karena pernah ngalamin salahnya sendiri."
+      }
+    ],
+    "culturalNote": "Di budaya produktivitas modern, banyak orang mulai ninggalin resolusi muluk dan milih konsep 'minimum viable habit'—kebiasaan versi paling kecil yang tetap bisa dijalanin pas lagi sibuk atau capek banget. Membahas target bareng teman di kafe atau diner seperti ini juga sering dipakai sebagai cara ringan biar ada rasa tanggung jawab."
+  },
+  {
+    "id": "conv-24-5",
+    "title": "Dealing With Imposter Syndrome at a New Role",
+    "subtitle": "A new senior hire opens up to a trusted friend about feeling out of place",
+    "category": "Productivity, Habits & Growth",
+    "level": "Expressive",
+    "setting": "A video call on a Wednesday evening after work",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Rhea", "role": "Newly promoted team lead", "voiceGender": "female" },
+      { "id": "B", "name": "Jordan", "role": "Senior architect", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, thanks for hopping on. Honestly, I've had the weirdest week and I needed to vent to someone who gets it.",
+        "id": "Hai, makasih ya udah mau join call. Jujur, minggu ini rasanya aneh banget dan aku butuh curhat ke orang yang ngerti.",
+        "note": "'Hopping on' cara santai buat bilang gabung ke video call atau telepon.",
+        "chunks": ["hopping on", "needed to vent", "gets it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Anytime. Wait—is everything okay at the new job? You just started two weeks ago, right?",
+        "id": "Kapan aja. Bentar—semuanya aman di kerjaan baru? Kamu baru mulai dua minggu lalu, kan?",
+        "note": "'Anytime' adalah respon hangat dan siap sedia setelah teman bilang makasih.",
+        "chunks": ["Anytime"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, and everyone's super nice, which somehow makes it worse! I keep waiting for them to realize I have no clue what I'm doing.",
+        "id": "Iya, dan semua orang baik banget, yang entah kenapa malah bikin makin parah! Aku nungguin aja nih kapan mereka sadar aku nggak ngerti apa-apa.",
+        "note": "'Have no clue' ekspresi umum pas lagi ngerasa bingung total atau ragu sama kemampuan sendiri.",
+        "chunks": ["somehow makes it worse", "have no clue"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh man, classic imposter syndrome. Did something specific happen in a meeting today?",
+        "id": "Waduh, imposter syndrome klasik tuh. Emang ada kejadian spesifik di meeting tadi?",
+        "note": "'Classic imposter syndrome' langsung ngasih nama ke perasaan nggak layak yang lagi dirasain teman.",
+        "chunks": ["classic imposter syndrome"]
+      },
+      {
+        "speaker": "A",
+        "en": "They threw around like ten acronyms I'd never heard in my life, and everyone just nodded along while I smiled like an idiot.",
+        "id": "Mereka nyebut sekitar sepuluh singkatan yang seumur hidup belum pernah kudenger, dan semua orang manggut-manggut sementara aku cuma nyengir bego.",
+        "note": "'Threw around' dipakai pas orang-orang di ruangan nyebut istilah teknis dengan santainya.",
+        "chunks": ["threw around", "nodded along"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, okay, first of all, half the people nodding in those meetings are Googling those acronyms under the table.",
+        "id": "Haha, oke, pertama-tama, setengah dari orang yang manggut-manggut di meeting itu lagi nge-Google singkatannya di bawah meja.",
+        "note": "'First of all' dipakai buat langsung meluruskan pikiran negatif teman dengan fakta lucu.",
+        "chunks": ["first of all", "under the table"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, do you actually think so? Everyone just sounds so effortless and polished.",
+        "id": "Bentar, kamu beneran mikir gitu? Soalnya semua orang kedengarannya santai dan meyakinkan banget.",
+        "note": "'Effortless and polished' ngegambarin orang yang kelihatan jago dan nggak pernah salah.",
+        "chunks": ["do you actually think so", "effortless and polished"]
+      },
+      {
+        "speaker": "B",
+        "en": "Trust me, they've just been there longer and memorized the local jargon. You didn't fluke your way through five interviews.",
+        "id": "Percaya deh, mereka cuma udah lebih lama di situ dan hafal istilah internalnya aja. Kamu nggak mungkin lolos lima tahap wawancara cuma gara-gara hoki.",
+        "note": "'Fluke your way through' berarti lolos atau berhasil cuma karena kebetulan/keberuntungan.",
+        "chunks": ["Trust me", "fluke your way through"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, I hear you, my brain just keeps whispering, 'What if I'm actually in over my head?'",
+        "id": "Duh, aku ngerti maksudmu, cuma otakku tuh bisik-bisik terus, 'Gimana kalau aku beneran ambil peran yang terlalu berat buatku?'",
+        "note": "'In over my head' artinya masuk ke situasi atau tanggung jawab yang jauh melebihi kemampuan kita.",
+        "chunks": ["I hear you", "in over my head"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, if you didn't feel a little stretched, that'd mean you took a role that was way too small for you.",
+        "id": "Jujur, kalau kamu nggak ngerasa sedikit keteteran atau tertantang, artinya kamu malah ngambil posisi yang kekecilan buatmu.",
+        "note": "'Feel a little stretched' cara positif buat nyebut rasa tertekan karena lagi bertumbuh.",
+        "chunks": ["feel a little stretched", "way too small for you"]
+      },
+      {
+        "speaker": "A",
+        "en": "Whoa, okay, I never thought about it like that. Still, it feels weird asking basic questions as the new lead.",
+        "id": "Wah, oke, aku belum pernah mikir dari sudut itu sih. Tetep aja rasanya aneh nanya hal-hal dasar padahal posisiku lead baru.",
+        "note": "'Still, it feels weird...' dipakai pas kita setuju secara logika tapi perasaannya masih kagok.",
+        "chunks": ["never thought about it like that", "feels weird"]
+      },
+      {
+        "speaker": "B",
+        "en": "Play the 'new kid' card while you still can! People love explaining things when you frame it as wanting context.",
+        "id": "Pake aja kartu 'anak baru' selagi masih bisa! Orang-orang sebenernya seneng jelasin kalau kamu bilangnya butuh konteks.",
+        "note": "'Play the ... card' artinya memanfaatkan status atau alasan tertentu buat keuntungan kita.",
+        "chunks": ["Play the 'new kid' card", "while you still can"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, that's actually smart. Asking 'Can you give me the backstory on this?' sounds way better than 'I'm lost.'",
+        "id": "Eh, itu pinter sih. Nanya 'Boleh ceritain latar belakangnya nggak?' kedengarannya jauh lebih oke daripada bilang 'Aku bingung banget.'",
+        "note": "'The backstory' berarti sejarah atau konteks awal di balik sebuah proyek/keputusan.",
+        "chunks": ["the backstory", "I'm lost"]
+      },
+      {
+        "speaker": "B",
+        "en": "A hundred percent. Give yourself ninety days to just absorb stuff before you start grading yourself.",
+        "id": "Seratus persen bener. Kasih dirimu waktu sembilan puluh hari buat nyerap ilmu dulu sebelum mulai nilai diri sendiri.",
+        "note": "'Absorb stuff' artinya nyimak dan nyerap informasi sebanyak mungkin di awal.",
+        "chunks": ["A hundred percent", "absorb stuff", "grading yourself"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, deep breath. Thanks for talking me off the ledge—I needed that reality check.",
+        "id": "Oke, tarik napas. Makasih udah nenangin aku—aku butuh banget pengingat realistis barusan.",
+        "note": "'Talking me off the ledge' idiom hiperbola yang artinya nenangin orang yang lagi panik atau overthinking.",
+        "chunks": ["talking me off the ledge", "reality check"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "hopping on",
+        "meaningId": "gabung (ke video call / rapat online)",
+        "textbookAlt": "joining the video call",
+        "tip": "Sangat umum di dunia kerja remote, misalnya 'Thanks for hopping on a quick call'."
+      },
+      {
+        "phrase": "have no clue",
+        "meaningId": "nggak ngerti sama sekali / blank banget",
+        "textbookAlt": "have no idea",
+        "tip": "Lebih ekspresif daripada 'I don't know' saat lagi panik atau bingung."
+      },
+      {
+        "phrase": "fluke your way through",
+        "meaningId": "lolos atau berhasil cuma gara-gara hoki",
+        "textbookAlt": "succeed purely by luck",
+        "tip": "Cocok buat ngebantah teman yang ngerasa prestasinya cuma kebetulan."
+      },
+      {
+        "phrase": "in over my head",
+        "meaningId": "keberatan beban / ngambil peran yang di luar batas kemampuan",
+        "textbookAlt": "involved in something too difficult",
+        "tip": "Idiom klasik (awalnya dari air yang terlalu dalam) buat rasa kewalahan di kerjaan baru."
+      },
+      {
+        "phrase": "play the 'new kid' card",
+        "meaningId": "manfaatin status anak baru biar dimaklumi kalau banyak nanya",
+        "textbookAlt": "use being new as an excuse",
+        "tip": "Pola 'play the [X] card' sering dipakai santai buat manfaatin situasi yang ada."
+      },
+      {
+        "phrase": "talking me off the ledge",
+        "meaningId": "nenangin aku yang lagi panik / overthinking",
+        "textbookAlt": "calming me down from panic",
+        "tip": "Jangan diartikan harfiah—ini ungkapan dramatis penuh keakraban buat bilang 'makasih udah bikin tenang'."
+      },
+      {
+        "phrase": "reality check",
+        "meaningId": "pengingat biar balik mikir realistis",
+        "textbookAlt": "an objective perspective",
+        "tip": "Dipakai saat seseorang ngasih sudut pandang jujur yang bikin kita sadar dari kecemasan."
+      }
+    ],
+    "culturalNote": "Di tempat kerja modern, perasaan 'imposter syndrome'—takut dianggap penipu padahal sebenarnya kompeten—sering dibahas secara terbuka bahkan oleh manajer dan senior. Aturan 90 hari pertama ('first 90 days') juga umum dipakai sebagai masa toleransi untuk belajar konteks perusahaan tanpa langsung dituntut sempurna."
+  },
+  {
+    "id": "conv-24-6",
+    "title": "Celebrating a Small Personal Win Over Coffee",
+    "subtitle": "Two friends toast to finishing a tiny creative streak without making a huge deal",
+    "category": "Productivity, Habits & Growth",
+    "level": "Casual",
+    "setting": "A sunny sidewalk patio outside a local bakery on Friday morning",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Dina", "role": "Junior illustrator", "voiceGender": "female" },
+      { "id": "B", "name": "Leo", "role": "Barista and music student", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, don't roll your eyes, but I brought us almond croissants because I hit a little milestone today.",
+        "id": "Oke, jangan muter bola mata dulu, tapi aku bawain kita almond croissant soalnya hari ini aku baru nyampe target kecil.",
+        "note": "'Don't roll your eyes' dipakai pas kita mau pamer pencapaian kecil yang mungkin kelihatan sepele tapi berarti banget.",
+        "chunks": ["don't roll your eyes", "hit a little milestone"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, I would never roll my eyes at free pastry! What are we celebrating?",
+        "id": "Eh, mana mungkin aku muter mata buat kue gratisan! Kita lagi ngerayain apa nih?",
+        "note": "'What are we celebrating?' bikin suasana langsung antusias buat ikut seneng bareng.",
+        "chunks": ["What are we celebrating"]
+      },
+      {
+        "speaker": "A",
+        "en": "I finally hit thirty days straight of sketching every morning before checking my phone.",
+        "id": "Aku akhirnya tembus tiga puluh hari berturut-turut bikin sketsa tiap pagi sebelum ngecek HP.",
+        "note": "'Thirty days straight' artinya tiga puluh hari penuh tanpa bolong sehari pun.",
+        "chunks": ["thirty days straight"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yo, are you serious?! Thirty days straight is huge! Most people tap out after four.",
+        "id": "Wih, seriusan?! Tiga puluh hari tanpa putus tuh gede banget! Kebanyakan orang udah nyerah di hari keempat.",
+        "note": "'Tap out' berasal dari olahraga tarung, di obrolan santai artinya nyerah atau berhenti di tengah jalan.",
+        "chunks": ["is huge", "tap out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right? I kept trying to downplay it in my head, like 'it's just ugly doodles in a notebook.'",
+        "id": "Kan? Aku sempet terus-terusan ngecilin pencapaian itu di kepalaku, kayak 'ah cuma coretan jelek di buku gambar'.",
+        "note": "'Downplay it' berarti nganggep remeh sesuatu yang sebenarnya bagus.",
+        "chunks": ["downplay it", "ugly doodles"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nope, shut that voice down. Showing up every single day is the whole battle.",
+        "id": "Nggak, matiin suara itu. Muncul dan ngerjain tiap hari aja tuh udah setengah lebih perjuangannya.",
+        "note": "'Showing up' maksudnya konsisten hadir dan ngerjain meski hasilnya belum sempurna.",
+        "chunks": ["shut that voice down", "Showing up", "the whole battle"]
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, there were mornings I literally drew a crooked coffee mug in two minutes just to keep the streak alive.",
+        "id": "Jujur, ada beberapa pagi di mana aku beneran cuma gambar cangkir kopi penyok dalam dua menit biar streak-nya nggak putus.",
+        "note": "'Keep the streak alive' sering banget dipakai buat kebiasaan harian (kayak Duolingo atau olahraga).",
+        "chunks": ["keep the streak alive"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, a two-minute mug still counts! Wait—did you notice your style changing at all?",
+        "id": "Hei, cangkir dua menit tetep diitung dong! Eh—kamu ngerasa gaya gambarmu ada perubahan nggak?",
+        "note": "'Still counts' artinya tetap sah dihitung sebagai progres.",
+        "chunks": ["still counts"]
+      },
+      {
+        "speaker": "A",
+        "en": "Weirdly, yes! My hand feels way looser now, and I don't freeze up staring at a blank page anymore.",
+        "id": "Anehnya, iya! Tanganku rasanya jauh lebih luwes sekarang, dan aku nggak beku lagi tiap liat kertas kosong.",
+        "note": "'Freeze up' berarti mendadak kaku atau buntu ide karena takut salah.",
+        "chunks": ["Weirdly, yes", "freeze up"]
+      },
+      {
+        "speaker": "B",
+        "en": "That's awesome. See, that's why we celebrate the small wins—otherwise you just move the goalpost forever.",
+        "id": "Keren banget sih. Nah, makanya kita harus ngerayain kemenangan kecil—kalau nggak, kamu cuma bakal geser targetmu terus tanpa pernah puas.",
+        "note": "'Move the goalpost' idiom yang artinya terus-terusan naikin standar begitu satu target tercapai.",
+        "chunks": ["small wins", "move the goalpost"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oof, called me out. I literally caught myself thinking, 'Okay, now do ninety days.'",
+        "id": "Duh, ketahuan banget deh aku. Aku barusan aja kepergok mikir, 'Oke, sekarang gas sembilan puluh hari.'",
+        "note": "'Called me out' dipakai pas teman nebak tepat sifat atau kebiasaan buruk kita.",
+        "chunks": ["called me out", "caught myself thinking"]
+      },
+      {
+        "speaker": "B",
+        "en": "Not today! Today is strictly for coffee, flaky pastry, and patting yourself on the back.",
+        "id": "Nggak buat hari ini! Hari ini khusus buat ngopi, makan kue renyah, dan ngasih apresiasi ke diri sendiri.",
+        "note": "'Patting yourself on the back' artinya muji atau bangga sama usaha diri sendiri.",
+        "chunks": ["strictly for", "patting yourself on the back"]
+      },
+      {
+        "speaker": "A",
+        "en": "Cheers to that. Seriously, thanks for hyping me up—I needed a little cheerleader today.",
+        "id": "Setuju banget. Serius, makasih udah nyemangatin aku—hari ini aku butuh banget pemandu sorak kayak kamu.",
+        "note": "'Hyping me up' artinya bikin semangat dan ikut heboh merayakan keberhasilan kita.",
+        "chunks": ["Cheers to that", "hyping me up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Always! Next month when you hit sixty, I'm holding you to bringing cinnamon rolls.",
+        "id": "Siap selalu! Bulan depan pas nyampe enam puluh hari, aku tagih lho ya bawa cinnamon roll.",
+        "note": "'Holding you to...' artinya aku pegang janjinya dan bakal nagih nanti.",
+        "chunks": ["holding you to"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "hit a milestone",
+        "meaningId": "nyampe satu titik pencapaian penting",
+        "textbookAlt": "reached an important goal",
+        "tip": "Lebih hidup dan bangga saat dipakai buat ngerayain progres bertahap."
+      },
+      {
+        "phrase": "tap out",
+        "meaningId": "nyerah / berhenti di tengah jalan",
+        "textbookAlt": "give up early",
+        "tip": "Asalnya dari MMA/gulat, tapi sekarang santai banget dipakai buat kerjaan atau kebiasaan."
+      },
+      {
+        "phrase": "downplay it",
+        "meaningId": "ngecilin arti / nganggep sepele sesuatu",
+        "textbookAlt": "make it seem less important",
+        "tip": "Sering muncul pas kita atau teman terlalu merendah soal hasil kerja keras sendiri."
+      },
+      {
+        "phrase": "keep the streak alive",
+        "meaningId": "ngejaga rekor beruntunnya biar nggak putus",
+        "textbookAlt": "maintain an unbroken daily record",
+        "tip": "Familiar banget buat pengguna aplikasi belajar atau pelacak kebiasaan harian."
+      },
+      {
+        "phrase": "move the goalpost",
+        "meaningId": "geser target terus-terusan biar nggak pernah ngerasa cukup",
+        "textbookAlt": "constantly raise expectations after achieving a goal",
+        "tip": "Idiom olahraga yang pas banget buat ngingetin orang biar nggak kebablasan perfeksionis."
+      },
+      {
+        "phrase": "patting yourself on the back",
+        "meaningId": "ngasih apresiasi / muji diri sendiri",
+        "textbookAlt": "congratulating yourself",
+        "tip": "Bisa bermakna positif (apresiasi diri) atau menyindir kalau konteksnya pamer berlebihan."
+      },
+      {
+        "phrase": "hyping me up",
+        "meaningId": "nyemangatin / bikin aku makin pede dan heboh",
+        "textbookAlt": "encouraging me enthusiastically",
+        "tip": "Bahasa gaul sehari-hari buat teman yang selalu jadi suporter nomor satu."
+      }
+    ],
+    "culturalNote": "Konsep merayakan 'small wins' (kemenangan-kemenangan kecil) populer banget di budaya pengembangan diri modern karena otak butuh hadiah langsung biar kebiasaan baru tetap nempel. Ngajak teman ngopi atau bawa camilan cuma buat ngerayain target kecil seperti 30 hari kebiasaan baru dianggap cara sehat buat menjaga motivasi jangka panjang."
+  }
+]

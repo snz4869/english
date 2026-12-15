@@ -1,0 +1,655 @@
+[
+  {
+    "id": "quick-10-01",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Getting into an Uber and confirming the ride",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, are you picking up Maya?", "id": "Halo, jemput atas nama Maya ya?" },
+      { "speaker": "B", "en": "Yep, that's me! Heading over to 4th Street, right?", "id": "Iya, bener! Mau ke 4th Street, kan?" },
+      { "speaker": "A", "en": "Yeah, right by the coffee shop. Thanks!", "id": "Iya, pas di deket kedai kopi itu. Makasih ya!" }
+    ],
+    "keyPhrase": "heading over to [place]",
+    "keyMeaningId": "lagi menuju ke [tempat]"
+  },
+  {
+    "id": "quick-10-02",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking an Uber driver to turn up the AC",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry—would you mind cranking the AC up a notch?", "id": "Mas, maaf—boleh tolong gedein AC-nya dikit nggak?" },
+      { "speaker": "B", "en": "Oh, my bad! Is it getting stuffy back there?", "id": "Oh, maaf! Di belakang mulai pengap ya?" },
+      { "speaker": "A", "en": "Just a tiny bit. I was power-walking here.", "id": "Dikit aja sih. Tadi aku jalan cepet banget ke sini." },
+      { "speaker": "B", "en": "Gotcha, blasting it now. Let me know if it gets too cold.", "id": "Siap, aku kencengin nih. Bilang aja ya kalau kedinginan." }
+    ],
+    "keyPhrase": "crank [something] up a notch",
+    "keyMeaningId": "naikin/gedein [sesuatu] sedikit lagi"
+  },
+  {
+    "id": "quick-10-03",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Driver asking whether to take the toll road or local streets",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "The highway's looking pretty backed up. Cool if we take the toll bridge?", "id": "Tol utamanya kelihatan padat banget nih. Nggak apa-apa kan kalau lewat jembatan tol aja?" },
+      { "speaker": "B", "en": "Yeah, totally fine—whatever gets us out of this mess faster.", "id": "Iya, aman banget—yang penting cepet keluar dari macet ini deh." },
+      { "speaker": "A", "en": "Smart move. That'll easily shave fifteen minutes off.", "id": "Pilihan tepat. Itu bisa motong waktu lima belas menitan tuh." }
+    ],
+    "keyPhrase": "shave [time] off",
+    "keyMeaningId": "menghemat/memotong waktu sebanyak [durasi]"
+  },
+  {
+    "id": "quick-10-04",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking the driver to drop you off slightly past the GPS pin",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Actually, could you just pull up right past the corner? That's my building.", "id": "Eh, boleh berenti lewat tikungan dikit nggak? Itu gedungku." },
+      { "speaker": "B", "en": "Right by the blue awning?", "id": "Pas di deket kanopi biru itu ya?" },
+      { "speaker": "A", "en": "Yep, right there is perfect. Appreciate it!", "id": "Iya, di situ pas banget. Makasih banyak ya!" }
+    ],
+    "keyPhrase": "pull up right past [landmark]",
+    "keyMeaningId": "berhenti/menepi persis lewat [patokan]"
+  },
+  {
+    "id": "quick-10-05",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Making small talk with a driver stuck in Friday traffic",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Man, traffic is brutal today. Is there a game or something?", "id": "Waduh, macetnya parah banget hari ini. Ada pertandingan apa gimana ya?" },
+      { "speaker": "B", "en": "Nah, just regular Friday chaos. Everyone bails early at four.", "id": "Enggak kok, emang rusuh rutin hari Jumat aja. Jam empat semua udah cabut duluan." },
+      { "speaker": "A", "en": "Ugh, no kidding. Good luck out here tonight.", "id": "Duh, bener juga. Semangat deh nyetirnya malam ini." }
+    ],
+    "keyPhrase": "no kidding",
+    "keyMeaningId": "bener banget / nggak heran sih"
+  },
+  {
+    "id": "quick-10-06",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking a commuter which subway exit leads to a street",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, do you know which exit gets me onto Market Street?", "id": "Permisi, tahu nggak ya pintu keluar mana yang tembus ke Market Street?" },
+      { "speaker": "B", "en": "Take the stairs on your left and hang a right at the top.", "id": "Naik tangga sebelah kiri aja, nanti di atas langsung belok kanan." },
+      { "speaker": "A", "en": "Left stairs, then right. Awesome, thank you!", "id": "Tangga kiri, terus kanan. Oke, makasih banyak!" }
+    ],
+    "keyPhrase": "hang a right/left",
+    "keyMeaningId": "belok kanan/kiri"
+  },
+  {
+    "id": "quick-10-07",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Checking if an approaching train is express or local",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, quick question—is this train running express or making all stops?", "id": "Permisi, nanya bentar—kereta ini ekspres apa berhenti di tiap stasiun ya?" },
+      { "speaker": "B", "en": "Pretty sure it's local today. They're doing track work up ahead.", "id": "Kayaknya lokal deh hari ini. Lagi ada perbaikan rel di depan." },
+      { "speaker": "A", "en": "Got it, thanks for the heads-up!", "id": "Oh gitu, makasih ya infonya!" }
+    ],
+    "keyPhrase": "thanks for the heads-up",
+    "keyMeaningId": "makasih udah ngasih tahu duluan"
+  },
+  {
+    "id": "quick-10-08",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Realizing you hopped on the subway going the wrong way",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait a second... wasn't Union Square the other way?", "id": "Bentar deh... bukannya Union Square arah sebaliknya ya?" },
+      { "speaker": "B", "en": "Yeah, you're heading uptown right now. Hop off at the next stop and cross over.", "id": "Iya, ini arah ke utara. Turun di stasiun depan aja terus nyebrang peron." },
+      { "speaker": "A", "en": "Ugh, I wasn't paying attention at all. Thanks!", "id": "Aduh, nggak fokus banget sih aku. Makasih ya!" }
+    ],
+    "keyPhrase": "hop off at the next stop",
+    "keyMeaningId": "turun di pemberhentian berikutnya"
+  },
+  {
+    "id": "quick-10-09",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking a bus driver if the route goes near the museum",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi! Does this bus go anywhere near the art museum?", "id": "Halo, Pak! Bus ini lewat deket museum seni nggak ya?" },
+      { "speaker": "B", "en": "Yep, drops you off two blocks down. Just listen for Oak Avenue.", "id": "Iya, turunnya dua blok dari situ. Dengerin aja pengumuman Oak Avenue." },
+      { "speaker": "A", "en": "Perfect, I'll keep an ear out. Thanks!", "id": "Sip, nanti aku perhatiin. Makasih, Pak!" }
+    ],
+    "keyPhrase": "keep an ear out",
+    "keyMeaningId": "pasang telinga / dengerin baik-baik"
+  },
+  {
+    "id": "quick-10-10",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Offering your seat on a packed morning bus",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, go ahead and take my seat. I'm getting off soon anyway.", "id": "Bu, silakan duduk di sini aja. Saya juga udah mau turun kok bentar lagi." },
+      { "speaker": "B", "en": "Oh, are you sure? Thank you so much, my feet are killing me.", "id": "Oh, beneran nggak apa-apa? Makasih banyak ya, kaki saya udah pegel banget." },
+      { "speaker": "A", "en": "Not at all, go right ahead.", "id": "Nggak apa-apa sama sekali, silakan duduk." }
+    ],
+    "keyPhrase": "my feet are killing me",
+    "keyMeaningId": "kaki saya pegel/sakit banget"
+  },
+  {
+    "id": "quick-10-11",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking a pedestrian for directions when GPS won't load",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Sorry to bug you—my maps app is completely frozen. Which way is Central Station?", "id": "Maaf ganggu—aplikasi peta aku nge-freeze nih. Arah ke Stasiun Sentral ke mana ya?" },
+      { "speaker": "B", "en": "No worries! Just walk two blocks straight up, then you'll see the big clock tower.", "id": "Santai aja! Jalan lurus dua blok ke atas, nanti langsung kelihatan menara jam gede." },
+      { "speaker": "A", "en": "Oh, right—can't miss that. Lifesaver, thanks!", "id": "Oh iya—pasti kelihatan sih itu. Penyelamat banget, makasih!" }
+    ],
+    "keyPhrase": "sorry to bug you",
+    "keyMeaningId": "maaf ganggu waktunya"
+  },
+  {
+    "id": "quick-10-12",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking a rideshare driver if you can crack the window",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Mind if I crack the window a bit? Getting a little carsick.", "id": "Nggak apa-apa kan kalau kacanya dibuka dikit? Agak mual nih di jalan." },
+      { "speaker": "B", "en": "Oh, go for it! Let me unlock the back windows for you.", "id": "Oh, silakan! Bentar aku buka kunci kaca belakangnya ya." },
+      { "speaker": "A", "en": "Thanks, fresh air helps a ton.", "id": "Makasih ya, udara segar ngebantu banget." }
+    ],
+    "keyPhrase": "crack the window",
+    "keyMeaningId": "buka kaca mobil sedikit"
+  },
+  {
+    "id": "quick-10-13",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Driver apologizing after hitting a nasty pothole",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, sorry about that! That pothole came out of nowhere.", "id": "Waduh, maaf banget! Lubangnya nggak kelihatan sama sekali tadi." },
+      { "speaker": "B", "en": "Haha, all good! They still haven't fixed this street, huh?", "id": "Haha, santai aja! Jalan ini belum dibenerin juga ternyata ya?" },
+      { "speaker": "A", "en": "Nope, been like a minefield out here for months.", "id": "Belum, udah kayak ladang ranjau berbulan-bulan di sini." }
+    ],
+    "keyPhrase": "came out of nowhere",
+    "keyMeaningId": "muncul tiba-tiba / nggak disangka"
+  },
+  {
+    "id": "quick-10-14",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking an Uber driver to stop briefly to pick up a friend",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, my friend's waiting right up by that crosswalk—cool if we scoop her up?", "id": "Mas, temenku udah nunggu di deket zebra cross depan—boleh sekalian angkut bentar nggak?" },
+      { "speaker": "B", "en": "As long as she's ready to hop in, yeah, no problem.", "id": "Selama dia udah siap langsung naik sih aman, nggak masalah." },
+      { "speaker": "A", "en": "Awesome, she's literally standing at the curb. I added the stop in the app too.", "id": "Sip, dia udah berdiri di pinggir jalan kok. Titiknya udah kutambahin di aplikasi juga." }
+    ],
+    "keyPhrase": "scoop [someone] up",
+    "keyMeaningId": "jemput/angkut [seseorang] sekalian lewat"
+  },
+  {
+    "id": "quick-10-15",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Coordinating an airport arrivals pickup with a driver",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm by Door 4 under the green rideshare sign—do you see me?", "id": "Halo Pak, saya di Pintu 4 bawah plang hijau rideshare—kelihatan nggak ya?" },
+      { "speaker": "B", "en": "Hold on, airport security's waving us through. Look for a silver Camry hazards on.", "id": "Bentar ya, petugas bandaranya lagi ngusir-ngusirin mobil. Cari Camry silver yang lampu hazard-nya nyala." },
+      { "speaker": "A", "en": "Oh, I spot you! Walking over right now.", "id": "Oh, kelihatan tuh! Saya jalan ke sana sekarang." }
+    ],
+    "keyPhrase": "waving us through",
+    "keyMeaningId": "nyuruh jalan terus / nggak boleh berhenti"
+  },
+  {
+    "id": "quick-10-16",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Struggling to get a subway turnstile to read your card",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, why isn't this stupid reader taking my card?", "id": "Duh, kenapa sih mesinnya nggak mau baca kartu aku?" },
+      { "speaker": "B", "en": "That gate's been acting up all week. Try the one on the far right.", "id": "Gerbang yang itu emang rewel semingguan ini. Coba yang paling kanan deh." },
+      { "speaker": "A", "en": "Oh, finally! Thought I was stuck out here forever.", "id": "Oh, akhirnya kebuka! Kirain bakal nyangkut di luar terus." }
+    ],
+    "keyPhrase": "acting up",
+    "keyMeaningId": "lagi error / rewel / bermasalah"
+  },
+  {
+    "id": "quick-10-17",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Commiserating with another rider over a train delay",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Fifteen minutes delayed again? Are you kidding me?", "id": "Telat lima belas menit lagi? Seriusan nih?" },
+      { "speaker": "B", "en": "Right? Every single morning this week. At this point I just leave twenty minutes early.", "id": "Iya kan? Tiap pagi minggu ini begini terus. Ujung-ujungnya sekarang aku berangkat dua puluh menit lebih awal." },
+      { "speaker": "A", "en": "Yeah, clearly I need to start doing that too.", "id": "Iya nih, kayaknya aku mesti mulai gitu juga deh." }
+    ],
+    "keyPhrase": "at this point",
+    "keyMeaningId": "ujung-ujungnya / sampai titik ini"
+  },
+  {
+    "id": "quick-10-18",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Checking if you're standing at the right bus stop",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, is this the stop for the B12 heading downtown?", "id": "Permisi, ini halte buat bus B12 yang ke arah pusat kota ya?" },
+      { "speaker": "B", "en": "Nah, the downtown one's across the street by the pharmacy.", "id": "Bukan, yang ke pusat kota di seberang jalan deket apotek itu." },
+      { "speaker": "A", "en": "Oh, good thing I asked! Thanks a bunch.", "id": "Oh, untung aku nanya! Makasih banyak ya." }
+    ],
+    "keyPhrase": "good thing I asked",
+    "keyMeaningId": "untung aja aku nanya"
+  },
+  {
+    "id": "quick-10-19",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking an Uber driver to lower the music for a phone call",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry to be a pain—could you turn the radio down just a sec? Gotta take this call.", "id": "Mas, maaf ngerepotin—boleh kecilin radionya bentar nggak? Harus angkat telepon nih." },
+      { "speaker": "B", "en": "Of course, I'll mute it for you.", "id": "Boleh dong, aku mute dulu aja ya." },
+      { "speaker": "A", "en": "Thanks so much, won't take long.", "id": "Makasih banyak ya, nggak lama kok." }
+    ],
+    "keyPhrase": "sorry to be a pain",
+    "keyMeaningId": "maaf ngerepotin / nyusahin"
+  },
+  {
+    "id": "quick-10-20",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Explaining that the rideshare app put the pin on the wrong street",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Sorry, the app always drops the pin in the back alley instead of the main entrance.", "id": "Halo! Maaf ya, aplikasinya emang selalu naro titiknya di gang belakang bukan pintu depan." },
+      { "speaker": "B", "en": "Oh, gotcha—so you're out on Pine Street?", "id": "Oh, ngerti—jadi kamu nunggu di Pine Street ya?" },
+      { "speaker": "A", "en": "Yep, right in front of the lobby doors. Sorry for the runaround!", "id": "Iya, pas di depan pintu lobi. Maaf jadi muter-muter!" },
+      { "speaker": "B", "en": "All good, looping around the block now.", "id": "Nggak apa-apa, ini lagi muter lewat blok depan." }
+    ],
+    "keyPhrase": "sorry for the runaround",
+    "keyMeaningId": "maaf bikin muter-muter / bolak-balik"
+  },
+  {
+    "id": "quick-10-21",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking a local for walking directions to a coffee shop",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, is there a decent coffee place around here within walking distance?", "id": "Permisi, ada tempat kopi yang enak di sekitar sini yang bisa jalan kaki nggak ya?" },
+      { "speaker": "B", "en": "Yeah, keep going down this block, cut through the little plaza, and it's right on the corner.", "id": "Ada, lurus aja terus di blok ini, potong lewat plaza kecil itu, nanti pas di pojokan." },
+      { "speaker": "A", "en": "Sounds easy enough. Appreciate it!", "id": "Kedengarannya gampang dicari. Makasih ya!" }
+    ],
+    "keyPhrase": "cut through [place]",
+    "keyMeaningId": "motong jalan lewat [tempat]"
+  },
+  {
+    "id": "quick-10-22",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Checking with a fellow passenger if you missed your train stop",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, did we pass 14th Street already? I zoned out with my headphones on.", "id": "Permisi, kita udah ngelewatin 14th Street belum ya? Tadi ketiduran dengerin lagu." },
+      { "speaker": "B", "en": "Nope, you're good—it's the stop right after this one.", "id": "Belum kok, aman—berhentinya habis stasiun yang ini." },
+      { "speaker": "A", "en": "Phew, thought I blew right past it. Thanks!", "id": "Syukurlah, kirain udah kelewat jauh. Makasih ya!" }
+    ],
+    "keyPhrase": "zoned out",
+    "keyMeaningId": "bengong / nggak sadar sekitar"
+  },
+  {
+    "id": "quick-10-23",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking the Uber driver to open the trunk for luggage",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, could you pop the trunk? Got a pretty heavy suitcase here.", "id": "Mas, boleh tolong buka bagasi? Bawa koper agak berat nih." },
+      { "speaker": "B", "en": "Sure thing—let me hop out and give you a hand with that.", "id": "Siap—bentar aku turun buat bantuin ngangkat ya." },
+      { "speaker": "A", "en": "Oh, awesome, thank you so much!", "id": "Wah, baik banget, makasih banyak ya!" }
+    ],
+    "keyPhrase": "pop the trunk",
+    "keyMeaningId": "buka bagasi mobil"
+  },
+  {
+    "id": "quick-10-24",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Complaining about endless road construction with a driver",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, they closed off two lanes again? Feels like they've been paving this road forever.", "id": "Lah, dua lajurnya ditutup lagi? Perasaan jalan ini dibenerin mulu nggak kelar-kelar." },
+      { "speaker": "B", "en": "Tell me about it. Every time they finish one side, they tear up the other.", "id": "Asli, bener banget. Tiap sisi sini beres, sisi sana dibongkar lagi." },
+      { "speaker": "A", "en": "Total nightmare for drivers, I bet.", "id": "Pasti bikin stres banget buat sopir ya." }
+    ],
+    "keyPhrase": "tell me about it",
+    "keyMeaningId": "bener banget / aku juga ngerasain banget"
+  },
+  {
+    "id": "quick-10-25",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking which subway transfer is faster",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, if I'm trying to get to the ferry, should I transfer at Metro Center or just stay on?", "id": "Mas, kalau mau ke pelabuhan feri, enakan transit di Metro Center apa bablas aja ya?" },
+      { "speaker": "B", "en": "Definitely transfer at Metro Center—if you stay on, you'll end up walking ten minutes in the rain.", "id": "Mending transit di Metro Center deh—kalau bablas nanti jalannya jauh, sepuluh menitan lagi hujan gini." },
+      { "speaker": "A", "en": "Ooh, yeah, hard pass on that. Thanks for the tip!", "id": "Waduh, ogah deh kalau kehujanan. Makasih infonya ya!" }
+    ],
+    "keyPhrase": "hard pass on [something]",
+    "keyMeaningId": "ogah banget / skip aja deh soal [sesuatu]"
+  },
+  {
+    "id": "quick-10-26",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Apologizing to a driver who waited a couple minutes at pickup",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "So sorry to keep you waiting! My elevator took forever.", "id": "Maaf banget udah bikin nunggu! Lift gedungnya lama banget tadi." },
+      { "speaker": "B", "en": "No sweat at all, I just pulled up like two minutes ago.", "id": "Santai aja, aku juga baru nyampe dua menit yang lalu kok." },
+      { "speaker": "A", "en": "Still, really appreciate you hanging tight.", "id": "Tetep aja, makasih banget udah mau nungguin." }
+    ],
+    "keyPhrase": "hanging tight",
+    "keyMeaningId": "tetap menunggu di tempat"
+  },
+  {
+    "id": "quick-10-27",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Squeezing past commuters to get off a packed subway car",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, getting off at this stop! Mind if I squeeze right past you?", "id": "Permisi, mau turun di stasiun ini! Boleh nyelip lewat sebentar?" },
+      { "speaker": "B", "en": "Oh, sorry! Let me step onto the platform so you can get out.", "id": "Oh, maaf! Bentar saya keluar dulu ke peron biar kamu bisa lewat." },
+      { "speaker": "A", "en": "Thanks so much, appreciate it!", "id": "Makasih banyak ya!" }
+    ],
+    "keyPhrase": "squeeze past [someone]",
+    "keyMeaningId": "nyelip lewat di sebelah [seseorang]"
+  },
+  {
+    "id": "quick-10-28",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Late-night Uber small talk heading home",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Long night out, or just wrapping up a late shift?", "id": "Habis nongkrong malam nih, apa baru kelar lembur?" },
+      { "speaker": "B", "en": "Bit of both, honestly. Went to dinner after work and completely lost track of time.", "id": "Dua-duanya sih jujur. Habis kerja langsung makan malam terus kebablasan lupa waktu." },
+      { "speaker": "A", "en": "Hey, those are the best nights. Hang tight, we'll have you home in ten.", "id": "Wah, malam-malam kayak gitu yang paling seru. Santai aja, sepuluh menit lagi nyampe rumah." }
+    ],
+    "keyPhrase": "lost track of time",
+    "keyMeaningId": "lupa waktu / kebablasan"
+  },
+  {
+    "id": "quick-10-29",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Realizing the bus driver missed your stop because you didn't pull the cord",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait—driver! Any chance you can still let me off? I totally spaced on pulling the cord.", "id": "Eh—Pak! Masih boleh turun di sini nggak? Saya lupa banget narik tali belnya tadi." },
+      { "speaker": "B", "en": "Can't stop in the middle of the intersection, sorry! Next stop's right past the light though.", "id": "Nggak bisa berhenti di tengah perempatan, maaf ya! Halte berikutnya persis lewat lampu merah kok." },
+      { "speaker": "A", "en": "Fair enough, my bad! I'll grab it at the next one.", "id": "Oh iya sih, salah saya juga. Turun di halte depan aja deh." }
+    ],
+    "keyPhrase": "spaced on [doing something]",
+    "keyMeaningId": "kelupaan banget buat [ngelakuin sesuatu]"
+  },
+  {
+    "id": "quick-10-30",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking a pedestrian about a pedestrian bridge shortcut",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, does that footbridge actually connect over to the train station?", "id": "Permisi, jembatan penyeberangan itu beneran nyambung ke stasiun kereta nggak sih?" },
+      { "speaker": "B", "en": "Yep, saves you from waiting at two crazy crosswalks. Just watch your step, it's a bit slick.", "id": "Iya nyambung, lumayan nggak usah nunggu dua lampu merah yang rame itu. Hati-hati aja agak licin." },
+      { "speaker": "A", "en": "Good looking out, thank you!", "id": "Siap, makasih udah diingetin!" }
+    ],
+    "keyPhrase": "good looking out",
+    "keyMeaningId": "makasih udah perhatian / ngingetin"
+  },
+  {
+    "id": "quick-10-31",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking a rideshare driver for a phone charger",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, long shot—do you happen to have an iPhone charger back here? I'm at two percent.", "id": "Mas, coba-coba nanya nih—punya kabel casan iPhone nggak ya? Baterai tinggal dua persen nih." },
+      { "speaker": "B", "en": "Let me check... yeah, there's a multi-cord tucked in the seat pocket right in front of you.", "id": "Bentar dicek... ada tuh, kabel cabang di kantong jok depan kamu." },
+      { "speaker": "A", "en": "Oh clutch! Literally saved my life.", "id": "Wah mantap banget! Penyelamat hidup ini mah." }
+    ],
+    "keyPhrase": "long shot",
+    "keyMeaningId": "coba-coba tanya / kemungkinannya kecil tapi siapa tahu"
+  },
+  {
+    "id": "quick-10-32",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Checking the license plate to make sure you have the right rideshare",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait—is that my Uber? Hold on, let me double-check the plate.", "id": "Bentar—itu Uber aku bukan sih? Bentar aku cek pelat nomornya dulu." },
+      { "speaker": "B", "en": "Looks like a dark gray Civic? Yeah, the last three digits match.", "id": "Kayaknya Civic abu-abu tua tuh? Iya, tiga angka belakangnya cocok." },
+      { "speaker": "A", "en": "Awesome, catch you later! Text me when you get home.", "id": "Oke deh, duluan ya! Kabarin kalau udah nyampe rumah." }
+    ],
+    "keyPhrase": "double-check the plate",
+    "keyMeaningId": "ngecek ulang pelat nomornya"
+  },
+  {
+    "id": "quick-10-33",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Talking with a driver about surge pricing during a downpour",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Man, the second it starts pouring, the app doubles the fare. Ridiculous.", "id": "Gila ya, begitu hujan deras turun, tarif aplikasi langsung naik dua kali lipat. Parah banget." },
+      { "speaker": "B", "en": "Yeah, demand goes through the roof when it rains. Nobody wants to walk to the subway.", "id": "Iya, orderan langsung membludak kalau hujan. Nggak ada yang mau jalan ke stasiun." },
+      { "speaker": "A", "en": "True, I caved the minute I saw the puddles outside.", "id": "Bener juga, aku langsung nyerah pas lihat genangan air di luar." }
+    ],
+    "keyPhrase": "goes through the roof",
+    "keyMeaningId": "melonjak tajam / naik gila-gilaan"
+  },
+  {
+    "id": "quick-10-34",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking a transit worker which platform the airport train leaves from",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi, quick question—does the airport train still leave from Platform 2, or did they switch it?", "id": "Permisi, nanya bentar—kereta ke bandara masih berangkat dari Peron 2, atau pindah ya?" },
+      { "speaker": "B", "en": "They bumped it over to Track 5 today. Head through that tunnel and go up the escalator.", "id": "Hari ini dipindah ke Jalur 5. Lewat terowongan itu aja terus naik eskalator." },
+      { "speaker": "A", "en": "Track 5, got it. Glad I didn't just stand here waiting!", "id": "Jalur 5, sip. Untung nggak cuma berdiri bengong di sini!" }
+    ],
+    "keyPhrase": "bumped it over to [place]",
+    "keyMeaningId": "dipindahin ke [tempat]"
+  },
+  {
+    "id": "quick-10-35",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Suggesting a side street to a driver to dodge gridlock",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, if you want, you can cut down Elm Street right here—Main's completely deadlocked.", "id": "Mas, kalau mau, belok masuk Elm Street aja di sini—Jalan Utama macet total nggak gerak." },
+      { "speaker": "B", "en": "Oh, is Elm open again? Thought it was blocked off last week.", "id": "Oh, Elm udah dibuka lagi ya? Kirain masih ditutup minggu lalu." },
+      { "speaker": "A", "en": "Yeah, cleared it yesterday. Saves us three red lights at least.", "id": "Udah, baru beres kemarin. Lumayan motong tiga lampu merah tuh." }
+    ],
+    "keyPhrase": "completely deadlocked",
+    "keyMeaningId": "macet total nggak bergerak sama sekali"
+  },
+  {
+    "id": "quick-10-36",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Warning someone about the gap stepping onto a subway train",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, careful—that gap's kinda wide right here.", "id": "Eh, hati-hati—celah peronnya agak lebar di sebelah sini." },
+      { "speaker": "B", "en": "Oh yikes, didn't even notice! Thanks for watching out.", "id": "Waduh iya, nggak merhatiin tadi! Makasih udah diingetin." },
+      { "speaker": "A", "en": "No problem, almost ate it myself yesterday.", "id": "Sama-sama, kemarin aku juga hampir kepeleset di sini." }
+    ],
+    "keyPhrase": "almost ate it",
+    "keyMeaningId": "hampir jatuh / kepeleset"
+  },
+  {
+    "id": "quick-10-37",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking someone where to find the taxi stand outside a venue",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, do you know where the cab stand is? My phone died so I can't call an Uber.", "id": "Permisi, tahu pangkalan taksi di mana nggak ya? HP aku mati nih jadi nggak bisa pesen Uber." },
+      { "speaker": "B", "en": "Out the side doors, hang a left, and there's usually a line of cabs waiting by the hotel.", "id": "Keluar dari pintu samping, belok kiri, biasanya ada antrean taksi nunggu di depan hotel." },
+      { "speaker": "A", "en": "Amazing, thank you so much!", "id": "Mantap, makasih banyak ya!" }
+    ],
+    "keyPhrase": "a line of [X] waiting",
+    "keyMeaningId": "antrean [X] yang lagi nunggu"
+  },
+  {
+    "id": "quick-10-38",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Chatting with a driver near the end of their long shift",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Busy day out on the road today?", "id": "Rame banget orderan di jalan hari ini, Pak?" },
+      { "speaker": "B", "en": "Oh yeah, been driving since six this morning. You're actually my last ride before I call it a day.", "id": "Iya nih, udah narik dari jam enam pagi. Kamu penumpang terakhir nih sebelum aku pulang istirahat." },
+      { "speaker": "A", "en": "Well, almost to the finish line! Hope traffic stays smooth for your drive home.", "id": "Wah, dikit lagi kelar! Semoga jalan pulang ke rumahnya lancar ya, Pak." }
+    ],
+    "keyPhrase": "call it a day",
+    "keyMeaningId": "sudahan / selesai kerja buat hari ini"
+  },
+  {
+    "id": "quick-10-39",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Checking if you're walking toward the waterfront",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Sorry, quick sanity check—am I walking toward the waterfront?", "id": "Maaf, nanya dikit buat mastiin—ini jalan ke arah tepi laut kan ya?" },
+      { "speaker": "B", "en": "Yep, you're headed the right way. Keep going past the overpass and you'll smell the ocean.", "id": "Iya, udah bener arahnya. Lurus terus lewatin jalan layang nanti langsung kerasa angin lautnya." },
+      { "speaker": "A", "en": "Awesome, felt like I was going in circles for a minute.", "id": "Sip, tadi sempet ngerasa kayak muter-muter di tempat aja." }
+    ],
+    "keyPhrase": "quick sanity check",
+    "keyMeaningId": "cek cepat buat mastiin aja"
+  },
+  {
+    "id": "quick-10-40",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking an Uber driver if you can make a super quick stop at a pharmacy",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, any chance I can add a quick stop at that Walgreens? Just need to grab band-aids, two minutes tops.", "id": "Mas, boleh tambahin mampir bentar ke Walgreens depan nggak? Cuma mau beli plester, paling dua menit." },
+      { "speaker": "B", "en": "Go ahead and toss it in the app—I'll pull into the parking lot while you run in.", "id": "Masukin aja di aplikasi—nanti aku minggir di parkiran pas kamu masuk." },
+      { "speaker": "A", "en": "You're the best, adding it right now.", "id": "Makasih banget, ini lagi kutambahin." }
+    ],
+    "keyPhrase": "two minutes tops",
+    "keyMeaningId": "paling lama dua menit"
+  },
+  {
+    "id": "quick-10-41",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking if the open seat next to someone on a commuter train is taken",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, is anyone sitting here?", "id": "Permisi, kursi ini ada yang nempatin nggak?" },
+      { "speaker": "B", "en": "Oh, nope, all yours! Let me move my bag out of the way.", "id": "Oh nggak ada, silakan! Bentar saya pindahin tasnya dulu." },
+      { "speaker": "A", "en": "Thanks, appreciate it.", "id": "Makasih ya." }
+    ],
+    "keyPhrase": "out of the way",
+    "keyMeaningId": "minggir / nggak ngehalangin jalan"
+  },
+  {
+    "id": "quick-10-42",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Driver asking which side of the street your entrance is on",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Alright, we're getting close—which side of the street am I dropping you on?", "id": "Oke, udah deket nih—nuruninnya di sisi kiri apa kanan jalan?" },
+      { "speaker": "B", "en": "On the left, right across from that brick bakery. No need to make a U-turn though, I can cross.", "id": "Di sebelah kiri, pas seberang toko roti bata itu. Nggak usah putar balik sih, aku bisa nyebrang." },
+      { "speaker": "A", "en": "Oh, cool, makes it easy. Right here by the curb works?", "id": "Oh oke, gampang kalau gitu. Di pinggir sini pas ya?" },
+      { "speaker": "B", "en": "Yep, right here is great. Have a good one!", "id": "Iya, di sini pas banget. Hati-hati di jalan!" }
+    ],
+    "keyPhrase": "make a U-turn",
+    "keyMeaningId": "putar balik"
+  },
+  {
+    "id": "quick-10-43",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Making it onto the subway just before the doors close",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, barely made it! Thought those doors were gonna eat me alive.", "id": "Waduh, mepet banget! Kirain pintunya bakal langsung nutup kejepit." },
+      { "speaker": "B", "en": "Haha, nice sprint! Nothing worse than watching the train pull away without you.", "id": "Haha, larinya mantap! Nggak ada yang lebih nyesek dari ngelihat kereta jalan duluan." },
+      { "speaker": "A", "en": "Seriously, and the next one wasn't for another twelve minutes.", "id": "Asli, soalnya kereta berikutnya masih dua belas menit lagi." }
+    ],
+    "keyPhrase": "barely made it",
+    "keyMeaningId": "hampir telat / nyaris nggak keburu"
+  },
+  {
+    "id": "quick-10-44",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Wondering why the train suddenly stopped between stations",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Did you catch what the conductor just said? The speaker was totally garbled.", "id": "Kedengeran nggak masinisnya barusan ngomong apa? Speakernya sember banget." },
+      { "speaker": "B", "en": "Yeah, something about train traffic ahead—we're holding in the tunnel for a few minutes.", "id": "Katanya ada antrean kereta di depan—kita nunggu di terowongan beberapa menit dulu." },
+      { "speaker": "A", "en": "Ugh, classic. Guess I'm gonna be late after all.", "id": "Duh, penyakit lama. Bakal telat juga nih ujung-ujungnya." }
+    ],
+    "keyPhrase": "did you catch [what someone said]",
+    "keyMeaningId": "kedengeran / nangkep nggak [yang diomongin]"
+  },
+  {
+    "id": "quick-10-45",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Coordinating a quick drop-off in a busy no-parking zone",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Alright, nowhere to really pull in here, so I'm gonna throw my hazards on for ten seconds.", "id": "Waduh, nggak ada tempat minggir di sini, jadi aku nyalain hazard sepuluh detik aja ya." },
+      { "speaker": "B", "en": "Got it, I've got all my stuff ready—jumping right out!", "id": "Siap, barangku udah kepegang semua kok—langsung turun!" },
+      { "speaker": "A", "en": "Awesome, appreciate you being quick. Take care!", "id": "Sip, makasih udah gercep. Hati-hati ya!" }
+    ],
+    "keyPhrase": "throw [one's] hazards on",
+    "keyMeaningId": "nyalain lampu hazard mobil"
+  },
+  {
+    "id": "quick-10-46",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking someone waiting at the bus shelter if a bus already passed",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, how long have you been waiting? Did the 42 already roll through?", "id": "Permisi, udah nunggu lama ya? Bus 42 udah lewat belum tadi?" },
+      { "speaker": "B", "en": "Been here ten minutes and haven't seen it yet—tracker says it's two stops away.", "id": "Udah sepuluh menitan sih belum kelihatan—di aplikasi masih dua halte lagi." },
+      { "speaker": "A", "en": "Sweet, I didn't miss it then. Thanks!", "id": "Syukur deh, belum ketinggalan berarti. Makasih ya!" }
+    ],
+    "keyPhrase": "roll through",
+    "keyMeaningId": "lewat / melintas (kendaraan)"
+  },
+  {
+    "id": "quick-10-47",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Laughing with a rideshare driver about GPS giving terrible directions",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Why on earth is the GPS telling me to turn left onto a one-way street?", "id": "Kenapa coba GPS-nya nyuruh belok kiri ke jalan satu arah gini?" },
+      { "speaker": "B", "en": "Haha, yeah, maps has been completely losing its mind downtown lately.", "id": "Haha, iya nih, peta online belakangan lagi ngaco banget di pusat kota." },
+      { "speaker": "A", "en": "Right? Good thing I actually know this neighborhood.", "id": "Iya kan? Untung aja aku hafal daerah sini." }
+    ],
+    "keyPhrase": "losing its mind",
+    "keyMeaningId": "ngaco / error parah"
+  },
+  {
+    "id": "quick-10-48",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Asking a security guard how to get back to the main street from a mall exit",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi! I walked out the back of the mall and I'm totally turned around—how do I get back to Broadway?", "id": "Permisi, Pak! Saya keluar lewat pintu belakang mal terus malah bingung arah—jalan balik ke Broadway lewat mana ya?" },
+      { "speaker": "B", "en": "Easy—just follow the sidewalk past the parking garage, take a left, and you'll hit Broadway right at the light.", "id": "Gampang—ikutin trotoar lewat gedung parkir, belok kiri, nanti langsung ketemu Broadway di lampu merah." },
+      { "speaker": "A", "en": "Oh, gotcha! I went completely the opposite way. Thanks!", "id": "Oh gitu! Pantes tadi saya malah ke arah kebalikannya. Makasih, Pak!" }
+    ],
+    "keyPhrase": "totally turned around",
+    "keyMeaningId": "bingung arah / kesasar"
+  },
+  {
+    "id": "quick-10-49",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Driver reminding you to check for cyclists before opening the door",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, watch out before you swing the door open—there's a bike lane right next to us.", "id": "Eh, hati-hati sebelum buka pintu—persis di sebelah kita ada jalur sepeda." },
+      { "speaker": "B", "en": "Oh! Good catch, I didn't even look over my shoulder.", "id": "Oh! Untung diingetin, tadi nggak nengok ke belakang dulu." },
+      { "speaker": "A", "en": "Yeah, those e-bikes fly by pretty fast. Okay, you're clear now!", "id": "Iya, sepeda listrik lewatnya kenceng banget soalnya. Oke, sekarang udah aman!" }
+    ],
+    "keyPhrase": "good catch",
+    "keyMeaningId": "untung ketangkep / untung diingetin"
+  },
+  {
+    "id": "quick-10-50",
+    "category": "Rideshares, Transit & Directions",
+    "situation": "Wrapping up a smooth rideshare ride in nasty weather",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Alright, right under the awning here so you don't get soaked.", "id": "Oke, pas di bawah kanopi sini ya biar kamu nggak kehujanan." },
+      { "speaker": "B", "en": "You're a lifesaver, seriously. Thanks for getting me here in one piece!", "id": "Baik banget sih, seriusan. Makasih udah nganterin dengan selamat!" },
+      { "speaker": "A", "en": "Anytime! Stay dry out there.", "id": "Sama-sama! Hati-hati jangan sampai kehujanan." }
+    ],
+    "keyPhrase": "get [someone] here in one piece",
+    "keyMeaningId": "nganterin [seseorang] sampai tujuan dengan selamat"
+  }
+]

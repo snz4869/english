@@ -1,0 +1,656 @@
+[
+  {
+    "id": "quick-01-01",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Bumping into a coworker near the elevator",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Surviving Monday so far?", "id": "Hei! Masih kuat ngadepin hari Senin sejauh ini?" },
+      { "speaker": "B", "en": "Barely, honestly. Running purely on iced coffee right now.", "id": "Nyaris nggak kuat jujur. Ini jalan cuma modal es kopi doang." },
+      { "speaker": "A", "en": "Haha, same here. Hang in there!", "id": "Haha, sama banget. Semangat ya!" }
+    ],
+    "keyPhrase": "running purely on [X]",
+    "keyMeaningId": "bertahan atau beraktivitas cuma bermodalkan [X]"
+  },
+  {
+    "id": "quick-01-02",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Running into an old friend at the grocery store",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait—Maya? No way! How've you been?", "id": "Eh bentar—Maya? Seriusan ini? Gimana kabarnya?" },
+      { "speaker": "B", "en": "Oh my god, hi! It's been ages! I'm good, just crazy busy with work.", "id": "Ya ampun, hai! Lama banget nggak ketemu! Aku baik, cuma lagi sibuk gila sama kerjaan." },
+      { "speaker": "A", "en": "Tell me about it. We seriously gotta catch up properly soon.", "id": "Tau banget rasanya. Kita beneran harus ngobrol santai lagi nih kapan-kapan." },
+      { "speaker": "B", "en": "For sure! Text me when you're free this week.", "id": "Pasti! Chat aku aja pas kamu kosong minggu ini." }
+    ],
+    "keyPhrase": "it's been ages",
+    "keyMeaningId": "udah lama banget nggak ketemu"
+  },
+  {
+    "id": "quick-01-03",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Greeting a neighbor while taking out the trash",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Morning! Gorgeous day out, isn't it?", "id": "Pagi! Cuacanya cerah banget ya hari ini?" },
+      { "speaker": "B", "en": "Right? Finally feels like we can breathe a little.", "id": "Iya kan? Akhirnya kerasa agak lega juga udaranya." },
+      { "speaker": "A", "en": "Totally. Anyway, have a good one!", "id": "Banget. Ya udah, selamat beraktivitas ya!" }
+    ],
+    "keyPhrase": "have a good one",
+    "keyMeaningId": "semoga harimu menyenangkan / selamat beraktivitas"
+  },
+  {
+    "id": "quick-01-04",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Catching a teammate on a video call before everyone else joins",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, Sam. How's your morning going?", "id": "Hei, Sam. Gimana paginya sejauh ini?" },
+      { "speaker": "B", "en": "Pretty chill so far, just trying to wake up. You?", "id": "Lumayan santai sih, cuma masih ngumpulin nyawa. Kamu gimana?" },
+      { "speaker": "A", "en": "Same, honestly. Back-to-back calls all afternoon though.", "id": "Sama, jujur. Tapi nanti siang meeting maraton terus nih." }
+    ],
+    "keyPhrase": "back-to-back calls",
+    "keyMeaningId": "panggilan atau meeting beruntun tanpa jeda"
+  },
+  {
+    "id": "quick-01-05",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Passing a classmate in the hallway between classes",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Yo, what's up? Heading to stats?", "id": "Yo, apa kabar? Mau masuk kelas statistik?" },
+      { "speaker": "B", "en": "Yep, trying not to be late again. How'd your quiz go?", "id": "Iya nih, berusaha biar nggak telat lagi. Kuis kamu tadi gimana?" },
+      { "speaker": "A", "en": "Eh, could've been worse! Catch you after class.", "id": "Yah, lumayan lah nggak parah-parah amat! Ketemu lagi habis kelas ya." }
+    ],
+    "keyPhrase": "could've been worse",
+    "keyMeaningId": "masih mending / untungnya nggak lebih parah dari itu"
+  },
+  {
+    "id": "quick-01-06",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Saying hi to a regular barista on a rainy morning",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey there! Rough commute with all this rain?", "id": "Hei! Perjalanannya agak ribet ya gara-gara hujan gini?" },
+      { "speaker": "B", "en": "Oh, soaked to the bone getting here. The usual?", "id": "Wah, basah kuyup pas ke sini. Pesan yang kayak biasa?" },
+      { "speaker": "A", "en": "You know it. Make it extra hot today, please.", "id": "Tau aja deh. Hari ini dibikin ekstra panas ya." }
+    ],
+    "keyPhrase": "the usual",
+    "keyMeaningId": "pesanan yang biasa / langganan"
+  },
+  {
+    "id": "quick-01-07",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Bumping into a friend's sibling at a coffee shop",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, Leo! Fancy seeing you here.", "id": "Hei, Leo! Kebetulan banget ketemu di sini." },
+      { "speaker": "B", "en": "Oh hey! Yeah, I live right down the block now. How's everything?", "id": "Eh hai! Iya, sekarang aku ngekos di ujung jalan ini. Gimana kabarnya?" },
+      { "speaker": "A", "en": "Can't complain! Say hi to your sister for me.", "id": "Lancar-lancar aja! Salam buat kakakmu ya." }
+    ],
+    "keyPhrase": "fancy seeing you here",
+    "keyMeaningId": "kebetulan banget ketemu kamu di sini"
+  },
+  {
+    "id": "quick-01-08",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Checking in with a friend who just got back from vacation",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Look who's back! How was Bali?", "id": "Cie yang udah balik! Gimana kemarin di Bali?" },
+      { "speaker": "B", "en": "Unreal, honestly. Already having post-vacation blues though.", "id": "Keren parah jujur. Tapi udah langsung galau balik kerja lagi nih." },
+      { "speaker": "A", "en": "Oof, reality hits hard. Welcome back anyway!", "id": "Aduh, kenyataan emang pahit. Selamat datang kembali deh!" }
+    ],
+    "keyPhrase": "reality hits hard",
+    "keyMeaningId": "kenyataan langsung kerasa berat"
+  },
+  {
+    "id": "quick-01-09",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Running into a former coworker at the train station",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Dan? Thought that was you! What've you been up to?", "id": "Dan? Kirain salah liat tadi! Lagi sibuk apa sekarang?" },
+      { "speaker": "B", "en": "Hey! Not much, just grinding away at the new place. You still at the agency?", "id": "Hei! Biasa aja sih, lagi kerja keras di kantor baru. Kamu masih di agensi?" },
+      { "speaker": "A", "en": "Yeah, still hanging in there. Oh, that's my train—let's grab lunch sometime!", "id": "Iya, masih bertahan. Eh, keretaku udah datang—kapan-kapan makan siang bareng yuk!" }
+    ],
+    "keyPhrase": "what've you been up to?",
+    "keyMeaningId": "belakangan ini lagi sibuk atau ngapain aja?"
+  },
+  {
+    "id": "quick-01-10",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Greeting a gym buddy while refilling water bottles",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey man, killing it today?", "id": "Hei bro, lagi ngegas latihannya hari ini?" },
+      { "speaker": "B", "en": "Trying to! Leg day's no joke. How's your week looking?", "id": "Lagi nyoba nih! Hari latihan kaki nggak main-main beratnya. Minggu ini gimana?" },
+      { "speaker": "A", "en": "Pretty packed, so I'm sneaking in workouts whenever I can.", "id": "Lumayan padat, jadi curi-curi waktu buat olahraga pas sempet aja." }
+    ],
+    "keyPhrase": "killing it",
+    "keyMeaningId": "tampil oke banget / sukses berat ngerjain sesuatu"
+  },
+  {
+    "id": "quick-01-11",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Checking in on a friend who has been quiet in the group chat",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey stranger! You've been MIA all week—everything good?", "id": "Hei orang sibuk! Semingguan ini ngilang aja—aman semua?" },
+      { "speaker": "B", "en": "Haha sorry, I've been buried under deadlines. Slowly coming back to life.", "id": "Haha maaf, lagi ketimbun deadline banget. Pelan-pelan baru bernapas lagi nih." },
+      { "speaker": "A", "en": "Gotcha. Just checking in—don't forget to take a breather!", "id": "Paham. Cuma ngecek aja—jangan lupa istirahat bentar ya!" }
+    ],
+    "keyPhrase": "been MIA",
+    "keyMeaningId": "ngilang / nggak ada kabarnya"
+  },
+  {
+    "id": "quick-01-12",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Bumping into a neighbor while walking the dog",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, how's it going? Someone's got a lot of energy today!", "id": "Hei, gimana kabarnya? Ada yang lagi aktif banget nih hari ini!" },
+      { "speaker": "B", "en": "Oh, tell me about it. He's been pulling me down the street all morning.", "id": "Duh, jangan ditanya. Dari tadi pagi dia narik-narik terus di jalan." },
+      { "speaker": "A", "en": "Haha, keeps you on your toes though! Enjoy the walk.", "id": "Haha, tapi bikin kamu tetap sigap kan! Selamat jalan-jalan ya." }
+    ],
+    "keyPhrase": "keeps you on your toes",
+    "keyMeaningId": "bikin tetap sigap dan nggak lengah"
+  },
+  {
+    "id": "quick-01-13",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Greeting a colleague in the office kitchen at lunchtime",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Taking a breather finally?", "id": "Hei! Akhirnya istirahat juga?" },
+      { "speaker": "B", "en": "Yeah, my brain's completely fried. How's your project moving along?", "id": "Iya, otakku udah ngebul banget. Proyek kamu jalan lancar?" },
+      { "speaker": "A", "en": "Getting there, bit by bit. That smells amazing, by the way!", "id": "Pelan-pelan mulai kelihatan hasilnya. Ngomong-ngomong, makananmu wangi banget!" }
+    ],
+    "keyPhrase": "my brain's completely fried",
+    "keyMeaningId": "otak udah capek banget / ngebul"
+  },
+  {
+    "id": "quick-01-14",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Running into a college friend at a weekend farmers market",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait a second—is that Nina?! What are the odds!", "id": "Bentar dulu—ini Nina bukan sih?! Kok bisa kebetulan banget!" },
+      { "speaker": "B", "en": "Oh hey!! I didn't even recognize you with sunglasses on! How's life?", "id": "Eh hai!! Nggak ngeh tadi gara-gara kamu pakai kacamata hitam! Gimana hidup sekarang?" },
+      { "speaker": "A", "en": "Pretty sweet, honestly. Moved back to town last month!", "id": "Asyik banget jujur. Bulan lalu baru pindah balik ke kota ini!" },
+      { "speaker": "B", "en": "No way! We definitely need a coffee date soon.", "id": "Serius?! Kita wajib ngopi bareng nih sebentar lagi." }
+    ],
+    "keyPhrase": "what are the odds!",
+    "keyMeaningId": "kebetulan banget! / nggak nyangka bisa ketemu"
+  },
+  {
+    "id": "quick-01-15",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Quick morning check-in with a roommate in the hallway",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Morning. Sleep alright?", "id": "Pagi. Tidurnya nyenyak?" },
+      { "speaker": "B", "en": "Eh, tossed and turned a bit, honestly. You up early?", "id": "Yah, agak kebangun-bangun sih jujur. Kok kamu bangun pagi banget?" },
+      { "speaker": "A", "en": "Early dentist appointment. Coffee's already brewed if you want some!", "id": "Ada janji dokter gigi pagi. Kopinya udah aku seduh tuh kalau mau!" }
+    ],
+    "keyPhrase": "tossed and turned",
+    "keyMeaningId": "tidurnya gelisah / bolak-balik nggak nyenyak"
+  },
+  {
+    "id": "quick-01-16",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Bumping into a friend outside a movie theater",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Just getting out of a movie?", "id": "Hei! Baru keluar dari bioskop ya?" },
+      { "speaker": "B", "en": "Yeah, caught the matinee. How've things been with you?", "id": "Iya, nonton yang jam siang. Kamu gimana kabarnya?" },
+      { "speaker": "A", "en": "Same old, same old. Was it any good, or should I skip it?", "id": "Gitu-gitu aja sih. Filmnya bagus nggak, atau skip aja?" },
+      { "speaker": "B", "en": "Honestly, wait till it's streaming.", "id": "Jujur ya, tunggu masuk streaming aja deh." }
+    ],
+    "keyPhrase": "same old, same old",
+    "keyMeaningId": "biasa aja, nggak ada yang baru / gitu-gitu aja"
+  },
+  {
+    "id": "quick-01-17",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Saying hi to a neighbor waiting for a ride outside",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Heading out somewhere fun?", "id": "Hei! Mau pergi ke tempat seru nih?" },
+      { "speaker": "B", "en": "I wish—just running errands across town. How's your weekend looking?", "id": "Maunya sih—cuma mau beresin urusan di seberang kota. Akhir pekanmu gimana?" },
+      { "speaker": "A", "en": "Zero plans, and I couldn't be happier about it.", "id": "Nggak ada rencana sama sekali, dan aku senang banget soal itu." }
+    ],
+    "keyPhrase": "running errands",
+    "keyMeaningId": "ngurus keperluan / belanja kebutuhan sehari-hari"
+  },
+  {
+    "id": "quick-01-18",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Checking in with a friend who recently started a new job",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey! How's the new gig treating you so far?", "id": "Hei! Gimana kerjaan barunya sejauh ini?" },
+      { "speaker": "B", "en": "Honestly, it's a lot to take in, but everyone's super nice.", "id": "Jujur masih banyak yang harus dipelajari, tapi orang-orangnya baik banget." },
+      { "speaker": "A", "en": "That's huge. Give it a couple weeks—you'll get the hang of it.", "id": "Itu penting banget sih. Tunggu dua mingguan lagi pasti udah kebiasa." }
+    ],
+    "keyPhrase": "get the hang of it",
+    "keyMeaningId": "mulai terbiasa dan paham cara kerjanya"
+  },
+  {
+    "id": "quick-01-19",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Running into a cousin at a big family gathering",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Look who actually made it! Thought you were stuck at work!", "id": "Wah yang akhirnya datang juga! Kirain masih kejebak kerjaan!" },
+      { "speaker": "B", "en": "I almost didn't, trust me. How's everyone holding up?", "id": "Tadinya hampir nggak jadi, percaya deh. Di dalem pada aman semua?" },
+      { "speaker": "A", "en": "Loud as ever. Grab a plate before the good stuff's gone!", "id": "Rame kayak biasa. Buruan ambil piring sebelum makanan enaknya habis!" }
+    ],
+    "keyPhrase": "made it",
+    "keyMeaningId": "berhasil datang / nyampe juga"
+  },
+  {
+    "id": "quick-01-20",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Passing a coworker leaving the office late",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Still here? You're making the rest of us look bad!", "id": "Masih di kantor? Bikin yang lain kelihatan kurang rajin nih!" },
+      { "speaker": "B", "en": "Haha, don't remind me—just wrapping up one last email. You heading out?", "id": "Haha, jangan diingetin—tinggal beresin satu email terakhir. Kamu mau pulang?" },
+      { "speaker": "A", "en": "Yep, calling it a day. Don't stay too late!", "id": "Iya, udah cukup buat hari ini. Jangan kemaleman ya!" }
+    ],
+    "keyPhrase": "calling it a day",
+    "keyMeaningId": "menyudahi kerjaan untuk hari ini"
+  },
+  {
+    "id": "quick-01-21",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Bumping into an acquaintance at the pharmacy",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh, hey! Hope you're not coming down with something.", "id": "Eh, hai! Semoga bukan lagi nggak enak badan ya." },
+      { "speaker": "B", "en": "Nah, just allergies acting up again. How's your family doing?", "id": "Nggak kok, cuma alerginya kambuh lagi. Keluargamu sehat semua?" },
+      { "speaker": "A", "en": "Doing great, thanks! Feel better soon with that.", "id": "Sehat semua, makasih! Cepet enakan ya alerginya." }
+    ],
+    "keyPhrase": "coming down with something",
+    "keyMeaningId": "mulai sakit / ketularan sakit"
+  },
+  {
+    "id": "quick-01-22",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Quick catch-up opener when answering a friend's phone call",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, what's going on? Everything alright?", "id": "Hei, ada apa nih? Aman kan?" },
+      { "speaker": "B", "en": "Yeah, all good! Just figured I'd check in since I had a minute.", "id": "Iya, aman kok! Cuma kepikiran nelpon aja mumpung lagi senggang." },
+      { "speaker": "A", "en": "Aw, glad you did! I'm actually just making dinner—how's your week been?", "id": "Wah, seneng banget ditelpon! Aku lagi masak makan malam nih—minggumu gimana?" }
+    ],
+    "keyPhrase": "figured I'd check in",
+    "keyMeaningId": "kepikiran buat ngecek kabar"
+  },
+  {
+    "id": "quick-01-23",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Greeting a friend who just walked into a house party",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey, you made it! Come on in, grab a drink!", "id": "Hei, nyampe juga! Ayo masuk, ambil minum dulu!" },
+      { "speaker": "B", "en": "Sorry I'm fashionably late—traffic was a nightmare. Good turnout!", "id": "Maaf telat dikit—macetnya parah banget. Rame juga ya!" },
+      { "speaker": "A", "en": "Right? Half the crew's out on the patio. Let's go say hi.", "id": "Iya kan? Setengah geng lagi nongkrong di teras belakang. Yuk samperin." }
+    ],
+    "keyPhrase": "fashionably late",
+    "keyMeaningId": "telat dikit dengan gaya (bercanda saat datang telat)"
+  },
+  {
+    "id": "quick-01-24",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Running into a former classmate on the bus",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, mind if I sit? Wait—Alex, right?", "id": "Hei, boleh duduk sini? Bentar—Alex ya?" },
+      { "speaker": "B", "en": "Oh, hey! Yeah! Good memory. Still living over on the east side?", "id": "Eh, hai! Iya! Tajem juga ingatanmu. Masih tinggal di daerah timur?" },
+      { "speaker": "A", "en": "Moved closer to downtown last year, actually. How's life treating you?", "id": "Tahun lalu pindah lebih deket ke pusat kota sih. Gimana kabar sekarang?" }
+    ],
+    "keyPhrase": "how's life treating you?",
+    "keyMeaningId": "gimana kabar dan keadaan hidupmu sekarang?"
+  },
+  {
+    "id": "quick-01-25",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Checking in with a stressed friend during finals week",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey, how's your sanity holding up this week?", "id": "Hei, masih waras kan minggu ini?" },
+      { "speaker": "B", "en": "Hanging by a thread, honestly. Two papers down, one to go.", "id": "Tinggal sehelai benang jujur. Dua tugas udah beres, tinggal satu lagi." },
+      { "speaker": "A", "en": "You're almost at the finish line! Let me know when you're free to celebrate.", "id": "Udah mau garis finis tuh! Kabarin ya kalau udah kelar biar kita rayain." }
+    ],
+    "keyPhrase": "hanging by a thread",
+    "keyMeaningId": "nyaris nggak kuat lagi / di ujung tanduk"
+  },
+  {
+    "id": "quick-01-26",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Bumping into a neighbor at the apartment mailroom",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Looks like you hit the Amazon jackpot today.", "id": "Hei! Kayaknya hari ini panen paket belanja online nih." },
+      { "speaker": "B", "en": "Haha, don't judge me—half of this is cat food. How's your week going?", "id": "Haha, jangan dihakimi dulu—setengahnya makanan kucing kok. Minggumu gimana?" },
+      { "speaker": "A", "en": "Dragging a bit, honestly, just ready for Friday.", "id": "Agak berasa lambat sih jujur, udah pengen cepet Jumat aja." }
+    ],
+    "keyPhrase": "dragging a bit",
+    "keyMeaningId": "terasa lambat atau melelahkan"
+  },
+  {
+    "id": "quick-01-27",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Greeting a friend who's clearly dressed up for something",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, look at you! What's the occasion?", "id": "Wih, rapi amat! Ada acara apaan nih?" },
+      { "speaker": "B", "en": "Just an anniversary dinner! Kinda rushing to make our reservation.", "id": "Cuma makan malam anniversary! Agak buru-buru biar nggak telat reservasinya." },
+      { "speaker": "A", "en": "Oh nice, go have a blast! We'll catch up later.", "id": "Wah mantap, selamat bersenang-senang ya! Nanti ngobrol lagi." }
+    ],
+    "keyPhrase": "what's the occasion?",
+    "keyMeaningId": "dalam rangka apa nih? / ada acara spesial apa?"
+  },
+  {
+    "id": "quick-01-28",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Running into a regular face at the laundromat",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey again! Sunday laundry club?", "id": "Ketemu lagi nih! Klub nyuci hari Minggu?" },
+      { "speaker": "B", "en": "You know it. Put it off all week, so here I am. How was your weekend?", "id": "Tau aja. Ditunda-tunda semingguan, akhirnya ke sini juga. Akhir pekanmu gimana?" },
+      { "speaker": "A", "en": "Pretty laid-back, mostly just caught up on sleep.", "id": "Santai banget, kebanyakan cuma balas dendam tidur aja." }
+    ],
+    "keyPhrase": "put it off",
+    "keyMeaningId": "nunda-nunda ngerjain sesuatu"
+  },
+  {
+    "id": "quick-01-29",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Checking in on a sick coworker who just returned to the office",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, good to have you back! Feeling any better?", "id": "Hei, seneng liat kamu masuk lagi! Udah enakan sekarang?" },
+      { "speaker": "B", "en": "Much better, thanks. Still got a tiny cough, but I'm getting there.", "id": "Udah jauh lebih baik, makasih. Masih agak batuk dikit sih, tapi udah lumayan." },
+      { "speaker": "A", "en": "Glad to hear it. Take it easy today, alright?", "id": "Syukur deh. Jangan terlalu diporsir ya hari ini." }
+    ],
+    "keyPhrase": "take it easy",
+    "keyMeaningId": "santai aja / jangan terlalu dipaksain"
+  },
+  {
+    "id": "quick-01-30",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Bumping into a friend in the airport security line",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait—no way! Where are you flying off to?", "id": "Bentar—seriusan nih?! Mau terbang ke mana kamu?" },
+      { "speaker": "B", "en": "Heading to Chicago for a wedding! What about you?", "id": "Ke Chicago buat kondangan! Kamu mau ke mana?" },
+      { "speaker": "A", "en": "Work conference in Austin, sadly. Safe travels, man!", "id": "Konferensi kerjaan di Austin, sedih deh. Hati-hati di jalan ya!" }
+    ],
+    "keyPhrase": "flying off to",
+    "keyMeaningId": "terbang / berangkat naik pesawat ke"
+  },
+  {
+    "id": "quick-01-31",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Quick Monday morning greeting with a desk neighbor at work",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Morning! Do anything fun over the weekend?", "id": "Pagi! Kemarin akhir pekan ada kegiatan seru nggak?" },
+      { "speaker": "B", "en": "Tried that new ramen spot downtown—worth the hype! How about you?", "id": "Nyobain tempat ramen baru di pusat kota—ternyata emang seenak itu! Kamu gimana?" },
+      { "speaker": "A", "en": "Mostly binge-watched a show and ordered takeout. Zero regrets.", "id": "Kebanyakan maraton nonton serial sama pesan makan. Nggak nyesel sama sekali." }
+    ],
+    "keyPhrase": "worth the hype",
+    "keyMeaningId": "emang sebagus yang diomongin orang"
+  },
+  {
+    "id": "quick-01-32",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Running into an old high school friend at the mall",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Long time no see! You look great!", "id": "Hei! Lama banget nggak ketemu! Makin kece aja nih!" },
+      { "speaker": "B", "en": "Aw, thanks! So good running into you—how long's it been, like three years?", "id": "Makasih loh! Seneng banget ketemu—udah berapa lama ya, tiga tahunan?" },
+      { "speaker": "A", "en": "Easily! Let's swap numbers before we lose touch again.", "id": "Lebih malah kayaknya! Tukeran nomor yuk biar nggak putus kontak lagi." }
+    ],
+    "keyPhrase": "lose touch",
+    "keyMeaningId": "putus kontak / nggak saling ngabarin lagi"
+  },
+  {
+    "id": "quick-01-33",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Checking in with a friend right before the weekend starts",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Happy Friday! Got any big plans tonight?", "id": "Selamat hari Jumat! Ada rencana seru malam ini?" },
+      { "speaker": "B", "en": "Honestly, couch, sweatpants, and a giant pizza. You?", "id": "Jujur, rebahan di sofa, pakai celana santai, sama pizza gede. Kamu?" },
+      { "speaker": "A", "en": "Sounds like heaven. Might steal that plan, honestly.", "id": "Kedengerannya nikmat banget. Kayaknya bakal ikut ide itu deh." }
+    ],
+    "keyPhrase": "sounds like heaven",
+    "keyMeaningId": "kedengerannya enak atau nikmat banget"
+  },
+  {
+    "id": "quick-01-34",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Bumping into a friend while waiting for takeout",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Too lazy to cook tonight too?", "id": "Hei! Lagi males masak juga malam ini?" },
+      { "speaker": "B", "en": "Guilty as charged! Long day at the office. How's everything with you?", "id": "Ketahuan deh! Capek banget seharian di kantor. Kamu gimana kabarnya?" },
+      { "speaker": "A", "en": "Pretty solid! Oh, looks like your order's up—enjoy!", "id": "Aman lancar! Eh, kayaknya pesananmu udah jadi tuh—selamat makan!" }
+    ],
+    "keyPhrase": "guilty as charged",
+    "keyMeaningId": "iya bener banget / ngaku deh kalau emang gitu"
+  },
+  {
+    "id": "quick-01-35",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Greeting a friend who looks exhausted after a long week",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey, you okay? You look wiped out.", "id": "Hei, kamu nggak apa-apa? Kelihatan capek banget." },
+      { "speaker": "B", "en": "Yeah, I'm alright, just running on fumes after this week.", "id": "Iya aman kok, cuma tenaganya udah hampir habis aja minggu ini." },
+      { "speaker": "A", "en": "I hear you. Go crash early tonight, okay?", "id": "Ngerti banget. Malam ini langsung tidur cepet ya, oke?" }
+    ],
+    "keyPhrase": "running on fumes",
+    "keyMeaningId": "udah bener-bener kehabisan tenaga tapi masih jalan"
+  },
+  {
+    "id": "quick-01-36",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Running into a neighbor in the parking garage",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Just getting home now?", "id": "Hei! Baru nyampe rumah sekarang?" },
+      { "speaker": "B", "en": "Yep, finally. Traffic on the highway was brutal. How's your evening?", "id": "Iya, akhirnya nyampe. Macet di tol tadi parah banget. Malammu gimana?" },
+      { "speaker": "A", "en": "Quiet so far! Have a relaxing night.", "id": "Tenang sih sejauh ini! Selamat istirahat malam ini ya." }
+    ],
+    "keyPhrase": "traffic was brutal",
+    "keyMeaningId": "macetnya parah banget"
+  },
+  {
+    "id": "quick-01-37",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Quick catch-up with a friend you haven't texted in months",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Randomly thought of you today—how's everything going?", "id": "Hei! Tiba-tiba keinget kamu hari ini—gimana kabarnya semua?" },
+      { "speaker": "B", "en": "Aw, hey! Things are actually going really well! Just got promoted last month.", "id": "Wah, hai! Baik banget sih sekarang! Bulan lalu baru dapet promosi." },
+      { "speaker": "A", "en": "Shut up, congrats!! That's amazing news!", "id": "Seriusan, selamat ya!! Kabar keren banget tuh!" },
+      { "speaker": "B", "en": "Thanks!! Tell me what's new on your end too.", "id": "Makasih!! Cerita juga dong ada kabar baru apa dari kamu." }
+    ],
+    "keyPhrase": "what's new on your end?",
+    "keyMeaningId": "ada perkembangan atau kabar baru apa dari pihakmu?"
+  },
+  {
+    "id": "quick-01-38",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Bumping into a coworker at a nearby sandwich shop",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Escaping the desk for a few minutes?", "id": "Hei! Kabur bentar dari meja kerja nih?" },
+      { "speaker": "B", "en": "Had to—if I stared at that spreadsheet any longer I'd lose it.", "id": "Harus—kalau mantengin spreadsheet lebih lama lagi bisa stres aku." },
+      { "speaker": "A", "en": "Haha, fair enough. Wanna grab a table together?", "id": "Haha, masuk akal sih. Mau duduk bareng?" }
+    ],
+    "keyPhrase": "fair enough",
+    "keyMeaningId": "masuk akal juga / wajar sih"
+  },
+  {
+    "id": "quick-01-39",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Greeting a friend arriving slightly late to brunch",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "There she is! Everything good?", "id": "Nah ini dia orangnya! Aman semua?" },
+      { "speaker": "B", "en": "So sorry, couldn't find parking anywhere! Have you guys been waiting long?", "id": "Maaf banget, nggak dapet-dapet parkir tadi! Kalian udah nunggu lama?" },
+      { "speaker": "A", "en": "No worries at all, we just ordered coffee. Sit down!", "id": "Santai aja, kita juga baru pesan kopi. Sini duduk!" }
+    ],
+    "keyPhrase": "no worries at all",
+    "keyMeaningId": "nggak masalah sama sekali / santai aja"
+  },
+  {
+    "id": "quick-01-40",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Checking in with a friend who recently moved apartments",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey! All settled into the new place yet?", "id": "Hei! Udah beres berbenah di tempat baru?" },
+      { "speaker": "B", "en": "Mostly! Still living out of a couple boxes, though.", "id": "Sebagian besar udah! Tapi masih ada beberapa kardus yang belum dibongkar." },
+      { "speaker": "A", "en": "Classic! Let me know when you're ready for visitors.", "id": "Klasik banget! Kabarin ya kalau udah siap nerima tamu." }
+    ],
+    "keyPhrase": "all settled in",
+    "keyMeaningId": "udah beres nata dan nyaman di tempat baru"
+  },
+  {
+    "id": "quick-01-41",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Running into a familiar face at the dentist's waiting room",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Funny meeting you at the dentist of all places.", "id": "Hei! Lucu juga ketemunya malah di ruang tunggu dokter gigi." },
+      { "speaker": "B", "en": "Right? Not my favorite hangout spot. Just a routine cleaning?", "id": "Iya kan? Bukan tempat nongkrong favorit sih. Cuma bersihin karang gigi rutin?" },
+      { "speaker": "A", "en": "Yeah, fingers crossed no cavities this time!", "id": "Iya, semoga aja nggak ada gigi berlubang kali ini!" }
+    ],
+    "keyPhrase": "fingers crossed",
+    "keyMeaningId": "semoga aja / doain aja berhasil"
+  },
+  {
+    "id": "quick-01-42",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Saying hi to a colleague who logged onto a morning meeting first",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Morning, Priya! You're bright and early today.", "id": "Pagi, Priya! Rajin banget udah masuk duluan hari ini." },
+      { "speaker": "B", "en": "Hey! Trying to get ahead of things before the chaos starts. How are you?", "id": "Hei! Nyoba nyicil biar nggak keteteran pas mulai rame. Kamu gimana?" },
+      { "speaker": "A", "en": "Doing pretty good—just glad it's already Wednesday.", "id": "Lumayan oke—seneng aja udah hari Rabu nih." }
+    ],
+    "keyPhrase": "bright and early",
+    "keyMeaningId": "pagi-pagi sekali dan udah siap"
+  },
+  {
+    "id": "quick-01-43",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Bumping into a friend browsing at a bookstore",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Picking out something good?", "id": "Hei! Lagi nyari bacaan bagus nih?" },
+      { "speaker": "B", "en": "Trying to! Can't decide between a thriller or something light. How've you been?", "id": "Lagi milih-milih! Bingung mau ambil thriller atau yang ringan. Kabarmu gimana?" },
+      { "speaker": "A", "en": "Good, just killing some time before meeting my sister.", "id": "Baik, cuma lagi ngabisin waktu aja sebelum ketemu adikku." }
+    ],
+    "keyPhrase": "killing some time",
+    "keyMeaningId": "ngabisin waktu sambil nunggu sesuatu"
+  },
+  {
+    "id": "quick-01-44",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Quick midweek vibe check with a close friend",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Yo, midweek check-in—how are we feeling?", "id": "Yo, cek ombak tengah minggu—gimana nih kondisinya?" },
+      { "speaker": "B", "en": "Honestly? Ready to fast-forward to Saturday already.", "id": "Jujur? Udah pengen langsung loncat ke hari Sabtu aja." },
+      { "speaker": "A", "en": "Haha, mood. Hang in there, almost halfway through!", "id": "Haha, relate banget. Tahan dikit lagi, udah mau lewat setengah minggu!" }
+    ],
+    "keyPhrase": "fast-forward to [X]",
+    "keyMeaningId": "langsung loncat/cepet sampai ke [X]"
+  },
+  {
+    "id": "quick-01-45",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Running into a neighbor on an early morning jog",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Morning! Out for a run already?", "id": "Pagi! Udah lari pagi aja nih?" },
+      { "speaker": "B", "en": "Yup, trying to beat the heat! You out walking or heading to work?", "id": "Iya, mumpung belum panas banget! Kamu lagi jalan santai atau mau berangkat kerja?" },
+      { "speaker": "A", "en": "Just grabbing breakfast down the street. Keep it up!", "id": "Cuma mau beli sarapan di ujung jalan. Semangat larinya!" }
+    ],
+    "keyPhrase": "beat the heat",
+    "keyMeaningId": "beraktivitas sebelum cuaca terlanjur panas"
+  },
+  {
+    "id": "quick-01-46",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Greeting a friend who just got a fresh haircut",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Wait—did you cut your hair? Looks awesome!", "id": "Hei! Eh—kamu potong rambut ya? Keren banget!" },
+      { "speaker": "B", "en": "Thanks!! Yeah, finally chopped it off yesterday. Feels so much lighter.", "id": "Makasih!! Iya, akhirnya dipotong pendek kemarin. Rasanya enteng banget." },
+      { "speaker": "A", "en": "Seriously suits you! How's the rest of your week going?", "id": "Cocok banget di kamu! Minggumu gimana selain itu?" }
+    ],
+    "keyPhrase": "seriously suits you",
+    "keyMeaningId": "cocok banget sama kamu"
+  },
+  {
+    "id": "quick-01-47",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Bumping into a former intern downtown",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, Marco! Good seeing you—how's senior year going?", "id": "Hei, Marco! Seneng ketemu kamu—gimana kuliah tingkat akhirnya?" },
+      { "speaker": "B", "en": "Hey! Busy as heck with my thesis, but I'm surviving. How's the team doing?", "id": "Hei! Sibuk banget sama skripsi, tapi masih aman kok. Tim kantor gimana?" },
+      { "speaker": "A", "en": "Same chaos, different day! Good luck wrapping everything up.", "id": "Sama aja ributnya tiap hari! Semangat ya ngeberesin skripsinya." }
+    ],
+    "keyPhrase": "same chaos, different day",
+    "keyMeaningId": "kesibukan/keributan yang sama aja tiap hari"
+  },
+  {
+    "id": "quick-01-48",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Checking in with a sleepy roommate on a Sunday morning",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Look who's finally up! Good morning!", "id": "Cie yang akhirnya bangun juga! Selamat pagi!" },
+      { "speaker": "B", "en": "Morning... wait, what time is it?", "id": "Pagi... eh, jam berapa sekarang?" },
+      { "speaker": "A", "en": "Almost noon, sleepyhead. There's toast if you're hungry.", "id": "Hampir jam dua belas siang, tukang tidur. Ada roti panggang tuh kalau laper." }
+    ],
+    "keyPhrase": "sleepyhead",
+    "keyMeaningId": "tukang tidur / orang yang masih ngantuk"
+  },
+  {
+    "id": "quick-01-49",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Running into a friend outside the gym on a Friday evening",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Respect for hitting the gym on a Friday night!", "id": "Salut sih masih nge-gym Jumat malem gini!" },
+      { "speaker": "B", "en": "Haha, gotta earn that weekend burger somehow! How's your Friday?", "id": "Haha, harus cari keringet dulu biar nggak bersalah makan burger! Jumatmu gimana?" },
+      { "speaker": "A", "en": "Just wrapping up a walk. Have a good weekend!", "id": "Baru kelar jalan sore. Selamat berakhir pekan ya!" }
+    ],
+    "keyPhrase": "gotta earn [X]",
+    "keyMeaningId": "harus usaha dulu biar pantas nikmatin [X]"
+  },
+  {
+    "id": "quick-01-50",
+    "category": "Everyday Greetings & Check-Ins",
+    "situation": "Quick catch-up with an acquaintance at a friend's birthday",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Haven't seen you since last summer—how've you been?", "id": "Hei! Nggak ketemu sejak musim panas kemarin—gimana kabarnya?" },
+      { "speaker": "B", "en": "Good! Life's been pretty steady, thankfully. Still working in design?", "id": "Baik! Hidup lagi lumayan stabil, untungnya. Masih kerja di bidang desain?" },
+      { "speaker": "A", "en": "Yep, still at it! Great catching up—let's grab a drink later.", "id": "Iya, masih lanjut! Seneng ngobrol lagi—nanti lanjut minum bareng ya." }
+    ],
+    "keyPhrase": "still at it",
+    "keyMeaningId": "masih lanjut ngejalanin hal yang sama"
+  }
+]

@@ -1,0 +1,658 @@
+[
+  {
+    "id": "quick-03-01",
+    "category": "Restaurants & Food Talk",
+    "situation": "Checking the wait time at a busy dinner spot",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, how long's the wait for a table for two right now?", "id": "Hai, antrean buat meja berdua sekarang berapa lama ya?" },
+      { "speaker": "B", "en": "Looking at about twenty-five minutes, maybe thirty. Wanna put your name down?", "id": "Sekitar dua puluh lima menitan sih, mungkin tiga puluh. Mau masuk daftar tunggu?" },
+      { "speaker": "A", "en": "Yeah, let's do it. We'll just hang out by the bar till it's ready.", "id": "Iya, boleh deh. Kita nongkrong di area bar dulu aja sambil nunggu." }
+    ],
+    "keyPhrase": "put your name down",
+    "keyMeaningId": "mendaftarkan nama (untuk antrean/waiting list)"
+  },
+  {
+    "id": "quick-03-02",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking the host for a booth instead of a regular table",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Any chance we could grab a booth instead of that middle table?", "id": "Kira-kira bisa nggak ya kita pindah ke meja sofa daripada yang di tengah itu?" },
+      { "speaker": "B", "en": "Sure thing! Just give me two minutes to wipe one down for you.", "id": "Bisa banget! Tunggu dua menit ya, saya lap dulu mejanya buat kalian." },
+      { "speaker": "A", "en": "Awesome, no rush at all. Thanks so much!", "id": "Mantap, nggak usah buru-buru kok. Makasih banyak ya!" }
+    ],
+    "keyPhrase": "any chance we could [X]",
+    "keyMeaningId": "kira-kira boleh/bisa nggak kita [X]"
+  },
+  {
+    "id": "quick-03-03",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking the server what's actually good on the menu",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "It's our first time here. What do people usually rave about?", "id": "Ini pertama kalinya kita ke sini. Yang biasanya paling dipuji orang menu apa ya?" },
+      { "speaker": "B", "en": "Hands down the short rib tacos and the garlic noodles. You can't go wrong with either.", "id": "Udah pasti taco iga sama mi bawang putihnya sih. Dua-duanya nggak pernah gagal." },
+      { "speaker": "A", "en": "Ooh, sold. Let's get both to share then.", "id": "Wah, langsung deal. Pesan dua-duanya aja buat sharing kalau gitu." }
+    ],
+    "keyPhrase": "you can't go wrong with [X]",
+    "keyMeaningId": "nggak bakal salah pilih deh kalau pesan [X]"
+  },
+  {
+    "id": "quick-03-04",
+    "category": "Restaurants & Food Talk",
+    "situation": "Checking how spicy a dish actually is before ordering",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Quick question—is the spicy basil chicken like, mild-spicy or melt-your-face-off spicy?", "id": "Tanya dong—ayam kemangi pedasnya itu pedas yang masih aman atau yang bikin kebakar?" },
+      { "speaker": "B", "en": "Honestly, it's got a serious kick. Most people ask for it medium.", "id": "Jujur, itu pedesnya nendang banget sih. Kebanyakan orang minta level sedang aja." },
+      { "speaker": "A", "en": "Good call, let's stick with medium then. My stomach will thank me.", "id": "Untung nanya, level sedang aja deh kalau gitu. Biar perutku aman." }
+    ],
+    "keyPhrase": "got a serious kick",
+    "keyMeaningId": "pedasnya nendang / berasa banget"
+  },
+  {
+    "id": "quick-03-05",
+    "category": "Restaurants & Food Talk",
+    "situation": "Mentioning a peanut allergy when ordering",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Just a heads-up, I'm super allergic to peanuts. Does the stir-fry have any?", "id": "Sekadar info nih, aku alergi berat sama kacang. Tumisannya pakai kacang nggak ya?" },
+      { "speaker": "B", "en": "No peanuts in the sauce, but we do use peanut oil on the grill. Lemme double-check with the kitchen.", "id": "Di sausnya nggak ada sih, tapi kita pakai minyak kacang di panggangan. Bentar ya, aku pastiin ke dapur." },
+      { "speaker": "A", "en": "Yeah, please do. I'd rather be safe than sorry.", "id": "Iya, tolong banget ya. Mending aman daripada kenapa-napa." },
+      { "speaker": "B", "en": "Gotcha, I'll be right back with you.", "id": "Siap, aku balik lagi sebentar ya." }
+    ],
+    "keyPhrase": "just a heads-up",
+    "keyMeaningId": "sekadar ngasih tahu / info di awal"
+  },
+  {
+    "id": "quick-03-06",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking for dressing or sauce on the side",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Could I get the Caesar salad, but with the dressing on the side?", "id": "Bisa pesan Caesar salad, tapi sausnya dipisah aja nggak?" },
+      { "speaker": "B", "en": "Yeah, totally. You want extra croutons too or just normal?", "id": "Bisa dong. Mau tambah crouton juga atau biasa aja?" },
+      { "speaker": "A", "en": "Normal's fine, thanks! I just hate when it gets all soggy.", "id": "Biasa aja, makasih! Aku cuma nggak suka kalau seladanya jadi lembek." }
+    ],
+    "keyPhrase": "on the side",
+    "keyMeaningId": "dipisah (disajikan di wadah terpisah)"
+  },
+  {
+    "id": "quick-03-07",
+    "category": "Restaurants & Food Talk",
+    "situation": "Checking dairy-free milk options at a brunch cafe",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Do you guys carry oat milk by any chance?", "id": "Di sini sedia susu oat nggak ya?" },
+      { "speaker": "B", "en": "Yep, we've got oat and almond. Oat's a dollar extra though.", "id": "Ada kok, kita punya oat sama almond. Tapi susu oat nambah satu dolar ya." },
+      { "speaker": "A", "en": "That's totally fine. I'll do an iced latte with oat milk, please.", "id": "Nggak masalah kok. Aku pesan iced latte pakai susu oat ya." }
+    ],
+    "keyPhrase": "by any chance",
+    "keyMeaningId": "kira-kira ada/bisa nggak ya"
+  },
+  {
+    "id": "quick-03-08",
+    "category": "Restaurants & Food Talk",
+    "situation": "Swapping fries for a side salad",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "The burger comes with fries, right? Can I sub those for a side salad?", "id": "Burgernya udah dapet kentang goreng kan? Bisa diganti salad kecil nggak?" },
+      { "speaker": "B", "en": "You bet. No extra charge for the green salad, or it's two bucks for sweet potato fries.", "id": "Bisa banget. Kalau ganti green salad gratis, kalau sweet potato fries nambah dua dolar." },
+      { "speaker": "A", "en": "Green salad works! Trying to pretend I'm eating healthy today.", "id": "Green salad aja! Lagi pura-pura makan sehat hari ini." }
+    ],
+    "keyPhrase": "sub [X] for [Y]",
+    "keyMeaningId": "menukar/mengganti [X] dengan [Y]"
+  },
+  {
+    "id": "quick-03-09",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking what is actually in today's special",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "What's the catch on the lunch special? It sounds weirdly cheap.", "id": "Promo makan siangnya ada syaratnya nggak sih? Kok kedengarannya murah banget." },
+      { "speaker": "B", "en": "No catch! You just get a smaller bowl of ramen plus two dumplings before two p.m.", "id": "Nggak ada syarat aneh-aneh kok! Cuma porsi ramennya agak kecilan plus dua gyoza kalau pesan sebelum jam dua siang." },
+      { "speaker": "A", "en": "Oh sweet, that's actually plenty for me. I'll take that.", "id": "Oh asyik, segitu malah udah cukup banget buat aku. Aku pesan itu deh." }
+    ],
+    "keyPhrase": "what's the catch?",
+    "keyMeaningId": "apa ada syarat tersembunyinya?"
+  },
+  {
+    "id": "quick-03-10",
+    "category": "Restaurants & Food Talk",
+    "situation": "Clarifying tap water vs bottled water",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Can we start you guys off with still or sparkling water?", "id": "Untuk minum pembukanya mau air mineral biasa atau yang bersoda?" },
+      { "speaker": "B", "en": "Just regular tap water's great for us, thanks.", "id": "Air keran biasa aja buat kita udah cukup kok, makasih." },
+      { "speaker": "A", "en": "Sure, I'll bring a pitcher right over. Want any lemon with that?", "id": "Siap, aku bawain satu teko ya. Mau pakai potongan lemon nggak?" },
+      { "speaker": "B", "en": "Yes please, that'd be awesome.", "id": "Boleh banget, makasih ya." }
+    ],
+    "keyPhrase": "start you off with [X]",
+    "keyMeaningId": "menawarkan [X] sebagai pembuka"
+  },
+  {
+    "id": "quick-03-11",
+    "category": "Restaurants & Food Talk",
+    "situation": "Needing a few more minutes to look at the menu",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Are we ready to order, or still deciding?", "id": "Udah siap pesan, atau masih milih-milih?" },
+      { "speaker": "B", "en": "Ugh, everything looks too good. Could you give us like two more minutes?", "id": "Duh, semuanya kelihatan enak nih. Bisa kasih kita waktu dua menit lagi nggak?" },
+      { "speaker": "A", "en": "Take your time! I'll check on my other table and swing right back.", "id": "Santai aja! Aku cek meja sebelah dulu terus balik lagi ke sini." }
+    ],
+    "keyPhrase": "swing right back",
+    "keyMeaningId": "segera mampir/balik lagi"
+  },
+  {
+    "id": "quick-03-12",
+    "category": "Restaurants & Food Talk",
+    "situation": "Coordinating orders with a friend so you can share",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, what are you eyeing? Let's not get the same thing.", "id": "Eh, kamu lagi ngincer menu apa? Jangan sampai kita pesan yang sama." },
+      { "speaker": "B", "en": "I'm torn between the carbonara and the mushroom risotto.", "id": "Aku galau antara carbonara sama risotto jamur nih." },
+      { "speaker": "A", "en": "Get the risotto! I'm totally getting the pasta, so we can trade halfway.", "id": "Pesan risottonya aja! Aku pasti pesan pasta, jadi nanti kita bisa tukeran setengah." }
+    ],
+    "keyPhrase": "torn between [X] and [Y]",
+    "keyMeaningId": "galau/bimbang milih antara [X] dan [Y]"
+  },
+  {
+    "id": "quick-03-13",
+    "category": "Restaurants & Food Talk",
+    "situation": "Deciding on an appetizer to split with the table",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Should we split some calamari before our mains come out?", "id": "Kita patungan pesan cumi goreng dulu nggak sebelum makanan utama keluar?" },
+      { "speaker": "B", "en": "I'm down, as long as you guys help me finish it. I'm gonna fill up fast.", "id": "Gas aja, asal kalian bantu habisin ya. Aku cepet kenyang soalnya." },
+      { "speaker": "A", "en": "Haha, trust me, we'll inhale it in two minutes.", "id": "Haha, tenang aja, bakal ludes dalam dua menit." }
+    ],
+    "keyPhrase": "fill up fast",
+    "keyMeaningId": "cepat merasa kenyang"
+  },
+  {
+    "id": "quick-03-14",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking the server if a portion is big enough to share",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "How big is the loaded nachos plate? Is it enough for three people?", "id": "Porsi nachos-nya gede nggak ya? Cukup buat bertiga?" },
+      { "speaker": "B", "en": "Oh yeah, it's massive. Unless you're all starving, one plate's plenty to share.", "id": "Oh iya, itu gede banget. Kecuali kalian lagi kelaparan parah, satu porsi udah cukup buat barengan." },
+      { "speaker": "A", "en": "Nice, let's just do one order of that and see how we feel after.", "id": "Sip, pesan satu aja dulu deh, nanti lihat masih muat apa nggak." }
+    ],
+    "keyPhrase": "see how we feel after",
+    "keyMeaningId": "lihat kondisi/perut nanti setelahnya"
+  },
+  {
+    "id": "quick-03-15",
+    "category": "Restaurants & Food Talk",
+    "situation": "First bite reaction when the food is amazing",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Oh my god, try a bite of this brisket. It literally melts in your mouth.", "id": "Ya ampun, cobain deh daging brisket ini. Beneran lumer di mulut." },
+      { "speaker": "B", "en": "Wait, hold on—whoa. Okay, yeah, that's ridiculous. Why is it so good?", "id": "Bentar, coba—wah gila. Oke fix, ini enak kebangetan. Kok bisa seenak ini sih?" },
+      { "speaker": "A", "en": "Right?! I don't even care that it took forty minutes to get a table.", "id": "Kan?! Aku udah nggak peduli lagi tadi nunggu meja empat puluh menit." }
+    ],
+    "keyPhrase": "melts in your mouth",
+    "keyMeaningId": "empuk banget / lumer di mulut"
+  },
+  {
+    "id": "quick-03-16",
+    "category": "Restaurants & Food Talk",
+    "situation": "Underestimating the spice level and regretting it",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, okay, my mouth is straight-up on fire. Pass me the water!", "id": "Waduh, oke, mulutku beneran kebakar nih. Tolong oper airnya!" },
+      { "speaker": "B", "en": "Haha, I told you not to get level five! Water doesn't help, eat some rice.", "id": "Haha, udah dibilangin jangan pesan level lima! Air nggak mempan, makan nasi tuh." },
+      { "speaker": "A", "en": "Don't laugh at me, I'm literally sweating right now.", "id": "Jangan ketawain, aku beneran keringetan nih sekarang." }
+    ],
+    "keyPhrase": "straight-up on fire",
+    "keyMeaningId": "bener-bener kepedesan / kebakar"
+  },
+  {
+    "id": "quick-03-17",
+    "category": "Restaurants & Food Talk",
+    "situation": "Debating whether to send back lukewarm soup",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Is it just me or is this soup kind of lukewarm?", "id": "Perasaanku aja atau supnya emang agak dingin ya?" },
+      { "speaker": "B", "en": "Nah, mine's barely warm too. Should we flag down the server?", "id": "Nggak kok, punyaku juga anget-anget kuku doang. Panggil pelayannya aja nggak?" },
+      { "speaker": "A", "en": "Yeah, I hate making a fuss, but cold soup's a bummer. Let's ask nicely.", "id": "Iya deh, aku males ribet sebenarnya, tapi sup dingin tuh ngeselin. Minta tolong baik-baik aja." }
+    ],
+    "keyPhrase": "flag down",
+    "keyMeaningId": "melambai/memanggil (pelayan)"
+  },
+  {
+    "id": "quick-03-18",
+    "category": "Restaurants & Food Talk",
+    "situation": "Politely telling the server a steak is overcooked",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, sorry to bother you—I ordered this medium-rare, but it came out pretty well-done.", "id": "Permisi, maaf ganggu—aku tadi pesan medium-rare, tapi ini datangnya udah matang banget." },
+      { "speaker": "B", "en": "Oh, I'm so sorry about that! Let me take that right back and get a fresh one fired up for you.", "id": "Oh, maaf banget ya! Biar aku bawa balik ke dapur dan bikinin yang baru sekarang juga." },
+      { "speaker": "A", "en": "Thanks so much, really appreciate it.", "id": "Makasih banyak ya, sangat terbantu." }
+    ],
+    "keyPhrase": "get a fresh one fired up",
+    "keyMeaningId": "masakin/buatin porsi baru secepatnya"
+  },
+  {
+    "id": "quick-03-19",
+    "category": "Restaurants & Food Talk",
+    "situation": "Reminding the server about a forgotten drink",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, whenever you get a second, did that iced tea order go through?", "id": "Kak, nanti kalau sempat, es teh yang tadi udah masuk pesanan belum ya?" },
+      { "speaker": "B", "en": "Oh shoot, that totally slipped my mind! I'm grabbing it right now.", "id": "Aduh, kelupaan banget aku! Ini langsung aku ambilin sekarang ya." },
+      { "speaker": "A", "en": "No worries at all, it's packed in here tonight.", "id": "Santai aja kok, malam ini emang rame banget." }
+    ],
+    "keyPhrase": "slipped my mind",
+    "keyMeaningId": "kelupaan / lepas dari ingatan"
+  },
+  {
+    "id": "quick-03-20",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking for extra napkins and chili oil",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Could we snag a bunch more napkins and some chili oil if you have it?", "id": "Boleh minta tisu agak banyak sama chili oil kalau ada?" },
+      { "speaker": "B", "en": "Yeah, for sure. Things getting a little messy over here?", "id": "Boleh banget. Agak berantakan ya makannya?" },
+      { "speaker": "A", "en": "Haha, these wings are amazing, just super saucy.", "id": "Haha, sayap ayamnya enak parah, cuma sausnya luber ke mana-mana." }
+    ],
+    "keyPhrase": "snag [X]",
+    "keyMeaningId": "minta / ambil [X] (secara santai)"
+  },
+  {
+    "id": "quick-03-21",
+    "category": "Restaurants & Food Talk",
+    "situation": "Offering a friend a bite of your dish",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, you gotta try this truffle mac and cheese. Go ahead, dig in.", "id": "Eh, kamu harus cobain mac and cheese truffle ini. Ambil aja, sikat." },
+      { "speaker": "B", "en": "Ooh, don't mind if I do! Just a tiny forkful.", "id": "Wah, nggak bakal nolak sih! Sesendok kecil aja ya." },
+      { "speaker": "A", "en": "Take more, honestly, this bowl is huge and I'm already hitting a wall.", "id": "Ambil banyakan aja jujur, mangkuknya gede banget dan aku udah mulai begah." }
+    ],
+    "keyPhrase": "hitting a wall",
+    "keyMeaningId": "mulai mentok / kekenyangan"
+  },
+  {
+    "id": "quick-03-22",
+    "category": "Restaurants & Food Talk",
+    "situation": "Experiencing a massive food coma halfway through dinner",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, I think my eyes were way bigger than my stomach tonight.", "id": "Duh, kayaknya aku lapar mata banget deh malam ini." },
+      { "speaker": "B", "en": "Same. I'm officially stuffed and we still have half a pizza left.", "id": "Sama. Aku udah resmi kekenyangan padahal pizzanya masih sisa setengah." },
+      { "speaker": "A", "en": "Well, hello breakfast for tomorrow! No shame in boxing it up.", "id": "Ya udah, jadi sarapan buat besok pagi! Nggak usah malu dibungkus." }
+    ],
+    "keyPhrase": "eyes were bigger than my stomach",
+    "keyMeaningId": "lapar mata (pesan kebanyakan dari kapasitas perut)"
+  },
+  {
+    "id": "quick-03-23",
+    "category": "Restaurants & Food Talk",
+    "situation": "Ordering dessert even though everyone claims to be full",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Okay, I know we're dying, but should we check out the dessert menu just in case?", "id": "Oke, tahu sih kita udah sekarat kenyangnya, tapi lihat menu dessert dulu nggak sih, siapa tahu?" },
+      { "speaker": "B", "en": "You're a bad influence. Wait... they have warm brownie sundaes?", "id": "Racun banget sih kamu. Bentar... mereka ada brownie sundae anget?" },
+      { "speaker": "A", "en": "Dessert goes to a completely different stomach, everybody knows that.", "id": "Dessert kan masuknya ke lambung yang beda, semua orang juga tahu itu." },
+      { "speaker": "B", "en": "True. One sundae, two spoons. Let's do it.", "id": "Bener juga. Satu sundae, dua sendok. Gas lah." }
+    ],
+    "keyPhrase": "you're a bad influence",
+    "keyMeaningId": "kamu nih ngajak yang nggak-nggak / tukang racun"
+  },
+  {
+    "id": "quick-03-24",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking the server for a to-go box for leftovers",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "All finished over here, or still working on that?", "id": "Di sini udah selesai, atau masih dimakan?" },
+      { "speaker": "B", "en": "I'm tapped out! Could I get a to-go box for the rest of this pasta?", "id": "Udah nyerah nih! Boleh minta kotak bungkus buat sisa pastanya nggak?" },
+      { "speaker": "A", "en": "Of course, I'll drop a box and the check off in just a sec.", "id": "Tentu, sebentar ya aku bawain kotaknya sekalian tagihannya." }
+    ],
+    "keyPhrase": "I'm tapped out",
+    "keyMeaningId": "aku udah nyerah / udah nggak kuat lagi (kekenyangan)"
+  },
+  {
+    "id": "quick-03-25",
+    "category": "Restaurants & Food Talk",
+    "situation": "Playfully fighting over who pays the bill",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Put your card away, I've got this one. You got dinner last time!", "id": "Simpan kartumu, kali ini aku yang bayar. Kemarin kan kamu yang traktir!" },
+      { "speaker": "B", "en": "No way, it's your birthday week! Let me at least cover the drinks.", "id": "Nggak mau, ini kan minggu ulang tahunmu! Minimal biar aku yang bayar minumannya deh." },
+      { "speaker": "A", "en": "Nope, too late—I already handed him my card. Next time's on you!", "id": "Nggak bisa, telat—kartunya udah aku kasih ke masnya. Lain kali aja giliran kamu!" }
+    ],
+    "keyPhrase": "I've got this one",
+    "keyMeaningId": "kali ini biar aku yang bayar/traktir"
+  },
+  {
+    "id": "quick-03-26",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking how a group of friends wants to split the bill",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Alright, how are we doing this? Split it straight down the middle?", "id": "Oke, gimana nih bayarnya? Kita bagi rata aja semuanya?" },
+      { "speaker": "B", "en": "Works for me! Or I can just put it on my card and you guys Venmo me.", "id": "Aku sih ayo aja! Atau pakai kartuku dulu aja, nanti kalian transfer ke aku." },
+      { "speaker": "A", "en": "Oh awesome, that saves the server a headache. Just text me the total.", "id": "Wah mantap, biar kasirnya juga nggak pusing. Chat aja totalnya ke aku." }
+    ],
+    "keyPhrase": "split it straight down the middle",
+    "keyMeaningId": "bagi rata persis di tengah"
+  },
+  {
+    "id": "quick-03-27",
+    "category": "Restaurants & Food Talk",
+    "situation": "Checking if service charge / gratuity is already included",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, check the receipt—did they already tack on a service charge?", "id": "Eh, cek struknya dulu—mereka udah masukin biaya servis belum ya?" },
+      { "speaker": "B", "en": "Let's see... yep, eighteen percent gratuity's included for groups of six or more.", "id": "Coba lihat... iya nih, udah termasuk tip delapan belas persen buat rombongan enam orang ke atas." },
+      { "speaker": "A", "en": "Good thing you checked! I was about to double-tip.", "id": "Untung kamu cek! Aku hampir aja ngasih tip dua kali." }
+    ],
+    "keyPhrase": "tack on [X]",
+    "keyMeaningId": "menambahkan/menyelipkan [X] (ke tagihan)"
+  },
+  {
+    "id": "quick-03-28",
+    "category": "Restaurants & Food Talk",
+    "situation": "Reacting to a ridiculously tiny, overpriced portion",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait... is that the whole entrée? That's literally three bites of ravioli.", "id": "Bentar... itu beneran menu utamanya? Itu cuma tiga suap ravioli doang loh." },
+      { "speaker": "B", "en": "Haha, welcome to downtown fine dining. Twenty-eight bucks for a fancy plate.", "id": "Haha, selamat datang di restoran mewah pusat kota. Dua puluh delapan dolar cuma buat piring estetik." },
+      { "speaker": "A", "en": "Not gonna lie, we're totally grabbing street tacos on the way home.", "id": "Nggak bohong, pulangnya kita fix beli taco pinggir jalan sih." }
+    ],
+    "keyPhrase": "not gonna lie",
+    "keyMeaningId": "jujur aja nih / nggak bohong"
+  },
+  {
+    "id": "quick-03-29",
+    "category": "Restaurants & Food Talk",
+    "situation": "Walking into a diner late at night and checking if the kitchen is open",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, are you guys still serving food, or did the kitchen just close?", "id": "Hai, masih bisa pesan makanan nggak, atau dapurnya baru aja tutup?" },
+      { "speaker": "B", "en": "You just made it! Last call for food is in like ten minutes.", "id": "Pas banget baru nyampe! Pesanan terakhir buat makanan sekitar sepuluh menit lagi." },
+      { "speaker": "A", "en": "Thank goodness. We already know what we want, so we'll order right now.", "id": "Syukurlah. Kita udah tahu mau pesan apa, jadi langsung pesan sekarang aja." }
+    ],
+    "keyPhrase": "you just made it",
+    "keyMeaningId": "kamu pas banget nyampenya / nyaris telat"
+  },
+  {
+    "id": "quick-03-30",
+    "category": "Restaurants & Food Talk",
+    "situation": "Picking up a takeout order at a busy counter",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi, picking up a mobile order for Sam?", "id": "Halo, mau ambil pesanan online atas nama Sam?" },
+      { "speaker": "B", "en": "Let me check... Sam with the pad thai and spring rolls? Yeah, it's all bagged up right here.", "id": "Sebentar dicek... Sam yang pesan pad thai sama lumpia? Iya, udah dibungkus semua di sini." },
+      { "speaker": "A", "en": "Awesome, did they throw some chopsticks and soy sauce in there?", "id": "Mantap, udah dikasih sumpit sama kecap asin di dalamnya kan?" },
+      { "speaker": "B", "en": "Yep, right on top. Have a good one!", "id": "Udah dong, paling atas tuh. Hati-hati di jalan!" }
+    ],
+    "keyPhrase": "all bagged up",
+    "keyMeaningId": "sudah dibungkus rapi (dalam kantong)"
+  },
+  {
+    "id": "quick-03-31",
+    "category": "Restaurants & Food Talk",
+    "situation": "Noticing a missing item in a takeout order before leaving",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hold on, let's peek inside the bag before we pull out of the parking lot.", "id": "Bentar, cek isi kantongnya dulu sebelum kita keluar parkiran." },
+      { "speaker": "B", "en": "Good call. Wait—there's only one order of fries in here, and we paid for two.", "id": "Ide bagus. Eh—kentangnya cuma satu nih di sini, padahal kita bayar dua." },
+      { "speaker": "A", "en": "Ugh, classic. Hang tight, I'll run back in and grab the other one.", "id": "Duh, penyakit lama. Tunggu bentar, aku lari masuk lagi buat ambil satunya." }
+    ],
+    "keyPhrase": "hang tight",
+    "keyMeaningId": "tunggu sebentar di situ"
+  },
+  {
+    "id": "quick-03-32",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking about gluten-free options at an Italian place",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "My friend's gluten-sensitive—do you guys happen to do gluten-free pasta?", "id": "Temanku sensitif sama gluten nih—di sini ada pasta bebas gluten nggak ya?" },
+      { "speaker": "B", "en": "We do! We can swap out any of our penne or spaghetti dishes for gluten-free penne.", "id": "Ada dong! Menu penne atau spaghetti apa pun bisa kita ganti pakai penne bebas gluten." },
+      { "speaker": "A", "en": "Oh, lifesaver! She was worried she'd just be stuck eating a plain salad.", "id": "Wah, penyelamat banget! Dia tadi udah khawatir bakal cuma makan salad polos." }
+    ],
+    "keyPhrase": "stuck eating [X]",
+    "keyMeaningId": "terpaksa cuma bisa makan [X] (nggak ada pilihan lain)"
+  },
+  {
+    "id": "quick-03-33",
+    "category": "Restaurants & Food Talk",
+    "situation": "Raving about the crunch on fried chicken",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Dude, listen to the crunch on this fried chicken. It's unreal.", "id": "Bro, dengerin deh kriuknya ayam goreng ini. Nggak masuk akal." },
+      { "speaker": "B", "en": "Whoa, I heard that from across the table! Double-fried?", "id": "Wih, kedengeran sampai seberang meja! Digoreng dua kali ya?" },
+      { "speaker": "A", "en": "Has to be. Crispy outside, super juicy inside—I'm obsessed.", "id": "Kayaknya sih gitu. Luar garing, dalemnya juicy banget—ketagihan aku." }
+    ],
+    "keyPhrase": "I'm obsessed",
+    "keyMeaningId": "aku suka banget / ketagihan parah"
+  },
+  {
+    "id": "quick-03-34",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking a coworker for a solid late-night food recommendation",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, you live around here, right? Where's a good spot for cheap noodles after ten?", "id": "Eh, kamu tinggal di daerah sini kan? Tempat mi yang enak dan murah di atas jam sepuluh malam di mana ya?" },
+      { "speaker": "B", "en": "Oh, hit up Midnight Broth on 4th Street. Total hole-in-the-wall, but the beef noodles slap.", "id": "Oh, samperin aja Midnight Broth di Jalan 4. Tempatnya sih nyempil kecil gitu, tapi mi sapinya enak gila." },
+      { "speaker": "A", "en": "Say less, I'm heading straight there after my shift.", "id": "Siap paham, aku langsung meluncur ke sana kelar shift." }
+    ],
+    "keyPhrase": "hole-in-the-wall",
+    "keyMeaningId": "tempat makan kecil/nyempil tapi makanannya enak"
+  },
+  {
+    "id": "quick-03-35",
+    "category": "Restaurants & Food Talk",
+    "situation": "Getting hangry while waiting a long time for food",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Okay, it's been forty-five minutes. I'm officially getting hangry.", "id": "Oke, udah empat puluh lima menit nih. Aku udah resmi laper sampai emosi." },
+      { "speaker": "B", "en": "Look, I think that's our server coming out with our plates right now!", "id": "Tuh lihat, kayaknya pelayan kita lagi jalan bawa piring kita deh sekarang!" },
+      { "speaker": "A", "en": "Thank god. One more minute and I was gonna start chewing on the breadbasket.", "id": "Syukurlah. Semenit lagi telat, udah aku kunyah keranjang rotinya." }
+    ],
+    "keyPhrase": "getting hangry",
+    "keyMeaningId": "mulai marah/emosi gara-gara kelaparan"
+  },
+  {
+    "id": "quick-03-36",
+    "category": "Restaurants & Food Talk",
+    "situation": "Trying an unusual fusion dish and liking it",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Kimchi quesadilla sounds kind of crazy, doesn't it? Like, does that actually work?", "id": "Kimchi quesadilla kedengarannya agak aneh nggak sih? Emang nyambung ya rasanya?" },
+      { "speaker": "B", "en": "I thought the same thing, then I tried it last week. Trust me, the tangy-cheesy combo is magic.", "id": "Tadinya kupikir juga gitu, terus aku cobain minggu lalu. Percaya deh, perpaduan asem sama kejunya ajaib banget." },
+      { "speaker": "A", "en": "Alright, you convinced me. Let's roll the dice on it.", "id": "Ya udah, aku percaya kamu deh. Ayo kita nekat pesan itu." }
+    ],
+    "keyPhrase": "roll the dice on [X]",
+    "keyMeaningId": "nekat mencoba / ambil risiko milih [X]"
+  },
+  {
+    "id": "quick-03-37",
+    "category": "Restaurants & Food Talk",
+    "situation": "Debating whether to order coffee after dinner",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Do they do decaf espresso here? I really want a cappuccino with this tiramisu.", "id": "Di sini ada espresso decaf nggak ya? Pengen banget minum cappuccino bareng tiramisu ini." },
+      { "speaker": "B", "en": "Yeah, I think so! Otherwise you'll be staring at the ceiling till three a.m.", "id": "Iya, kayaknya ada deh! Kalau nggak, kamu bakal melek natap plafon sampai jam tiga pagi." },
+      { "speaker": "A", "en": "Haha, facts. Caffeine after five hits way too hard these days.", "id": "Haha, bener banget. Kafein di atas jam lima sore sekarang efeknya parah banget." }
+    ],
+    "keyPhrase": "staring at the ceiling",
+    "keyMeaningId": "nggak bisa tidur / begadang natap langit-langit"
+  },
+  {
+    "id": "quick-03-38",
+    "category": "Restaurants & Food Talk",
+    "situation": "Talking about eating cold restaurant leftovers the next day",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, are you seriously eating leftover pad see ew cold straight out of the container?", "id": "Eh, kamu seriusan makan sisa pad see ew dingin langsung dari kotaknya?" },
+      { "speaker": "B", "en": "Don't judge me! Cold takeout noodles hit different the next morning.", "id": "Jangan nge-judge dong! Mi bungkus yang udah dingin tuh rasanya beda dan nagih paginya." },
+      { "speaker": "A", "en": "You're wild, haha. At least nuke it for thirty seconds!", "id": "Aneh banget kamu, haha. Minimal angetin di microwave tiga puluh detik kek!" }
+    ],
+    "keyPhrase": "hit different",
+    "keyMeaningId": "rasanya beda / punya kenikmatan tersendiri"
+  },
+  {
+    "id": "quick-03-39",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking to hold the cilantro because it tastes like soap",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Does the fish taco come with cilantro on top? Any way we can leave that off?", "id": "Taco ikannya pakai daun ketumbar di atasnya nggak? Bisa tanpa itu aja nggak ya?" },
+      { "speaker": "B", "en": "Got one of the cilantro-hater genes, huh? Yeah, no problem, I'll mark it no cilantro.", "id": "Kena gen pembenci daun ketumbar ya? Siap, aman, nanti aku tulis tanpa ketumbar." },
+      { "speaker": "A", "en": "Haha, yep, tastes straight like dish soap to me. Appreciate it!", "id": "Haha, iya, di lidahku rasanya beneran kayak sabun cuci piring. Makasih ya!" }
+    ],
+    "keyPhrase": "leave [X] off",
+    "keyMeaningId": "nggak usah pakai / hilangkan [X]"
+  },
+  {
+    "id": "quick-03-40",
+    "category": "Restaurants & Food Talk",
+    "situation": "Ordering a non-alcoholic mocktail at a restaurant bar",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I'm driving tonight—do you guys make anything fun without alcohol?", "id": "Aku nyetir malam ini—di sini bisa bikinin minuman yang seger tanpa alkohol nggak?" },
+      { "speaker": "B", "en": "For sure! Our bartender makes a killer ginger-yuzu fizz if you like something citrusy.", "id": "Bisa banget! Bartender kita jago bikin ginger-yuzu fizz kalau kamu suka yang seger-seger asem." },
+      { "speaker": "A", "en": "Ooh, that sounds super refreshing. Hook me up with one of those.", "id": "Wah, kedengarannya seger banget tuh. Boleh pesen satu ya." }
+    ],
+    "keyPhrase": "hook me up with [X]",
+    "keyMeaningId": "bikinin / ambilin aku [X] (gaya santai)"
+  },
+  {
+    "id": "quick-03-41",
+    "category": "Restaurants & Food Talk",
+    "situation": "Burning your tongue on piping hot soup dumplings",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Ow, ow, ow! Careful, these soup dumplings are volcanic inside.", "id": "Aduh, panas, panas! Hati-hati, kuah di dalem xiao long bao ini panasnya kayak lahar." },
+      { "speaker": "B", "en": "Haha, rookie mistake! You gotta poke a tiny hole and let the steam out first.", "id": "Haha, kesalahan pemula! Harusnya kamu tusuk lubang kecil dulu biar uapnya keluar." },
+      { "speaker": "A", "en": "Yeah, well, my tongue's officially numb now. Worth it though.", "id": "Iya, telat sih, lidahku udah resmi mati rasa sekarang. Tapi tetep enak sih." }
+    ],
+    "keyPhrase": "rookie mistake",
+    "keyMeaningId": "kesalahan pemula"
+  },
+  {
+    "id": "quick-03-42",
+    "category": "Restaurants & Food Talk",
+    "situation": "Figuring out whether to tip on a tablet at a counter-service cafe",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Man, why does the tablet ask for a twenty-five percent tip when I'm just grabbing a muffin?", "id": "Duh, kenapa sih layarnya nawarin tip dua puluh lima persen padahal aku cuma beli muffin doang?" },
+      { "speaker": "B", "en": "I know, tip screens are out of control lately. Just hit custom and drop a buck if you want.", "id": "Iya tahu, mesin kasir sekarang emang kebangetan. Pencet nominal manual aja, kasih sedolar kalau mau." },
+      { "speaker": "A", "en": "Yeah, fair enough. Still feels weirdly awkward clicking 'no tip' while they're watching.", "id": "Iya sih, masuk akal. Tetep aja agak canggung pencet 'tanpa tip' pas mereka lagi ngelihatin." }
+    ],
+    "keyPhrase": "out of control",
+    "keyMeaningId": "udah keterlaluan / nggak masuk akal"
+  },
+  {
+    "id": "quick-03-43",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking to move inside because it got chilly on the patio",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry—it's getting super breezy out here. Any chance we could move inside?", "id": "Kak, maaf—di luar mulai berangin banget nih. Bisa pindah ke dalem nggak ya?" },
+      { "speaker": "B", "en": "Oh totally, that wind just picked up out of nowhere! Follow me, I've got a cozy corner table open.", "id": "Oh boleh banget, anginnya emang tiba-tiba kenceng! Ikut aku aja, ada meja pojokan yang adem di dalem." },
+      { "speaker": "A", "en": "You're the best, thank you!", "id": "Kamu terbaik deh, makasih ya!" }
+    ],
+    "keyPhrase": "picked up out of nowhere",
+    "keyMeaningId": "tiba-tiba muncul/mengencang entah dari mana"
+  },
+  {
+    "id": "quick-03-44",
+    "category": "Restaurants & Food Talk",
+    "situation": "Finding out the restaurant just sold out of the dish you wanted",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I'm so sorry, we actually just sold out of the lobster roll five minutes ago.", "id": "Maaf banget ya, lobster roll-nya baru aja habis lima menit yang lalu." },
+      { "speaker": "B", "en": "Aw man, really? That was literally the only thing I'd been craving all week.", "id": "Yah, seriusan? Padahal cuma itu yang aku pengenin dari kemarin-kemarin." },
+      { "speaker": "A", "en": "I feel you! Our crab melt is super close though if you're into that.", "id": "Ngerti banget rasanya! Tapi roti panggang kepiting kita mirip-mirip kok enaknya kalau kamu mau." },
+      { "speaker": "B", "en": "Alright, twist my arm—let's do the crab melt then.", "id": "Ya udah deh, rayuanmu berhasil—aku pesan yang kepiting aja kalau gitu." }
+    ],
+    "keyPhrase": "twist my arm",
+    "keyMeaningId": "rayuan yang bikin langsung setuju (setengah bercanda)"
+  },
+  {
+    "id": "quick-03-45",
+    "category": "Restaurants & Food Talk",
+    "situation": "Praising a ramen broth after finishing the noodles",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Okay, this tonkotsu broth is so rich I could literally drink it out of a mug.", "id": "Oke, kuah tonkotsu ini gurihnya kebangetan sampai pengen kuminum pakai gelas." },
+      { "speaker": "B", "en": "Haha, go for it! Nobody's watching, tilt that bowl back.", "id": "Haha, sikat aja! Nggak ada yang lihat kok, angkat aja mangkuknya." },
+      { "speaker": "A", "en": "Honestly, leaving any of this behind feels like a crime.", "id": "Jujur, nyisain kuah seenak ini rasanya kayak dosa besar." }
+    ],
+    "keyPhrase": "go for it",
+    "keyMeaningId": "lakuin aja / gas aja"
+  },
+  {
+    "id": "quick-03-46",
+    "category": "Restaurants & Food Talk",
+    "situation": "Checking the rules at an all-you-can-eat Korean BBQ spot",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "How does the all-you-can-eat work here? Is there a time limit?", "id": "Sistem all-you-can-eat di sini gimana ya? Ada batas waktunya nggak?" },
+      { "speaker": "B", "en": "Yep, it's ninety minutes, and you can order up to four meats per round.", "id": "Iya, waktunya sembilan puluh menit, dan tiap ronde maksimal bisa pesan empat jenis daging." },
+      { "speaker": "A", "en": "Got it—and what happens if we leave leftovers? Do they charge extra?", "id": "Paham—terus kalau nggak habis gimana? Kena denda tambahan nggak?" },
+      { "speaker": "B", "en": "Only if it's a ton of meat left over, so just pace yourselves!", "id": "Cuma kalau sisanya masih banyak banget sih, jadi pesannya santai bertahap aja!" }
+    ],
+    "keyPhrase": "pace yourselves",
+    "keyMeaningId": "atur tempo makannya (jangan langsung kalap)"
+  },
+  {
+    "id": "quick-03-47",
+    "category": "Restaurants & Food Talk",
+    "situation": "Asking for the Wi-Fi password while eating at a cafe",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, do you guys have Wi-Fi here? My signal's totally dead inside.", "id": "Kak, di sini ada Wi-Fi nggak? Sinyalku mati total nih di dalem." },
+      { "speaker": "B", "en": "Yeah, it's on the bottom of your receipt, or the password's just 'coffeelover' all lowercase.", "id": "Ada kok, tertulis di bagian bawah struknya, atau password-nya 'coffeelover' huruf kecil semua." },
+      { "speaker": "A", "en": "Oh perfect, just hopped on. Thanks!", "id": "Oh mantap, langsung nyambung nih. Makasih ya!" }
+    ],
+    "keyPhrase": "hopped on",
+    "keyMeaningId": "langsung tersambung / login (ke Wi-Fi)"
+  },
+  {
+    "id": "quick-03-48",
+    "category": "Restaurants & Food Talk",
+    "situation": "Deciding between eating at the restaurant or taking food home",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Should we eat here or just take it to go and crash on the couch?", "id": "Kita makan di sini aja atau bungkus terus santai di sofa rumah?" },
+      { "speaker": "B", "en": "Honestly, I'm beat. Plus, eating fries in sweatpants hits way better.", "id": "Jujur, aku capek banget. Lagian makan kentang sambil pakai celana santai jauh lebih nikmat." },
+      { "speaker": "A", "en": "Say no more. Let's order at the counter and head home.", "id": "Nggak usah dijelasin lagi. Pesan di kasir aja terus langsung pulang." }
+    ],
+    "keyPhrase": "say no more",
+    "keyMeaningId": "udah cukup, nggak usah dilanjutin (langsung setuju)"
+  },
+  {
+    "id": "quick-03-49",
+    "category": "Restaurants & Food Talk",
+    "situation": "Talking about a favorite neighborhood diner that closed down",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, did Pete's Diner seriously shut down? I drove past yesterday and it was boarded up.", "id": "Eh, Pete's Diner beneran tutup permanen? Kemarin aku lewat udah ditutup papan loh." },
+      { "speaker": "B", "en": "Yeah, last month! Rent spiked like crazy and they just couldn't swing it anymore.", "id": "Iya, bulan lalu! Harga sewanya naik gila-gilaan dan mereka udah nggak sanggup bayar." },
+      { "speaker": "A", "en": "Ugh, that's tragic. Their blueberry pancakes were unbeatable.", "id": "Yah, sedih banget. Pancake bluberi mereka tuh nggak ada lawannya." }
+    ],
+    "keyPhrase": "couldn't swing it",
+    "keyMeaningId": "udah nggak sanggup / nggak kuat secara biaya"
+  },
+  {
+    "id": "quick-03-50",
+    "category": "Restaurants & Food Talk",
+    "situation": "Recommending an underrated food spot to a friend",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Okay, you HAVE to check out that tiny bakery behind the station.", "id": "Eh, kamu WAJIB banget mampir ke toko roti kecil di belakang stasiun itu." },
+      { "speaker": "B", "en": "Oh, the one with no sign out front? Always wondered if it was actually open.", "id": "Oh, yang nggak ada papan namanya di depan? Selalu penasaran itu beneran buka apa nggak." },
+      { "speaker": "A", "en": "Yes! Total hidden gem. Go early though, their almond croissants sell out by ten.", "id": "Iya! Beneran permata tersembunyi. Tapi ke sananya pagi ya, croissant almond-nya jam sepuluh udah ludes." }
+    ],
+    "keyPhrase": "total hidden gem",
+    "keyMeaningId": "tempat bagus yang belum banyak orang tahu"
+  }
+]

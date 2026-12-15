@@ -1,0 +1,675 @@
+[
+  {
+    "id": "quick-15-01",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting to a friend after a chaotic Monday morning commute",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, my morning was an absolute trainwreck.", "id": "Duh, pagi gue beneran kacau balau banget." },
+      { "speaker": "B", "en": "Oh no, what happened? Did the train get delayed again?", "id": "Ya ampun, kenapa lagi? Keretanya telat lagi ya?" },
+      { "speaker": "A", "en": "Worse—I spilled iced matcha all over my white shirt right before my 9 a.m.", "id": "Lebih parah—es matcha gue tumpah ke baju putih persis sebelum rapat jam 9." },
+      { "speaker": "B", "en": "Oof, rough start. Let me grab you a fresh cup to reset the day.", "id": "Waduh, awal yang berat. Sini gue beliin yang baru biar mood lo balik." }
+    ],
+    "keyPhrase": "an absolute trainwreck",
+    "keyMeaningId": "kacau balau total / berantakan banget"
+  },
+  {
+    "id": "quick-15-02",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Checking in on a coworker who looks completely drained",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, you okay? You look totally wiped out.", "id": "Hei, lo nggak apa-apa? Kelihatan capek banget deh." },
+      { "speaker": "B", "en": "Honestly, I'm running on fumes today. Barely slept three hours.", "id": "Jujur, gue udah kehabisan bensin banget hari ini. Tidur cuma tiga jam." },
+      { "speaker": "A", "en": "Man, take it easy on yourself. Want me to cover the afternoon call?", "id": "Duh, jangan dipaksain banget dong. Mau gue gantiin buat rapat siang ini?" }
+    ],
+    "keyPhrase": "running on fumes",
+    "keyMeaningId": "beraktivitas dalam kondisi udah kehabisan tenaga"
+  },
+  {
+    "id": "quick-15-03",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Complaining about a rude customer over a lunch break",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I swear, some people leave their manners at home.", "id": "Sumpah deh, beberapa orang tuh nggak bawa sopan santun pas keluar rumah." },
+      { "speaker": "B", "en": "Yikes, did someone snap at you at the front desk?", "id": "Waduh, ada yang bentak lo lagi di meja depan?" },
+      { "speaker": "A", "en": "Yeah, yelled at me for five minutes over a policy I didn't even make.", "id": "Iya, ngomel-ngomel lima menit soal aturan yang bukan gue yang bikin." },
+      { "speaker": "B", "en": "Don't let them get to you. Some folks just wanna take it out on somebody.", "id": "Jangan dimasukin hati. Emang ada orang yang cuma mau lampiasin emosi aja." }
+    ],
+    "keyPhrase": "take it out on [somebody]",
+    "keyMeaningId": "melampiaskan kekesalan ke [orang lain]"
+  },
+  {
+    "id": "quick-15-04",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Celebrating getting a job offer over the phone",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, are you sitting down? I just got the offer!", "id": "Eh, lo lagi duduk nggak? Gue baru aja dapet tawarannya!" },
+      { "speaker": "B", "en": "Shut up! No way! Oh my god, I'm literally jumping right now!", "id": "Serius?! Nggak mungkin! Ya ampun, gue sampe loncat-loncat nih!" },
+      { "speaker": "A", "en": "I still can't process it! All those late-night prep sessions paid off!", "id": "Gue masih belum nyerna ini! Semua begadang belajar kemarin kebayar lunas!" }
+    ],
+    "keyPhrase": "paid off",
+    "keyMeaningId": "terbayar lunas / membuahkan hasil"
+  },
+  {
+    "id": "quick-15-05",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Comforting a friend who bombed a presentation",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I completely choked in there. My mind just went blank.", "id": "Gue beneran nge-blank parah di dalem tadi. Pikiran langsung kosong." },
+      { "speaker": "B", "en": "Hey, breathe. Everyone freezes up once in a while, seriously.", "id": "Hei, tarik napas dulu. Semua orang pernah gugup sampai mandek kok, serius." },
+      { "speaker": "A", "en": "Still, I practiced that deck like ten times. It's so embarrassing.", "id": "Tetep aja, gue udah latihan slide itu sepuluh kali. Malu banget rasanya." },
+      { "speaker": "B", "en": "Trust me, nobody noticed half as much as you think. Don't beat yourself up.", "id": "Percaya sama gue, nggak ada yang nyadar separah yang lo pikir. Jangan nyalahin diri sendiri terus." }
+    ],
+    "keyPhrase": "don't beat yourself up",
+    "keyMeaningId": "jangan terus-terusan menyalahkan diri sendiri"
+  },
+  {
+    "id": "quick-15-06",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about a laptop crashing before saving work",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "No, no, no... my laptop just froze and I hadn't saved in two hours.", "id": "Nggak, nggak, nggak... laptop gue nge-hang dan gue belum nge-save dua jam terakhir." },
+      { "speaker": "B", "en": "Oh, brutal. Tell me auto-recovery kicked in?", "id": "Duh, nyesek banget. Bilang dong auto-recovery-nya nyala?" },
+      { "speaker": "A", "en": "Wait—hold on—it actually recovered most of it! Thank goodness!", "id": "Eh—bentar—ternyata sebagian besar ke-recover dong! Syukurlah ya ampun!" }
+    ],
+    "keyPhrase": "thank goodness",
+    "keyMeaningId": "syukurlah / untung banget"
+  },
+  {
+    "id": "quick-15-07",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Cheering up a roommate after a breakup",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "You've been staring at that ceiling for an hour. Wanna talk about it?", "id": "Lo udah mandangin langit-langit sejam nih. Mau cerita?" },
+      { "speaker": "B", "en": "Not really. Just feels weird not texting them after three years, y'know?", "id": "Belum pengen sih. Cuma kerasa aneh aja nggak nge-chat dia setelah tiga tahun, ngerti kan?" },
+      { "speaker": "A", "en": "Yeah, I get that. Come on, let's order greasy takeout and watch trash TV.", "id": "Iya, gue paham banget. Yuk, kita pesen makanan enak terus nonton acara receh aja." },
+      { "speaker": "B", "en": "Honestly, that sounds like exactly what I need right now.", "id": "Jujur, kayaknya itu persis yang lagi gue butuhin sekarang." }
+    ],
+    "keyPhrase": "exactly what I need",
+    "keyMeaningId": "persis seperti yang lagi dibutuhin"
+  },
+  {
+    "id": "quick-15-08",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Hyping up a friend right before an important interview",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Okay, my hands are literally shaking. What if I sound clueless?", "id": "Oke, tangan gue beneran gemeteran nih. Gimana kalau gue kelihatan nggak ngerti apa-apa?" },
+      { "speaker": "B", "en": "Stop overthinking it! You know this stuff inside and out.", "id": "Berhenti mikir kejauhan deh! Lo udah nguasain materi ini luar dalem." },
+      { "speaker": "A", "en": "You really think I'm ready?", "id": "Lo beneran yakin gue siap?" },
+      { "speaker": "B", "en": "One hundred percent. Now go in there and crush it!", "id": "Seratus persen. Udah sana masuk dan libas semuanya!" }
+    ],
+    "keyPhrase": "crush it",
+    "keyMeaningId": "tampil luar biasa / sukses banget"
+  },
+  {
+    "id": "quick-15-09",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about endless back-to-back meetings",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "If I get pulled into one more pointless meeting, I'm gonna lose it.", "id": "Kalau gue ditarik ke satu rapat nggak penting lagi, gue bisa meledak nih." },
+      { "speaker": "B", "en": "Haha, that bad? Could've been an email?", "id": "Haha, separah itu? Mestinya cukup lewat email aja ya?" },
+      { "speaker": "A", "en": "Every single one of them! My brain feels like mush.", "id": "Semuanya begitu! Otak gue rasanya udah kayak bubur." }
+    ],
+    "keyPhrase": "I'm gonna lose it",
+    "keyMeaningId": "gue udah mau habis kesabaran / hampir meledak"
+  },
+  {
+    "id": "quick-15-10",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Showing empathy when a friend didn't pass their driving test",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Welp, failed the parallel parking part again. I'm so over this.", "id": "Yah, gagal di bagian parkir paralel lagi. Gue capek banget sama ini." },
+      { "speaker": "B", "en": "Aw, man, I'm sorry. That examiner at the downtown site is notorious.", "id": "Duh, sayang banget. Penguji di lokasi pusat kota emang terkenal galak sih." },
+      { "speaker": "A", "en": "Right? Felt like he wanted me to fail from the second I got in.", "id": "Kan? Rasanya dia udah pengen gue gagal sejak gue masuk mobil." },
+      { "speaker": "B", "en": "Shake it off for today. Next time you'll nail it for sure.", "id": "Lupakan dulu buat hari ini. Lain kali pasti lolos kok." }
+    ],
+    "keyPhrase": "shake it off",
+    "keyMeaningId": "melupakan kekesalan / nggak terus dipikirin"
+  },
+  {
+    "id": "quick-15-11",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Sharing excitement after finally finishing a massive project",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "We actually hit send. It's finally out of our hands!", "id": "Kita beneran udah pencet kirim. Akhirnya lepas juga dari tanggungan kita!" },
+      { "speaker": "B", "en": "Whoa, wait—it's really done? No more revisions?", "id": "Wah, bentar—beneran beres? Nggak ada revisi lagi?" },
+      { "speaker": "A", "en": "Signed, sealed, and delivered! I feel ten pounds lighter already.", "id": "Resmi kelar total! Rasanya beban di pundak langsung hilang sepuluh kilo." }
+    ],
+    "keyPhrase": "feel ten pounds lighter",
+    "keyMeaningId": "merasa lega banget kayak lepas dari beban berat"
+  },
+  {
+    "id": "quick-15-12",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Comforting a colleague who's overwhelmed with workload",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I don't even know where to start anymore. Everything's marked urgent.", "id": "Gue bahkan nggak tahu harus mulai dari mana lagi. Semuanya ditulis mendesak." },
+      { "speaker": "B", "en": "Hey, take a step back. When everything's urgent, nothing is.", "id": "Hei, mundur selangkah dulu. Kalau semuanya mendesak, berarti nggak ada yang beneran mendesak." },
+      { "speaker": "A", "en": "True, I'm just spiraling a bit looking at my inbox.", "id": "Bener juga, gue cuma lagi panik aja lihat isi inbox." },
+      { "speaker": "B", "en": "Let's pick one thing together and knock it out first.", "id": "Yuk kita pilih satu hal dulu terus beresin bareng." }
+    ],
+    "keyPhrase": "spiraling a bit",
+    "keyMeaningId": "mulai panik / pikiran muter ke mana-mana"
+  },
+  {
+    "id": "quick-15-13",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about noisy construction next door on a Saturday",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Who starts drilling concrete at seven in the morning on a weekend?!", "id": "Siapa sih yang ngebor beton jam tujuh pagi pas akhir pekan?!" },
+      { "speaker": "B", "en": "Ugh, your neighbors again? That's pure torture.", "id": "Duh, tetangga lo lagi? Itu siksaan batin sih." },
+      { "speaker": "A", "en": "My whole bed was vibrating. So much for sleeping in.", "id": "Kasur gue sampe ikutan geter. Gagal total rencana tidur siang-siang." }
+    ],
+    "keyPhrase": "so much for [X]",
+    "keyMeaningId": "gagal total / pupus sudah rencana [X]"
+  },
+  {
+    "id": "quick-15-14",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Celebrating a small personal win after weeks of burnout",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Guess what? I actually cooked dinner AND cleaned the kitchen tonight.", "id": "Tebak deh? Gue beneran masak makan malam DAN beresin dapur malam ini." },
+      { "speaker": "B", "en": "Look at you! That's huge after the week you've had.", "id": "Keren banget lo! Itu pencapaian besar lho habis minggu yang berat kemarin." },
+      { "speaker": "A", "en": "Right? Baby steps, but I finally feel human again.", "id": "Kan? Pelan-pelan aja, tapi akhirnya gue ngerasa kayak manusia normal lagi." }
+    ],
+    "keyPhrase": "baby steps",
+    "keyMeaningId": "langkah kecil pelan-pelan"
+  },
+  {
+    "id": "quick-15-15",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Reassuring a friend who thinks they said something awkward at a party",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I keep replaying what I said to Sarah earlier. Why am I like this?", "id": "Gue kebayang terus omongan gue ke Sarah tadi. Kenapa sih gue begini amat?" },
+      { "speaker": "B", "en": "Wait, what did you even say? I was standing right there.", "id": "Eh, lo ngomong apa emangnya? Gue kan berdiri persis di sebelah lo." },
+      { "speaker": "A", "en": "When she said 'nice to see you' and I replied 'you too, happy birthday'!", "id": "Pas dia bilang 'senang ketemu kamu' terus gue jawab 'sama-sama, selamat ulang tahun'!" },
+      { "speaker": "B", "en": "Haha, okay that's hilarious, not weird. She probably forgot five minutes later.", "id": "Haha, oke itu kocak sih, bukan aneh. Dia paling udah lupa lima menit kemudian." }
+    ],
+    "keyPhrase": "keep replaying [something]",
+    "keyMeaningId": "terus-terusan kepikiran / muter ulang kejadian"
+  },
+  {
+    "id": "quick-15-16",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Offering support to a friend waiting for medical test results",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "The waiting is honestly the worst part. My stomach's in knots.", "id": "Nunggunya tuh jujur bagian paling nyiksa. Perut gue sampai mules tegang." },
+      { "speaker": "B", "en": "I know, it's nerve-wracking. Want me to hang out till they call?", "id": "Iya, bikin deg-degan banget pasti. Mau gue temenin sampai mereka nelepon?" },
+      { "speaker": "A", "en": "Would you? Just having someone around helps a ton.", "id": "Beneran mau? Ada orang di sekitar aja udah ngebantu banget." }
+    ],
+    "keyPhrase": "my stomach's in knots",
+    "keyMeaningId": "perut kerasa tegang/mules karena cemas banget"
+  },
+  {
+    "id": "quick-15-17",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about getting caught in pouring rain without an umbrella",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Look at me. I look like a drowned rat.", "id": "Lihat gue nih. Udah kayak tikus kecemplung got." },
+      { "speaker": "B", "en": "Oh man, you got caught in that downpour?! Here, grab this towel.", "id": "Ya ampun, lo kejebak hujan deras tadi?! Nih, pake handuk ini dulu." },
+      { "speaker": "A", "en": "Thanks. Of course it rained the one day I wore suede shoes.", "id": "Makasih ya. Kenapa sih harus hujan persis di hari gue pake sepatu suede." }
+    ],
+    "keyPhrase": "look like a drowned rat",
+    "keyMeaningId": "basah kuyup berantakan banget"
+  },
+  {
+    "id": "quick-15-18",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Cheering up a sibling who missed out on concert tickets",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Sold out in two minutes. I waited in the queue for nothing.", "id": "Ludes dalam dua menit. Gue antre online percuma banget." },
+      { "speaker": "B", "en": "Ah, bummer! Ticket sites are basically rigged these days.", "id": "Yah, apes banget! Situs tiket sekarang tuh udah nggak masuk akal emang." },
+      { "speaker": "A", "en": "Yeah, I had my heart set on going with everyone.", "id": "Iya, gue udah ngarep banget bisa nonton bareng yang lain." },
+      { "speaker": "B", "en": "Don't give up yet—people always resell closer to the date. I'll keep an eye out too.", "id": "Jangan nyerah dulu—nanti deket hari-H pasti ada yang jual lagi. Gue bantu pantau juga deh." }
+    ],
+    "keyPhrase": "had my heart set on [X]",
+    "keyMeaningId": "udah berharap banget sama [X]"
+  },
+  {
+    "id": "quick-15-19",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Hyping up a friend who finally stood up to a toxic boss",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "I finally told him I can't keep working weekends for free.", "id": "Akhirnya gue bilang ke dia kalau gue nggak bisa terus kerja akhir pekan tanpa bayaran." },
+      { "speaker": "B", "en": "Whoa, good for you! How did he take it?", "id": "Wah, mantap banget lo! Reaksinya gimana?" },
+      { "speaker": "A", "en": "He got super quiet, then just said 'fine.' My heart was pounding!", "id": "Dia langsung diem banget, terus cuma bilang 'oke.' Jantung gue udah mau copot rasanya!" },
+      { "speaker": "B", "en": "Setting boundaries is scary, but you handled it like a pro.", "id": "Bikin batasan itu emang nyeremin, tapi lo ngadepinnya keren banget." }
+    ],
+    "keyPhrase": "good for you",
+    "keyMeaningId": "bagus banget buat lo / keren banget berani begitu"
+  },
+  {
+    "id": "quick-15-20",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Listening to a friend vent about family drama over coffee",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Every family dinner turns into an interrogation about my life choices.", "id": "Tiap makan malam keluarga pasti berubah jadi sesi interogasi soal pilihan hidup gue." },
+      { "speaker": "B", "en": "Ugh, I feel you. The 'when are you settling down' questions?", "id": "Duh, gue paham banget. Pertanyaan 'kapan nikah/mapan' gitu ya?" },
+      { "speaker": "A", "en": "Yep, plus comparing me to my cousin every five seconds.", "id": "Iya, ditambah dibanding-bandingin sama sepupu tiap lima detik." },
+      { "speaker": "B", "en": "It's exhausting. Just nod, smile, and protect your peace.", "id": "Bikin capek emang. Udah angguk-angguk senyum aja, jaga kewarasan lo." }
+    ],
+    "keyPhrase": "protect your peace",
+    "keyMeaningId": "jaga ketenangan pikiran / jangan biarkan orang merusak mood"
+  },
+  {
+    "id": "quick-15-21",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Celebrating paying off a student loan or credit card debt",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Zero balance! I just made my very last payment!", "id": "Saldo nol! Gue baru aja bayar cicilan paling terakhir!" },
+      { "speaker": "B", "en": "No way!! Congrats! That calls for a real celebration!", "id": "Seriusan?! Selamat!! Ini wajib banget dirayain sih!" },
+      { "speaker": "A", "en": "Seriously, dinner's on me tonight—I'm officially debt-free!", "id": "Serius, makan malam gue yang traktir—gue resmi bebas utang!" }
+    ],
+    "keyPhrase": "that calls for [X]",
+    "keyMeaningId": "ini pantas banget buat [X] / wajib dirayakan"
+  },
+  {
+    "id": "quick-15-22",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Comforting a coworker who made a mistake in an email to a client",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh god, I attached the wrong spreadsheet and hit send.", "id": "Ya Tuhan, gue salah lampirin file spreadsheet dan udah kepencet kirim." },
+      { "speaker": "B", "en": "Okay, take a breath—it happens to literally everyone. Can you recall it?", "id": "Oke, tenang dulu—itu kejadian ke hampir semua orang kok. Bisa di-recall nggak?" },
+      { "speaker": "A", "en": "Nope, external client. I feel like such an idiot.", "id": "Nggak bisa, klien eksternal. Gue berasa bodoh banget." },
+      { "speaker": "B", "en": "You're not an idiot. Just send a quick follow-up now—owning it fast fixes 90% of it.", "id": "Lo nggak bodoh. Langsung kirim email susulan aja—ngaku cepat biasanya langsung beres 90% masalahnya." }
+    ],
+    "keyPhrase": "owning it",
+    "keyMeaningId": "mengakui kesalahan dengan jujur dan cepat"
+  },
+  {
+    "id": "quick-15-23",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about feeling stuck in a creative rut",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I've been staring at a blank page for three hours. Zero ideas.", "id": "Gue udah mandangin layar kosong tiga jam. Nol ide." },
+      { "speaker": "B", "en": "Sounds like you're deep in a creative slump. Step away from the desk for a bit.", "id": "Kayaknya lo lagi mentok banget tuh. Menjauh dulu deh dari meja kerja bentar." },
+      { "speaker": "A", "en": "Yeah, maybe a quick walk will clear my head.", "id": "Iya deh, mungkin jalan sebentar bisa bikin pikiran agak plong." }
+    ],
+    "keyPhrase": "clear my head",
+    "keyMeaningId": "menjernihkan pikiran biar nggak sumpek"
+  },
+  {
+    "id": "quick-15-24",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Encouraging a friend who feels behind in life compared to peers",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Everyone my age is buying houses and I'm still figuring out my rent.", "id": "Semua orang seumuran gue udah beli rumah dan gue masih mikirin uang kos." },
+      { "speaker": "B", "en": "Hey, stop comparing your behind-the-scenes to their highlight reel.", "id": "Hei, berhenti bandingin proses susah lo sama sisi terbaik hidup mereka." },
+      { "speaker": "A", "en": "I know, I know... it's just hard not to feel behind sometimes.", "id": "Gue tahu, gue tahu... cuma kadang susah aja buat nggak ngerasa ketinggalan." },
+      { "speaker": "B", "en": "You're moving at your own pace, and honestly, you're doing way better than you give yourself credit for.", "id": "Lo jalan di ritme lo sendiri, dan jujur, lo jauh lebih hebat dari yang lo sadari." }
+    ],
+    "keyPhrase": "give yourself credit for",
+    "keyMeaningId": "menghargai usaha/pencapaian diri sendiri"
+  },
+  {
+    "id": "quick-15-25",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Sharing relief after a medical scare turned out to be nothing",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Just heard back from the doctor—everything came back completely clear!", "id": "Baru dapet kabar dari dokter—semuanya hasilnya bersih total!" },
+      { "speaker": "B", "en": "Oh, thank goodness! What a massive relief!", "id": "Ya ampun, syukurlah! Lega banget dengernya!" },
+      { "speaker": "A", "en": "I didn't even realize how tense my shoulders were till just now.", "id": "Gue sampe nggak sadar bahu gue setegang itu sampai barusan." }
+    ],
+    "keyPhrase": "what a massive relief",
+    "keyMeaningId": "lega banget rasanya"
+  },
+  {
+    "id": "quick-15-26",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about a flaky friend canceling plans last minute",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "She canceled on me twenty minutes before we were supposed to meet. Again.", "id": "Dia batalin janji dua puluh menit sebelum ketemuan. Lagi." },
+      { "speaker": "B", "en": "Wait, after you already got dressed and headed out?! That's so disrespectful.", "id": "Serius, pas lo udah dandan dan jalan keluar?! Nggak ngehargain banget sih." },
+      { "speaker": "A", "en": "Right? I'm done bending over backwards for people who don't show up.", "id": "Kan? Gue males lagi usaha mati-matian buat orang yang nggak pernah hadir." }
+    ],
+    "keyPhrase": "bending over backwards",
+    "keyMeaningId": "berusaha keras mati-matian demi orang lain"
+  },
+  {
+    "id": "quick-15-27",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Checking in on a friend who's been unusually quiet lately",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, you've been pretty quiet in the group chat. Everything alright?", "id": "Hei, lo kok tumben sepi di grup chat. Semuanya aman nggak?" },
+      { "speaker": "B", "en": "Yeah, mostly. Just been a heavy week and I needed to unplug a little.", "id": "Iya, aman kok. Cuma minggu ini agak berat aja dan gue butuh istirahat dari HP bentar." },
+      { "speaker": "A", "en": "Totally fair. Zero pressure to reply—just wanted you to know I'm thinking of you.", "id": "Wajar banget. Nggak usah buru-buru bales—gue cuma mau lo tahu gue peduli." }
+    ],
+    "keyPhrase": "unplug a little",
+    "keyMeaningId": "istirahat sejenak dari HP / media sosial"
+  },
+  {
+    "id": "quick-15-28",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Celebrating a friend's first freelance client",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "They just signed the contract and paid the deposit!", "id": "Mereka baru aja tanda tangan kontrak dan bayar DP-nya!" },
+      { "speaker": "B", "en": "Yes!! Look at you, official business owner now!", "id": "Mantap!! Keren banget, resmi jadi bos buat diri sendiri nih!" },
+      { "speaker": "A", "en": "Haha, slow down, it's just one gig—but yeah, I'm pretty stoked!", "id": "Haha, santai dulu, ini baru satu proyek—tapi iya sih, gue seneng banget!" }
+    ],
+    "keyPhrase": "pretty stoked",
+    "keyMeaningId": "senang / bersemangat banget"
+  },
+  {
+    "id": "quick-15-29",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about traffic making you late for an appointment",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I've been sitting at this exact same intersection for twenty minutes.", "id": "Gue udah stuck di perempatan yang sama persis selama dua puluh menit." },
+      { "speaker": "B", "en": "Ugh, bumper-to-bumper? Did you call the clinic to let them know?", "id": "Duh, macet total? Udah nelepon kliniknya buat ngabarin belum?" },
+      { "speaker": "A", "en": "Yeah, they pushed me back half an hour, thankfully. Still drives me up the wall though.", "id": "Udah, untungnya mereka geser setengah jam. Tetep aja bikin darah tinggi sih." }
+    ],
+    "keyPhrase": "drives me up the wall",
+    "keyMeaningId": "bikin kesel banget / naik darah"
+  },
+  {
+    "id": "quick-15-30",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Comforting a friend who's anxious about moving to a new city",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "What if I hate it there and don't make a single friend?", "id": "Gimana kalau gue nggak betah di sana dan nggak dapet temen sama sekali?" },
+      { "speaker": "B", "en": "It's super normal to get cold feet before a huge move like this.", "id": "Wajar banget kok mendadak ragu sebelum pindah jauh kayak gini." },
+      { "speaker": "A", "en": "Just feels like I'm leaving everything comfortable behind.", "id": "Cuma rasanya kayak ninggalin semua hal yang udah nyaman aja." },
+      { "speaker": "B", "en": "You're only a flight away, and knowing you, you'll have your favorite coffee spot picked out in a week.", "id": "Cuma selemparan pesawat kok, dan gue kenal lo, seminggu juga udah nemu kafe langganan." }
+    ],
+    "keyPhrase": "get cold feet",
+    "keyMeaningId": "mendadak takut atau ragu di saat terakhir"
+  },
+  {
+    "id": "quick-15-31",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about your phone dying at the worst possible moment",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "My phone died at 12% right when I pulled up the QR code for the gate.", "id": "HP gue mati di 12% pas banget gue buka QR code buat masuk gerbang." },
+      { "speaker": "B", "en": "Nooo! What did you do? Hold up the whole line?", "id": "Enggak ah! Terus lo ngapain? Bikin macet antrean dong?" },
+      { "speaker": "A", "en": "Pretty much! Had to awkwardly dig out my charger and beg the guard for an outlet.", "id": "Kurang lebih! Terpaksa malu-malu ngeluarin charger dan minta colokan ke satpam." }
+    ],
+    "keyPhrase": "hold up the line",
+    "keyMeaningId": "bikin antrean tertahan / macet"
+  },
+  {
+    "id": "quick-15-32",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Supporting a friend who got rejected from grad school",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I got the email. Didn't get in.", "id": "Gue udah dapet emailnya. Nggak lolos." },
+      { "speaker": "B", "en": "Oh man... I'm so sorry. I know how badly you wanted that program.", "id": "Duh... gue ikut sedih dengernya. Gue tahu banget lo pengen banget masuk program itu." },
+      { "speaker": "A", "en": "Yeah, feels like a huge gut punch right now.", "id": "Iya, rasanya nyesek banget sekarang." },
+      { "speaker": "B", "en": "Let yourself be bummed tonight. We don't have to figure out Plan B today.", "id": "Nggak apa-apa sedih dulu malam ini. Kita nggak harus mikirin rencana cadangan hari ini." }
+    ],
+    "keyPhrase": "a huge gut punch",
+    "keyMeaningId": "pukulan telak yang bikin nyesek banget"
+  },
+  {
+    "id": "quick-15-33",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Celebrating acing an exam you thought you failed",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Dude, stop what you're doing—I pulled off an A-minus in stats!", "id": "Bro, berhenti dulu deh—gue dapet A-minus buat mata kuliah statistik!" },
+      { "speaker": "B", "en": "Wait, the class you swore you bombed?! How?!", "id": "Eh, kelas yang lo sumpah-sumpahin bakal gagal itu?! Kok bisa?!" },
+      { "speaker": "A", "en": "No clue, maybe the curve saved my life! I'm still in shock!", "id": "Nggak ngerti juga, mungkin sistem nilai rata-rata nyelametin hidup gue! Masih syok nih!" }
+    ],
+    "keyPhrase": "pulled off [X]",
+    "keyMeaningId": "berhasil meraih [X] padahal tadinya kelihatan mustahil"
+  },
+  {
+    "id": "quick-15-34",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about an unhelpful customer support chatbot",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I've been arguing with a chatbot for twenty minutes just to talk to a real human.", "id": "Gue udah berantem sama chatbot dua puluh menit cuma buat ngomong sama manusia beneran." },
+      { "speaker": "B", "en": "Haha, let me guess—'Sorry, I didn't quite catch that'?", "id": "Haha, coba gue tebak—'Maaf, saya kurang mengerti maksud Anda'?" },
+      { "speaker": "A", "en": "Every. Single. Time. I'm about to throw my phone across the room.", "id": "Setiap. Kali. Gue udah pengen lempar HP ke ujung ruangan." }
+    ],
+    "keyPhrase": "about to throw [something]",
+    "keyMeaningId": "udah kesel banget sampai pengen banting/lempar sesuatu"
+  },
+  {
+    "id": "quick-15-35",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Cheering up a friend who feels guilty for taking a sick day",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I called in sick, and now I just feel guilty lying in bed.", "id": "Gue izin sakit, tapi sekarang malah ngerasa bersalah cuma rebahan di kasur." },
+      { "speaker": "B", "en": "Stop that! You have a fever, you're not skipping school.", "id": "Apaan sih! Lo lagi demam, bukan bolos sekolah." },
+      { "speaker": "A", "en": "I know, I just hate leaving my team short-handed.", "id": "Iya tahu, cuma nggak enak aja ninggalin tim kekurangan orang." },
+      { "speaker": "B", "en": "They'll survive one day. Drink some tea and actually let yourself rest.", "id": "Mereka bakal aman kok sehari doang. Minum teh sana dan beneran istirahat." }
+    ],
+    "keyPhrase": "leave [someone] short-handed",
+    "keyMeaningId": "bikin [tim/orang] kekurangan tenaga kerja"
+  },
+  {
+    "id": "quick-15-36",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Showing empathy when a friend's pet is sick",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Just got back from the vet. Still waiting to hear if Milo needs surgery.", "id": "Baru pulang dari dokter hewan. Masih nunggu kabar Milo perlu operasi atau nggak." },
+      { "speaker": "B", "en": "Oh, sweetheart, I'm so sorry. Watching them hurt is heartbreaking.", "id": "Ya ampun, turut prihatin banget. Lihat peliharaan sakit tuh bikin hancur banget ya." },
+      { "speaker": "A", "en": "Yeah, he's just curled up sleeping and I can't stop tearing up.", "id": "Iya, dia cuma meringkuk tidur dan gue nggak berhenti netesin air mata." },
+      { "speaker": "B", "en": "He's in good hands. Text me the second the vet calls, okay?", "id": "Dia ditangani orang yang tepat kok. Kabarin gue begitu dokternya telepon, oke?" }
+    ],
+    "keyPhrase": "in good hands",
+    "keyMeaningId": "ditangani oleh pihak yang tepat dan terpercaya"
+  },
+  {
+    "id": "quick-15-37",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Celebrating a coworker's promotion over coffee",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Did I hear right?! Senior lead?!", "id": "Beneran nih yang gue denger?! Naik jadi senior lead?!" },
+      { "speaker": "B", "en": "Haha, yeah! Still feels a little surreal to say out loud.", "id": "Haha, iya! Masih kerasa agak nggak nyata kalau diucapin keras-keras." },
+      { "speaker": "A", "en": "Nobody deserves it more. You've been carrying this team for months!", "id": "Nggak ada yang lebih pantas dari lo. Lo udah ngebopong tim ini berbulan-bulan!" }
+    ],
+    "keyPhrase": "nobody deserves it more",
+    "keyMeaningId": "nggak ada yang lebih pantas dapetin ini daripada kamu"
+  },
+  {
+    "id": "quick-15-38",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about forgetting an important item at home",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Tell me why I walked all the way to the gym and realized I forgot my sneakers.", "id": "Coba jelasin kenapa gue udah jalan kaki sampe gym baru sadar sepatu olahraga ketinggalan." },
+      { "speaker": "B", "en": "Oh no, what were you wearing? Flip-flops?", "id": "Ya ampun, lo tadi pake apa? Sandal jepit?" },
+      { "speaker": "A", "en": "Loafers! I was about to work out in loafers. Might as well just go get ice cream.", "id": "Sepatu pantofel! Masa mau nge-gym pake pantofel. Mending sekalian beli es krim aja." }
+    ],
+    "keyPhrase": "might as well",
+    "keyMeaningId": "sekalian aja / mendingan sekalian"
+  },
+  {
+    "id": "quick-15-39",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Encouraging a friend who's afraid to start a new hobby",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I wanna sign up for pottery, but everyone there's gonna be way better than me.", "id": "Gue pengen daftar kelas tembikar, tapi pasti orang-orang di sana jauh lebih jago dari gue." },
+      { "speaker": "B", "en": "So what? Literally everyone starts out making lopsided mugs.", "id": "Terus kenapa? Semua orang awalnya pasti bikin gelas penyok kok." },
+      { "speaker": "A", "en": "True, I just hate being a total beginner at something.", "id": "Bener sih, gue cuma nggak suka ngerasa cupu banget di awal." },
+      { "speaker": "B", "en": "Let yourself be bad at it! That's half the fun.", "id": "Biarin aja diri lo jelek dulu di awal! Justru itu setengah dari serunya." }
+    ],
+    "keyPhrase": "let yourself be bad at [something]",
+    "keyMeaningId": "izinkan diri sendiri buat belum jago dulu / nikmati proses pemula"
+  },
+  {
+    "id": "quick-15-40",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about getting ghosted after three great dates",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Three days, zero reply. Guess I officially got ghosted.", "id": "Tiga hari, nggak ada balesan sama sekali. Fix gue resmi di-ghosting." },
+      { "speaker": "B", "en": "Wait, the guy who literally talked about planning a weekend trip with you?!", "id": "Eh, cowok yang kemarin ngomongin rencana liburan bareng lo itu?!" },
+      { "speaker": "A", "en": "Yup, that exact guy! People are wild, honestly.", "id": "Iya, cowok yang itu! Orang-orang tuh nggak bisa ditebak, jujur." },
+      { "speaker": "B", "en": "Trash took itself out, babe. Better you find out now than six months in.", "id": "Anggap aja sampah buang dirinya sendiri, beb. Mending ketahuan sekarang daripada udah enam bulan." }
+    ],
+    "keyPhrase": "trash took itself out",
+    "keyMeaningId": "orang nggak bener menyingkir sendiri (syukurlah ketahuan lebih awal)"
+  },
+  {
+    "id": "quick-15-41",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Helping a stressed friend calm down before a flight",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I don't know why my chest gets so tight every time we board.", "id": "Nggak tahu kenapa dada gue selalu sesek tiap kali mau naik pesawat." },
+      { "speaker": "B", "en": "Hey, look at me. In for four, hold for four, out for four.", "id": "Hei, lihat gue. Tarik napas empat detik, tahan empat, buang empat." },
+      { "speaker": "A", "en": "Okay... okay, that actually helps a little. Hold my hand during takeoff?", "id": "Oke... oke, lumayan ngebantu sih. Pegangin tangan gue pas lepas landas ya?" },
+      { "speaker": "B", "en": "Got you. Squeeze as hard as you need.", "id": "Aman. Remas sekuat yang lo mau aja." }
+    ],
+    "keyPhrase": "got you",
+    "keyMeaningId": "tenang aja, gue ada buat lo / aman"
+  },
+  {
+    "id": "quick-15-42",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Celebrating finally getting good sleep after weeks of insomnia",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "You look weirdly glowing today. New skincare?", "id": "Kok lo kelihatan seger bersinar banget hari ini. Skincare baru ya?" },
+      { "speaker": "B", "en": "Nope! I slept nine straight hours without waking up once!", "id": "Bukan! Gue tidur sembilan jam nonstop tanpa kebangun sekali pun!" },
+      { "speaker": "A", "en": "Oh, teach me your ways! I'm genuinely jealous right now.", "id": "Wah, ajarin ilmunya dong! Gue beneran iri nih sekarang." }
+    ],
+    "keyPhrase": "teach me your ways",
+    "keyMeaningId": "ajarin caranya dong (candaan saat kagum/iri)"
+  },
+  {
+    "id": "quick-15-43",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about a passive-aggressive email from a colleague",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Did you see how she ended that email? 'Per my last message' with a smiley face.", "id": "Lo lihat nggak dia nutup emailnya gimana? 'Sesuai pesan saya sebelumnya' pake emoji senyum." },
+      { "speaker": "B", "en": "Ooh, corporate fighting words! What did you even do?", "id": "Wih, kalimat sindiran halus kantor tuh! Lo emang ngapain?" },
+      { "speaker": "A", "en": "Literally just asked to confirm the deadline! Don't send me angry smiley faces!", "id": "Cuma nanya konfirmasi tenggat waktu doang! Jangan kirim emoji senyum tapi nyindir gitu dong!" }
+    ],
+    "keyPhrase": "corporate fighting words",
+    "keyMeaningId": "kalimat sindiran pasif-agresif khas email kantor"
+  },
+  {
+    "id": "quick-15-44",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Expressing gratitude to a friend who helped you move",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Seriously, I couldn't have pulled off this move without you.", "id": "Serius, gue nggak mungkin bisa beresin pindahan ini tanpa lo." },
+      { "speaker": "B", "en": "Oh, stop, that's what friends are for. Plus you bribed me with pizza.", "id": "Ah, lebay deh, guna temen kan emang begitu. Lagian lo nyogok gue pake pizza." },
+      { "speaker": "A", "en": "Still, dragging that couch up three flights? You're an absolute lifesaver.", "id": "Tetep aja, ngangkat sofa naik tiga lantai? Lo beneran penyelamat hidup gue." }
+    ],
+    "keyPhrase": "an absolute lifesaver",
+    "keyMeaningId": "penyelamat banget / sangat membantu di saat genting"
+  },
+  {
+    "id": "quick-15-45",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Validating a friend who feels bad about saying no to extra work",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I turned down the weekend shift and now I feel kinda selfish.", "id": "Gue nolak shift akhir pekan terus sekarang malah ngerasa agak egois." },
+      { "speaker": "B", "en": "Selfish?! You worked sixty hours last week!", "id": "Egois apanya?! Minggu lalu lo udah kerja enam puluh jam!" },
+      { "speaker": "A", "en": "Yeah, my battery's completely dead, honestly.", "id": "Iya sih, baterai gue udah abis total jujur." },
+      { "speaker": "B", "en": "Rest isn't selfish, it's maintenance. You made the right call.", "id": "Istirahat itu bukan egois, itu perawatan diri. Keputusan lo udah bener." }
+    ],
+    "keyPhrase": "made the right call",
+    "keyMeaningId": "mengambil keputusan yang tepat"
+  },
+  {
+    "id": "quick-15-46",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Cheering up a friend whose carefully cooked meal turned out badly",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Look at this pasta. I followed the recipe to the letter and it tastes like salty mush.", "id": "Lihat pasta ini. Gue udah ikutin resepnya persis banget tapi rasanya kayak bubur keasinan." },
+      { "speaker": "B", "en": "Haha, okay, maybe skip the extra parmesan next time. Let's taste—eh, it's edible!", "id": "Haha, oke, lain kali mungkin keju parmesannya dikurangin. Coba cicip—eh, masih kemakan kok!" },
+      { "speaker": "A", "en": "Don't lie to spare my feelings. Grab your keys, we're getting noodles.", "id": "Nggak usah bohong buat jaga perasaan gue. Ambil kunci lo, kita beli bakmi aja." }
+    ],
+    "keyPhrase": "spare my feelings",
+    "keyMeaningId": "jaga perasaan gue biar nggak tersinggung"
+  },
+  {
+    "id": "quick-15-47",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Celebrating hitting a fitness milestone with a workout buddy",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, did I just run five kilometers without stopping?!", "id": "Eh, barusan gue beneran lari lima kilometer tanpa berhenti?!" },
+      { "speaker": "B", "en": "Yes you did!! And your pace was crazy fast too!", "id": "Iya dong!! Dan kecepatan lo juga gila banget tadi!" },
+      { "speaker": "A", "en": "Two months ago I couldn't even make it up the stairs! I'm buzzing right now!", "id": "Dua bulan lalu naik tangga aja gue ngos-ngosan! Gue lagi semangat banget nih!" }
+    ],
+    "keyPhrase": "buzzing right now",
+    "keyMeaningId": "lagi seneng dan bersemangat banget (penuh energi)"
+  },
+  {
+    "id": "quick-15-48",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Venting about chronic back pain after sitting at a desk all day",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Ow, my lower back is screaming at me right now.", "id": "Aduh, punggung bawah gue lagi protes keras nih sekarang." },
+      { "speaker": "B", "en": "Been hunched over your laptop since nine again?", "id": "Nunduk terus di depan laptop dari jam sembilan lagi ya?" },
+      { "speaker": "A", "en": "Guilty. I swear I'm turning into a shrimp at age twenty-eight.", "id": "Ketahuan deh. Sumpah gue udah berubah bentuk jadi udang di umur dua puluh delapan." }
+    ],
+    "keyPhrase": "my [body part] is screaming at me",
+    "keyMeaningId": "[bagian tubuh] lagi pegel atau sakit banget"
+  },
+  {
+    "id": "quick-15-49",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Offering a safe space when a friend is about to cry in public",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Sorry, I don't know why I'm tearing up over this. It's stupid.", "id": "Maaf, nggak tahu kenapa gue malah nangis soal ini. Bodoh banget deh." },
+      { "speaker": "B", "en": "Hey, it's not stupid at all. You've been holding a lot in lately.", "id": "Hei, sama sekali nggak bodoh kok. Lo udah mendem banyak hal akhir-akhir ini." },
+      { "speaker": "A", "en": "I just hate crying in front of people.", "id": "Gue cuma benci aja nangis di depan orang." },
+      { "speaker": "B", "en": "Let's step outside for a minute. No rush, just let it out.", "id": "Yuk kita keluar sebentar. Nggak usah buru-buru, keluarin aja semuanya." }
+    ],
+    "keyPhrase": "holding a lot in",
+    "keyMeaningId": "memendam banyak perasaan/beban sendirian"
+  },
+  {
+    "id": "quick-15-50",
+    "category": "Emotions, Venting & Comforting",
+    "situation": "Wrapping up a rough week with a friend on a Friday evening",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "We made it. Five o'clock on a Friday never felt so good.", "id": "Akhirnya tembus juga. Jam lima sore hari Jumat nggak pernah senikmat ini." },
+      { "speaker": "B", "en": "Seriously, this week felt like it lasted a whole month.", "id": "Serius, minggu ini rasanya kayak berlangsung sebulan penuh." },
+      { "speaker": "A", "en": "Cheers to surviving it! What's the plan for tonight?", "id": "Salute buat kita yang berhasil bertahan! Rencana malam ini apa?" },
+      { "speaker": "B", "en": "Pajamas, zero alarms, and pretending emails don't exist.", "id": "Piyama, nol alarm, dan pura-pura email itu nggak pernah ada." }
+    ],
+    "keyPhrase": "we made it",
+    "keyMeaningId": "kita berhasil melewati / bertahan sampai akhir"
+  }
+]

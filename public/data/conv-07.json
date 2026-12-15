@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "conv-07-1",
+    "title": "Returning Something Without a Receipt",
+    "subtitle": "Trying to return an impulse-bought blender when the paper receipt is long gone",
+    "category": "Shopping, Money & Adulting",
+    "level": "Everyday",
+    "setting": "Customer service desk at a busy neighborhood home goods store on a weekday afternoon",
+    "durationMin": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Chloe",
+        "role": "Customer returning a blender",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Marcus",
+        "role": "Friendly store associate",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, how's it going? So... I'm hoping to return this blender, but I've got a tiny problem.",
+        "id": "Halo, apa kabar? Jadi... aku mau balikin blender ini nih, tapi ada masalah dikit.",
+        "note": "'So... I've got a tiny problem' dipakai untuk membuka permintaan yang agak merepotkan dengan nada ringan.",
+        "chunks": ["how's it going", "hoping to return", "a tiny problem"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey there! No worries, what's going on? Is something wrong with it?",
+        "id": "Halo juga! Santai aja, kenapa tuh? Ada yang rusak atau bermasalah?",
+        "note": "'No worries' adalah cara ramah dan santai bilang 'tidak masalah' di layanan pelanggan.",
+        "chunks": ["No worries", "what's going on"]
+      },
+      {
+        "speaker": "A",
+        "en": "No, it's actually still sealed. I just totally lost the receipt—like, I tore my bag apart looking for it.",
+        "id": "Enggak kok, masih segel malah. Cuma struknya beneran ilang—sampe aku obrak-abrik tas nyarinya.",
+        "note": "'Tore my bag apart' artinya menggeledah tas habis-habisan karena panik mencari sesuatu.",
+        "chunks": ["still sealed", "tore my bag apart"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, honestly, that happens all the time. Did you pay with a card, or was it cash?",
+        "id": "Haha, jujur sih itu sering banget kejadian. Kemarin bayarnya pakai kartu atau tunai?",
+        "note": "'Honestly, that happens all the time' bikin lawan bicara langsung merasa lega dan tidak canggung.",
+        "chunks": ["happens all the time", "pay with a card"]
+      },
+      {
+        "speaker": "A",
+        "en": "I used my debit card, I think? Wait—actually, it might've been Apple Pay on my phone.",
+        "id": "Pakai kartu debit deh kayaknya? Eh tunggu—jangan-jangan kemarin pakai Apple Pay di HP ya.",
+        "note": "Nada ragu dengan 'I think?' lalu koreksi spontan 'Wait—actually' sangat natural dalam obrolan nyata.",
+        "chunks": ["I think", "might've been"]
+      },
+      {
+        "speaker": "B",
+        "en": "Either way, we can usually look it up right in the system. Do you remember roughly when you bought it?",
+        "id": "Yang mana aja bisa kok, biasanya kami bisa cek langsung di sistem. Inget kira-kira belinya kapan?",
+        "note": "'Look it up' berarti mencari data di sistem atau database.",
+        "chunks": ["Either way", "look it up", "roughly when"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, it was definitely last Saturday afternoon, because I grabbed it right before a dinner party I ended up canceling.",
+        "id": "Iya, fix Sabtu sore kemarin, soalnya aku beli pas sebelum acara makan malam yang ujung-ujungnya batal.",
+        "note": "'Ended up canceling' berarti pada akhirnya malah dibatalkan.",
+        "chunks": ["grabbed it", "ended up canceling"]
+      },
+      {
+        "speaker": "B",
+        "en": "Gotcha. Go ahead and tap the card or your phone on the reader, and let's see if it pulls up the transaction.",
+        "id": "Oke, sip. Coba tempelin kartu atau HP-nya ke mesin pembaca, kita lihat transaksinya muncul apa enggak.",
+        "note": "'Pulls up' dipakai saat data atau halaman muncul di layar komputer.",
+        "chunks": ["Go ahead and", "pulls up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, tapping now... fingers crossed it actually went through on this one.",
+        "id": "Oke, ditempelin sekarang... semoga aja beneran masuknya lewat kartu yang ini.",
+        "note": "'Fingers crossed' adalah ungkapan santai untuk berharap sesuatu berjalan lancar.",
+        "chunks": ["fingers crossed", "went through"]
+      },
+      {
+        "speaker": "B",
+        "en": "Boom, there it is! One matte-black blender from Saturday at 4:15.",
+        "id": "Sip, ketemu nih! Satu blender hitam doff hari Sabtu jam 4.15 sore.",
+        "note": "'Boom, there it is!' ekspresi antusias kasual pas sesuatu yang dicari langsung ketemu.",
+        "chunks": ["Boom, there it is"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, thank goodness! You seriously just saved me from owning two blenders.",
+        "id": "Duh, untung banget! Kamu beneran nyelametin aku dari punya dua blender di rumah.",
+        "note": "'Thank goodness!' ungkapan lega yang jauh lebih natural daripada 'I am very relieved'.",
+        "chunks": ["thank goodness", "saved me from"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, happy to help. Just a heads-up, since there's no paper receipt, I can either put it back on your card or give you store credit—wait, no, since it pulled up, card refund works!",
+        "id": "Haha, sama-sama. Info aja ya, kalau tanpa struk kertas biasanya masuk saldo toko, tapi—eh bentar, karena datanya ketemu, refund ke kartu bisa kok!",
+        "note": "'Just a heads-up' berarti 'sekadar info awal/peringatan kecil', lalu ada koreksi cepat saat cek sistem.",
+        "chunks": ["happy to help", "Just a heads-up", "store credit"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, really? Put it right back on the card then, please. That's awesome.",
+        "id": "Seriusan bisa? Balikin ke kartu aja kalau gitu, makasih banget ya. Keren sih.",
+        "note": "'Put it right back on the card' artinya mengembalikan dana langsung ke kartu pembayaran awal.",
+        "chunks": ["Put it right back on", "That's awesome"]
+      },
+      {
+        "speaker": "B",
+        "en": "All set! It'll take two to three business days to show up on your statement, and here's your return slip—don't lose this one!",
+        "id": "Beres! Nanti butuh dua sampai tiga hari kerja buat masuk ke mutasi rekening, ini bukti returnya—jangan sampe ilang lagi ya!",
+        "note": "'All set!' adalah penutup transaksi yang sangat umum di AS, artinya 'semuanya sudah beres'.",
+        "chunks": ["All set", "show up on your statement"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, fair enough! I'm snapping a photo of it right now. Thanks again!",
+        "id": "Haha, bener juga! Langsung aku foto sekarang deh. Makasih banyak ya!",
+        "note": "'Fair enough' dipakai untuk mengakui candaan atau poin orang lain dengan santai.",
+        "chunks": ["fair enough", "snapping a photo"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "tear something apart",
+        "meaningId": "mengobrak-abrik atau mencari ke seluruh bagian dengan panik",
+        "textbookAlt": "search thoroughly through something",
+        "tip": "Dipakai secara hiperbola saat kamu mencari barang hilang di tas, kamar, atau laci."
+      },
+      {
+        "phrase": "look it up",
+        "meaningId": "mencari informasi/data di sistem atau internet",
+        "textbookAlt": "search for the record in the database",
+        "tip": "Phrasal verb wajib untuk situasi kasir, resepsionis, atau saat mengecek fakta di HP."
+      },
+      {
+        "phrase": "ended up + V-ing",
+        "meaningId": "ujung-ujungnya malah melakukan sesuatu",
+        "textbookAlt": "eventually decided to",
+        "tip": "Sangat sering dipakai untuk menceritakan rencana yang berubah di luar dugaan."
+      },
+      {
+        "phrase": "fingers crossed",
+        "meaningId": "semoga berhasil / doain lancar ya",
+        "textbookAlt": "I hope everything goes well",
+        "tip": "Bisa berdiri sendiri sebagai kalimat singkat sambil menunggu hasil."
+      },
+      {
+        "phrase": "just a heads-up",
+        "meaningId": "sekadar info awal / biar kamu tahu dulu ya",
+        "textbookAlt": "please be informed in advance",
+        "tip": "Dipakai sebelum menyampaikan aturan, biaya tambahan, atau hal penting secara ramah."
+      },
+      {
+        "phrase": "store credit",
+        "meaningId": "saldo belanja/voucher toko (pengganti uang tunai saat retur)",
+        "textbookAlt": "in-store refund voucher",
+        "tip": "Istilah standar ritel di luar negeri saat pengembalian barang tidak bisa cair ke uang/kartu."
+      },
+      {
+        "phrase": "all set",
+        "meaningId": "semuanya sudah beres / selesai",
+        "textbookAlt": "the transaction is complete",
+        "tip": "Kasir atau staf sering bilang 'You're all set!' saat kamu sudah boleh pergi."
+      }
+    ],
+    "culturalNote": "Di banyak toko di Amerika atau negara Barat, kebijakan retur cukup fleksibel: selama kamu membayar dengan kartu atau akun member, kasir sering bisa melacak transaksi tanpa struk kertas. Menyapa dengan santai dan jujur sejak awal ('So... I've got a tiny problem') biasanya membuat staf jauh lebih kooperatif."
+  },
+  {
+    "id": "conv-07-2",
+    "title": "Auditing Subscriptions & Saving Money",
+    "subtitle": "Two roommates go through their bank statements and uncover sneaky monthly charges",
+    "category": "Shopping, Money & Adulting",
+    "level": "Casual",
+    "setting": "Two roommates sitting at the kitchen island with laptops and iced coffee on a Sunday afternoon",
+    "durationMin": 4,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Nadia",
+        "role": "Roommate checking her bank statement",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Devon",
+        "role": "Roommate who just cut his expenses",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, I'm finally doing it. I'm opening my bank app and looking at where all my money's going.",
+        "id": "Oke, akhirnya aku lakuin juga. Aku buka aplikasi bank nih buat lihat duitku larinya ke mana aja.",
+        "note": "'Where all my money's going' terdengar jauh lebih natural daripada 'analyzing my expenditure'.",
+        "chunks": ["finally doing it", "where all my money's going"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, brave move on a Sunday. Brace yourself—it's usually worse than you think.",
+        "id": "Wih, berani banget hari Minggu gini. Siapin mental—biasanya lebih parah dari yang dikira.",
+        "note": "'Brace yourself' artinya 'siap-siap ya' untuk berita yang agak bikin kaget.",
+        "chunks": ["brave move", "Brace yourself"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, hold on... why am I paying fourteen bucks a month for a cloud storage plan I don't even recognize?",
+        "id": "Eh, bentar deh... kok aku bayar empat belas dolar sebulan buat langganan cloud yang aku aja nggak kenal?",
+        "note": "'Bucks' adalah kata gaul super umum untuk dolar (pengganti 'dollars' di percakapan santai).",
+        "chunks": ["Wait, hold on", "fourteen bucks a month", "don't even recognize"]
+      },
+      {
+        "speaker": "B",
+        "en": "Let me guess—you signed up for a free trial two years ago and forgot to cancel?",
+        "id": "Biar kutebak—kamu daftar free trial dua tahun lalu terus lupa matiin ya?",
+        "note": "'Let me guess' dipakai buat nebak situasi yang udah ketebak banget polanya.",
+        "chunks": ["Let me guess", "signed up for", "free trial"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, yes! It quietly renewed every single month. Oh no, keep scrolling... there's a meditation app too.",
+        "id": "Aduh, iya lagi! Perpanjang otomatis terus tiap bulan. Ya ampun, pas di-scroll lagi... ada aplikasi meditasi juga.",
+        "note": "'Quietly renewed' menggambarkan tagihan otomatis yang jalan terus tanpa disadari.",
+        "chunks": ["quietly renewed", "keep scrolling"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, paying thirty bucks a month to feel stressed about your budget—the irony!",
+        "id": "Haha, bayar tiga puluh dolar sebulan biar stres mikirin anggaran—ironis banget nggak sih!",
+        "note": "Candaan ringan antar teman sekamar untuk mencairkan suasana soal uang.",
+        "chunks": ["the irony"]
+      },
+      {
+        "speaker": "A",
+        "en": "Don't laugh! Look, I've got three streaming services, and I barely touch two of them.",
+        "id": "Jangan ketawa! Lihat nih, aku punya tiga langganan streaming, padahal yang dua hampir nggak pernah dibuka.",
+        "note": "'Barely touch' artinya nyaris tidak pernah dipakai/sentuh.",
+        "chunks": ["Don't laugh", "barely touch"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, that's how they get you. Ten dollars here, twelve dollars there—it adds up crazy fast.",
+        "id": "Jujur ya, emang gitu cara mereka bikin kita boncos. Sepuluh dolar di sini, dua belas di sana—numpuknya cepet banget.",
+        "note": "'That's how they get you' sering dipakai buat nyindir trik bisnis atau biaya tersembunyi.",
+        "chunks": ["that's how they get you", "adds up crazy fast"]
+      },
+      {
+        "speaker": "A",
+        "en": "I mean, I'm literally bleeding money on stuff I haven't opened since last winter.",
+        "id": "Maksudku, aku beneran bocor duit buat hal-hal yang nggak pernah kubuka sejak musim dingin kemarin.",
+        "note": "'Bleeding money' idiom kuat untuk pengeluaran yang terus mengalir keluar tanpa terasa.",
+        "chunks": ["literally bleeding money", "stuff I haven't opened"]
+      },
+      {
+        "speaker": "B",
+        "en": "When I did my audit last month, I chopped like eighty-five bucks off my monthly bills just by canceling stuff on the spot.",
+        "id": "Pas aku ngecek ulang bulan lalu, aku berhasil pangkas sekitar delapan puluh lima dolar per bulan cuma gara-gara langsung cancel di tempat.",
+        "note": "'Chopped ... off' memberi kesan memangkas pengeluaran dengan tegas; 'on the spot' artinya langsung saat itu juga.",
+        "chunks": ["did my audit", "chopped", "on the spot"]
+      },
+      {
+        "speaker": "A",
+        "en": "Eighty-five a month?! Wait, that's over a thousand dollars a year. Okay, I'm cutting everything right now.",
+        "id": "Delapan puluh lima sebulan?! Bentar, itu setahun lebih dari seribu dolar dong. Oke, aku putus semua sekarang juga.",
+        "note": "Reaksi kaget lalu langsung ambil tindakan, khas obrolan 'adulting' yang relatable.",
+        "chunks": ["over a thousand dollars a year", "cutting everything"]
+      },
+      {
+        "speaker": "B",
+        "en": "Pro tip: if you're only watching one show on a platform, binge it over a weekend and cancel before the next billing cycle.",
+        "id": "Tips jitu nih: kalau kamu cuma nonton satu serial di satu platform, maraton aja pas akhir pekan terus matiin sebelum tagihan berikutnya.",
+        "note": "'Binge it' artinya maraton nonton beberapa episode sekaligus; 'billing cycle' adalah siklus penagihan.",
+        "chunks": ["Pro tip", "binge it", "billing cycle"]
+      },
+      {
+        "speaker": "A",
+        "en": "Smart. Hold on—this one's making me jump through hoops just to find the cancel button.",
+        "id": "Pinter juga. Eh bentar—yang ini ribet banget, muter-muter cuma buat nyari tombol cancel doang.",
+        "note": "'Jump through hoops' berarti harus melewati prosedur berbelit-belit hanya untuk satu hal sederhana.",
+        "chunks": ["jump through hoops", "cancel button"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, classic dark pattern. Don't give up—scroll all the way down to the tiny gray text at the bottom.",
+        "id": "Oh, trik klasik tuh. Jangan nyerah—scroll aja sampe paling bawah, cari tulisan abu-abu kecil di pojok.",
+        "note": "'Dark pattern' istilah modern untuk desain UI yang sengaja menyulitkan user saat mau berhenti langganan.",
+        "chunks": ["Don't give up", "all the way down"]
+      },
+      {
+        "speaker": "A",
+        "en": "Got it! Boom—four subscriptions gone. I'm putting all that extra cash straight into my travel fund.",
+        "id": "Ketemu! Mantap—empat langganan langsung kelar. Sisa duitnya mau langsung kumasukin ke tabungan liburan aja.",
+        "note": "'Travel fund' adalah pos tabungan khusus jalan-jalan.",
+        "chunks": ["extra cash", "travel fund"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "brace yourself",
+        "meaningId": "siap-siap ya / kuatkan mental dulu",
+        "textbookAlt": "prepare yourself for unpleasant news",
+        "tip": "Dipakai secara akrab sebelum teman melihat tagihan, nilai ujian, atau pesan penting."
+      },
+      {
+        "phrase": "add up (fast)",
+        "meaningId": "kalau dikumpulkan jadi banyak banget / cepat membengkak",
+        "textbookAlt": "accumulate to a significant total",
+        "tip": "Sangat sering dipakai buat pengeluaran kecil seperti kopi harian atau langganan receh."
+      },
+      {
+        "phrase": "bleeding money",
+        "meaningId": "boncos terus-terusan / uang terus bocor keluar",
+        "textbookAlt": "losing money rapidly",
+        "tip": "Ungkapan ekspresif saat merasa banyak uang terbuang sia-sia."
+      },
+      {
+        "phrase": "on the spot",
+        "meaningId": "langsung saat itu juga / di tempat",
+        "textbookAlt": "immediately without delay",
+        "tip": "Cocok untuk keputusan spontan seperti langsung berhenti langganan atau langsung bayar."
+      },
+      {
+        "phrase": "billing cycle",
+        "meaningId": "siklus/periode tagihan bulanan",
+        "textbookAlt": "monthly invoicing period",
+        "tip": "Istilah praktis saat mengurus langganan aplikasi, kartu kredit, atau tagihan internet."
+      },
+      {
+        "phrase": "jump through hoops",
+        "meaningId": "harus lewat proses berbelit-belit / dipersulit",
+        "textbookAlt": "go through a complicated procedure",
+        "tip": "Banyak dipakai saat komplain soal birokrasi, asuransi, atau tombol cancel yang disembunyikan."
+      },
+      {
+        "phrase": "put ... toward / into (a fund)",
+        "meaningId": "mengalihkan/menabung uang ke pos tertentu",
+        "textbookAlt": "allocate money to savings",
+        "tip": "Lebih santai daripada 'allocate funds' saat ngobrol rencana keuangan sama teman."
+      }
+    ],
+    "culturalNote": "Istilah 'subscription fatigue' (capek kebanyakan langganan) lagi populer banget di budaya modern. Dalam percakapan sehari-hari, orang jarang menyebut angka persis dengan kata 'dollars' terus-terusan—mereka lebih sering pakai 'bucks' (misalnya 'ten bucks a month')."
+  },
+  {
+    "id": "conv-07-3",
+    "title": "Talking About Apartment Hunting",
+    "subtitle": "Venting over dinner after touring three wildly disappointing apartments in one night",
+    "category": "Shopping, Money & Adulting",
+    "level": "Expressive",
+    "setting": "A casual neighborhood ramen spot after viewing three apartments in one evening",
+    "durationMin": 4,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Tessa",
+        "role": "Exhausted apartment hunter",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Sam",
+        "role": "Supportive best friend",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Okay, you look completely wiped out. How did the apartment viewings go?",
+        "id": "Oke, muka kamu kelihatan capek banget. Gimana tadi survei apartemennya?",
+        "note": "'Wiped out' artinya capek fisik dan mental sampai habis tenaga.",
+        "chunks": ["wiped out", "apartment viewings"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, don't even get me started. The rental market right now is an actual joke.",
+        "id": "Aduh, jangan dibahas deh. Pasar sewa sekarang beneran kayak lelucon.",
+        "note": "'Don't even get me started' adalah pembuka klasik saat seseorang siap curhat panjang lebar.",
+        "chunks": ["don't even get me started", "an actual joke"]
+      },
+      {
+        "speaker": "B",
+        "en": "That bad, huh? Wait—didn't you say the first place looked super bright in the photos?",
+        "id": "Sepatah itu ya? Bentar—bukannya kamu bilang tempat pertama kelihatan terang banget di foto?",
+        "note": "'That bad, huh?' menunjukkan empati santai sambil mancing cerita.",
+        "chunks": ["That bad, huh"]
+      },
+      {
+        "speaker": "A",
+        "en": "Total catfishing! Whoever took those pictures used a wide-angle lens and cranked the brightness to the max. In person, it was basically a shoebox.",
+        "id": "Penipuan foto banget! Yang motret pasti pakai lensa wide terus cahayanya dinaikin pol. Pas dilihat langsung, ya ampun, sempitnya kayak kotak sepatu.",
+        "note": "'Catfishing' (aslinya untuk profil kencan palsu) sering dipakai secara lucu untuk foto properti atau produk yang menipu.",
+        "chunks": ["Total catfishing", "In person", "basically a shoebox"]
+      },
+      {
+        "speaker": "B",
+        "en": "No way! What about the second one near the train station?",
+        "id": "Masa sih! Terus yang kedua deket stasiun gimana?",
+        "note": "'What about...' cepat memindahkan topik ke opsi berikutnya.",
+        "chunks": ["No way", "What about"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, the layout was cute, I'll give it that. But the walls were paper-thin—I could literally hear the neighbor's blender running.",
+        "id": "Oke, tata ruangnya lucu sih, harus kuakuin. Tapi temboknya tipis banget—aku sampe bisa denger suara blender tetangga sebelah.",
+        "note": "'I'll give it that' dipakai untuk mengakui satu sisi positif meski keseluruhan tetap buruk.",
+        "chunks": ["I'll give it that", "paper-thin"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oof, yeah, hard pass on paper-thin walls. Especially when you work from home half the week.",
+        "id": "Waduh, skip banget deh kalau tembok tipis gitu. Apalagi kamu kerja dari rumah setengah minggu.",
+        "note": "'Hard pass' artinya penolakan tegas dan spontan ('skip keras!').",
+        "chunks": ["Hard pass", "work from home"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right?! And the third place was actually decent—great natural light, decent kitchen—except they wanted first, last, and a huge security deposit upfront.",
+        "id": "Iya kan?! Terus tempat ketiga sebenernya lumayan—cahaya alaminya bagus, dapur oke—cuma mereka minta sewa bulan pertama, terakhir, plus deposit gede di muka.",
+        "note": "'First, last, and security deposit' istilah umum sewa di AS (bayar bulan awal, bulan akhir, plus jaminan sekaligus).",
+        "chunks": ["natural light", "security deposit", "upfront"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, all at once? That's way out of line for a one-bedroom walk-up.",
+        "id": "Bentar, sekaligus semuanya? Nggak ngotak banget sih buat apartemen satu kamar tanpa lift.",
+        "note": "'Walk-up' berarti gedung apartemen tanpa lift (harus naik tangga).",
+        "chunks": ["all at once", "way out of line", "walk-up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Tell me about it. By the time I even pulled out my phone to message the broker, someone else had already snagged it anyway.",
+        "id": "Tahu tuh. Baru aja aku keluarin HP mau chat agennya, eh udah keburu diambil orang lain juga.",
+        "note": "'Tell me about it' bukan minta diceritain, tapi berarti 'aku setuju banget / emang parah!'.",
+        "chunks": ["Tell me about it", "snagged it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Geez, places are getting taken off the market before you can even blink.",
+        "id": "Gila sih, unit-unit langsung laku sebelum kamu sempet kedip.",
+        "note": "'Before you can even blink' hiperbola untuk sesuatu yang terjadi super cepat.",
+        "chunks": ["taken off the market", "before you can even blink"]
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, I'm starting to think I should just renew my current lease for another year and deal with my squeaky radiator.",
+        "id": "Jujur, aku mulai kepikiran mending perpanjang kontrak tempat sekarang setahun lagi aja deh, terus pasrah sama pemanasnya yang bunyi terus.",
+        "note": "'Renew my current lease' artinya memperpanjang kontrak sewa yang sekarang.",
+        "chunks": ["renew my current lease", "deal with"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, hang in there. Don't settle just because tonight was a bust—maybe widen your search a couple of blocks east?",
+        "id": "Eh, sabar dulu. Jangan asal pasrah cuma gara-gara malam ini zonk—coba perluas pencariannya beberapa blok ke timur deh?",
+        "note": "'Hang in there' memberi semangat, dan 'a bust' berarti gagal total/zonk.",
+        "chunks": ["hang in there", "Don't settle", "was a bust"]
+      },
+      {
+        "speaker": "A",
+        "en": "Fair point. I just need a giant bowl of ramen first before I look at another floor plan.",
+        "id": "Masuk akal sih. Aku cuma butuh semangkuk gede ramen dulu sebelum lihat denah apartemen lagi.",
+        "note": "'Fair point' tanda menerima saran teman dengan terbuka.",
+        "chunks": ["Fair point", "floor plan"]
+      },
+      {
+        "speaker": "B",
+        "en": "Say less—this round's on me. Consider it moral support.",
+        "id": "Siap laksanakan—kali ini aku yang traktir. Anggap aja dukungan moral.",
+        "note": "'Say less' bahasa gaul modern yang artinya 'nggak usah ngomong panjang, aku setuju/ngerti!'; 'on me' = aku yang bayar.",
+        "chunks": ["Say less", "this round's on me"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "wiped out",
+        "meaningId": "capek banget / kehabisan tenaga",
+        "textbookAlt": "completely exhausted",
+        "tip": "Jauh lebih sering dipakai daripada 'exhausted' dalam obrolan santai sepulang kerja atau aktivitas padat."
+      },
+      {
+        "phrase": "don't even get me started",
+        "meaningId": "duh jangan dibahas deh (soalnya bikin kesel banget)",
+        "textbookAlt": "I have many complaints about that",
+        "tip": "Biasanya diikuti curhatan panjang tentang hal yang bikin frustrasi."
+      },
+      {
+        "phrase": "hard pass",
+        "meaningId": "skip banget / nggak mau sama sekali",
+        "textbookAlt": "definitely not interested",
+        "tip": "Ekspresi singkat dan tegas untuk menolak opsi yang jelas nggak cocok."
+      },
+      {
+        "phrase": "tell me about it",
+        "meaningId": "iya banget! / aku paham banget rasanya",
+        "textbookAlt": "I completely agree with you",
+        "tip": "Hati-hati: ini bukan permintaan supaya orang lain bercerita, melainkan bentuk persetujuan penuh."
+      },
+      {
+        "phrase": "snag something",
+        "meaningId": "berhasil dapetin / nyamber cepat sebelum keduluan orang",
+        "textbookAlt": "secure or obtain quickly",
+        "tip": "Cocok untuk apartemen rebutan, tiket konser, atau barang diskon terakhir."
+      },
+      {
+        "phrase": "hang in there",
+        "meaningId": "sabar ya / bertahan dulu, semangat",
+        "textbookAlt": "stay patient and don't give up",
+        "tip": "Ungkapan penyemangat paling natural saat teman lagi capek menghadapi proses panjang."
+      },
+      {
+        "phrase": "on me",
+        "meaningId": "aku yang traktir / aku yang bayarin",
+        "textbookAlt": "I will pay for this",
+        "tip": "Contoh populer: 'Dinner's on me' atau 'Coffee's on me'."
+      }
+    ],
+    "culturalNote": "Saat mencari apartemen di kota besar seperti New York atau San Francisco, istilah seperti 'walk-up' (apartemen tanpa lift), 'security deposit' (uang jaminan), dan 'broker' (agen properti) sangat sering muncul. Percakapan curhat soal susahnya cari tempat tinggal adalah salah satu topik 'adulting' paling umum antar teman sebaya."
+  },
+  {
+    "id": "conv-07-4",
+    "title": "Rescheduling a Dentist Appointment",
+    "subtitle": "Calling the dental clinic during a hectic lunch break to move a cleaning",
+    "category": "Shopping, Money & Adulting",
+    "level": "Everyday",
+    "setting": "A quick phone call with the front desk of a dental clinic during a lunch break",
+    "durationMin": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Elena",
+        "role": "Dental clinic receptionist",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Jordan",
+        "role": "Patient calling to reschedule",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Brightside Dental, this is Elena speaking. How can I help you today?",
+        "id": "Klinik Gigi Brightside, dengan Elena di sini. Ada yang bisa saya bantu hari ini?",
+        "note": "Cara standar staf klinik di AS menjawab telepon—ramah, jelas, dan langsung menyebutkan nama.",
+        "chunks": ["this is ... speaking", "How can I help you"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hi Elena! I'm calling because I have a cleaning scheduled for Thursday morning, and something totally came up at work.",
+        "id": "Halo Elena! Saya nelepon soalnya ada jadwal pembersihan karang gigi hari Kamis pagi, tapi tiba-tiba ada urusan mendadak di kantor.",
+        "note": "'Something came up' adalah cara paling sopan dan natural menjelaskan urusan mendadak tanpa perlu detail panjang.",
+        "chunks": ["something totally came up", "scheduled for"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, no problem at all! Let me pull up your chart real quick. Can I get your full name and date of birth?",
+        "id": "Oh, nggak masalah sama sekali! Sebentar ya saya buka datanya dulu. Boleh sebutkan nama lengkap sama tanggal lahirnya?",
+        "note": "'Real quick' membuat permintaan verifikasi terdengar ringan dan cepat.",
+        "chunks": ["no problem at all", "pull up your chart", "real quick"]
+      },
+      {
+        "speaker": "B",
+        "en": "Sure, it's Jordan Reyes, March 14th, 1996.",
+        "id": "Boleh, Jordan Reyes, 14 Maret 1996.",
+        "note": "Dalam telepon, tanggal lahir biasa disebut langsung tanpa kata penghubung yang panjang.",
+        "chunks": ["Sure, it's"]
+      },
+      {
+        "speaker": "A",
+        "en": "Got it, Jordan. Yep, I see you down for this Thursday at 9:30 AM. Are you looking to push it back to next week?",
+        "id": "Ketemu, Jordan. Iya, jadwalnya tercatat Kamis ini jam 9.30 pagi. Mau diundur ke minggu depan aja?",
+        "note": "'I see you down for...' artinya namamu sudah tercatat di jadwal tersebut; 'push it back' artinya mengundur jadwal.",
+        "chunks": ["I see you down for", "push it back"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, if possible. Next week's way better for me—preferably late afternoon so I don't have to take time off.",
+        "id": "Iya, kalau memungkinkan. Minggu depan jauh lebih aman sih buat saya—kalau bisa sore aja biar nggak perlu izin cuti kantor.",
+        "note": "'Take time off' berarti mengambil izin/cuti kerja.",
+        "chunks": ["if possible", "late afternoon", "take time off"]
+      },
+      {
+        "speaker": "A",
+        "en": "Totally understand. Let's see... Dr. Patel is pretty booked up on Tuesday, but I could fit you in next Wednesday at 4:15?",
+        "id": "Paham banget kok. Sebentar ya... Dr. Patel hari Selasa udah lumayan penuh, tapi saya bisa selipin kamu hari Rabu depan jam 4.15 sore, gimana?",
+        "note": "'Booked up' berarti jadwal penuh, sedangkan 'fit you in' artinya menyelipkan pasien di sela-sela jadwal.",
+        "chunks": ["booked up", "fit you in"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, Wednesday at 4:15 actually works great! Wait—am I gonna get hit with a cancellation fee for moving Thursday?",
+        "id": "Wah, Rabu jam 4.15 malah pas banget! Eh bentar—kira-kira kena denda pembatalan nggak ya kalau mindahin jadwal hari Kamis?",
+        "note": "'Get hit with' sering dipakai secara santai untuk kena biaya, denda, atau tagihan tak terduga.",
+        "chunks": ["works great", "get hit with", "cancellation fee"]
+      },
+      {
+        "speaker": "A",
+        "en": "Nope, you're good! Since you called more than 48 hours ahead, there's no fee at all.",
+        "id": "Enggak kok, aman! Soalnya kamu hubunginnya lebih dari 48 jam sebelumnya, jadi nggak ada biaya sama sekali.",
+        "note": "'You're good!' cara ramah menyatakan 'kamu aman / tidak ada masalah'.",
+        "chunks": ["you're good", "ahead"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, sweet. Good thing I called today instead of waiting until tomorrow.",
+        "id": "Oh, mantap deh. Untung banget neleponnya hari ini, bukan nunggu besok.",
+        "note": "'Good thing...' dipakai untuk bersyukur karena melakukan sesuatu tepat waktu.",
+        "chunks": ["Good thing", "instead of"]
+      },
+      {
+        "speaker": "A",
+        "en": "Definitely! Okay, I've got you penciled in for Wednesday the 24th at 4:15 PM. You should get a confirmation text in a second.",
+        "id": "Bener banget! Oke, udah saya catat ya buat hari Rabu tanggal 24 jam 4.15 sore. Sebentar lagi masuk SMS konfirmasinya kok.",
+        "note": "'Penciled in' awalnya berarti mencatat jadwal dengan pensil (agar mudah diubah), tapi sekarang umum dipakai untuk menandai jadwal baru.",
+        "chunks": ["penciled in", "in a second"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yep, just buzzed on my phone! Thanks for making that super easy.",
+        "id": "Iya, baru aja bunyi nih di HP! Makasih banyak udah dibikin gampang prosesnya.",
+        "note": "'Buzzed on my phone' merujuk ke getar/bunyi notifikasi pesan yang baru masuk.",
+        "chunks": ["buzzed on my phone", "making that super easy"]
+      },
+      {
+        "speaker": "A",
+        "en": "Of course! Just remember not to floss only five minutes before you walk in, haha.",
+        "id": "Sama-sama! Jangan lupa jangan baru flossing lima menit sebelum masuk klinik ya, haha.",
+        "note": "Candaan khas dokter gigi soal pasien yang cuma membersihkan sela gigi sesaat sebelum periksa.",
+        "chunks": ["walk in"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, I'll try to behave this week. Have a great rest of your day, Elena!",
+        "id": "Haha, siap, minggu ini bakal rajin kok. Semoga harinya menyenangkan ya, Elena!",
+        "note": "'Have a great rest of your day' adalah salam penutup sopan dan hangat yang sangat sering terdengar di telepon.",
+        "chunks": ["Have a great rest of your day"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "something came up",
+        "meaningId": "ada urusan mendadak yang muncul",
+        "textbookAlt": "an unexpected obligation arose",
+        "tip": "Alasan paling sopan dan diterima di mana saja saat harus menjadwal ulang janji atau rapat."
+      },
+      {
+        "phrase": "push it back",
+        "meaningId": "mengundur jadwal ke waktu lebih nanti",
+        "textbookAlt": "postpone the appointment",
+        "tip": "Lawan katanya adalah 'move it up' (memajukan jadwal lebih awal)."
+      },
+      {
+        "phrase": "booked up",
+        "meaningId": "jadwalnya sudah penuh terisi",
+        "textbookAlt": "fully reserved with no availability",
+        "tip": "Dipakai untuk jadwal dokter, restoran, hotel, atau kalender kerja seseorang."
+      },
+      {
+        "phrase": "fit someone in",
+        "meaningId": "menyelipkan seseorang di antara jadwal yang padat",
+        "textbookAlt": "accommodate someone into a tight schedule",
+        "tip": "Sangat umum dipakai resepsionis klinik, salon, atau tukang servis."
+      },
+      {
+        "phrase": "get hit with (a fee)",
+        "meaningId": "kena (denda/biaya/tagihan)",
+        "textbookAlt": "be charged a penalty",
+        "tip": "Ungkapan santai untuk biaya yang agak menyebalkan seperti denda telat atau biaya admin."
+      },
+      {
+        "phrase": "penciled in",
+        "meaningId": "sudah dicatat masuk ke jadwal",
+        "textbookAlt": "tentatively scheduled",
+        "tip": "Bisa berarti jadwal sementara atau sekadar istilah ramah untuk 'sudah saya catat jadwalnya'."
+      }
+    ],
+    "culturalNote": "Di klinik atau layanan profesional di AS, staf resepsionis tetap terdengar sangat santai dan akrab—mereka pakai ungkapan seperti 'you're good!', 'real quick', dan kadang melempar candaan ringan di akhir telepon. Selain itu, aturan 24 atau 48 jam untuk bebas biaya pembatalan ('cancellation fee') adalah hal standar yang selalu perlu ditanyakan."
+  },
+  {
+    "id": "conv-07-5",
+    "title": "Splitting Costs After a Group Trip",
+    "subtitle": "Sorting out who owes what for groceries, gas, and the cabin two days after getting home",
+    "category": "Shopping, Money & Adulting",
+    "level": "Expressive",
+    "setting": "A video call two nights after a weekend cabin trip with friends",
+    "durationMin": 4,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Owen",
+        "role": "Friend organizing the trip expenses",
+        "voiceGender": "male"
+      },
+      {
+        "id": "B",
+        "name": "Priya",
+        "role": "Friend who covered groceries and gas",
+        "voiceGender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Alright, before everyone gets amnesia about the cabin trip, let's figure out how to square up all the expenses.",
+        "id": "Oke, sebelum semuanya mendadak lupa ingatan soal liburan vila kemarin, yuk kita beresin hitung-hitungan patungannya.",
+        "note": "'Square up' artinya melunasi dan menyamakan utang-piutang antar teman sampai beres.",
+        "chunks": ["figure out", "square up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, please! I've got like four crumpled grocery receipts sitting on my desk waiting for you.",
+        "id": "Iya dong, tolong banget! Di mejaku udah numpuk empat struk belanjaan yang lecek nungguin kamu.",
+        "note": "'Crumpled' menggambarkan struk kertas yang sudah terlipat-lipat di saku atau tas.",
+        "chunks": ["crumpled", "sitting on my desk"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, classic. Okay, so I already fronted the bill for the Airbnb, which came out to 640 bucks total.",
+        "id": "Haha, klasik banget. Oke, aku kan kemarin udah talangin tagihan Airbnb-nya, totalnya jadi 640 dolar.",
+        "note": "'Fronted the bill' berarti menalangi atau membayar duluan untuk rombongan; 'came out to' artinya total akhirnya menjadi.",
+        "chunks": ["fronted the bill", "came out to"]
+      },
+      {
+        "speaker": "B",
+        "en": "Got it. Wait—are we splitting that evenly four ways, or did Maya leave a night early?",
+        "id": "Oke dicatat. Bentar—itu kita bagi rata berempat, atau Maya kemarin pulang lebih cepat semalam ya?",
+        "note": "'Splitting evenly four ways' artinya dibagi rata untuk empat orang.",
+        "chunks": ["splitting that evenly", "leave a night early"]
+      },
+      {
+        "speaker": "A",
+        "en": "She left early, yeah, but she already texted me saying she still wants to chip in for the full weekend since she booked the spot.",
+        "id": "Dia emang pulang duluan sih, tapi dia udah chat aku bilang tetep mau patungan penuh buat akhir pekan soalnya dia udah ambil jatah kamarnya.",
+        "note": "'Chip in' berarti ikut urunan/patungan.",
+        "chunks": ["chip in", "the full weekend"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, that's super fair of her. Okay, on my end, I covered the big grocery run—that was 185—plus 60 bucks for gas.",
+        "id": "Oh, baik banget dia, adil sih. Oke, kalau dari sisiku, aku bayarin belanja bulanan gede kemarin—itu 185—terus 60 dolar buat bensin.",
+        "note": "'On my end' artinya 'dari bagian saya / catatan saya'.",
+        "chunks": ["on my end", "covered", "grocery run"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, hold on, didn't Tyler say he didn't eat any of the snacks or drink the fancy cold brew you grabbed?",
+        "id": "Eh tunggu bentar, bukannya Tyler bilang dia nggak makan camilannya sama sekali atau minum kopi botolan mahal yang kamu beli?",
+        "note": "Momen klasik saat bagi tagihan: membahas orang yang ikut tapi nggak konsumsi semuanya.",
+        "chunks": ["hold on", "you grabbed"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait—what? No, he totally demolished half the guacamole and drank two cans of cold brew on Sunday morning!",
+        "id": "Hah—apaan? Enggak lah, dia malah ngabisin setengah guacamole sama minum dua kaleng kopi pas Minggu pagi!",
+        "note": "'Demolished' di sini dipakai secara hiperbola lucu yang artinya 'melahap habis'.",
+        "chunks": ["totally demolished"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, okay, busted! I'm not itemizing chips and salsa anyway—that sounds like a nightmare. Let's just lump all the food together.",
+        "id": "Haha, oke, ketahuan deh! Lagian aku juga males banget ngitungin keripik sama saus satu-satu—ribet parah. Gabungin aja semua biaya makanannya.",
+        "note": "'Itemizing' berarti merinci satu per satu tiap barang, sedangkan 'lump together' menggabungkan jadi satu total.",
+        "chunks": ["busted", "itemizing", "lump ... together"]
+      },
+      {
+        "speaker": "B",
+        "en": "Thank you! Life's too short to argue over a bag of tortilla chips. What about the pizza night?",
+        "id": "Makasih banget! Hidup terlalu singkat buat debat soal sebungkus keripik tortilla. Kalau malam yang makan pizza gimana?",
+        "note": "'Life's too short to...' ungkapan santai untuk tidak usah mempermasalahkan hal sepele.",
+        "chunks": ["Life's too short to", "What about"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, Tyler actually picked up the tab for pizza because he owed me from last month, so we can just leave that off the sheet.",
+        "id": "Oh, pizza kemarin Tyler yang bayarin soalnya dia masih ada utang ke aku dari bulan lalu, jadi nggak usah dimasukin ke catatan.",
+        "note": "'Picked up the tab' berarti membayar tagihan makanan/minuman rombongan.",
+        "chunks": ["picked up the tab", "owed me", "leave that off"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, I'm lost. So after subtracting what I already paid for groceries and gas, what's my ballpark damage?",
+        "id": "Bentar, aku bingung nih. Jadi setelah dikurangin belanjaan sama bensin yang udah kubayar, kira-kira aku masih harus nambah berapa?",
+        "note": "'Ballpark' berarti perkiraan kasar; 'damage' sering dipakai bercanda untuk menyebut total tagihan.",
+        "chunks": ["I'm lost", "ballpark", "damage"]
+      },
+      {
+        "speaker": "A",
+        "en": "Let's see... total was 885 divided by four, minus your 245... looks like you don't owe me anything! Actually, wait—you're short by like... no, I owe you twenty-three bucks!",
+        "id": "Coba lihat... totalnya 885 dibagi empat, dikurangi 245 punyamu... kayaknya kamu nggak utang apa-apa deh! Eh bentar—kamu kurang... enggak deng, aku yang utang kamu dua puluh tiga dolar!",
+        "note": "Hitungan langsung sambil mikir keras bikin dialog terasa spontan dan hidup.",
+        "chunks": ["divided by", "owe me anything"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, seriously?! Look at me coming out ahead! Tell you what, just call it even since you drove the whole way up.",
+        "id": "Seriusan nih?! Eh tumben aku yang surplus! Gini aja deh, anggap impas aja soalnya kamu yang nyetir pas berangkat ke sana.",
+        "note": "'Call it even' artinya menganggap utang-piutang lunas/impas tanpa perlu transfer recehan.",
+        "chunks": ["coming out ahead", "Tell you what", "call it even"]
+      },
+      {
+        "speaker": "A",
+        "en": "Aww, deal! You're the best. I'll drop the final numbers in the group chat so Maya and Tyler can Venmo me tonight.",
+        "id": "Wah, setuju! Kamu terbaik sih. Aku taruh rincian akhirnya di grup chat ya biar Maya sama Tyler bisa transfer malam ini.",
+        "note": "Di AS, 'Venmo me' (nama aplikasi transfer populer) sering dipakai sebagai kata kerja, mirip 'transfer aku' atau 'GoPay/QRIS aku'.",
+        "chunks": ["drop the final numbers", "Venmo me"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "square up",
+        "meaningId": "melunasi / membereskan hitung-hitungan utang patungan",
+        "textbookAlt": "settle our shared expenses",
+        "tip": "Sangat sering dipakai setelah makan bareng, patungan kado, atau liburan grup."
+      },
+      {
+        "phrase": "front the bill",
+        "meaningId": "menalangi bayaran duluan untuk orang lain",
+        "textbookAlt": "pay the initial cost on behalf of the group",
+        "tip": "Bisa juga 'front the money' kalau kamu bayar di muka sebelum teman-teman ganti."
+      },
+      {
+        "phrase": "chip in",
+        "meaningId": "ikut urunan / patungan",
+        "textbookAlt": "contribute money toward a shared cost",
+        "tip": "Cocok untuk patungan kado, bensin, sewa tempat, atau camilan."
+      },
+      {
+        "phrase": "pick up the tab",
+        "meaningId": "membayar tagihan (biasanya makanan atau minuman)",
+        "textbookAlt": "pay for the restaurant bill",
+        "tip": "Lebih kasual daripada 'pay the bill', sering muncul di acara makan bareng."
+      },
+      {
+        "phrase": "ballpark",
+        "meaningId": "perkiraan kasar / angka kisaran",
+        "textbookAlt": "approximate estimate",
+        "tip": "Contoh lain: 'Give me a ballpark figure' (kasih angka kasarnya aja dulu)."
+      },
+      {
+        "phrase": "call it even",
+        "meaningId": "anggap impas / lunas saja (nggak usah saling ganti lagi)",
+        "textbookAlt": "consider the debt settled",
+        "tip": "Dipakai saat selisih uangnya kecil atau sudah terbayar oleh jasa lain seperti nyetir."
+      },
+      {
+        "phrase": "come out ahead",
+        "meaningId": "keluar sebagai pihak yang untung / nggak rugi",
+        "textbookAlt": "end up in a financially advantageous position",
+        "tip": "Bisa dipakai untuk uang, tawar-menawar, atau situasi yang hasilnya lebih baik dari dugaan."
+      }
+    ],
+    "culturalNote": "Di pergaulan anak muda di Amerika, aplikasi pembayaran seperti Venmo atau Zelle sering dipakai langsung sebagai kata kerja ('Just Venmo me'). Juga, memanggil tagihan dengan candaan 'What's the damage?' (kerusakannya berapa nih?) adalah cara populer menanyakan total biaya tanpa terdengar kaku."
+  },
+  {
+    "id": "conv-07-6",
+    "title": "Shopping for a Hard-to-Buy-For Friend",
+    "subtitle": "Brainstorming a thoughtful birthday gift for someone who buys everything themselves",
+    "category": "Shopping, Money & Adulting",
+    "level": "Casual",
+    "setting": "Walking through a crowded downtown boutique district on a Saturday afternoon",
+    "durationMin": 4,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Hannah",
+        "role": "Friend stressing over a birthday gift",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Leo",
+        "role": "Friend helping brainstorm",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, this is officially my fourth store and I'm still drawing a complete blank. Why is Ben so impossible to shop for?",
+        "id": "Oke, ini resmi toko keempat dan kepalaku masih buntu total. Kenapa sih Ben susah banget dibeliin kado?",
+        "note": "'Drawing a blank' berarti otak mendadak kosong atau buntu nggak nemu ide sama sekali.",
+        "chunks": ["drawing a complete blank", "impossible to shop for"]
+      },
+      {
+        "speaker": "B",
+        "en": "Because whenever he wants something, he just orders it online the exact same day. There's literally nothing left on his wish list.",
+        "id": "Soalnya tiap dia pengen sesuatu, dia langsung pesan online di hari yang sama. Beneran udah nggak ada sisa barang di wishlist-nya.",
+        "note": "'Literally nothing left' memberi penekanan bahwa dia sudah beli semuanya sendiri.",
+        "chunks": ["the exact same day", "wish list"]
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly! And I refuse to just grab him a gift card—it feels kinda lazy since we've been friends for ten years.",
+        "id": "Nah itu! Dan aku ogah banget cuma ngasih gift card—rasanya agak malas gitu padahal udah temenan sepuluh tahun.",
+        "note": "'Refuse to' terdengar tegas dengan gaya santai; 'kinda' singkatan kasual dari 'kind of'.",
+        "chunks": ["refuse to", "gift card", "kinda lazy"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fair. Well, what's your budget looking like? Are we talking like thirty bucks, or are you going all out?",
+        "id": "Bener juga sih. Terus anggaran kamu kira-kira berapa? Kisaran tiga puluh dolaran, atau mau habis-habisan nih?",
+        "note": "'Going all out' artinya totalitas / nggak tanggung-tanggung mengeluarkan usaha atau biaya.",
+        "chunks": ["what's your budget looking like", "going all out"]
+      },
+      {
+        "speaker": "A",
+        "en": "I'd like to keep it around fifty, maybe sixty max if it's really good. I just want something that won't sit in a drawer and collect dust.",
+        "id": "Pengennya sih sekitar lima puluhan, paling mentok enam puluh kalau emang bagus banget. Aku cuma mau barang yang nggak berakhir nganggur berdebu di laci.",
+        "note": "'Collect dust' ungkapan pas untuk barang atau kado yang tidak pernah dipakai.",
+        "chunks": ["keep it around", "collect dust"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, rule number one for people who have everything: get them an upgrade of something they use every day, or something they can eat or drink.",
+        "id": "Oke, aturan nomor satu buat orang yang udah punya segalanya: beliin versi upgrade dari barang yang dipakai tiap hari, atau sesuatu yang bisa dimakan dan diminum.",
+        "note": "'Rule number one' cara seru ngasih prinsip praktis waktu belanja.",
+        "chunks": ["rule number one", "an upgrade of"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, wait—you might be onto something. He's obsessed with pour-over coffee, right? What if I get him really fancy single-origin beans?",
+        "id": "Eh, bentar—ide kamu boleh juga tuh. Dia kan tergila-gila sama kopi seduh manual, kan? Gimana kalau aku beliin biji kopi single-origin yang premium banget?",
+        "note": "'You might be onto something' artinya 'kayaknya kamu nemu ide bagus nih'.",
+        "chunks": ["onto something", "obsessed with"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yes! There's that specialty roaster two blocks down. You could pair a bag of beans with a nice ceramic mug—wait, no, he has like twelve mugs.",
+        "id": "Setuju! Ada roastery kopi spesialti dua blok di depan. Bisa dipasangkan sama cangkir keramik bagus—eh enggak deng, dia udah punya dua belas cangkir kayaknya.",
+        "note": "Koreksi di tengah kalimat ('wait, no...') sangat khas obrolan spontan saat jalan bareng.",
+        "chunks": ["two blocks down", "pair ... with"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, true, his kitchen cabinet is bursting at the seams. Maybe coffee beans plus some really good artisanal dark chocolate?",
+        "id": "Haha, bener, lemari dapurnya udah penuh sesak banget. Gimana kalau biji kopi sama cokelat hitam artisan yang enak banget?",
+        "note": "'Bursting at the seams' idiom untuk tempat yang penuh sesak sampai mau meledak.",
+        "chunks": ["bursting at the seams", "artisanal"]
+      },
+      {
+        "speaker": "B",
+        "en": "Now you're talking! Consumables are foolproof because once they're gone, they don't take up space.",
+        "id": "Nah, itu baru mantap! Kado yang bisa dikonsumsi tuh anti gagal soalnya pas habis, nggak menuh-menuhin tempat.",
+        "note": "'Now you're talking!' ungkapan antusias saat ide akhirnya klik; 'foolproof' artinya anti gagal.",
+        "chunks": ["Now you're talking", "foolproof", "take up space"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait—what if he doesn't like the roast I pick? Should I play it safe with a medium roast?",
+        "id": "Bentar—gimana kalau dia nggak suka tingkat sangrai yang kupilih? Apa main aman aja pakai medium roast?",
+        "note": "'Play it safe' artinya memilih opsi paling aman supaya tidak berisiko salah.",
+        "chunks": ["play it safe"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, definitely go medium—he's not super into super sour light roasts anyway. Plus, you can ask the barista what's popular right now.",
+        "id": "Iya, ambil medium aja—dia juga nggak gitu suka light roast yang terlalu asam kok. Lagian kamu bisa tanya baristanya mana yang lagi favorit sekarang.",
+        "note": "'Super into' berarti sangat suka atau tertarik pada sesuatu.",
+        "chunks": ["not super into"]
+      },
+      {
+        "speaker": "A",
+        "en": "Good call. And if all else fails, I can always ask for a gift receipt for the mug if I somehow cave and buy one anyway.",
+        "id": "Saran bagus. Lagipula kalau mentok-mentoknya aku tergoda beli cangkir juga, aku tinggal minta struk kado aja.",
+        "note": "'Gift receipt' adalah struk tanpa harga agar penerima bisa menukar barang jika kurang cocok; 'cave' berarti menyerah pada godaan.",
+        "chunks": ["Good call", "if all else fails", "gift receipt", "cave"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, step away from the mugs, Hannah! Let's hit the coffee shop before they close at five.",
+        "id": "Haha, jauhin rak cangkirnya, Hannah! Yuk buruan ke kedai kopinya sebelum tutup jam lima.",
+        "note": "'Let's hit...' cara santai mengajak mampir ke suatu tempat.",
+        "chunks": ["step away from", "Let's hit"]
+      },
+      {
+        "speaker": "A",
+        "en": "Deal—and I'm buying you an espresso for saving my sanity today.",
+        "id": "Sepakat—dan aku traktir kamu espresso karena udah nyelametin kewarasanku hari ini.",
+        "note": "'Saving my sanity' candaan akrab untuk berterima kasih karena dibantu mengatasi pusing/stres.",
+        "chunks": ["Deal", "saving my sanity"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "draw a blank",
+        "meaningId": "otak buntu / nggak kepikiran ide sama sekali",
+        "textbookAlt": "fail to think of an idea",
+        "tip": "Sering dipakai saat lupa nama orang atau bingung cari ide kado."
+      },
+      {
+        "phrase": "go all out",
+        "meaningId": "habis-habisan / totalitas tanpa tanggung-tanggung",
+        "textbookAlt": "spare no effort or expense",
+        "tip": "Bisa dipakai untuk kado, pesta, dekorasi, atau persiapan acara."
+      },
+      {
+        "phrase": "collect dust",
+        "meaningId": "nganggur nggak terpakai sampai berdebu",
+        "textbookAlt": "remain unused for a long time",
+        "tip": "Alasan umum saat memilih kado atau membersihkan barang di rumah."
+      },
+      {
+        "phrase": "be onto something",
+        "meaningId": "kayaknya nemu ide yang bener / menjanjikan nih",
+        "textbookAlt": "have a promising idea",
+        "tip": "Cara keren merespons usulan teman yang tiba-tiba masuk akal."
+      },
+      {
+        "phrase": "now you're talking",
+        "meaningId": "nah gitu dong! / itu baru ide mantap",
+        "textbookAlt": "that is an excellent suggestion",
+        "tip": "Menunjukkan antusiasme tinggi setelah sebelumnya ide-ide terasa kurang pas."
+      },
+      {
+        "phrase": "play it safe",
+        "meaningId": "main aman (pilih opsi yang paling kecil risikonya)",
+        "textbookAlt": "choose the low-risk option",
+        "tip": "Dipakai dalam belanja, pekerjaan, maupun keputusan sehari-hari."
+      },
+      {
+        "phrase": "gift receipt",
+        "meaningId": "struk khusus kado (tanpa mencantumkan harga, untuk keperluan tukar barang)",
+        "textbookAlt": "exchange receipt without price shown",
+        "tip": "Kebiasaan belanja yang sangat umum di AS dan Eropa saat membeli hadiah."
+      }
+    ],
+    "culturalNote": "Di budaya belanja Amerika dan Barat, meminta 'gift receipt' saat membeli kado adalah hal yang sangat wajar dan dianggap perhatian—penerima kado bisa menukar ukuran atau barang yang sama dengan milik mereka tanpa tahu berapa harganya."
+  }
+]

@@ -1,0 +1,959 @@
+[
+  {
+    "id": "conv-23-1",
+    "title": "Do You Have These in the Back?",
+    "subtitle": "Asking a store associate to check the stockroom for another size",
+    "category": "Shopping, Deals & Errands",
+    "level": "Everyday",
+    "setting": "A busy sneaker and apparel store on a Saturday afternoon",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Maya", "role": "Shopper", "voiceGender": "female" },
+      { "id": "B", "name": "Jordan", "role": "Store Associate", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, sorry to bug you—do you guys happen to have these in a size eight?",
+        "id": "Halo, maaf ganggu ya—kira-kira kalian masih punya sepatu ini ukuran delapan nggak?",
+        "note": "\"Sorry to bug you\" adalah cara santai dan sopan untuk mulai bertanya tanpa terdengar kaku.",
+        "chunks": ["sorry to bug you", "do you guys happen to have"]
+      },
+      {
+        "speaker": "B",
+        "en": "No worries at all! Let's see... looks like the display only has seven and nine.",
+        "id": "Nggak apa-apa sama sekali! Coba kita lihat... kayaknya di rak cuma ada ukuran tujuh sama sembilan.",
+        "note": "\"No worries at all\" jauh lebih akrab daripada \"You're welcome\" atau \"It's okay\".",
+        "chunks": ["No worries at all", "looks like"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, I dug through the whole shelf and came up empty.",
+        "id": "Iya, aku udah ngubek-ngubek satu rak tapi nggak nemu.",
+        "note": "\"Came up empty\" berarti mencari sesuatu tapi pulang dengan tangan kosong alias nggak dapat.",
+        "chunks": ["dug through", "came up empty"]
+      },
+      {
+        "speaker": "B",
+        "en": "Gotcha. Hang on one sec, let me scan the tag and check if we've got any in the back.",
+        "id": "Oke, ngerti. Tunggu bentar ya, aku scan dulu labelnya buat cek masih ada stok di gudang belakang atau nggak.",
+        "note": "\"In the back\" adalah istilah paling umum di toko untuk menyebut gudang stok di belakang.",
+        "chunks": ["Hang on one sec", "in the back"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, awesome, thank you. Fingers crossed, because I've been eyeing these for weeks.",
+        "id": "Wah, makasih banyak. Semoga ada deh, soalnya aku udah ngincer sepatu ini berminggu-minggu.",
+        "note": "\"I've been eyeing these\" berarti sudah lama mengincar atau naksir barang tersebut.",
+        "chunks": ["Fingers crossed", "I've been eyeing these"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, so the system says we have two pairs left, which is promising—unless someone's hiding them in a fitting room.",
+        "id": "Oke, di sistem masih tercatat sisa dua pasang, lumayan ada harapan sih—kecuali ada yang nyempilin di ruang ganti.",
+        "note": "Staf toko sering bercanda ringan soal stok yang tercatat di sistem tapi belum tentu ketemu secara fisik.",
+        "chunks": ["which is promising"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, hopefully not! Honestly, I'd even take an eight and a half if they run small.",
+        "id": "Haha, semoga nggak ya! Jujur, ukuran delapan setengah juga aku mau kok kalau model ini ukurannya agak kecil.",
+        "note": "\"Run small\" dipakai untuk baju atau sepatu yang potongannya lebih kecil dari ukuran standar.",
+        "chunks": ["Honestly, I'd even take", "run small"]
+      },
+      {
+        "speaker": "B",
+        "en": "Actually, yeah, this brand kinda runs narrow, so an eight and a half might not be a bad call.",
+        "id": "Sebenernya iya sih, merek ini memang agak sempit potongannya, jadi delapan setengah bisa jadi pilihan oke.",
+        "note": "\"Not a bad call\" artinya keputusan atau ide yang cukup bagus.",
+        "chunks": ["kinda runs narrow", "not a bad call"]
+      },
+      {
+        "speaker": "A",
+        "en": "Good to know! Wait, would it be too much trouble to grab both if you find them?",
+        "id": "Bagus deh dikasih tahu! Eh, ngerepotin nggak kalau sekalian ambilin dua-duanya kalau ketemu?",
+        "note": "\"Would it be too much trouble to...\" terdengar halus dan sopan saat minta tolong tambahan.",
+        "chunks": ["Good to know", "would it be too much trouble to"]
+      },
+      {
+        "speaker": "B",
+        "en": "Not at all, that's literally what I'm here for. Give me like two minutes.",
+        "id": "Nggak sama sekali, emang itu kerjaanku kok. Tunggu sekitar dua menit ya.",
+        "note": "\"That's literally what I'm here for\" membuat pelanggan merasa nyaman dan nggak sungkan.",
+        "chunks": ["that's literally what I'm here for", "Give me like two minutes"]
+      },
+      {
+        "speaker": "A",
+        "en": "Take your time, I'm just gonna browse the socks over here.",
+        "id": "Santai aja, aku sambil lihat-lihat kaus kaki di sebelah sini dulu.",
+        "note": "\"Take your time\" artinya nggak usah buru-buru.",
+        "chunks": ["Take your time", "just gonna browse"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, good news—I managed to track down the eight, and I brought the eight and a half just in case.",
+        "id": "Oke, kabar baik—aku berhasil nemuin yang ukuran delapan, terus aku sekalian bawa yang delapan setengah buat jaga-jaga.",
+        "note": "\"Track down\" berarti berhasil menemukan barang yang agak susah dicari.",
+        "chunks": ["managed to track down", "just in case"]
+      },
+      {
+        "speaker": "A",
+        "en": "No way, you're a lifesaver! Let me slip the eight on real quick.",
+        "id": "Serius?! Kamu penyelamat banget! Aku cobain dulu yang delapan bentar ya.",
+        "note": "\"You're a lifesaver\" adalah ekspresi lebay yang hangat buat bilang terima kasih banget.",
+        "chunks": ["you're a lifesaver", "slip the eight on real quick"]
+      },
+      {
+        "speaker": "B",
+        "en": "Sure thing! Let me know how the toe box feels, and if it's snug, we'll swap it right out.",
+        "id": "Sip! Kabari aja bagian ujung jarinya kerasa gimana, kalau kesempitan nanti langsung kita tukar.",
+        "note": "\"Swap it right out\" artinya langsung mengganti dengan yang lain.",
+        "chunks": ["Sure thing", "swap it right out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, these actually fit like a glove. I'm definitely taking them!",
+        "id": "Eh, ini pas banget lho rasanya. Aku fix ambil yang ini!",
+        "note": "\"Fit like a glove\" adalah idiom klasik yang masih sangat sering dipakai kalau ukuran pas sempurna.",
+        "chunks": ["fit like a glove", "definitely taking them"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "sorry to bug you",
+        "meaningId": "maaf ganggu ya",
+        "textbookAlt": "Excuse me, may I interrupt you for a moment?",
+        "tip": "Dipakai saat mendekati pegawai toko atau teman yang lagi sibuk agar terdengar ramah dan santai."
+      },
+      {
+        "phrase": "do you guys happen to have...",
+        "meaningId": "kira-kira kalian punya ... nggak?",
+        "textbookAlt": "Do you have ... in stock?",
+        "tip": "Penambahan 'happen to' bikin pertanyaan terasa lebih ringan dan tidak menuntut."
+      },
+      {
+        "phrase": "in the back",
+        "meaningId": "di gudang / stok belakang",
+        "textbookAlt": "in the storage room",
+        "tip": "Di toko ritel negara berbahasa Inggris, hampir semua orang menyebut gudang toko sebagai 'the back'."
+      },
+      {
+        "phrase": "run small / run narrow",
+        "meaningId": "ukurannya cenderung lebih kecil / sempit dari standar",
+        "textbookAlt": "This brand's sizing is smaller than average.",
+        "tip": "Wajib hafal saat belanja baju atau sepatu: kebalikannya adalah 'run big' atau 'run large'."
+      },
+      {
+        "phrase": "not a bad call",
+        "meaningId": "pilihan/ide yang lumayan bagus",
+        "textbookAlt": "that is a good decision",
+        "tip": "Respon santai untuk menyetujui saran atau rencana seseorang."
+      },
+      {
+        "phrase": "you're a lifesaver",
+        "meaningId": "kamu penyelamat banget / makasih banget udah bantuin",
+        "textbookAlt": "Thank you very much for your help.",
+        "tip": "Ekspresi antusias saat seseorang menemukan atau melakukan sesuatu yang sangat kamu butuhkan."
+      },
+      {
+        "phrase": "fit like a glove",
+        "meaningId": "pas banget (ukurannya sempurna)",
+        "textbookAlt": "they fit me very well",
+        "tip": "Cocok untuk sepatu, jaket, celana, atau baju yang ukurannya langsung pas di badan."
+      }
+    ],
+    "culturalNote": "Di toko ritel Amerika atau negara berbahasa Inggris lain, menyebut staf toko dengan sebutan netral seperti 'Hey, sorry to bug you' atau 'Excuse me, quick question' jauh lebih natural daripada memanggil 'Sir/Ma'am' atau 'Miss' yang kadang terasa terlalu kaku. Selain itu, nggak ada salahnya minta cek stok 'in the back' karena banyak toko sengaja nggak memajang semua ukuran di rak."
+  },
+  {
+    "id": "conv-23-2",
+    "title": "To Splurge or Not to Splurge",
+    "subtitle": "Debating whether an expensive jacket is actually worth the price",
+    "category": "Shopping, Deals & Errands",
+    "level": "Expressive",
+    "setting": "Standing in front of a boutique mirror with a friend",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Chloe", "role": "Shopper", "voiceGender": "female" },
+      { "id": "B", "name": "Liam", "role": "Friend", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, be brutally honest with me. Is this jacket way out of my league price-wise, or should I just go for it?",
+        "id": "Oke, jujur sejujur-jujurnya ya. Jaket ini kemahalan banget nggak sih buat dompetku, atau sikat aja?",
+        "note": "\"Brutally honest\" dipakai saat kamu minta pendapat jujur tanpa basa-basi.",
+        "chunks": ["be brutally honest with me", "just go for it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Whoa, hold on—how much is it? Wait, don't tell me it's three hundred bucks.",
+        "id": "Waduh, bentar—harganya berapa? Jangan bilang tiga ratus dolar.",
+        "note": "\"Bucks\" adalah kata ganti sehari-hari yang sangat umum untuk dolar.",
+        "chunks": ["hold on", "don't tell me"]
+      },
+      {
+        "speaker": "A",
+        "en": "Worse. Three forty, plus tax. I'm kinda having heart palpitations just looking at the tag.",
+        "id": "Lebih parah. Tiga ratus empat puluh, belum pajak. Aku udah agak deg-degan cuma lihat label harganya.",
+        "note": "Hiperbola lucu ('having heart palpitations') sering dipakai buat mengomentari harga mahal.",
+        "chunks": ["kinda having", "looking at the tag"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oof, yeah, that's steep. Like, really steep. Then again, it does look incredible on you.",
+        "id": "Aduh, iya sih, itu mahal banget. Beneran mahal. Tapi ya gimana ya, jaketnya emang cakep banget di badanmu.",
+        "note": "\"That's steep\" adalah cara natural bilang harga sesuatu terasa kemahalan atau 'tajam' naiknya.",
+        "chunks": ["that's steep", "Then again"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right?! The cut is insane, and it's real wool, so it's not gonna fall apart after one winter.",
+        "id": "Kan?! Potongannya keren banget, terus ini wol asli, jadi nggak bakal rusak setelah satu musim dingin doang.",
+        "note": "\"Fall apart\" berarti cepat rusak atau jebol kualitasnya.",
+        "chunks": ["The cut is insane", "fall apart"]
+      },
+      {
+        "speaker": "B",
+        "en": "True, you usually end up buying two cheap ones that pill immediately anyway.",
+        "id": "Bener juga sih, biasanya kamu ujung-ujungnya beli dua yang murahan tapi langsung berbulu.",
+        "note": "\"Pill\" dalam istilah kain berarti muncul gumpalan bulu-bulu kecil akibat gesekan.",
+        "chunks": ["end up buying"]
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly! I'm trying to do that whole cost-per-wear math in my head to justify it.",
+        "id": "Nah itu! Aku lagi ngitung rumus harga per pemakaian di kepala biar ada alasan pembenaran.",
+        "note": "\"Cost-per-wear\" adalah istilah populer saat menimbang barang mahal yang bakal sering dipakai.",
+        "chunks": ["cost-per-wear math", "to justify it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, girl math at its finest. Okay, realistically, how often are you actually gonna wear it?",
+        "id": "Haha, jurus matematika pembenaran banget nih. Oke, realistisnya, seberapa sering kamu bakal pakai ini?",
+        "note": "\"At its finest\" digunakan secara bercanda untuk menggambarkan contoh paling khas dari sesuatu.",
+        "chunks": ["at its finest", "realistically"]
+      },
+      {
+        "speaker": "A",
+        "en": "Every single day from October to March! That's basically like... two bucks a day, right?",
+        "id": "Tiap hari dari Oktober sampai Maret! Itu hitungannya kayak... dua dolar sehari doang, bener kan?",
+        "note": "Nada antusias seperti ini khas saat seseorang sedang meyakinkan diri sendiri (dan temannya).",
+        "chunks": ["That's basically like"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, I mean... you're not wrong. Plus you literally just got your work bonus.",
+        "id": "Bentar, maksudku... kamu ada benernya juga sih. Lagian kamu baru aja dapat bonus kerja.",
+        "note": "\"You're not wrong\" adalah cara santai mengakui argumen teman ternyata masuk akal.",
+        "chunks": ["you're not wrong", "Plus you literally"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, don't enable me! I'm supposed to be saving for my trip in May.",
+        "id": "Ih, jangan mancing-mancing dong! Aku kan harusnya nabung buat liburan bulan Mei.",
+        "note": "\"Enable someone\" dalam konteks belanja artinya mendukung atau memicu teman makin boros.",
+        "chunks": ["don't enable me", "supposed to be saving"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, I'm just presenting the facts! Look, if you're still thinking about it tomorrow, come back for it.",
+        "id": "Eh, aku cuma nyodorin fakta lho! Gini deh, kalau besok kamu masih kepikiran, baru balik lagi ke sini.",
+        "note": "\"Sleep on it\" atau tunggu sampai besok adalah saran klasik biar nggak impulsif.",
+        "chunks": ["just presenting the facts", "still thinking about it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, what if it sells out? There's only one medium left on the rack!",
+        "id": "Tapi gimana kalau keburu habis? Di rak cuma sisa satu ukuran M lho!",
+        "note": "FOMO saat lihat sisa satu item di rak bikin keputusan makin dramatis.",
+        "chunks": ["what if it sells out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ask them what their return policy is. If you get buyer's remorse tonight, you can always bring it back.",
+        "id": "Tanya aja aturan pengembaliannya gimana. Kalau malam ini kamu nyesel belinya, tinggal balikin lagi.",
+        "note": "\"Buyer's remorse\" adalah rasa menyesal setelah telanjur membeli barang mahal.",
+        "chunks": ["return policy", "buyer's remorse"]
+      },
+      {
+        "speaker": "A",
+        "en": "Genius. Alright, I'm gonna treat myself—and hide the receipt from my bank app.",
+        "id": "Jenius. Oke deh, aku mau manjain diri sekali-kali—sambil nutup mata pas lihat mutasi rekening.",
+        "note": "\"Treat myself\" artinya memanjakan diri sendiri dengan membeli sesuatu yang spesial.",
+        "chunks": ["treat myself"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "be brutally honest with me",
+        "meaningId": "jujur sejujur-jujurnya sama aku",
+        "textbookAlt": "Please give me your completely honest opinion.",
+        "tip": "Dipakai saat kamu ingin teman bilang apa adanya, termasuk kalau kelihatan jelek atau kemahalan."
+      },
+      {
+        "phrase": "that's steep",
+        "meaningId": "itu mahal banget",
+        "textbookAlt": "that price is very high",
+        "tip": "Kata 'steep' (curam) sering dipakai untuk menyebut harga, biaya, atau denda yang terasa tinggi."
+      },
+      {
+        "phrase": "fall apart",
+        "meaningId": "cepat rusak / jebol",
+        "textbookAlt": "break or deteriorate quickly",
+        "tip": "Bisa dipakai untuk barang berkualitas rendah maupun rencana yang berantakan."
+      },
+      {
+        "phrase": "you're not wrong",
+        "meaningId": "kamu ada benernya juga sih",
+        "textbookAlt": "I agree with your point.",
+        "tip": "Sering dipakai dengan nada agak kaget atau pasrah saat logika teman ternyata masuk akal."
+      },
+      {
+        "phrase": "don't enable me",
+        "meaningId": "jangan komporin / jangan dukung keborosanku",
+        "textbookAlt": "Please don't encourage me to spend money.",
+        "tip": "Sangat umum dipakai secara bercanda saat teman malah mendukung kita jajan atau belanja."
+      },
+      {
+        "phrase": "buyer's remorse",
+        "meaningId": "rasa nyesel setelah beli barang",
+        "textbookAlt": "regret after making a purchase",
+        "tip": "Istilah psikologi belanja yang sangat sering muncul dalam obrolan sehari-hari."
+      },
+      {
+        "phrase": "treat myself",
+        "meaningId": "manjain diri sendiri (self-reward)",
+        "textbookAlt": "buy something special for myself",
+        "tip": "Cara populer buat bilang 'sekali-kali self-reward' tanpa terdengar bersalah."
+      }
+    ],
+    "culturalNote": "Di AS dan banyak negara Barat, 'return policy' (kebijakan pengembalian barang) toko baju umumnya cukup fleksibel—biasanya 14 sampai 30 hari asal tag masih terpasang dan struk disimpan. Karena itu, ungkapan seperti 'You can always return it if you get buyer's remorse' sangat lumrah diucapkan saat teman ragu membeli barang mahal."
+  },
+  {
+    "id": "conv-23-3",
+    "title": "Flea Market Treasure Hunt",
+    "subtitle": "Browsing vintage stalls and debating a bargain on a Sunday morning",
+    "category": "Shopping, Deals & Errands",
+    "level": "Casual",
+    "setting": "An outdoor weekend flea market with coffee in hand",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Tessa", "role": "Friend", "voiceGender": "female" },
+      { "id": "B", "name": "Devon", "role": "Friend", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, I'm so glad you dragged me out of bed for this. The vibe here is unreal!",
+        "id": "Oke, aku seneng banget kamu maksa aku bangun pagi buat ke sini. Suasananya asyik banget!",
+        "note": "\"Dragged me out of bed\" adalah gaya bahasa santai buat bilang 'maksa aku bangun pagi'.",
+        "chunks": ["dragged me out of bed", "The vibe here is unreal"]
+      },
+      {
+        "speaker": "B",
+        "en": "Told you! Half the good stuff gets snatched up before ten, so early bird really does win.",
+        "id": "Tuh kan! Setengah barang bagus udah keburu disikat orang sebelum jam sepuluh, jadi datang pagi tuh ngaruh banget.",
+        "note": "\"Get snatched up\" artinya langsung dibeli atau direbut pembeli lain dengan cepat.",
+        "chunks": ["gets snatched up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, hold up—look at that vintage Polaroid camera over there. Do you think it still works?",
+        "id": "Eh, bentar—lihat kamera Polaroid jadul di sebelah sana deh. Kira-kira masih nyala nggak ya?",
+        "note": "\"Hold up\" sering dipakai untuk menghentikan langkah teman saat melihat sesuatu yang menarik.",
+        "chunks": ["hold up", "still works"]
+      },
+      {
+        "speaker": "B",
+        "en": "Only one way to find out. Wait, let me check out these denim jackets first—this booth has a killer rack.",
+        "id": "Cuma ada satu cara buat tahu. Bentar, aku lihat jaket denim ini dulu—lapak ini gantungannya keren-keren banget.",
+        "note": "\"Killer\" dalam slang santai berarti keren banget atau mantap.",
+        "chunks": ["Only one way to find out", "has a killer rack"]
+      },
+      {
+        "speaker": "A",
+        "en": "Whoa, that faded Levi's one has your name written all over it.",
+        "id": "Wih, jaket Levi's yang agak pudar itu kayaknya cocok banget buat kamu deh.",
+        "note": "\"Has your name written all over it\" artinya barang itu kelihatan banget cocok atau jodoh sama kamu.",
+        "chunks": ["has your name written all over it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right? Wait, lemme see the tag... forty-five bucks. Hmm, not bad, though there's a tiny fray on the cuff.",
+        "id": "Iya kan? Bentar, cek harga dulu... empat puluh lima dolar. Hmm, lumayan sih, walau ujung lengannya agak serabut dikit.",
+        "note": "\"Lemme\" adalah pelafalan cepat dari \"let me\" dalam percakapan kasual.",
+        "chunks": ["not bad", "tiny fray"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ask if they'll do thirty-five! Flea market rules—you gotta haggle at least a little bit.",
+        "id": "Tawar aja tiga puluh lima! Aturan pasar loak nih—minimal nawar dikit lah.",
+        "note": "\"Haggle\" berarti tawar-menawar harga secara langsung.",
+        "chunks": ["Flea market rules", "gotta haggle"]
+      },
+      {
+        "speaker": "B",
+        "en": "I'm terrible at haggling, I always feel bad! Maybe if I bundle it with that flannel shirt, they'll cut me a deal.",
+        "id": "Aku payah banget kalau soal nawar, suka nggak tega! Mungkin kalau aku gabung sama kemeja flanel itu, mereka mau kasih harga miring.",
+        "note": "\"Cut someone a deal\" berarti memberi potongan harga atau kesepakatan khusus.",
+        "chunks": ["terrible at haggling", "cut me a deal"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yes! Bundling is the ultimate move. Meanwhile, I just scored three ceramic mugs for ten bucks total.",
+        "id": "Nah! Gabungin belanjaan itu jurus paling ampuh. Sementara itu, aku baru dapet tiga mug keramik cuma sepuluh dolar totalnya.",
+        "note": "\"Scored\" dalam konteks thrift/belanja artinya berhasil dapat barang bagus dengan harga murah.",
+        "chunks": ["the ultimate move", "just scored"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, ten bucks for all three? That's a total steal. Let me see them!",
+        "id": "Serius sepuluh dolar buat bertiga? Itu murah kebangetan sih. Lihat dong!",
+        "note": "\"A total steal\" artinya harganya kelewat murah dibanding nilai barangnya.",
+        "chunks": ["That's a total steal"]
+      },
+      {
+        "speaker": "A",
+        "en": "Look at this glaze, it's handmade! Honestly, thrifting is way more fun than walking around a mall.",
+        "id": "Lihat lapisan warnanya deh, ini buatan tangan! Jujur, thrifting jauh lebih seru daripada muter-muter mal.",
+        "note": "\"Thrifting\" sudah jadi kata kerja umum untuk berburu barang bekas/vintage.",
+        "chunks": ["way more fun than"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hands down. Plus you don't end up dressed like everyone else on the street.",
+        "id": "Mutlak sih. Lagian kamu nggak bakal kembaran baju sama semua orang di jalan.",
+        "note": "\"Hands down\" dipakai untuk menegaskan sesuatu itu menang telak tanpa keraguan.",
+        "chunks": ["Hands down"]
+      },
+      {
+        "speaker": "A",
+        "en": "Facts. Okay, go work your charm on the jacket guy—I'll grab us two iced lattes from that cart.",
+        "id": "Fakta. Oke sana rayu mas-mas jaketnya—aku beliin es latte dulu dari gerobak sebelah sana.",
+        "note": "\"Work your charm\" artinya pakai pesona atau keramahanmu biar berhasil (misalnya saat menawar).",
+        "chunks": ["work your charm"]
+      },
+      {
+        "speaker": "B",
+        "en": "Deal! Wish me luck, I'm shooting for thirty-five cash.",
+        "id": "Sip! Doain ya, aku bakal coba tembak harga tiga puluh lima tunai.",
+        "note": "\"Shooting for...\" artinya menargetkan angka atau hasil tertentu.",
+        "chunks": ["Wish me luck", "shooting for"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "gets snatched up",
+        "meaningId": "keburu disikat / habis dibeli orang",
+        "textbookAlt": "gets purchased very quickly",
+        "tip": "Sering dipakai untuk barang diskon, tiket konser, atau barang thrift incaran banyak orang."
+      },
+      {
+        "phrase": "has your name written all over it",
+        "meaningId": "cocok banget buat kamu (kayak jodoh)",
+        "textbookAlt": "suits your style perfectly",
+        "tip": "Idiom seru saat melihat barang di toko yang langsung mengingatkan pada selera temanmu."
+      },
+      {
+        "phrase": "gotta haggle",
+        "meaningId": "harus tawar-menawar",
+        "textbookAlt": "you should negotiate the price",
+        "tip": "'Haggle' khusus dipakai untuk tawar-menawar harga di pasar atau toko barang bekas, bukan negosiasi gaji."
+      },
+      {
+        "phrase": "cut me a deal",
+        "meaningId": "kasih harga miring / diskon khusus",
+        "textbookAlt": "give me a lower price",
+        "tip": "Ungkapan sopan dan santai saat minta diskon karena beli lebih dari satu barang."
+      },
+      {
+        "phrase": "just scored",
+        "meaningId": "baru aja berhasil dapet (barang bagus/murah)",
+        "textbookAlt": "just managed to buy",
+        "tip": "Bernuansa menang atau bangga karena berhasil menemukan barang incaran dengan harga oke."
+      },
+      {
+        "phrase": "That's a total steal",
+        "meaningId": "Itu murah banget / untung gede",
+        "textbookAlt": "That is an exceptionally good bargain.",
+        "tip": "Bukan arti harfiah mencuri, melainkan harganya kelewat murah sampai terasa seperti 'nyolong'."
+      },
+      {
+        "phrase": "Hands down",
+        "meaningId": "Mutlak / jelas banget",
+        "textbookAlt": "Without a doubt",
+        "tip": "Dipakai untuk menyetujui pilihan terbaik tanpa ragu sedikit pun."
+      }
+    ],
+    "culturalNote": "Di flea market atau garage sale di negara berbahasa Inggris, menawar harga itu wajar selama nadanya santai dan ramah—apalagi kalau bayar tunai ('cash') atau beli beberapa barang sekaligus ('bundling'). Membawa uang tunai pecahan kecil sering dianggap trik paling jitu karena penjual lebih gampang memberi diskon tanpa kena biaya kartu."
+  },
+  {
+    "id": "conv-23-4",
+    "title": "Specs, Reviews & Checkout Doubt",
+    "subtitle": "Comparing two pairs of earbuds online before clicking buy",
+    "category": "Shopping, Deals & Errands",
+    "level": "Everyday",
+    "setting": "Sitting at a kitchen table with a laptop open, comparing product tabs",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Noah", "role": "Buyer", "voiceGender": "male" },
+      { "id": "B", "name": "Priya", "role": "Tech-savvy Friend", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Alright, help me break this tie. I've been staring at these two pairs of earbuds for forty minutes.",
+        "id": "Oke, bantuin aku mutusin dong. Aku udah melototin dua merek earbud ini empat puluh menit.",
+        "note": "\"Break this tie\" berarti membantu memutuskan antara dua pilihan yang sama kuat.",
+        "chunks": ["break this tie", "been staring at"]
+      },
+      {
+        "speaker": "B",
+        "en": "Let me guess—you went down a YouTube review rabbit hole again?",
+        "id": "Coba aku tebak—kamu keasyikan nonton review YouTube berjam-jam lagi ya?",
+        "note": "\"Go down a rabbit hole\" artinya kebablasan menelusuri satu topik terlalu dalam sampai lupa waktu.",
+        "chunks": ["went down a", "rabbit hole"]
+      },
+      {
+        "speaker": "A",
+        "en": "Guilty. Okay, so Model A has crazy good noise canceling, right? But Model B is sixty bucks cheaper.",
+        "id": "Ketahuan deh. Oke, jadi Model A itu peredam bisingnya gila bagusnya, kan? Tapi Model B lebih murah enam puluh dolar.",
+        "note": "Menjawab 'Guilty' atau 'Guilty as charged' adalah cara lucu mengakui kesalahan ringan.",
+        "chunks": ["Guilty", "crazy good"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, how's the battery life on Model B? Cheap earbuds love dying right when you get on a train.",
+        "id": "Bentar, daya tahan baterai Model B gimana? Earbud murah tuh hobi banget mati pas kita baru naik kereta.",
+        "note": "\"Love [doing something]\" sering dipakai secara sarkas untuk kebiasaan menyebalkan suatu barang.",
+        "chunks": ["battery life"]
+      },
+      {
+        "speaker": "A",
+        "en": "It says six hours on a single charge, which is pretty solid, versus eight on the pricey ones.",
+        "id": "Katanya enam jam sekali cas, lumayan oke sih, dibanding delapan jam di yang mahal.",
+        "note": "\"Pretty solid\" artinya cukup bagus dan dapat diandalkan.",
+        "chunks": ["on a single charge", "pretty solid"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, two hours isn't a dealbreaker unless you're flying cross-country every week.",
+        "id": "Jujur, beda dua jam bukan masalah besar kecuali kamu terbang lintas negara tiap minggu.",
+        "note": "\"Dealbreaker\" adalah satu kekurangan yang bikin kamu batal membeli atau memilih sesuatu.",
+        "chunks": ["isn't a dealbreaker"]
+      },
+      {
+        "speaker": "A",
+        "en": "Good point. Oh, wait—scroll down to the reviews on Model B. People are saying the mic sounds muffled.",
+        "id": "Bener juga. Eh, bentar—scroll ke ulasan Model B deh. Orang-orang bilang suara miknya agak mendem.",
+        "note": "\"Muffled\" berarti suara terdengar teredam atau kurang jelas, seperti tertutup kain.",
+        "chunks": ["Good point", "sounds muffled"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, okay, that would actually drive me nuts on work calls. Do you take calls outside a lot?",
+        "id": "Yah, oke, kalau itu sih bakal bikin aku kesel banget pas telepon kerja. Kamu sering angkat telepon di luar nggak?",
+        "note": "\"Drive me nuts\" berarti bikin sangat jengkel atau geregetan.",
+        "chunks": ["drive me nuts", "take calls"]
+      },
+      {
+        "speaker": "A",
+        "en": "All the time! Every morning when I walk to the station. So yeah, mic quality kinda matters.",
+        "id": "Sering banget! Tiap pagi pas jalan ke stasiun. Jadi ya, kualitas mik lumayan penting sih.",
+        "note": "\"Kinda matters\" lebih halus dari 'very important' dalam obrolan santai.",
+        "chunks": ["All the time", "kinda matters"]
+      },
+      {
+        "speaker": "B",
+        "en": "Then skip Model B. Wait, check if Model A has a refurbished option or a promo code floating around.",
+        "id": "Kalau gitu lewatin aja Model B. Eh, cek dulu Model A ada versi refurbished atau kode promo yang beredar nggak.",
+        "note": "\"Floating around\" berarti tersedia atau beredar di internet.",
+        "chunks": ["floating around"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hold on, let me check that price tracker site... oh! It actually went down twenty bucks yesterday!",
+        "id": "Bentar, aku cek situs pelacak harga dulu... eh! Ternyata harganya baru turun dua puluh dolar kemarin!",
+        "note": "\"Went down\" jauh lebih sering dipakai secara lisan daripada 'decreased'.",
+        "chunks": ["went down"]
+      },
+      {
+        "speaker": "B",
+        "en": "Boom! There you go. Forty-dollar difference for way better calls and noise canceling? No-brainer.",
+        "id": "Mantap! Tuh kan. Beda empat puluh dolar buat kualitas telepon dan peredam bising jauh lebih bagus? Nggak usah mikir dua kali.",
+        "note": "\"No-brainer\" adalah pilihan yang sangat jelas sampai nggak perlu mikir keras.",
+        "chunks": ["There you go", "No-brainer"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, should I add the two-year protection plan at checkout or is that a scam?",
+        "id": "Eh, perlu tambah garansi perlindungan dua tahun pas checkout nggak, atau itu akal-akalan doang?",
+        "note": "Pembeli sering menyebut tambahan garansi toko yang mahal sebagai 'a scam' secara bercanda.",
+        "chunks": ["at checkout"]
+      },
+      {
+        "speaker": "B",
+        "en": "Skip it, your credit card probably covers extended warranty anyway. Just hit place order before you overthink it!",
+        "id": "Lewatin aja, kartu kreditmu paling udah ada perlindungan garansi tambahan juga. Langsung klik pesan aja sebelum kamu overthinking lagi!",
+        "note": "\"Hit place order\" berarti menekan tombol final untuk menyelesaikan pembelian online.",
+        "chunks": ["Skip it", "hit place order", "overthink it"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "break this tie",
+        "meaningId": "bantuin mutusin antara dua pilihan seimbang",
+        "textbookAlt": "help me make the final decision",
+        "tip": "Asalnya dari istilah olahraga (tie-breaker), sangat natural dipakai saat bingung memilih dua barang."
+      },
+      {
+        "phrase": "rabbit hole",
+        "meaningId": "kebablasan menelusuri sesuatu terlalu jauh",
+        "textbookAlt": "spend too much time researching",
+        "tip": "Biasanya dipakai dalam frasa 'go down a rabbit hole' saat baca ulasan atau nonton video beruntun."
+      },
+      {
+        "phrase": "pretty solid",
+        "meaningId": "lumayan bagus / cukup mantap",
+        "textbookAlt": "reasonably good and reliable",
+        "tip": "Pujian santai tapi realistis—nggak berlebihan, tapi jelas memuaskan."
+      },
+      {
+        "phrase": "isn't a dealbreaker",
+        "meaningId": "bukan alasan yang bikin batal beli",
+        "textbookAlt": "is not a major disadvantage",
+        "tip": "Sering dipakai saat membandingkan spesifikasi gadget, apartemen, atau lowongan kerja."
+      },
+      {
+        "phrase": "drive me nuts",
+        "meaningId": "bikin aku kesel banget / pusing",
+        "textbookAlt": "annoy me very much",
+        "tip": "Sama populernya dengan 'drive me crazy', tapi 'nuts' terdengar sedikit lebih ringan dan akrab."
+      },
+      {
+        "phrase": "No-brainer",
+        "meaningId": "pilihan jelas tanpa perlu mikir panjang",
+        "textbookAlt": "an obvious and easy choice",
+        "tip": "Dipakai kalau selisih manfaatnya sudah jauh lebih besar daripada risikonya."
+      }
+    ],
+    "culturalNote": "Saat belanja elektronik di situs seperti Amazon atau Best Buy, pembeli hampir selalu disodori 'protection plan' atau 'extended warranty' tepat sebelum bayar. Banyak konsumen berpengalaman melewatinya karena beberapa kartu kredit memang otomatis menggandakan garansi pabrikan, serta ulasan asli pembeli ('verified reviews') lebih dipercaya daripada klaim iklan."
+  },
+  {
+    "id": "conv-23-5",
+    "title": "I Only Came In for Toothpaste",
+    "subtitle": "Laughing at yourself after walking out with a full cart from a quick errand",
+    "category": "Shopping, Deals & Errands",
+    "level": "Expressive",
+    "setting": "Loading bags into the trunk in a Target-style store parking lot",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Elena", "role": "Roommate", "voiceGender": "female" },
+      { "id": "B", "name": "Marcus", "role": "Roommate", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, do NOT judge me, alright? Just pop the trunk.",
+        "id": "Oke, JANGAN hakimi aku, ya? Buka aja bagasinya.",
+        "note": "\"Do not judge me\" hampir selalu mengawali pengakuan lucu soal belanja impulsif.",
+        "chunks": ["do NOT judge me", "pop the trunk"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait... didn't you say you were just running in for toothpaste and dish soap?",
+        "id": "Bentar... bukannya tadi kamu bilang cuma mau mampir beli odol sama sabun cuci piring?",
+        "note": "\"Running in for...\" artinya mampir sebentar ke toko cuma buat ambil satu-dua barang.",
+        "chunks": ["just running in for"]
+      },
+      {
+        "speaker": "A",
+        "en": "I did! And I got both of those! They're just... buried under a throw blanket and two scented candles.",
+        "id": "Iya kok! Dua-duanya kebeli! Cuma ya... ketimbun selimut sofa sama dua lilin aromaterapi.",
+        "note": "Jeda di tengah kalimat ('They're just...') meniru nada bersalah yang kocak.",
+        "chunks": ["buried under"]
+      },
+      {
+        "speaker": "B",
+        "en": "Elena, how does a five-minute errand turn into four giant bags?!",
+        "id": "Elena, gimana ceritanya urusan lima menit bisa berubah jadi empat tas gede gini?!",
+        "note": "\"Errand\" dipakai untuk tugas belanja atau keperluan harian singkat di luar rumah.",
+        "chunks": ["turn into"]
+      },
+      {
+        "speaker": "A",
+        "en": "I blacked out in the home aisle, okay? Everything was on endcap clearance and it basically jumped into my cart.",
+        "id": "Aku mendadak gelap mata di lorong perabotan, oke? Semua lagi promo cuci gudang di ujung rak, terus barangnya kayak loncat sendiri ke troli.",
+        "note": "\"I blacked out\" secara bercanda dipakai saat belanja tanpa sadar tahu-tahu keranjang sudah penuh.",
+        "chunks": ["blacked out", "jumped into my cart"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, classic. Wait, is that a mini waffle maker? When have you ever made waffles?",
+        "id": "Haha, klasik banget. Eh, itu pembuat wafel mini? Kapan sih kamu pernah bikin wafel?",
+        "note": "\"Classic\" dipakai untuk menanggapi kebiasaan teman yang sudah ketebak banget.",
+        "chunks": ["classic"]
+      },
+      {
+        "speaker": "A",
+        "en": "Starting this Sunday! Look, it was twelve bucks, I couldn't just leave it sitting there.",
+        "id": "Mulai Minggu ini! Nih lihat, harganya cuma dua belas dolar, nggak tega dong ninggalin gitu aja.",
+        "note": "\"Leave it sitting there\" memberi kesan barangnya kasihan kalau nggak dibeli.",
+        "chunks": ["couldn't just leave it sitting there"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right, because our tiny counter really needed more appliances. What else did you snag?",
+        "id": "Iya deh, soalnya meja dapur kita yang mungil emang butuh banget alat tambahan. Apalagi yang kamu sabet?",
+        "note": "\"Snag\" adalah kata kerja kasual untuk mengambil atau membeli sesuatu dengan cepat.",
+        "chunks": ["What else did you snag"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, don't get mad—some fancy olive oil, fuzzy socks, a plant that I'll probably kill, and a bag of kettle chips.",
+        "id": "Oke, jangan marah—minyak zaitun mahal, kaus kaki berbulu, tanaman yang paling juga bakal mati di tanganku, sama keripik kentang.",
+        "note": "\"Don't get mad\" dipakai sambil nyengir saat membacakan daftar belanjaan yang nggak direncanakan.",
+        "chunks": ["don't get mad"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, pass the kettle chips up front, actually. Suddenly I'm forgiving all of this.",
+        "id": "Eh, oper keripiknya ke kursi depan deh. Mendadak aku maafin semua belanjaan ini.",
+        "note": "\"Pass [something] up front\" sangat natural saat sudah masuk mobil dan minta camilan dioper ke depan.",
+        "chunks": ["pass the kettle chips up front"]
+      },
+      {
+        "speaker": "A",
+        "en": "See?! I'm a provider! Though I did forget the one thing I actually walked past the snack aisle for...",
+        "id": "Tuh kan?! Aku tuh penuh persiapan! Meski aku kelupaan satu hal yang sebenernya jadi tujuan awalku lewat lorong camilan...",
+        "note": "Bercanda menyebut diri 'a provider' saat belanjanya kebanyakan camilan.",
+        "chunks": ["walked past"]
+      },
+      {
+        "speaker": "B",
+        "en": "No. Don't tell me you forgot the toothpaste.",
+        "id": "Nggak mungkin. Jangan bilang kamu lupa beli odolnya.",
+        "note": "Penekanan di awal dengan 'No.' sangat khas saat sudah menduga punchline lucu.",
+        "chunks": ["Don't tell me"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, let me check the receipt... nope, got the toothpaste! Forgot the trash bags we ran out of.",
+        "id": "Bentar, aku cek struk dulu... aman, odolnya kebeli! Yang kelupaan malah kantong sampah yang udah habis.",
+        "note": "\"Ran out of\" berarti kehabisan stok di rumah.",
+        "chunks": ["check the receipt", "ran out of"]
+      },
+      {
+        "speaker": "B",
+        "en": "Unbelievable. Next time I'm putting you on a strict timer and holding your debit card.",
+        "id": "Nggak habis pikir. Lain kali aku pasangin timer ketat sama aku tahan kartu debitmu.",
+        "note": "\"Putting you on a strict timer\" artinya membatasi waktu belanja dengan ketat.",
+        "chunks": ["Unbelievable", "putting you on a strict timer"]
+      },
+      {
+        "speaker": "A",
+        "en": "Fair enough, I honestly shouldn't be allowed in that store unsupervised.",
+        "id": "Adil sih, jujur aku emang nggak boleh dibiarin masuk toko itu sendirian tanpa pengawasan.",
+        "note": "\"Unsupervised\" (tanpa pengawasan) sering dipakai secara jenaka oleh orang dewasa soal hobi belanja.",
+        "chunks": ["Fair enough", "allowed in that store unsupervised"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "pop the trunk",
+        "meaningId": "buka bagasi mobil",
+        "textbookAlt": "open the back of the car",
+        "tip": "Istilah sehari-hari yang selalu dipakai di parkiran supermarket saat membawa banyak barang."
+      },
+      {
+        "phrase": "just running in for...",
+        "meaningId": "cuma mampir sebentar buat beli...",
+        "textbookAlt": "quickly going into the store to buy",
+        "tip": "Menunjukkan niat awal belanja singkat (biasanya 1-2 barang), meski realitanya sering meleset."
+      },
+      {
+        "phrase": "blacked out",
+        "meaningId": "lupa daratan / nggak sadar pas belanja",
+        "textbookAlt": "bought things without thinking",
+        "tip": "Arti aslinya pingsan/lupa ingatan, tapi dalam obrolan belanja jadi hiperbola kocak untuk impulsif."
+      },
+      {
+        "phrase": "What else did you snag?",
+        "meaningId": "Apalagi yang kamu sabet / beli?",
+        "textbookAlt": "What other items did you buy?",
+        "tip": "Kata 'snag' terdengar ringan, santai, dan sering dipakai untuk barang promo atau temuan seru."
+      },
+      {
+        "phrase": "ran out of",
+        "meaningId": "kehabisan (stok)",
+        "textbookAlt": "used up all of our supply of",
+        "tip": "Phrasal verb wajib untuk kebutuhan rumah tangga, baterai, bensin, atau waktu."
+      },
+      {
+        "phrase": "Fair enough",
+        "meaningId": "Masuk akal sih / ya udah bener juga",
+        "textbookAlt": "That is a reasonable point.",
+        "tip": "Respon serbaguna untuk menyetujui kritik atau saran teman tanpa merasa tersinggung."
+      }
+    ],
+    "culturalNote": "Fenomena masuk ke toko serba ada seperti Target atau Walmart cuma buat beli satu barang tapi keluar membawa penuh satu troli adalah lelucon budaya yang sangat populer di Amerika—sering disebut 'the Target effect'. Tata letak lorong depan yang penuh barang diskon musiman memang sengaja dirancang untuk memancing belanja impulsif."
+  },
+  {
+    "id": "conv-23-6",
+    "title": "Splitting the Costco Run",
+    "subtitle": "Dividing giant bulk groceries with a friend so nothing goes to waste",
+    "category": "Shopping, Deals & Errands",
+    "level": "Casual",
+    "setting": "Pushing a massive flatbed cart down a warehouse club aisle",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Sam", "role": "Friend & Member", "voiceGender": "male" },
+      { "id": "B", "name": "Nadia", "role": "Friend", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, rule number one when we split a bulk run: nobody buys a five-pound tub of mayo unless we both use it.",
+        "id": "Oke, aturan nomor satu pas kita patungan belanja grosir: nggak ada yang beli mayones seember dua kilo kecuali kita berdua pakai.",
+        "note": "\"Split a bulk run\" artinya patungan belanja barang ukuran jumbo lalu dibagi berdua.",
+        "chunks": ["rule number one", "split a bulk run"]
+      },
+      {
+        "speaker": "B",
+        "en": "Deal. Last time I bought the giant spinach box solo and basically watched half of it turn into swamp water.",
+        "id": "Sepakat. Terakhir kali aku beli bayam sekotak gede sendirian, ujung-ujungnya cuma nontonin setengahnya busuk berair.",
+        "note": "Gambaran lucu ('turn into swamp water') untuk sayur yang kelamaan di kulkas.",
+        "chunks": ["watched half of it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, we've all been there. Alright, what about paper towels? This pack has twelve huge rolls.",
+        "id": "Haha, semua orang pasti pernah ngalamin. Oke, kalau tisu dapur gimana? Paketan ini isinya dua belas gulungan gede.",
+        "note": "\"We've all been there\" dipakai untuk menunjukkan empati bahwa semua orang pernah mengalami hal yang sama.",
+        "chunks": ["we've all been there", "what about"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, definitely! Six rolls each will last me til next summer. Toss it in!",
+        "id": "Iya, jelas mau! Enam gulungan masing-masing cukup sampai musim panas tahun depan tuh. Masukin aja!",
+        "note": "\"Toss it in\" artinya lempar atau masukkan barangnya ke troli.",
+        "chunks": ["last me", "Toss it in"]
+      },
+      {
+        "speaker": "A",
+        "en": "Sweet. Now, what are we thinking on coffee beans? Two-pound bag for eighteen bucks—that's half what I normally pay.",
+        "id": "Sip. Nah, soal biji kopi gimana? Kantong hampir sekilo cuma delapan belas dolar—itu setengah dari harga biasaku.",
+        "note": "\"What are we thinking on...\" adalah cara akrab mengajak teman diskusi soal satu barang.",
+        "chunks": ["what are we thinking on", "half what I normally pay"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, is it whole bean or ground? I don't have a grinder at my place.",
+        "id": "Bentar, itu biji utuh atau udah digiling? Aku nggak punya alat giling di apartemenku.",
+        "note": "\"Whole bean\" (biji utuh) vs \"ground\" (sudah digiling bubuk) adalah istilah penting saat beli kopi.",
+        "chunks": ["whole bean or ground"]
+      },
+      {
+        "speaker": "A",
+        "en": "Whole bean, unfortunately. Actually, hang on—they have those giant grinders right past the checkout if you want me to grind half.",
+        "id": "Biji utuh sih sayangnya. Eh, bentar—di deket kasir mereka punya mesin giling gede kalau kamu mau aku gilingin setengahnya.",
+        "note": "Banyak toko grosir di AS menyediakan mesin giling kopi gratis di dekat area kasir.",
+        "chunks": ["hang on", "right past the checkout"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, clutch! Yeah, let's do half and half then. Also, are we grabbing one of those five-dollar rotisserie chickens?",
+        "id": "Wah, mantap! Ya udah kita bagi dua aja. Terus, kita ambil ayam panggang lima dolar itu nggak?",
+        "note": "\"Clutch\" dalam slang berarti penyelamat atau pas banget di saat dibutuhkan.",
+        "chunks": ["Oh, clutch", "half and half"]
+      },
+      {
+        "speaker": "A",
+        "en": "Is that even a question? That's basically dinner tonight and lunch tomorrow sorted.",
+        "id": "Masih perlu ditanya? Itu mah makan malam hari ini sama makan siang besok udah beres.",
+        "note": "\"Is that even a question?\" artinya tentu saja iya, nggak perlu diragukan lagi.",
+        "chunks": ["Is that even a question", "sorted"]
+      },
+      {
+        "speaker": "B",
+        "en": "True. Wait, let's check the freezer aisle too—if we split the frozen dumplings and berries, they'll actually fit in my tiny freezer.",
+        "id": "Bener. Eh, cek lorong freezer juga yuk—kalau kita bagi dua pangsit beku sama buah beri, baru deh muat di freezer-ku yang mungil.",
+        "note": "Berbagi barang beku sangat praktis untuk penghuni apartemen dengan freezer kecil.",
+        "chunks": ["actually fit"]
+      },
+      {
+        "speaker": "A",
+        "en": "Smart. Oh, and thanks for tagging along, by the way—it makes way more sense than letting my membership go to waste.",
+        "id": "Pinter. Oh iya, makasih ya udah nemenin sekalian—jadi jauh lebih kepakai daripada biaya keanggotaanku kebuang percuma.",
+        "note": "\"Tagging along\" berarti ikut menemani seseorang melakukan suatu aktivitas.",
+        "chunks": ["tagging along", "go to waste"]
+      },
+      {
+        "speaker": "B",
+        "en": "Are you kidding? You're the one hooking me up with membership access! I'll Venmo you right when we get to the car.",
+        "id": "Bercanda ya? Kamu yang ngasih aku akses member lho! Nanti aku langsung transfer lewat Venmo pas udah di mobil.",
+        "note": "\"Hooking me up with...\" artinya memberi akses atau bantuan khusus ke teman.",
+        "chunks": ["hooking me up with", "I'll Venmo you"]
+      },
+      {
+        "speaker": "A",
+        "en": "No rush, we'll just divide the receipt down the middle for the shared stuff and subtract whatever was just yours.",
+        "id": "Santai aja, nanti kita bagi dua aja total struk buat barang barengan terus dikurangin yang khusus punyamu.",
+        "note": "\"Divide [it] down the middle\" artinya membagi sama rata 50-50.",
+        "chunks": ["No rush", "divide the receipt down the middle"]
+      },
+      {
+        "speaker": "B",
+        "en": "Sounds good—just remind me to bring Ziploc bags next time so we're not transferring snacks bare-handed in a parking lot!",
+        "id": "Sip—ingetin aku bawa plastik klip lain kali biar kita nggak mindahin camilan pakai tangan kosong di parkiran!",
+        "note": "\"Sounds good\" adalah persetujuan singkat yang paling umum di akhir rencana.",
+        "chunks": ["Sounds good", "bare-handed"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "split a bulk run",
+        "meaningId": "patungan belanja grosir ukuran besar",
+        "textbookAlt": "share a bulk grocery shopping trip",
+        "tip": "Kata 'run' sering dipakai untuk perjalanan belanja singkat tertentu (coffee run, grocery run, bulk run)."
+      },
+      {
+        "phrase": "we've all been there",
+        "meaningId": "semua orang pasti pernah ngalamin itu",
+        "textbookAlt": "that is a common experience for everyone",
+        "tip": "Ungkapan hangat supaya teman nggak merasa malu atas kejadian lucu atau apes."
+      },
+      {
+        "phrase": "Toss it in",
+        "meaningId": "Masukin aja (ke keranjang/troli)",
+        "textbookAlt": "Put it in the shopping cart",
+        "tip": "Lebih cepat dan santai saat belanja bareng dibandingkan 'Put it in the cart'."
+      },
+      {
+        "phrase": "tagging along",
+        "meaningId": "ikut nimbrung / ikut nemenin",
+        "textbookAlt": "accompanying someone",
+        "tip": "Bisa dipakai baik oleh orang yang mengajak ('Thanks for tagging along') maupun yang ikut ('Mind if I tag along?')."
+      },
+      {
+        "phrase": "go to waste",
+        "meaningId": "kebuang percuma / mubazir",
+        "textbookAlt": "be wasted or unused",
+        "tip": "Sangat sering dipakai untuk makanan, kupon diskon, atau langganan yang jarang terpakai."
+      },
+      {
+        "phrase": "hooking me up with",
+        "meaningId": "ngasih aku akses / bantuin dapetin",
+        "textbookAlt": "providing me with access to",
+        "tip": "Slang positif saat teman memberi keuntungan, diskon, koneksi, atau akses spesial."
+      },
+      {
+        "phrase": "divide ... down the middle",
+        "meaningId": "bagi dua sama rata (50-50)",
+        "textbookAlt": "split the cost equally",
+        "tip": "Cara ekspresif bilang patungan dibagi persis setengah-setengah."
+      }
+    ],
+    "culturalNote": "Toko grosir berlangganan seperti Costco atau Sam's Club di AS menjual barang dalam ukuran sangat besar. Anak muda atau penghuni apartemen kecil sering mengajak teman untuk 'split a Costco run' lalu langsung membagi tagihan lewat aplikasi transfer seperti Venmo atau Zelle di parkiran sambil memindahkan barang ke bagasi masing-masing."
+  }
+]

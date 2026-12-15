@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "conv-02-1",
+    "title": "Casual Pre-Standup Small Talk",
+    "subtitle": "Two teammates kill two minutes on Zoom before the rest of the squad logs in",
+    "category": "Work, Remote & Tech",
+    "level": "Everyday",
+    "setting": "A Zoom call two minutes before the 9:30 AM daily standup starts",
+    "durationMin": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Chloe",
+        "role": "Frontend engineer",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Marcus",
+        "role": "Backend engineer",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Morning! Wait, am I actually the first one here, or did they move standup and nobody told me?",
+        "id": "Pagi! Eh, aku beneran yang paling duluan masuk nih, apa jadwal standup-nya digeser terus nggak ada yang ngasih tau?",
+        "note": "Kalimat pembuka bercanda yang super umum pas masuk call lebih awal dan ruangannya masih sepi.",
+        "chunks": ["am I actually the first one here", "nobody told me"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nah, you're good — I've just been sitting here with my camera off trying to wake up.",
+        "id": "Nggak kok, aman — aku dari tadi cuma duduk matiin kamera sambil nyoba melek aja.",
+        "note": "'You're good' di sini artinya 'aman / nggak salah kok'.",
+        "chunks": ["you're good", "trying to wake up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, thank goodness. Honestly, my brain isn't even booted up yet.",
+        "id": "Oh, syukurlah. Jujur, otakku aja belum nyala penuh nih.",
+        "note": "Orang tech sering pakai metafora komputer kayak 'booted up' buat bilang baru bangun atau belum fokus.",
+        "chunks": ["thank goodness", "booted up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Same. I'm on cup number two and it's barely making a dent.",
+        "id": "Sama. Ini udah gelas kedua tapi kayak belum ngefek sama sekali.",
+        "note": "'Barely making a dent' artinya hampir nggak ada efeknya atau belum berkurang signifikan.",
+        "chunks": ["cup number two", "barely making a dent"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oof, rough night or just one of those mornings?",
+        "id": "Waduh, semalem susah tidur atau emang lagi males aja paginya?",
+        "note": "'One of those mornings' dipakai buat menggambarkan pagi yang rasanya berat tanpa alasan jelas.",
+        "chunks": ["rough night", "one of those mornings"]
+      },
+      {
+        "speaker": "B",
+        "en": "A bit of both, I guess. My neighbor decided 6 AM was the ideal time to test out a leaf blower.",
+        "id": "Campuran dua-duanya sih kayaknya. Tetanggaku mutusin jam 6 pagi itu waktu paling pas buat nyalain mesin peniup daun.",
+        "note": "Nada sarkas ringan yang natural banget di obrolan kerja santai.",
+        "chunks": ["A bit of both", "the ideal time"]
+      },
+      {
+        "speaker": "A",
+        "en": "No way! On a Tuesday? That should honestly be illegal.",
+        "id": "Serius?! Hari Selasa gitu? Harusnya itu ilegal sih jujur.",
+        "note": "'That should honestly be illegal' adalah hiperbola lucu buat hal-hal kecil yang nyebelin.",
+        "chunks": ["No way", "should honestly be illegal"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right? Anyway, how was your weekend? Did you end up going to that ramen spot?",
+        "id": "Iya kan? Eh ngomong-ngomong, weekend kemarin gimana? Jadi nggak ke tempat ramen itu?",
+        "note": "'Right?' dipakai buat mengiyakan sambil lanjut pindah topik dengan 'anyway'.",
+        "chunks": ["Did you end up", "that ramen spot"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, I did! Wait — sorry, my cat is literally stepping on my keyboard right now.",
+        "id": "Oh, jadi dong! Bentar — sorry, kucingku beneran lagi nginjek-nginjek keyboard nih sekarang.",
+        "note": "Interupsi spontan di tengah kalimat bikin dialog remote work terasa hidup dan nyata.",
+        "chunks": ["Wait — sorry", "literally stepping on"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, classic. Put her on camera, it's way better than looking at my blurred-out laundry pile.",
+        "id": "Haha, klasik banget. Arahin ke kamera dong, jauh lebih mending daripada liat tumpukan cucianku yang di-blur itu.",
+        "note": "'Classic' di sini artinya 'kejadian langganan banget' dengan nada gemas/lucu.",
+        "chunks": ["classic", "blurred-out"]
+      },
+      {
+        "speaker": "A",
+        "en": "There you go — say hi to Mochi. Anyway, yeah, the ramen was unreal, though the line was like forty minutes.",
+        "id": "Nih — sapa dulu si Mochi. Oh iya, ramennya enak banget parah, walaupun antreannya sekitar empat puluh menitan.",
+        "note": "'Unreal' dalam bahasa gaul modern artinya 'keren/enak banget sampai nggak masuk akal'.",
+        "chunks": ["There you go", "was unreal"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oof, forty minutes is steep, might have to go on a weekday then.",
+        "id": "Waduh, empat puluh menit lumayan lama juga ya, kayaknya harus ke sananya pas hari kerja aja deh.",
+        "note": "'Steep' biasanya buat harga mahal, tapi sering juga dipakai buat waktu tunggu yang terasa berat.",
+        "chunks": ["is steep", "might have to"]
+      },
+      {
+        "speaker": "A",
+        "en": "Totally worth it though. Get the spicy miso — oh, wait, looks like Sarah and Dan are hopping on.",
+        "id": "Tapi beneran sepadan kok. Pesan yang spicy miso — eh bentar, kayaknya Sarah sama Dan baru masuk tuh.",
+        "note": "'Hopping on' (atau 'hop on a call') adalah kata kerja santai untuk bergabung ke video call.",
+        "chunks": ["Totally worth it", "hopping on"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, game face on. Let's pretend we've been super productive since eight.",
+        "id": "Oke, pasang muka serius. Pura-pura aja kita udah super produktif dari jam delapan.",
+        "note": "'Game face on' artinya bersiap masuk ke mode serius/profesional.",
+        "chunks": ["game face on", "Let's pretend"]
+      },
+      {
+        "speaker": "A",
+        "en": "Deal. Don't blow my cover!",
+        "id": "Sip. Jangan bongkar kedokku ya!",
+        "note": "'Don't blow my cover' dipinjam dari istilah mata-mata untuk bercanda soal rahasia kecil.",
+        "chunks": ["Deal", "blow my cover"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "you're good",
+        "meaningId": "aman kok / nggak masalah / nggak salah",
+        "textbookAlt": "everything is fine, no need to worry",
+        "tip": "Super sering dipakai di kantor Amerika/internasional saat teman kerja khawatir telat atau salah."
+      },
+      {
+        "phrase": "barely making a dent",
+        "meaningId": "hampir nggak ngaruh / belum terasa efeknya",
+        "textbookAlt": "having very little effect",
+        "tip": "Bisa dipakai untuk kopi yang belum bikin melek, atau kerjaan numpuk yang belum kelihatan berkurang."
+      },
+      {
+        "phrase": "one of those mornings",
+        "meaningId": "pagi yang rasanya berat/males banget tanpa sebab jelas",
+        "textbookAlt": "a difficult start to the day",
+        "tip": "Bisa diganti jadi 'one of those days' kalau seharian penuh terasa berat."
+      },
+      {
+        "phrase": "did you end up...",
+        "meaningId": "akhirnya jadi nggak...?",
+        "textbookAlt": "did you eventually decide to...",
+        "tip": "Cara paling natural buat nanyain kelanjutan rencana seseorang."
+      },
+      {
+        "phrase": "unreal",
+        "meaningId": "enak banget / keren banget (lebay positif)",
+        "textbookAlt": "exceptionally good or impressive",
+        "tip": "Kalau diucapkan dengan nada antusias, artinya justru pujian tinggi."
+      },
+      {
+        "phrase": "hopping on",
+        "meaningId": "baru masuk / ikut gabung ke call",
+        "textbookAlt": "joining the video meeting",
+        "tip": "Di kerja remote, orang jarang bilang 'attending a call'; mereka bilang 'hop on a call'."
+      },
+      {
+        "phrase": "game face on",
+        "meaningId": "siap pasang mode serius / fokus kerja",
+        "textbookAlt": "preparing to act professionally",
+        "tip": "Berasal dari dunia olahraga sebelum bertanding, sering dipakai sebelum meeting penting."
+      }
+    ],
+    "culturalNote": "Di budaya kerja remote Barat, dua menit pertama sebelum semua orang masuk Zoom itu momen penting buat 'micro-bonding' — ngobrol santai soal kopi, cuaca, atau hewan peliharaan. Kalau langsung diam kaku nunggu host, suasananya sering terasa canggung."
+  },
+  {
+    "id": "conv-02-2",
+    "title": "Asking a Coworker for Quick Help",
+    "subtitle": "A designer jumps on a quick Slack huddle to untangle a stubborn layout bug",
+    "category": "Work, Remote & Tech",
+    "level": "Everyday",
+    "setting": "A spontaneous Slack huddle with screen sharing mid-morning",
+    "durationMin": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Dev",
+        "role": "Junior product designer",
+        "voiceGender": "male"
+      },
+      {
+        "id": "B",
+        "name": "Hannah",
+        "role": "Senior design systems lead",
+        "voiceGender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey Hannah, thanks for hopping on. Sorry to pull you away from your stuff.",
+        "id": "Hai Hannah, makasih udah nyempetin masuk. Maaf ya jadi ganggu kerjaanmu.",
+        "note": "'Pull you away from...' adalah cara sopan tapi santai buat minta maaf karena nyela kerjaan orang.",
+        "chunks": ["thanks for hopping on", "pull you away from"]
+      },
+      {
+        "speaker": "B",
+        "en": "No worries at all! I was actually stuck staring at a spreadsheet anyway, so you saved me. What's going on?",
+        "id": "Santai aja! Aku juga lagi buntu mandangin spreadsheet dari tadi, jadi kamu malah nyelametin aku. Ada apa nih?",
+        "note": "Respon hangat khas rekan kerja biar yang minta tolong nggak merasa bersalah.",
+        "chunks": ["No worries at all", "What's going on"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, let me share my screen real quick. Can you see my Figma window?",
+        "id": "Oke, aku share screen sebentar ya. Jendela Figma-ku kelihatan nggak?",
+        "note": "'Real quick' bikin permintaan terdengar ringan dan nggak bakal makan waktu lama.",
+        "chunks": ["real quick", "Can you see"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yep, loud and clear. Wait — is this the new checkout drawer?",
+        "id": "Yap, kelihatan jelas. Bentar — ini drawer checkout yang baru itu ya?",
+        "note": "'Loud and clear' sering dipakai nggak cuma buat suara, tapi juga buat konfirmasi layar udah kelihatan jelas.",
+        "chunks": ["loud and clear", "Wait — is this"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah! So I'm trying to get these two buttons to stack nicely on mobile, and for the life of me, the auto-layout just keeps breaking.",
+        "id": "Iya! Jadi aku lagi nyoba bikin dua tombol ini numpuk rapi di versi mobile, tapi entah kenapa auto-layout-nya rusak terus.",
+        "note": "'For the life of me' dipakai buat nunjukin rasa frustrasi setelah nyoba berkali-kali tapi tetep gagal.",
+        "chunks": ["for the life of me", "keeps breaking"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, oh man, Figma auto-layout can be sneaky like that. Hover over that outer frame for a sec.",
+        "id": "Haha, aduh iya, auto-layout Figma emang suka ngeselin gitu. Coba arahin kursor ke frame paling luar sebentar.",
+        "note": "'Sneaky' di sini dipakai secara bercanda seolah-olah software-nya sengaja ngerjain user.",
+        "chunks": ["oh man", "for a sec"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right here?",
+        "id": "Yang di sini?",
+        "note": "Pertanyaan singkat pas lagi nunjukin kursor di screen share.",
+        "chunks": ["Right here"]
+      },
+      {
+        "speaker": "B",
+        "en": "Aha! Look at the width setting on the right panel — it's set to 'fixed' instead of 'fill container'.",
+        "id": "Ketemu! Liat pengaturan lebar di panel kanan deh — itu masih kepilih 'fixed', bukan 'fill container'.",
+        "note": "Nada 'Aha!' nunjukin momen nemu akar masalah dengan cepat.",
+        "chunks": ["Look at", "instead of"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait... seriously?! Let me switch that right now and see.",
+        "id": "Bentar... seriusan?! Coba aku ganti sekarang terus liat hasilnya.",
+        "note": "Reaksi kaget campur lega pas sadar masalahnya ternyata sepele.",
+        "chunks": ["seriously", "switch that right now"]
+      },
+      {
+        "speaker": "B",
+        "en": "Go for it. Watch it snap right into place.",
+        "id": "Coba aja. Liat deh pasti langsung pas posisinya.",
+        "note": "'Snap right into place' artinya langsung rapi/pas di tempatnya dalam sekejap.",
+        "chunks": ["Go for it", "snap right into place"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh my gosh, it worked! I've been staring at this for forty minutes!",
+        "id": "Ya ampun, berhasil! Aku udah melototin ini selama empat puluh menit!",
+        "note": "Ekspresi lega yang sangat relate buat siapa pun yang kerja di bidang teknis.",
+        "chunks": ["Oh my gosh", "staring at this"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, happens to the best of us. Honestly, a fresh pair of eyes is usually all it takes.",
+        "id": "Eh, siapa aja pasti pernah ngalamin kok. Jujur, kadang emang cuma butuh mata baru aja buat ngeliatnya.",
+        "note": "'Happens to the best of us' dan 'fresh pair of eyes' adalah dua frasa emas buat bikin teman kerja nggak merasa bodoh.",
+        "chunks": ["happens to the best of us", "fresh pair of eyes"]
+      },
+      {
+        "speaker": "A",
+        "en": "Seriously, you're a lifesaver. I was about to scrap the whole component and start from scratch.",
+        "id": "Serius, kamu penyelamat banget. Aku udah hampir mau hapus semua komponennya terus mulai dari nol.",
+        "note": "'Start from scratch' berarti mulai lagi dari awal banget.",
+        "chunks": ["you're a lifesaver", "start from scratch"]
+      },
+      {
+        "speaker": "B",
+        "en": "Glad we caught it before you did that! Next time, don't spin your wheels for forty minutes — just ping me sooner.",
+        "id": "Untung keburu ketahuan sebelum kamu hapus! Lain kali, jangan muter-muter sendiri sampai empat puluh menit — langsung chat aku aja lebih cepat.",
+        "note": "'Spin your wheels' berarti udah usaha keras tapi nggak maju-maju (kayak ban mobil kejebak lumpur).",
+        "chunks": ["spin your wheels", "ping me sooner"]
+      },
+      {
+        "speaker": "A",
+        "en": "Noted, will do. Thanks again, Hannah — catch you later!",
+        "id": "Siap, dicatat. Makasih sekali lagi ya, Hannah — sampai ketemu nanti!",
+        "note": "Penutup call yang cepat, ramah, dan nggak bertele-tele.",
+        "chunks": ["Noted, will do", "catch you later"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "pull someone away from...",
+        "meaningId": "mengganggu / narik seseorang dari kerjaannya",
+        "textbookAlt": "interrupt someone from their current task",
+        "tip": "Pakai di awal kalimat saat kamu merasa agak sungkan minta bantuan mendadak."
+      },
+      {
+        "phrase": "real quick",
+        "meaningId": "sebentar aja / cepat",
+        "textbookAlt": "very briefly",
+        "tip": "Di spoken English Amerika, 'quick' sering dipakai tanpa '-ly' dalam kalimat santai seperti 'let me check real quick'."
+      },
+      {
+        "phrase": "for the life of me",
+        "meaningId": "bener-bener nggak ngerti / udah dicoba tetep nggak bisa",
+        "textbookAlt": "no matter how hard I try",
+        "tip": "Biasanya dipasangkan dengan kalimat negatif: 'I can't figure this out for the life of me'."
+      },
+      {
+        "phrase": "snap into place",
+        "meaningId": "langsung rapi / pas pada posisinya",
+        "textbookAlt": "align properly immediately",
+        "tip": "Bisa buat elemen desain, kode, atau bahkan rencana kerja yang tiba-tiba lancar."
+      },
+      {
+        "phrase": "a fresh pair of eyes",
+        "meaningId": "sudut pandang baru dari orang lain yang belum capek liat masalahnya",
+        "textbookAlt": "another person's perspective",
+        "tip": "Alasan paling natural dan sopan pas mau minta tolong review atau debugging ke rekan kerja."
+      },
+      {
+        "phrase": "spin your wheels",
+        "meaningId": "buang tenaga tapi nggak ada progres / muter di tempat",
+        "textbookAlt": "waste effort without making progress",
+        "tip": "Istilah populer di tim tech/produk biar anggota tim cepet minta bantuan kalau stuck."
+      },
+      {
+        "phrase": "ping me",
+        "meaningId": "chat / colek aku di Slack atau Teams",
+        "textbookAlt": "send me a direct message",
+        "tip": "Standar banget di kantor modern; jauh lebih umum daripada 'send me a message'."
+      }
+    ],
+    "culturalNote": "Di lingkungan kerja tech modern, minta bantuan lebih cepat justru dihargai karena menghemat waktu tim. Senior biasanya lebih suka di-'ping' setelah kamu stuck 15–20 menit daripada kamu terjebak sendirian berjam-jam."
+  },
+  {
+    "id": "conv-02-3",
+    "title": "Juggling a Tight Deadline",
+    "subtitle": "A PM and a developer hash out what actually has to ship before Friday",
+    "category": "Work, Remote & Tech",
+    "level": "Expressive",
+    "setting": "A quick mid-afternoon video sync two days before a major product launch",
+    "durationMin": 4,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Nina",
+        "role": "Product manager",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Sam",
+        "role": "Full-stack developer",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey Sam, got a minute? I just saw QA's latest bug report and I'm low-key panicking.",
+        "id": "Hai Sam, ada waktu sebentar? Aku baru liat laporan bug terbaru dari QA dan jujur agak panik nih.",
+        "note": "'Low-key panicking' artinya panik diam-diam atau mulai cemas tapi masih berusaha santai.",
+        "chunks": ["got a minute", "low-key panicking"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh boy, yeah, I saw it too. Deep breaths — it's not as bad as it looks, I promise.",
+        "id": "Aduh, iya, aku juga udah liat. Tarik napas dulu — nggak separah kelihatannya kok, beneran.",
+        "note": "'Oh boy' nunjukin reaksi pas sadar ada masalah, tapi langsung nenangin lawan bicara.",
+        "chunks": ["Oh boy", "Deep breaths"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, talk me off the ledge here. Are we still on track for Friday's launch, or do we need to push it?",
+        "id": "Oke, tolong tenangin aku dulu deh. Kita masih aman buat rilis hari Jumat, atau harus kita undur nih?",
+        "note": "'Talk me off the ledge' adalah idiom dramatis tapi sering dipakai di kantor saat butuh diyakinkan biar nggak panik.",
+        "chunks": ["talk me off the ledge", "on track"]
+      },
+      {
+        "speaker": "B",
+        "en": "Realistically speaking? We can hit Friday, as long as we don't try to squeeze in that last-minute analytics dashboard.",
+        "id": "Kalau ngomong realistis? Kita bisa kejar Jumat, asal kita nggak maksain masukin dashboard analitik yang baru ditambahin kemarin itu.",
+        "note": "'Realistically speaking' dipakai sebelum ngasih penilaian jujur soal kapasitas kerja.",
+        "chunks": ["Realistically speaking", "squeeze in"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, marketing was really banking on having those charts on day one, though.",
+        "id": "Duh, padahal tim marketing ngarep banget grafik itu udah ada di hari pertama rilis.",
+        "note": "'Banking on' artinya sangat mengandalkan atau berharap besar pada sesuatu.",
+        "chunks": ["banking on", "on day one"]
+      },
+      {
+        "speaker": "B",
+        "en": "I get that, I really do. It's just that right now, the payment flow bug is a straight-up blocker, and my bandwidth is completely maxed out.",
+        "id": "Aku ngerti kok, beneran. Cuma sekarang bug di alur pembayaran itu bener-bener bikin mentok, dan tenagaku juga udah mentok banget.",
+        "note": "'Bandwidth' di kantor nggak cuma soal internet, tapi juga kapasitas waktu dan energi seseorang.",
+        "chunks": ["straight-up blocker", "bandwidth is completely maxed out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait — how gnarly is the payment bug? I thought it was just a Safari styling glitch.",
+        "id": "Bentar — separah apa emang bug pembayarannya? Kirain cuma error tampilan di Safari aja.",
+        "note": "'Gnarly' di kalangan developer/anak muda berarti rumit, berantakan, atau berat buat ditangani.",
+        "chunks": ["how gnarly", "styling glitch"]
+      },
+      {
+        "speaker": "B",
+        "en": "I wish! Turns out when someone uses Apple Pay and hits back, it double-charges in staging. Definitely not something we wanna roll out to real users.",
+        "id": "Maunya gitu! Ternyata pas ada yang pakai Apple Pay terus pencet tombol kembali, di server tes malah kepotong dua kali. Jelas bukan hal yang mau kita rilis ke user asli kan.",
+        "note": "'I wish!' artinya 'andai aja sesimpel itu!'. 'Roll out' berarti merilis fitur ke pengguna.",
+        "chunks": ["I wish", "roll out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yikes, yeah, hard pass on double-charging people on launch day. Good catch.",
+        "id": "Waduh, iya sih, jangan sampai deh motong saldo orang dua kali pas hari rilis. Untung ketahuan.",
+        "note": "'Hard pass' artinya penolakan tegas (biasanya bercanda tapi serius maksudnya).",
+        "chunks": ["Yikes", "hard pass", "Good catch"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, props to Maya in QA for catching that edge case. So if I drop everything else and lock in on this today, I can have a fix up by tonight.",
+        "id": "Iya, salut buat Maya di QA yang nemu kasus langka itu. Jadi kalau aku lepas kerjaan lain dan fokus penuh ke ini hari ini, nanti malam perbaikannya udah bisa naik.",
+        "note": "'Props to...' artinya pujian/apresiasi buat seseorang. 'Lock in' berarti fokus total tanpa distraksi.",
+        "chunks": ["props to", "drop everything else", "lock in"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, fair enough. Let's punt the analytics dashboard to next sprint — I'll break the news to marketing.",
+        "id": "Oke, masuk akal. Dashboard analitiknya kita geser ke sprint depan aja — nanti aku yang ngomong ke tim marketing.",
+        "note": "'Punt' (dari American football) di kantor artinya menunda atau menggeser tugas ke jadwal berikutnya.",
+        "chunks": ["fair enough", "punt", "break the news"]
+      },
+      {
+        "speaker": "B",
+        "en": "You're taking one for the team there. Want me to send you a quick blurb explaining why, so they don't shoot the messenger?",
+        "id": "Kamu berkorban banget tuh buat tim. Mau aku bikinin ringkasan singkat soal alasannya nggak, biar mereka nggak nyalahin kamu?",
+        "note": "'Taking one for the team' = rela nanggung bagian nggak enak demi tim. 'Shoot the messenger' = marah ke pembawa berita buruk.",
+        "chunks": ["taking one for the team", "shoot the messenger"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yes please, that'd actually save my life. Just keep it super non-technical.",
+        "id": "Iya dong tolong, itu bakal ngebantu banget. Bikin bahasanya yang santai aja, jangan terlalu teknis.",
+        "note": "Permintaan praktis antar PM dan engineer biar komunikasi ke tim non-teknis tetap lancar.",
+        "chunks": ["save my life", "non-technical"]
+      },
+      {
+        "speaker": "B",
+        "en": "On it. No jargon, I swear — just 'fixing a checkout bug so we don't accidentally bankrupt our customers.'",
+        "id": "Siap, lagi dikerjain. Tanpa istilah ribet, janji — intinya 'benerin bug checkout biar kita nggak sengaja bikin bangkrut pelanggan.'",
+        "note": "Humor ringan buat mencairkan ketegangan menjelang deadline.",
+        "chunks": ["On it", "No jargon"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, maybe soften the 'bankrupt' part just a tiny bit! Alright, I'll let you get back to it.",
+        "id": "Haha, bagian 'bangkrut'-nya dihalusin dikit aja ya! Oke deh, aku biarin kamu lanjut kerja lagi.",
+        "note": "Kalimat penutup yang halus buat mengakhiri rapat singkat.",
+        "chunks": ["soften", "get back to it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Cool, I'll ping you as soon as the PR is up. Wish me luck!",
+        "id": "Sip, nanti aku kabarin begitu pull request-nya naik. Doain lancar ya!",
+        "note": "PR (Pull Request) sangat lazim disebut langsung dalam obrolan tim tech.",
+        "chunks": ["as soon as", "Wish me luck"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "talk me off the ledge",
+        "meaningId": "tenangin aku / yakinin aku biar nggak panik",
+        "textbookAlt": "calm me down and reassure me",
+        "tip": "Dipakai secara dramatis tapi bercanda saat stres menghadapi deadline atau masalah mendadak."
+      },
+      {
+        "phrase": "squeeze in",
+        "meaningId": "nyempilin / maksain masukin ke jadwal atau ruang yang udah padat",
+        "textbookAlt": "manage to fit something into a tight schedule",
+        "tip": "Bisa dipakai untuk jadwal meeting ('Can we squeeze in a quick chat?') atau fitur tambahan."
+      },
+      {
+        "phrase": "bandwidth is maxed out",
+        "meaningId": "kapasitas waktu dan tenaga udah penuh banget",
+        "textbookAlt": "having no remaining time or capacity",
+        "tip": "Jargon kantor paling umum buat nolak kerjaan tambahan secara profesional."
+      },
+      {
+        "phrase": "hard pass",
+        "meaningId": "jelas nggak mau / ogah banget",
+        "textbookAlt": "a definite refusal",
+        "tip": "Santai dan tegas; cocok buat nunjukin pilihan yang pasti dihindari."
+      },
+      {
+        "phrase": "punt (something) to...",
+        "meaningId": "geser / tunda tugas ke jadwal berikutnya",
+        "textbookAlt": "postpone a task to a later date",
+        "tip": "Sangat sering terdengar di rapat produk dan engineering Amerika."
+      },
+      {
+        "phrase": "take one for the team",
+        "meaningId": "berkorban nanggung bagian yang nggak enak demi tim",
+        "textbookAlt": "accept an unpleasant task for the group's benefit",
+        "tip": "Dipakai buat mengapresiasi rekan kerja yang mau handle tugas berat atau komplain klien."
+      },
+      {
+        "phrase": "don't shoot the messenger",
+        "meaningId": "jangan marah ke orang yang cuma nyampein kabar buruknya",
+        "textbookAlt": "do not blame the person delivering bad news",
+        "tip": "Sering diselipkan sebagai candaan pas harus bawa kabar penundaan ke tim lain."
+      }
+    ],
+    "culturalNote": "Saat deadline mepet di tim tech, menolak atau menunda fitur ('pushing back') bukan tanda malas, melainkan komunikasi sehat soal prioritas. Mengatakan 'my bandwidth is maxed out' jauh lebih dihargai daripada mengiyakan semua lalu hasilnya berantakan."
+  },
+  {
+    "id": "conv-02-4",
+    "title": "Venting After a Pointless Meeting",
+    "subtitle": "Two coworkers debrief privately right after an hour-long 'alignment' call",
+    "category": "Work, Remote & Tech",
+    "level": "Casual",
+    "setting": "A private video call immediately after a company-wide sync ends",
+    "durationMin": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Tessa",
+        "role": "Data analyst",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Ryan",
+        "role": "Marketing ops lead",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, tell me I'm not crazy — what did we actually just spend an hour talking about?",
+        "id": "Oke, bilang kalau aku nggak gila — barusan kita sejam penuh sebenernya ngomongin apa sih?",
+        "note": "'Tell me I'm not crazy' dipakai buat nyari validasi ke temen pas ngerasa sesuatu itu nggak masuk akal.",
+        "chunks": ["tell me I'm not crazy", "actually just spend"]
+      },
+      {
+        "speaker": "B",
+        "en": "Dude, your guess is as good as mine. Sixty minutes of my life I am never getting back.",
+        "id": "Bro, aku juga sama nggak taunya. Enam puluh menit hidupku yang nggak bakal pernah balik lagi.",
+        "note": "'Your guess is as good as mine' = aku juga sama bingungnya sama kamu.",
+        "chunks": ["your guess is as good as mine", "never getting back"]
+      },
+      {
+        "speaker": "A",
+        "en": "Seriously! That whole thing could've been a three-bullet Slack message.",
+        "id": "Serius! Itu semua padahal bisa banget diringkas jadi pesan Slack tiga poin doang.",
+        "note": "Variasi modern dari meme kantor klasik 'This meeting could have been an email'.",
+        "chunks": ["could've been", "three-bullet"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right?! Did you keep count of how many times Rick said 'let's circle back'?",
+        "id": "Iya kan?! Kamu ngitung nggak berapa kali si Rick bilang 'let's circle back' tadi?",
+        "note": "'Circle back' adalah buzzword kantor klasik yang artinya 'kita bahas lagi nanti', sering jadi bahan bercandaan.",
+        "chunks": ["keep count", "circle back"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh my god, don't even get me started. Every time someone asked an actual question, he just threw out 'let's take that offline.'",
+        "id": "Ya ampun, jangan mancing aku deh. Tiap ada yang nanya hal beneran, dia selalu lempar 'kita bahas di luar rapat aja ya.'",
+        "note": "'Don't even get me started' = jangan bikin aku mulai ngoceh panjang soal hal yang nyebelin itu.",
+        "chunks": ["don't even get me started", "take that offline"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, yes! 'Take it offline,' 'align on synergies' — I swear I almost yelled 'Bingo!' on camera.",
+        "id": "Haha, bener banget! 'Take it offline,' 'align on synergies' — sumpah aku tadi hampir teriak 'Bingo!' depan kamera.",
+        "note": "Merujuk ke candaan 'Corporate Buzzword Bingo' saat bos kebanyakan pakai istilah bisnis klise.",
+        "chunks": ["I swear", "on camera"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, were you muted when you started eating chips halfway through?",
+        "id": "Eh bentar, kamu tadi udah di-mute belum pas mulai makan keripik di tengah rapat?",
+        "note": "Pertanyaan panik khas kerja remote!",
+        "chunks": ["Wait, were you muted", "halfway through"]
+      },
+      {
+        "speaker": "B",
+        "en": "God, I hope so! Don't scare me like that, I double-checked the red mic icon like four times.",
+        "id": "Astaga, semoga aja udah! Jangan nakut-nakutin gitu dong, aku udah ngecek ikon mic merahnya sampai empat kali kayaknya.",
+        "note": "'Don't scare me like that' = jangan bikin jantungan gitu dong.",
+        "chunks": ["I hope so", "double-checked"]
+      },
+      {
+        "speaker": "A",
+        "en": "I'm messing with you, you were muted. Though your intense chewing face was kinda hilarious when the CFO was talking.",
+        "id": "Bercanda kok, kamu ke-mute aman. Cuma muka kamu yang serius banget ngunyah pas CFO lagi ngomong tuh agak kocak aja.",
+        "note": "'I'm messing with you' artinya 'aku cuma ngerjain/bercanda sama kamu'.",
+        "chunks": ["I'm messing with you", "kinda hilarious"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh man, note to self: turn off the camera before grabbing snacks. Anyway, did we even land on any action items?",
+        "id": "Aduh, catatan buat diri sendiri: matiin kamera dulu sebelum ambil camilan. Eh ngomong-ngomong, tadi ada keputusan tugas yang jelas nggak sih?",
+        "note": "'Land on' di konteks rapat berarti mencapai kesepakatan atau keputusan akhir.",
+        "chunks": ["note to self", "land on", "action items"]
+      },
+      {
+        "speaker": "A",
+        "en": "Barely. Basically, we're scheduling another meeting next Thursday to decide who's owning the Q3 deck.",
+        "id": "Nyaris nggak ada. Intinya, kita malah bikin jadwal rapat lagi Kamis depan cuma buat nentuin siapa yang megang presentasi Q3.",
+        "note": "Ironi klasik kantor: rapat yang berakhir dengan jadwal rapat baru.",
+        "chunks": ["Barely", "owning"]
+      },
+      {
+        "speaker": "B",
+        "en": "A meeting to plan a meeting. Peak corporate efficiency right there.",
+        "id": "Rapat buat ngerencanain rapat. Puncak efisiensi korporat tuh.",
+        "note": "'Peak [something]' adalah gaya bahasa internet/santai untuk menyindir sesuatu yang udah kelewat batas.",
+        "chunks": ["Peak corporate efficiency", "right there"]
+      },
+      {
+        "speaker": "A",
+        "en": "Truly inspiring. Well, I'm gonna grab more coffee and actually get some real work done now.",
+        "id": "Bener-bener menginspirasi. Ya udah, aku mau ambil kopi lagi terus mulai ngerjain kerjaan beneran deh sekarang.",
+        "note": "Penutup bernada sarkas lucu sebelum kembali kerja.",
+        "chunks": ["grab more coffee", "get some real work done"]
+      },
+      {
+        "speaker": "B",
+        "en": "Same here. Catch ya later — and next time, remind me to turn my camera off!",
+        "id": "Sama nih. Cabut dulu ya — terus lain kali ingetin aku buat matiin kamera!",
+        "note": "'Catch ya later' adalah variasi santai dari 'catch you later'.",
+        "chunks": ["Same here", "Catch ya later"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "your guess is as good as mine",
+        "meaningId": "aku juga sama sekali nggak tau / bingung kayak kamu",
+        "textbookAlt": "I have no idea either",
+        "tip": "Ungkapan sangat natural untuk bilang 'jujur aku juga nggak ngerti maksudnya apa'."
+      },
+      {
+        "phrase": "circle back",
+        "meaningId": "bahas ulang lagi nanti (sering jadi klise kantor)",
+        "textbookAlt": "revisit the topic at a later time",
+        "tip": "Istilah korporat yang sah dipakai, tapi sering disindir kalau dipakai terus untuk menghindari keputusan."
+      },
+      {
+        "phrase": "don't even get me started",
+        "meaningId": "jangan bikin aku mulai ngoceh panjang soal itu",
+        "textbookAlt": "do not prompt me to complain about that",
+        "tip": "Dipakai saat suatu topik langsung bikin kamu geregetan pengen curhat panjang."
+      },
+      {
+        "phrase": "take that offline",
+        "meaningId": "bahas di luar rapat ini nanti (secara terpisah/privat)",
+        "textbookAlt": "discuss this separately after the meeting",
+        "tip": "Berguna banget pas rapat mulai melenceng, tapi ngeselin kalau dipakai buat ngeles dari pertanyaan."
+      },
+      {
+        "phrase": "I'm messing with you",
+        "meaningId": "aku cuma bercanda / ngerjain kamu kok",
+        "textbookAlt": "I am only joking with you",
+        "tip": "Lebih santai dan akrab dibanding 'I am joking'."
+      },
+      {
+        "phrase": "note to self",
+        "meaningId": "catatan buat diri sendiri (biasanya habis bikin kesalahan konyol)",
+        "textbookAlt": "a reminder for my own future behavior",
+        "tip": "Sering diucapkan dengan suara keras sebagai bahan ketawa bersama."
+      },
+      {
+        "phrase": "action items",
+        "meaningId": "daftar tugas konkret hasil rapat yang harus dikerjain",
+        "textbookAlt": "concrete follow-up tasks",
+        "tip": "Istilah wajib di rapat kantor modern buat memastikan rapat nggak cuma ngobrol kosong."
+      }
+    ],
+    "culturalNote": "Di kantor berbahasa Inggris, 'watercooler venting' (curhat ringan habis rapat sama teman akrab) itu hal yang wajar buat melepas penat. Tapi kuncinya tetap tahu batasan: hindari nulis keluhan pedas di channel publik atau chat perusahaan yang gampang tersimpan permanen — biasanya orang pilih ngobrol langsung atau lewat call singkat."
+  },
+  {
+    "id": "conv-02-5",
+    "title": "Friday Afternoon Wind-Down",
+    "subtitle": "Two teammates wrap up their tasks at 4:15 PM and switch into weekend mode",
+    "category": "Work, Remote & Tech",
+    "level": "Casual",
+    "setting": "A quick end-of-week video chat at 4:15 PM on a Friday",
+    "durationMin": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Jordan",
+        "role": "QA engineer",
+        "voiceGender": "male"
+      },
+      {
+        "id": "B",
+        "name": "Priya",
+        "role": "Mobile developer",
+        "voiceGender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Tell me you're not actually trying to merge code at 4:15 on a Friday.",
+        "id": "Bilang dong kamu nggak beneran lagi nyoba nge-merge kode jam 4:15 sore di hari Jumat.",
+        "note": "Aturan tak tertulis di dunia tech: jangan deploy atau merge perubahan besar di Jumat sore!",
+        "chunks": ["Tell me you're not", "merge code"]
+      },
+      {
+        "speaker": "B",
+        "en": "Relax, I'm just cleaning up comments and closing out tickets! I'm not trying to break production before the weekend.",
+        "id": "Santai aja, aku cuma lagi ngerapiin komentar kode sama nutupin tiket tugas kok! Nggak mau juga bikin server error pas mau weekend.",
+        "note": "'Break production' artinya bikin sistem live yang dipakai user rusak.",
+        "chunks": ["closing out tickets", "break production"]
+      },
+      {
+        "speaker": "A",
+        "en": "Phew, okay, good. My brain has officially checked out anyway — I've been rereading the same email for ten minutes.",
+        "id": "Huh, oke deh aman. Otakku juga udah resmi libur nih — aku udah baca ulang email yang sama selama sepuluh menit.",
+        "note": "'Checked out' di sini artinya pikiran udah nggak fokus kerja lagi, udah pengen pulang/libur.",
+        "chunks": ["Phew", "officially checked out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Same, honestly. I'm basically running on iced tea and vibes right now.",
+        "id": "Sama, jujur aja. Aku sekarang hidup cuma bermodalkan es teh sama sisa semangat doang.",
+        "note": "'Running on [X] and vibes' adalah frasa gaul super populer untuk bilang udah capek tapi masih bertahan.",
+        "chunks": ["running on", "and vibes"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, iced tea and vibes should be our team's official motto. Got anything fun lined up for the weekend?",
+        "id": "Haha, 'es teh dan sisa semangat' harusnya jadi motto resmi tim kita tuh. Udah ada rencana seru buat weekend?",
+        "note": "'Lined up' artinya udah dijadwalkan atau direncanakan.",
+        "chunks": ["official motto", "lined up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly? My big plan is doing absolutely nothing tomorrow morning. Maybe hit up the farmers market around noon if I'm feeling ambitious.",
+        "id": "Jujur? Rencana besarku besok pagi itu nggak ngapa-ngapain sama sekali. Paling mampir ke pasar kaget deket rumah siangan dikit kalau lagi niat.",
+        "note": "'If I'm feeling ambitious' dipakai secara bercanda untuk aktivitas santai yang terasa berat pas lagi mager.",
+        "chunks": ["doing absolutely nothing", "hit up", "feeling ambitious"]
+      },
+      {
+        "speaker": "A",
+        "en": "A lazy Saturday morning sounds elite. My sister's dragging me to help her move apartments, so pray for my back.",
+        "id": "Sabtu pagi yang santai tuh kedengerannya mewah banget. Kakakku nyeret aku buat bantuin dia pindahan apartemen, jadi doain punggungku ya.",
+        "note": "'Sounds elite' = kedengerannya keren/nikmat banget. 'Pray for my back' = candaan soal kerja fisik berat.",
+        "chunks": ["sounds elite", "dragging me to"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, rough! She better at least buy you pizza and cold drinks after.",
+        "id": "Waduh, berat tuh! Minimal dia harus beliin kamu pizza sama minuman dingin sih habis itu.",
+        "note": "'Better at least...' dipakai buat nekenin imbalan minimal yang wajib dikasih.",
+        "chunks": ["rough", "better at least"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, that's non-negotiable. Already put in my order for extra pepperoni.",
+        "id": "Oh, itu harga mati. Aku udah pesan duluan yang ekstra pepperoni.",
+        "note": "'Non-negotiable' (nggak bisa ditawar) terdengar lucu pas dipakai buat soal pizza.",
+        "chunks": ["non-negotiable", "put in my order"]
+      },
+      {
+        "speaker": "B",
+        "en": "Smart man. Wait, look at the time — are we good to wrap up early, or is anything still on fire?",
+        "id": "Pinter juga. Eh liat jam deh — kita udah aman buat selesai lebih cepet, atau masih ada yang darurat?",
+        "note": "'On fire' di dunia kerja artinya ada masalah mendesak/krisis yang harus segera ditangani.",
+        "chunks": ["wrap up early", "on fire"]
+      },
+      {
+        "speaker": "A",
+        "en": "Everything's green on my end. Staging looks solid, zero alerts.",
+        "id": "Di tempatku semua aman terkendali. Server tes stabil, nol notifikasi error.",
+        "note": "'Everything's green' berasal dari warna indikator tes/build yang lolos semua.",
+        "chunks": ["on my end", "looks solid"]
+      },
+      {
+        "speaker": "B",
+        "en": "Music to my ears! Alright, time for the most satisfying part of the week: closing forty-seven browser tabs.",
+        "id": "Merdu banget kedengerannya! Oke, waktunya bagian paling memuaskan minggu ini: nutup empat puluh tujuh tab browser.",
+        "note": "'Music to my ears' = kabar yang paling enak didengar.",
+        "chunks": ["Music to my ears", "satisfying part"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, you actually close yours? I just leave 'em open till Monday and hope my laptop survives.",
+        "id": "Bentar, kamu beneran nutupin tab kamu? Aku sih biarin kebuka aja sampai Senin terus berdoa laptopnya kuat.",
+        "note": "'Em' adalah bentuk singkat super santai dari 'them' dalam ucapan sehari-hari.",
+        "chunks": ["leave 'em open", "hope my laptop survives"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, you're chaotic! Have a great weekend, Jordan — don't throw your back out!",
+        "id": "Haha, kacau banget sih! Selamat weekend ya, Jordan — hati-hati jangan sampai encok!",
+        "note": "'Throw your back out' artinya cedera punggung atau encok karena angkat beban.",
+        "chunks": ["chaotic", "throw your back out"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "officially checked out",
+        "meaningId": "pikiran udah nggak di kerjaan lagi / udah mode libur",
+        "textbookAlt": "mentally disengaged from work",
+        "tip": "Bisa dipakai secara lucu pas Jumat sore atau menjelang cuti panjang."
+      },
+      {
+        "phrase": "running on [X] and vibes",
+        "meaningId": "bertahan kerja cuma bermodalkan [X] dan sisa semangat",
+        "textbookAlt": "barely functioning due to exhaustion",
+        "tip": "Gaya bahasa Gen Z/milenial yang sering dipakai di kantor santai, misalnya 'running on coffee and vibes'."
+      },
+      {
+        "phrase": "got anything lined up?",
+        "meaningId": "udah ada rencana / acara yang dijadwalin belum?",
+        "textbookAlt": "do you have any plans scheduled?",
+        "tip": "Alternatif yang jauh lebih luwes dibanding 'What are your plans for the weekend?'."
+      },
+      {
+        "phrase": "hit up",
+        "meaningId": "mampir / datengin suatu tempat (atau nge-chat orang)",
+        "textbookAlt": "visit or contact casually",
+        "tip": "Sangat fleksibel: 'hit up the coffee shop' (mampir ke kafe) atau 'hit me up' (kabari aku)."
+      },
+      {
+        "phrase": "wrap up",
+        "meaningId": "nyelesain dan nutup kerjaan atau rapat",
+        "textbookAlt": "finish and conclude",
+        "tip": "Sering dipakai di akhir hari atau 5 menit sebelum meeting selesai."
+      },
+      {
+        "phrase": "on fire",
+        "meaningId": "lagi kacau / banyak masalah mendesak (krisis)",
+        "textbookAlt": "experiencing an urgent crisis",
+        "tip": "Hati-hati beda konteks: di olahraga 'on fire' artinya jago banget, tapi di kantor tech artinya sistem lagi error parah!"
+      },
+      {
+        "phrase": "music to my ears",
+        "meaningId": "kabar yang paling ditunggu-tunggu / bikin lega banget",
+        "textbookAlt": "very welcome news",
+        "tip": "Cocok diucapkan pas dengar kerjaan udah beres atau meeting dibatalkan."
+      }
+    ],
+    "culturalNote": "Di dunia software engineering, lelucon 'never deploy on Friday' itu serius sekaligus kultural: tim menghindari merilis perubahan berisiko di Jumat sore supaya nggak ada yang harus lembur benerin server di akhir pekan. Biasanya Jumat sore memang dipakai untuk beres-beres tugas kecil dan transisi pelan ke waktu istirahat."
+  },
+  {
+    "id": "conv-02-6",
+    "title": "Talking About Burnout & Taking Time Off",
+    "subtitle": "An engineer opens up about running on empty during a 1-on-1 check-in with his manager",
+    "category": "Work, Remote & Tech",
+    "level": "Expressive",
+    "setting": "A bi-weekly 1-on-1 video check-in on a quiet Wednesday morning",
+    "durationMin": 4,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Elena",
+        "role": "Engineering manager",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Lucas",
+        "role": "Senior software engineer",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey Lucas, before we dive into sprint stuff — how are you actually holding up after last week's launch?",
+        "id": "Hai Lucas, sebelum kita masuk ke urusan sprint — kondisi kamu beneran gimana habis peluncuran minggu lalu?",
+        "note": "Kata 'actually' dengan penekanan lembut di sini nunjukin manajer peduli beneran, bukan sekadar basa-basi.",
+        "chunks": ["dive into", "holding up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly? If I'm being real with you, I'm pretty cooked. That crunch week took a lot more out of me than I expected.",
+        "id": "Jujur? Kalau boleh ngomong apa adanya sama kamu, aku lumayan tepar sih. Minggu lembur kemarin nguras energiku jauh lebih banyak dari perkiraan.",
+        "note": "'Cooked' (slang modern) artinya capek banget / kehabisan tenaga. 'Took a lot out of me' = sangat menguras tenaga.",
+        "chunks": ["If I'm being real", "pretty cooked", "took a lot out of me"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, I figured as much — you were pulling late nights for like five days straight. How's your sleep been?",
+        "id": "Iya, aku udah nebak sih — kamu lembur sampai malem kayak lima hari berturut-turut. Tidur kamu gimana belakangan ini?",
+        "note": "'I figured as much' artinya 'aku udah menduga itu'.",
+        "chunks": ["I figured as much", "pulling late nights"]
+      },
+      {
+        "speaker": "B",
+        "en": "Not great, to be honest. Even when I log off at six, my brain won't shut up, and I catch myself doomscrolling Slack at midnight.",
+        "id": "Kurang bagus sih jujur. Bahkan pas aku udah log off jam enam, otakku tetep nggak mau diem, terus aku sering kepergok diri sendiri masih ngecek Slack tengah malam.",
+        "note": "'My brain won't shut up' menggambarkan pikiran yang terus muter soal kerjaan walau jam kerja udah selesai.",
+        "chunks": ["log off", "won't shut up", "catch myself"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oof, yeah, that's classic burnout creeping in. I'm really glad you told me instead of just powering through.",
+        "id": "Duh, iya, itu tanda klasik burnout mulai masuk tuh. Aku seneng banget kamu cerita daripada cuma maksain diri terus.",
+        "note": "'Creeping in' = muncul pelan-pelan tanpa disadari. 'Powering through' = maksain lanjut terus walau udah capek.",
+        "chunks": ["creeping in", "powering through"]
+      },
+      {
+        "speaker": "B",
+        "en": "I almost didn't say anything, honestly. I hate feeling like I'm dropping the ball right when Q4 is kicking off.",
+        "id": "Tadinya aku hampir nggak mau ngomong, jujur aja. Aku nggak suka ngerasa kayak lagi ninggalin tanggung jawab pas Q4 baru aja mulai.",
+        "note": "'Dropping the ball' berarti gagal menjaga tanggung jawab atau bikin tim keteteran.",
+        "chunks": ["dropping the ball", "kicking off"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, listen — you carried half that release on your back. Taking a breather isn't dropping the ball, it's maintenance.",
+        "id": "Hei, dengerin dulu — kamu kemarin nanggung setengah rilis itu sendirian. Istirahat sebentar itu bukan ninggalin tugas, tapi perawatan diri.",
+        "note": "'Carry [something] on your back' = jadi tulang punggung suatu proyek. 'Taking a breather' = ambil napas / istirahat sejenak.",
+        "chunks": ["carried ... on your back", "taking a breather"]
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks, Elena. I guess I do feel like I'm running on fumes at this point.",
+        "id": "Makasih ya, Elena. Kayaknya emang bener aku udah jalan pakai sisa tenaga banget sih sekarang.",
+        "note": "'Running on fumes' ibarat mobil yang bensinnya udah habis dan tinggal uapnya doang.",
+        "chunks": ["running on fumes", "at this point"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, here's what we're gonna do. Put in for at least three days off next week — make it a long weekend, or even the whole week if you want.",
+        "id": "Oke, gini aja rencananya. Kamu ajuin cuti minimal tiga hari minggu depan — bikin jadi long weekend, atau sekalian seminggu penuh kalau mau.",
+        "note": "'Put in for [time off]' artinya mengajukan permohonan cuti secara resmi.",
+        "chunks": ["Put in for", "time off"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, really? Is the timing okay with the API migration?",
+        "id": "Serius nih? Waktunya aman nggak sama proyek migrasi API?",
+        "note": "Kekhawatiran yang wajar dari senior engineer sebelum ambil cuti.",
+        "chunks": ["Wait, really", "Is the timing okay"]
+      },
+      {
+        "speaker": "A",
+        "en": "Don't sweat the migration. Priya and Marcus can hold down the fort — just write up a quick handoff doc before you go.",
+        "id": "Nggak usah pusingin migrasinya. Priya sama Marcus bisa jagain bentengnya kok — kamu cukup bikin catatan serah terima singkat aja sebelum pergi.",
+        "note": "'Don't sweat it' = jangan dipikirin banget. 'Hold down the fort' = jagain urusan sementara yang lain absen.",
+        "chunks": ["Don't sweat", "hold down the fort", "handoff doc"]
+      },
+      {
+        "speaker": "B",
+        "en": "Man, you have no idea how much weight that just took off my shoulders.",
+        "id": "Duh, kamu nggak kebayang seberapa lega rasanya barusan.",
+        "note": "'Weight off my shoulders' = beban pikiran berat yang akhirnya terangkat.",
+        "chunks": ["you have no idea", "weight ... off my shoulders"]
+      },
+      {
+        "speaker": "A",
+        "en": "And I'm serious about one thing: when you're out, I want you completely unplugged. Delete Slack off your phone if you have to.",
+        "id": "Dan aku serius soal satu hal: pas kamu cuti, aku mau kamu bener-bener putus koneksi dari kerjaan. Hapus Slack dari HP kalau perlu.",
+        "note": "'Unplugged' artinya benar-benar lepas dari layar, chat kantor, dan urusan kerja.",
+        "chunks": ["completely unplugged", "if you have to"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, deal. Honestly, just turning off notifications sounds like heaven right now.",
+        "id": "Haha, sepakat. Jujur, matiin notifikasi aja sekarang udah kedengeran kayak surga.",
+        "note": "Nada lega campur humor di akhir percakapan serius.",
+        "chunks": ["sounds like heaven"]
+      },
+      {
+        "speaker": "A",
+        "en": "Awesome. Go put those PTO days in the system right after this call before you talk yourself out of it.",
+        "id": "Mantap. Langsung masukin jadwal cutinya di sistem habis call ini sebelum kamu berubah pikiran sendiri.",
+        "note": "'Talk yourself out of it' = membujuk diri sendiri untuk membatalkan rencana karena rasa sungkan.",
+        "chunks": ["PTO days", "talk yourself out of it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Doing it right now, boss. Seriously, thank you for looking out for me.",
+        "id": "Lagi dikerjain sekarang juga, bos. Serius, makasih banyak udah merhatiin aku.",
+        "note": "'Looking out for someone' berarti peduli dan menjaga kesejahteraan orang tersebut.",
+        "chunks": ["right now", "looking out for me"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "how are you holding up?",
+        "meaningId": "gimana keadaanmu sekarang? (biasanya pas habis masa berat/sibuk)",
+        "textbookAlt": "how are you coping with the stress?",
+        "tip": "Jauh lebih empatik daripada 'How are you?' saat kamu tahu orang itu baru melewati minggu berat."
+      },
+      {
+        "phrase": "power through",
+        "meaningId": "maksa terus lanjut walau udah capek atau sakit",
+        "textbookAlt": "force oneself to continue despite exhaustion",
+        "tip": "Sering muncul dalam obrolan soal kerja lembur atau kelelahan."
+      },
+      {
+        "phrase": "drop the ball",
+        "meaningId": "lalai / bikin kesalahan / bikin tim keteteran",
+        "textbookAlt": "fail to fulfill a responsibility",
+        "tip": "Idiom olahraga yang sangat umum di kantor; maknanya selalu negatif (gagal jaga amanah)."
+      },
+      {
+        "phrase": "take a breather",
+        "meaningId": "istirahat sejenak buat ambil napas",
+        "textbookAlt": "take a short rest",
+        "tip": "Bisa untuk jeda 10 menit di tengah rapat panjang, atau cuti beberapa hari habis proyek besar."
+      },
+      {
+        "phrase": "running on fumes",
+        "meaningId": "energi udah habis total, jalan pakai sisa tenaga doang",
+        "textbookAlt": "operating with almost no energy left",
+        "tip": "Cara ekspresif dan jelas untuk bilang kamu udah di ambang burnout."
+      },
+      {
+        "phrase": "hold down the fort",
+        "meaningId": "jagain kerjaan / tanggung jawab sementara orang lain absen",
+        "textbookAlt": "manage things while someone is away",
+        "tip": "Kalimat standar buat nenangin rekan kerja yang mau cuti biar nggak kepikiran tugas."
+      },
+      {
+        "phrase": "completely unplugged",
+        "meaningId": "bener-bener lepas dari HP/email/Slack kerja selama libur",
+        "textbookAlt": "fully disconnected from work communications",
+        "tip": "Di budaya kerja modern, 'unplugged PTO' artinya cuti murni tanpa balas chat."
+      },
+      {
+        "phrase": "talk yourself out of it",
+        "meaningId": "batalin niat sendiri karena mikir macem-macem / nggak enakan",
+        "textbookAlt": "convince yourself not to do something",
+        "tip": "Lawan katanya 'talk yourself into it' (meyakinkan diri sendiri buat melakukan sesuatu)."
+      }
+    ],
+    "culturalNote": "Di banyak perusahaan tech modern, manajer yang baik justru mendorong anggotanya ambil PTO (Paid Time Off) secara rutin setelah rilis besar. Mengakui kalau kamu mulai burnout di sesi 1-on-1 bukan dianggap lemah, melainkan cara profesional menjaga performa jangka panjang."
+  }
+]

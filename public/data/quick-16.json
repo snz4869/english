@@ -1,0 +1,1272 @@
+[
+  {
+    "id": "quick-16-01",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Meeting someone by the snack table at a house party",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, be honest—are these chips actually good, or am I just starving?",
+        "id": "Oke, jujur nih—keripik ini beneran enak, atau aku aja yang lagi kelaparan?"
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, a little bit of both, I think. I've been hovering by this bowl for ten minutes.",
+        "id": "Haha, kayaknya dua-duanya sih. Aku udah nongkrongin mangkuk ini sepuluh menit."
+      },
+      {
+        "speaker": "A",
+        "en": "Glad I'm not the only one! I'm Maya, by the way—how do you know Sam?",
+        "id": "Syukurlah bukan aku doang! Ngomong-ngomong aku Maya—kamu kenal Sam dari mana?"
+      }
+    ],
+    "keyPhrase": "a little bit of both",
+    "keyMeaningId": "campuran keduanya / sedikit dari dua-duanya"
+  },
+  {
+    "id": "quick-16-02",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Complimenting someone's jacket at a weekend meetup",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, sorry to interrupt, I just had to say—that jacket is seriously cool.",
+        "id": "Hei, maaf ganggu, aku cuma mau bilang—jaket kamu keren banget asli."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, thank you! I actually scored it at a vintage market last month.",
+        "id": "Oh, makasih! Aku dapetnya di pasar barang vintage bulan lalu lho."
+      },
+      {
+        "speaker": "A",
+        "en": "No way, what a find. It totally suits your whole vibe.",
+        "id": "Seriusan? Hoki banget nemunya. Cocok banget sama gaya kamu."
+      }
+    ],
+    "keyPhrase": "what a find",
+    "keyMeaningId": "temuan yang bagus banget / hoki banget dapetnya"
+  },
+  {
+    "id": "quick-16-03",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Chatting in a long drink line at a busy bar",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Man, this line hasn't budged in ages. Any idea what's actually good here?",
+        "id": "Duh, antreannya nggak gerak-gerak dari tadi. Kamu tau nggak minuman apa yang enak di sini?"
+      },
+      {
+        "speaker": "B",
+        "en": "Their yuzu spritz is amazing if you like something refreshing. Worth the wait, honestly.",
+        "id": "Yuzu spritz-nya juara sih kalau kamu suka yang seger. Jujur worth it ditungguin."
+      },
+      {
+        "speaker": "A",
+        "en": "Sold. If it's as good as you say, I might owe you a recommendation back.",
+        "id": "Oke, beli itu. Kalau beneran seenak kata kamu, nanti gantian aku kasih rekomendasi."
+      }
+    ],
+    "keyPhrase": "hasn't budged in ages",
+    "keyMeaningId": "nggak gerak sama sekali dari tadi"
+  },
+  {
+    "id": "quick-16-04",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Bonding over a dog at an outdoor market",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Excuse me, is your dog friendly? He's been giving me the cutest side-eye.",
+        "id": "Permisi, anjingnya ramah nggak? Dari tadi dia ngelirik aku gemes banget."
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, yeah, he's a total ham. Go ahead, he loves ear scratches.",
+        "id": "Haha, iya, dia emang suka caper. Elus aja, dia seneng digaruk kupingnya."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh my gosh, look at that tail! What's this little guy's name?",
+        "id": "Ya ampun, liat tuh ekornya! Si kecil ini namanya siapa?"
+      },
+      {
+        "speaker": "B",
+        "en": "That's Milo. And I'm Leo, since he clearly already decided we're friends.",
+        "id": "Namanya Milo. Terus aku Leo, soalnya dia udah mutusin kita temenan nih kayaknya."
+      }
+    ],
+    "keyPhrase": "he's a total ham",
+    "keyMeaningId": "dia suka cari perhatian / centil banget"
+  },
+  {
+    "id": "quick-16-05",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Asking for someone's Instagram at a creative meetup",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, I gotta head out in a bit, but it was really fun talking to you.",
+        "id": "Hei, aku bentar lagi harus cabut nih, tapi tadi seru banget ngobrol sama kamu."
+      },
+      {
+        "speaker": "B",
+        "en": "Same! Time kinda flew, honestly. Hope I catch you at the next one.",
+        "id": "Sama! Jujur nggak kerasa udah malem aja. Semoga ketemu lagi di acara berikutnya ya."
+      },
+      {
+        "speaker": "A",
+        "en": "For sure—actually, are you on Instagram? Let's swap handles so we don't lose touch.",
+        "id": "Pastinya—eh, kamu main Instagram nggak? Tukeran akun yuk biar nggak lost contact."
+      }
+    ],
+    "keyPhrase": "swap handles",
+    "keyMeaningId": "tukeran username / akun media sosial"
+  },
+  {
+    "id": "quick-16-06",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Giving a genuine compliment on someone's energy at game night",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "You know what? Your laugh is seriously contagious. I couldn't stop cracking up that whole round.",
+        "id": "Tau nggak sih? Ketawa kamu nular banget asli. Aku nggak bisa berhenti ngakak sepanjang ronde tadi."
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, really? I always worry I'm way too loud during games!",
+        "id": "Eh, seriusan? Aku malah sering khawatir suaraku kekencengan pas main game!"
+      },
+      {
+        "speaker": "A",
+        "en": "Not at all, you totally made the whole night ten times better.",
+        "id": "Nggak sama sekali, kamu malah bikin suasana malem ini sepuluh kali lebih seru."
+      }
+    ],
+    "keyPhrase": "seriously contagious",
+    "keyMeaningId": "bener-bener nular (misalnya tawa atau semangat)"
+  },
+  {
+    "id": "quick-16-07",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Light flirting while picking drinks at a rooftop party",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, sparkling water with lime? Are you always this responsible at parties?",
+        "id": "Bentar, air soda pakai jeruk nipis? Kamu selalu se-tertib ini tiap ke pesta?"
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, don't knock it—I just pace myself so I remember the good conversations.",
+        "id": "Hei, jangan salah—aku cuma ngatur tempo biar tetep inget obrolan-obrolan serunya."
+      },
+      {
+        "speaker": "A",
+        "en": "Smooth. Does that mean I've gotta step up my conversation game now?",
+        "id": "Pinter juga ngelesnya. Berarti sekarang aku harus naikin level obrolanku nih?"
+      }
+    ],
+    "keyPhrase": "pace myself",
+    "keyMeaningId": "ngatur tempo / nahan diri biar nggak keblablasan"
+  },
+  {
+    "id": "quick-16-08",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Asking to share a table at a packed coffee shop",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, is anyone sitting here? Everywhere else is completely packed.",
+        "id": "Hei, kursi ini ada yang nempatin nggak? Tempat lain penuh semua soalnya."
+      },
+      {
+        "speaker": "B",
+        "en": "All yours! Fair warning though, my laptop charger is hogging the outlet.",
+        "id": "Silakan aja! Tapi maaf ya sebelumnya, colokannya udah diborong sama charger laptopku."
+      },
+      {
+        "speaker": "A",
+        "en": "No worries, I'm at eighty percent. What's good to order—need a midday pick-me-up.",
+        "id": "Santai, bateraiku masih delapan puluh persen. Yang enak pesen apa nih—butuh penyegar siang-siang."
+      }
+    ],
+    "keyPhrase": "a midday pick-me-up",
+    "keyMeaningId": "penyemangat / penambah energi di tengah hari"
+  },
+  {
+    "id": "quick-16-09",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Complimenting someone's playlist at a small apartment hangout",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hold on, is this your playlist? Every single track has been a banger.",
+        "id": "Bentar, ini playlist kamu ya? Dari tadi semua lagunya enak-enak semua."
+      },
+      {
+        "speaker": "B",
+        "en": "Guilty! I spent way too much time putting it together tonight.",
+        "id": "Ketahuan deh! Aku tadi kelamaan nyusunnya buat malem ini."
+      },
+      {
+        "speaker": "A",
+        "en": "Well, it paid off. You've gotta send me the link later—I'm obsessed.",
+        "id": "Wah, nggak sia-sia berarti. Nanti wajib kirim link-nya ke aku ya—aku suka banget."
+      }
+    ],
+    "keyPhrase": "it paid off",
+    "keyMeaningId": "usahanya terbayar / nggak sia-sia"
+  },
+  {
+    "id": "quick-16-10",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Getting someone's number before leaving a mixer",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "My ride's just pulling up outside, sadly. Can I grab your number before I run?",
+        "id": "Jemputanku udah di depan nih, sayang banget. Boleh minta nomor kamu sebelum aku cabut?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, totally! Here, type it in and I'll ping you mine too.",
+        "id": "Iya, boleh banget! Nih, ketik aja terus nanti aku kirim juga nomorku."
+      },
+      {
+        "speaker": "A",
+        "en": "Awesome. Let's actually grab coffee sometime this week—no flaking!",
+        "id": "Sip. Minggu ini beneran ngopi yuk—jangan wacana doang!"
+      }
+    ],
+    "keyPhrase": "no flaking",
+    "keyMeaningId": "jangan batalin dadakan / jangan PHP"
+  },
+  {
+    "id": "quick-16-11",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Laughing off sudden rain at the entrance of a networking event",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, tell me you didn't get caught in that downpour too.",
+        "id": "Oke, bilang sama aku kalau kamu nggak kehujanan deres tadi juga."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, completely soaked. My umbrella flipped inside out two blocks away.",
+        "id": "Wah, basah kuyup total. Payungku kebalik pas masih dua blok dari sini."
+      },
+      {
+        "speaker": "A",
+        "en": "Oof, brutal! Well, you're pulling off the windswept look way better than I am.",
+        "id": "Waduh, parah juga! Tapi gaya rambut kena angin kamu tetep keliatan oke tuh dibanding aku."
+      }
+    ],
+    "keyPhrase": "pulling off [a look]",
+    "keyMeaningId": "tetep cocok / keren pakai gaya tertentu"
+  },
+  {
+    "id": "quick-16-12",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Complimenting a dish someone brought to a potluck",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, did you make this pasta salad? I'm literally on my second helping.",
+        "id": "Eh, kamu yang bikin pasta salad ini? Aku beneran udah nambah porsi kedua nih."
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, yeah! I kinda eyeballed the dressing, so I'm relieved it turned out okay.",
+        "id": "Haha, iya! Sausnya tadi aku kira-kira doang, lega deh ternyata rasanya aman."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay? It's incredible. Seriously, you're gonna have to teach me your secret.",
+        "id": "Aman gimana? Enak banget ini. Serius, kapan-kapan harus ajarin rahasianya ke aku."
+      }
+    ],
+    "keyPhrase": "on my second helping",
+    "keyMeaningId": "lagi nambah porsi kedua"
+  },
+  {
+    "id": "quick-16-13",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Playful teasing after losing a board game",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hold up—you said you'd never played this before! You just crushed all of us.",
+        "id": "Bentar—katanya belum pernah main ini sebelumnya! Barusan kamu ngalahin kita semua telak lho."
+      },
+      {
+        "speaker": "B",
+        "en": "What can I say, beginner's luck! Or maybe you guys went easy on me.",
+        "id": "Gimana ya, hoki pemula kali! Atau jangan-jangan kalian tadi sengaja ngalah sama aku."
+      },
+      {
+        "speaker": "A",
+        "en": "Nice try, no one's buying that. Rematch next week—loser buys boba.",
+        "id": "Ngeles aja terus, nggak ada yang percaya. Tanding ulang minggu depan—yang kalah traktir boba."
+      }
+    ],
+    "keyPhrase": "no one's buying that",
+    "keyMeaningId": "nggak ada yang percaya alasan itu"
+  },
+  {
+    "id": "quick-16-14",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Starting a chat near the sci-fi shelf at an indie bookstore",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Ooh, have you read that one yet, or are you just judging the cover like I do?",
+        "id": "Ooh, kamu udah pernah baca buku yang itu, atau lagi nilai dari sampulnya kayak aku?"
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, ninety percent cover, ten percent hype. Is it actually worth picking up?",
+        "id": "Jujur, sembilan puluh persen gara-gara sampul, sepuluh persen karena rame aja. Beneran bagus nggak sih?"
+      },
+      {
+        "speaker": "A",
+        "en": "It starts a little slow, then completely hooks you. Definitely take it home.",
+        "id": "Awalnya agak pelan, tapi abis itu langsung nagih banget. Wajib bawa pulang sih."
+      }
+    ],
+    "keyPhrase": "completely hooks you",
+    "keyMeaningId": "langsung bikin ketagihan / terpikat"
+  },
+  {
+    "id": "quick-16-15",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Offering to take a photo for someone at a scenic viewpoint",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, do you guys want me to grab a photo of both of you? The lighting right now is gold.",
+        "id": "Hei, kalian mau aku fotoin berdua nggak? Cahayanya lagi bagus banget nih sekarang."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, that'd be awesome, thanks! We were definitely struggling with the selfie angle.",
+        "id": "Oh, boleh banget, makasih ya! Dari tadi kita kesusahan nyari angle selfie soalnya."
+      },
+      {
+        "speaker": "A",
+        "en": "Here you go—took a few just in case. You guys came out great!",
+        "id": "Nih udah—aku fotoin beberapa buat jaga-jaga. Hasilnya cakep banget!"
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, you're actually a pro at this! Thanks so much—are you visiting or local?",
+        "id": "Eh, hasil jepretanmu pro banget sih! Makasih banyak ya—kamu lagi liburan atau orang sini?"
+      }
+    ],
+    "keyPhrase": "came out great",
+    "keyMeaningId": "hasilnya bagus banget (foto/karya)"
+  },
+  {
+    "id": "quick-16-16",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Subtly complimenting someone's scent at a dinner gathering",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, random question, what perfume are you wearing? It smells super fresh.",
+        "id": "Oke, pertanyaan random nih, kamu pakai parfum apa? Wanginya seger banget."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, thanks! It's just a cedar and bergamot roll-on I found on a trip.",
+        "id": "Oh, makasih! Itu cuma parfum oles aroma cedar sama bergamot yang kutemuin pas lagi jalan-jalan."
+      },
+      {
+        "speaker": "A",
+        "en": "Nice choice—it's subtle, not overpowering at all. Kinda fits you.",
+        "id": "Pilihan bagus—wanginya kalem, nggak nyegrak sama sekali. Cocok sih sama kamu."
+      }
+    ],
+    "keyPhrase": "not overpowering at all",
+    "keyMeaningId": "nggak terlalu menyengat / pas banget"
+  },
+  {
+    "id": "quick-16-17",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Breaking the ice on a slightly nervous first coffee date",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Full disclosure, I almost spilled my iced latte walking over here—first-date jitters, I guess.",
+        "id": "Jujur nih ya, tadi es latte-ku hampir tumpah pas jalan ke sini—efek grogi kencan pertama kayaknya."
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, honestly that makes me feel way better. I checked my reflection in like three shop windows.",
+        "id": "Haha, jujur denger itu bikin aku jauh lebih tenang. Aku tadi ngaca di tiga etalase toko lho."
+      },
+      {
+        "speaker": "A",
+        "en": "Well, whatever you did worked—you look great. Glad we finally made this happen.",
+        "id": "Wah, usaha kamu berhasil sih—kamu keliatan cakep banget. Seneng akhirnya kita jadi ketemu juga."
+      }
+    ],
+    "keyPhrase": "first-date jitters",
+    "keyMeaningId": "rasa gugup / deg-degan pas kencan pertama"
+  },
+  {
+    "id": "quick-16-18",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Swapping WhatsApp after a live gig to share photos",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, those videos you got near the stage looked way clearer than mine!",
+        "id": "Hei, video yang kamu rekam di deket panggung tadi keliatan jauh lebih jernih dari punyaku!"
+      },
+      {
+        "speaker": "B",
+        "en": "Right? I got super lucky with the spot. Want me to send them over?",
+        "id": "Kan? Aku hoki banget dapet posisi di situ. Mau aku kirimin nggak?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, please! Here, let me put my WhatsApp in—and maybe we can hit up their next show too.",
+        "id": "Mau banget dong! Nih aku masukin WhatsApp-ku—sekalian nanti kita nonton konser mereka berikutnya lagi yuk."
+      }
+    ],
+    "keyPhrase": "hit up [a place/event]",
+    "keyMeaningId": "datengin / mampir ke [tempat atau acara]"
+  },
+  {
+    "id": "quick-16-19",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Complimenting someone right after they spoke at an open mic or panel",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, I just wanted to say you totally nailed it up there. Your whole story had me hooked.",
+        "id": "Hei, aku cuma mau bilang penampilan kamu di atas panggung tadi keren banget. Ceritamu bikin aku terpukau."
+      },
+      {
+        "speaker": "B",
+        "en": "Seriously? My hands were shaking the entire time, so I'm glad it didn't show!",
+        "id": "Seriusan? Tanganku gemeteran sepanjang waktu lho tadi, syukurlah nggak keliatan!"
+      },
+      {
+        "speaker": "A",
+        "en": "Not one bit. You came across super natural—like you do this every weekend.",
+        "id": "Nggak keliatan sama sekali. Pembawaanmu santai banget—kayak udah sering tampil tiap minggu."
+      }
+    ],
+    "keyPhrase": "totally nailed it",
+    "keyMeaningId": "sukses banget / tampil sempurna"
+  },
+  {
+    "id": "quick-16-20",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Chatting while waiting in the coat-check line after a comedy show",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, favorite bit of the night—go. I'm still crying over the airport story.",
+        "id": "Oke, bagian paling lucu malem ini menurutmu apa? Aku masih ngakak inget cerita bandara tadi."
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, same! Though the opener roasting the front row was pretty ruthless too.",
+        "id": "Haha, sama! Tapi komika pembuka yang ngeroasting barisan depan tadi juga kejam banget sih."
+      },
+      {
+        "speaker": "A",
+        "en": "True! Glad I wasn't sitting there. Wait, are you heading toward the train? We could walk together.",
+        "id": "Bener! Untung aku nggak duduk di situ. Eh, kamu mau ke arah stasiun? Barengan aja yuk jalannya."
+      }
+    ],
+    "keyPhrase": "still crying over",
+    "keyMeaningId": "masih ngakak parah gara-gara"
+  },
+  {
+    "id": "quick-16-21",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Light flirting when bumping into the same person twice at an event",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, that's twice now. Are you following me, or do we just have great taste in corners?",
+        "id": "Oke, udah dua kali nih. Kamu ngikutin aku, atau selera tempat nongkrong kita emang sama-sama bagus?"
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, definitely the second one—though I'm not complaining about the company.",
+        "id": "Haha, jelas yang kedua dong—tapi aku nggak komplain kok sama temen ngobrolnya."
+      },
+      {
+        "speaker": "A",
+        "en": "Well, since we keep running into each other, I'm Tariq. Might as well introduce myself properly.",
+        "id": "Yaudah, berhubung ketemu mulu, aku Tariq. Sekalian aja deh kenalan beneran."
+      }
+    ],
+    "keyPhrase": "not complaining about the company",
+    "keyMeaningId": "seneng-seneng aja ditemenin / nggak keberatan sama temennya"
+  },
+  {
+    "id": "quick-16-22",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Complimenting someone's sneakers at a casual hangout",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Yo, hold up—are those the new suede runners? They look even cleaner in person.",
+        "id": "Eh, bentar—itu sepatu suede keluaran baru ya? Diliat langsung malah makin kece ternyata."
+      },
+      {
+        "speaker": "B",
+        "en": "Good eye! Yeah, I finally caved and ordered them last week.",
+        "id": "Jeli banget! Iya, akhirnya aku nyerah juga dan checkout minggu lalu."
+      },
+      {
+        "speaker": "A",
+        "en": "Zero regrets, right? Just watch out for puddles tonight.",
+        "id": "Nggak nyesel kan belinya? Awas aja tuh kena genangan air malem ini."
+      }
+    ],
+    "keyPhrase": "finally caved",
+    "keyMeaningId": "akhirnya luluh / nyerah buat beli atau ngelakuin sesuatu"
+  },
+  {
+    "id": "quick-16-23",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Suggesting a one-on-one coffee catch-up as a group meetup wraps up",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, feels like everyone's starting to scatter, and we barely got to finish our talk about Japan.",
+        "id": "Hei, kayaknya orang-orang udah mulai pada bubar nih, padahal kita belum kelar ngobrolin soal Jepang."
+      },
+      {
+        "speaker": "B",
+        "en": "I know! Group hangs always move way too fast.",
+        "id": "Iya kan! Kalau rame-rame gini waktunya selalu kerasa kecepetan."
+      },
+      {
+        "speaker": "A",
+        "en": "Wanna grab coffee one-on-one this Saturday? I know a spot with amazing matcha.",
+        "id": "Mau ngopi berdua aja Sabtu ini? Aku tau tempat yang matcha-nya enak banget."
+      },
+      {
+        "speaker": "B",
+        "en": "Say less—Saturday works great. Text me the details!",
+        "id": "Gas aja—Sabtu aku bisa banget. Kabarin detailnya ya lewat chat!"
+      }
+    ],
+    "keyPhrase": "Say less",
+    "keyMeaningId": "Nggak usah banyak mikir, langsung setuju / gas"
+  },
+  {
+    "id": "quick-16-24",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Making fun of awkward small talk at a mutual friend's birthday",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Alright, quick poll: how many times have you been asked what you do for work tonight?",
+        "id": "Oke, survei cepet: malem ini udah berapa kali kamu ditanya kerja di bidang apa?"
+      },
+      {
+        "speaker": "B",
+        "en": "Four times in thirty minutes! Thank you for rescuing me from a fifth.",
+        "id": "Empat kali dalam tiga puluh menit! Makasih udah nyelametin aku dari pertanyaan kelima."
+      },
+      {
+        "speaker": "A",
+        "en": "Anytime. So, no work talk—tell me what you're weirdly obsessed with lately instead.",
+        "id": "Sama-sama. Jadi, nggak usah bahas kerjaan—mending ceritain hal random apa yang lagi bikin kamu kepincut akhir-akhir ini."
+      }
+    ],
+    "keyPhrase": "weirdly obsessed with",
+    "keyMeaningId": "lagi suka banget / keranjingan sama hal unik"
+  },
+  {
+    "id": "quick-16-25",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Giving a warm, genuine compliment right before saying goodbye",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, before you take off—I'm really glad I walked over and said hi tonight.",
+        "id": "Hei, sebelum kamu pulang—aku seneng banget tadi nyamperin dan nyapa kamu malem ini."
+      },
+      {
+        "speaker": "B",
+        "en": "Aw, me too! You're super easy to talk to, honestly.",
+        "id": "Aw, aku juga! Kamu gampang banget diajak ngobrolnya, jujur."
+      },
+      {
+        "speaker": "A",
+        "en": "And you've got the warmest smile in the room. Text me when you get home safe, okay?",
+        "id": "Dan senyum kamu paling anget se-ruangan ini. Kabarin ya pas udah nyampe rumah dengan selamat."
+      }
+    ],
+    "keyPhrase": "super easy to talk to",
+    "keyMeaningId": "nyambung dan enak banget diajak ngobrol"
+  },
+  {
+    "id": "quick-16-26",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Starting a friendly chat at a bouldering gym",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Whoa, you made that overhang look effortless! How did you stick that last hold?",
+        "id": "Wah, kamu manjat bagian miring itu keliatan enteng banget! Gimana caranya nahan pegangan terakhir tadi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, trust me, my forearms are screaming right now. Flagging your left foot helps a ton.",
+        "id": "Haha, percaya deh, lenganku lagi pegel parah sekarang. Ngeganjel kaki kiri bantu banget sih."
+      },
+      {
+        "speaker": "A",
+        "en": "Gotcha, let me try that—if I fall, please pretend you didn't see it.",
+        "id": "Oke paham, aku coba ya—kalau jatuh, pura-pura nggak liat aja tolong."
+      }
+    ],
+    "keyPhrase": "made [it] look effortless",
+    "keyMeaningId": "bikin hal susah keliatan gampang banget"
+  },
+  {
+    "id": "quick-16-27",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Light banter over the last appetizer on a date or group dinner",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, there's one dumpling left. Should we be polite, or fight for it?",
+        "id": "Oke, sisa satu pangsit nih. Kita mau jaim aja, atau rebutan?"
+      },
+      {
+        "speaker": "B",
+        "en": "Rock, paper, scissors—best of one. No mercy.",
+        "id": "Suit aja—sekali main. Nggak ada ampun."
+      },
+      {
+        "speaker": "A",
+        "en": "Deal. Though if I win, I'm probably splitting it with you anyway.",
+        "id": "Setuju. Tapi kalau aku menang, kayaknya tetep bakal aku bagi dua sama kamu sih."
+      }
+    ],
+    "keyPhrase": "No mercy",
+    "keyMeaningId": "nggak pakai ampun / seriusan nih"
+  },
+  {
+    "id": "quick-16-28",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Asking someone about the book they're reading at a café",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Sorry to bother you while you're reading—you've just been smiling at that page for two minutes.",
+        "id": "Maaf ganggu pas lagi baca—soalnya kamu senyum-senyum sendiri ngeliatin halaman itu udah dua menit."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh gosh, did I? It's this hilarious collection of travel essays. Totally caught me off guard.",
+        "id": "Ya ampun, keliatan ya? Ini kumpulan esai perjalanan yang kocak banget. Nggak nyangka aja selucu ini."
+      },
+      {
+        "speaker": "A",
+        "en": "Now I need the title—anything that gets that kind of reaction goes straight on my list.",
+        "id": "Sekarang aku butuh judulnya—buku yang bisa bikin orang ketawa gitu wajib masuk daftar bacaanku."
+      }
+    ],
+    "keyPhrase": "caught me off guard",
+    "keyMeaningId": "bikin kaget / nggak nyangka sebelumnya"
+  },
+  {
+    "id": "quick-16-29",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Complimenting a friend or crush's new haircut when meeting up",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hold on—did you cut your hair? Wait, it looks so good on you!",
+        "id": "Eh bentar—kamu potong rambut ya? Wah, cocok banget asli di kamu!"
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks! I chopped off like four inches yesterday and panicked right after.",
+        "id": "Makasih! Kemarin aku potong sekitar sepuluh senti terus langsung panik sendiri abis itu."
+      },
+      {
+        "speaker": "A",
+        "en": "No need to panic, seriously. Best impulse decision you've made all year.",
+        "id": "Nggak usah panik, seriusan. Keputusan impulsif terbaikmu tahun ini sih."
+      }
+    ],
+    "keyPhrase": "Best impulse decision",
+    "keyMeaningId": "keputusan dadakan / spontan terbaik"
+  },
+  {
+    "id": "quick-16-30",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Running into someone again a week after a meetup",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, stranger! Did you actually end up trying that ramen place I told you about?",
+        "id": "Hei, ketemu lagi! Jadi nyobain tempat ramen yang aku ceritain kemarin nggak?"
+      },
+      {
+        "speaker": "B",
+        "en": "I did! Went there on Thursday and literally thought, okay, she knows her food.",
+        "id": "Jadi dong! Aku ke sana hari Kamis dan langsung mikir, oke, selera makanannya emang jago."
+      },
+      {
+        "speaker": "A",
+        "en": "I told you! Wait, if you trust my taste now, let me introduce you to my favorite taco spot next.",
+        "id": "Apa kubilang! Eh, kalau sekarang kamu udah percaya seleraku, next cobain tempat taco favoritku yuk."
+      }
+    ],
+    "keyPhrase": "knows [her/his/their] food",
+    "keyMeaningId": "ngerti / jago soal kuliner enak"
+  },
+  {
+    "id": "quick-16-31",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Breaking the ice near a live band or DJ booth",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "This bassline is unreal! Have you seen these guys play before?",
+        "id": "Suara bass-nya gila banget! Kamu pernah nonton mereka manggung sebelumnya?"
+      },
+      {
+        "speaker": "B",
+        "en": "First time actually—stumbled in here with my friends and got totally hooked.",
+        "id": "Baru pertama kali sih—tadi cuma iseng mampir bareng temen terus langsung betah."
+      },
+      {
+        "speaker": "A",
+        "en": "Best kind of surprise. I'm Noah—mind if I stand over here and vibe for a bit?",
+        "id": "Kejutan paling asik tuh. Aku Noah—nggak papa kan kalau aku ikut berdiri di sini nikmatin musiknya?"
+      }
+    ],
+    "keyPhrase": "stumbled in here",
+    "keyMeaningId": "nggak sengaja nemu / iseng mampir ke sini"
+  },
+  {
+    "id": "quick-16-32",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Complimenting someone's film camera at a weekend street fair",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Whoa, is that an old Pentax? Haven't seen one of those in forever.",
+        "id": "Wah, itu kamera Pentax jadul ya? Udah lama banget nggak liat orang bawa kamera itu."
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah! It belonged to my dad, actually. Still shoots like a dream.",
+        "id": "Iya! Sebenernya ini punya ayahku dulu. Masih enak banget dipake motret."
+      },
+      {
+        "speaker": "A",
+        "en": "That's so cool. If you ever do a photo walk around downtown, count me in.",
+        "id": "Keren banget sih. Kapan-kapan kalau kamu lagi hunting foto keliling kota, ajak aku dong."
+      }
+    ],
+    "keyPhrase": "count me in",
+    "keyMeaningId": "ajakin aku / aku pasti ikut"
+  },
+  {
+    "id": "quick-16-33",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Saving a barstool for someone at a crowded trivia night",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, looking for a spot? My friend bailed last second, so this stool's open.",
+        "id": "Hei, lagi nyari tempat duduk? Temenku batal dateng mendadak, jadi kursi ini kosong."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, you're a lifesaver! My feet were starting to give up on me.",
+        "id": "Oh, penyelamat banget! Kakiku udah mulai pegel berdiri terus."
+      },
+      {
+        "speaker": "A",
+        "en": "Anytime. Fair warning though—I'm terrible at geography questions, so I might lean on you.",
+        "id": "Sama-sama. Tapi bilang di awal ya—aku payah banget soal geografi, jadi mungkin bakal ngandelin kamu."
+      }
+    ],
+    "keyPhrase": "you're a lifesaver",
+    "keyMeaningId": "kamu penyelamat banget"
+  },
+  {
+    "id": "quick-16-34",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Suggesting a quieter spot mid-date or after a loud party",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, I can barely hear myself think in here. Want to duck out somewhere quieter?",
+        "id": "Oke, di dalem sini berisik banget sampai nggak kedengeran suara sendiri. Mau pindah ke tempat yang lebih tenang nggak?"
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, yes. My voice is already giving out from shouting.",
+        "id": "Jujur, mau banget. Suaraku udah mulai serak gara-gara teriak terus."
+      },
+      {
+        "speaker": "A",
+        "en": "There's a cozy dessert spot right around the corner—let's go grab a booth.",
+        "id": "Ada tempat dessert nyaman di belokan sebelah—ke sana aja yuk nyari tempat duduk."
+      }
+    ],
+    "keyPhrase": "duck out",
+    "keyMeaningId": "cabut pelan-pelan / keluar sebentar dari tempat ramai"
+  },
+  {
+    "id": "quick-16-35",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Complimenting someone's quick wit after they make the whole table laugh",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait—how do you come up with comebacks that fast? I'm still recovering from that joke.",
+        "id": "Bentar—kok bisa sih kepikiran balesan secepet itu? Aku masih ngakak denger candaanmu barusan."
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, years of surviving family dinners, I guess. Glad someone appreciated it!",
+        "id": "Haha, hasil latihan bertahun-tahun pas makan malem keluarga kayaknya. Seneng deh ada yang terhibur!"
+      },
+      {
+        "speaker": "A",
+        "en": "Appreciated? You're easily the funniest person at this table.",
+        "id": "Terhibur doang? Kamu jelas orang paling kocak di meja ini sih."
+      }
+    ],
+    "keyPhrase": "come up with",
+    "keyMeaningId": "nemukan ide / kepikiran (jawaban atau lelucon)"
+  },
+  {
+    "id": "quick-16-36",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Meeting someone on a balcony while taking a breather from a loud party",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Ah, fresh air. Taking a little social recharge break too?",
+        "id": "Ah, udara seger. Kamu lagi ngisi ulang baterai sosial juga ya?"
+      },
+      {
+        "speaker": "B",
+        "en": "Busted. Love a good party, but my introvert battery only lasts about an hour.",
+        "id": "Ketahuan deh. Suka sih pesta seru, tapi baterai introvert-ku cuma tahan sejam doang."
+      },
+      {
+        "speaker": "A",
+        "en": "Same, honestly. Mind if we share the quiet for a couple minutes? I promise zero small talk.",
+        "id": "Sama banget jujur. Nggak papa kan kita nikmatin tenangnya bentar? Janji nggak bakal basa-basi garing."
+      },
+      {
+        "speaker": "B",
+        "en": "Now that's an offer I can't turn down. Pull up a chair.",
+        "id": "Nah, tawaran yang itu nggak mungkin kutolak. Sini duduk."
+      }
+    ],
+    "keyPhrase": "social recharge break",
+    "keyMeaningId": "istirahat sebentar buat ngisi ulang energi sosial"
+  },
+  {
+    "id": "quick-16-37",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Getting someone's contact under the excuse of sharing a food recommendation",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, don't let me forget to send you the pin for that bakery—their croissants sell out by noon.",
+        "id": "Eh, ingetin aku buat kirim lokasi toko roti itu ya—croissant-nya jam dua belas siang udah ludes."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, zero chance I'm missing out on that. Let me give you my number real quick.",
+        "id": "Oh, nggak bakal aku lewatin sih itu. Sini aku kasih nomorku bentar."
+      },
+      {
+        "speaker": "A",
+        "en": "Sweet, got it. And hey, if you want company when you go, I'm always down for pastry.",
+        "id": "Sip, udah kesimpen. Eh, kalau butuh temen pas ke sana, aku selalu siap kalau soal kue."
+      }
+    ],
+    "keyPhrase": "I'm always down for [X]",
+    "keyMeaningId": "aku selalu mau / gas terus buat [X]"
+  },
+  {
+    "id": "quick-16-38",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Light flirting while prepping drinks in a friend's kitchen",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, you're slicing limes like a pro—did you bartend in college or something?",
+        "id": "Oke, kamu motong jeruk nipisnya pro banget—dulu pas kuliah pernah jadi bartender atau gimana?"
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, are you flirting with me over lime wedges right now?",
+        "id": "Bentar, kamu lagi godain aku gara-gara potongan jeruk nipis nih sekarang?"
+      },
+      {
+        "speaker": "A",
+        "en": "Maybe a little. Hey, good knife skills are seriously underrated!",
+        "id": "Dikit kali ya. Eh, jago motong di dapur itu daya tarik yang sering diremehin lho!"
+      }
+    ],
+    "keyPhrase": "seriously underrated",
+    "keyMeaningId": "sering diremehin padahal keren banget"
+  },
+  {
+    "id": "quick-16-39",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Complimenting someone's outfit color at a casual weekend brunch",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Can I just say, that olive green looks amazing on you. Total main-character color.",
+        "id": "Boleh bilang nggak sih, warna hijau zaitun itu cocok banget di kamu. Auranya langsung keluar."
+      },
+      {
+        "speaker": "B",
+        "en": "Aw, thank you! I almost wore black again, so I'm glad I switched it up.",
+        "id": "Aw, makasih ya! Tadi hampir aja pakai baju hitam lagi, untung jadi ganti warna."
+      },
+      {
+        "speaker": "A",
+        "en": "Definitely keep it in the rotation—it brightens your whole face up.",
+        "id": "Wajib sering-sering dipake tuh—bikin muka kamu keliatan makin cerah."
+      }
+    ],
+    "keyPhrase": "keep it in the rotation",
+    "keyMeaningId": "sering-sering dipake / masukin daftar baju andalan"
+  },
+  {
+    "id": "quick-16-40",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Breaking the ice at a weekend pottery workshop",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, yours actually looks like a mug—mine is slowly turning into an ashtray.",
+        "id": "Oke, punyamu beneran keliatan kayak gelas—punyaku pelan-pelan malah jadi asbak nih."
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, hey, call it abstract art! Nobody has to know what it started as.",
+        "id": "Haha, eh, bilang aja seni abstrak! Nggak ada yang perlu tau awalnya mau bikin apa."
+      },
+      {
+        "speaker": "A",
+        "en": "Fair point. Wait, wanna grab a coffee across the street once our hands aren't covered in clay?",
+        "id": "Masuk akal juga. Eh, mau ngopi di seberang jalan nanti abis tangan kita bersih dari tanah liat?"
+      }
+    ],
+    "keyPhrase": "Fair point",
+    "keyMeaningId": "bener juga / masuk akal juga"
+  },
+  {
+    "id": "quick-16-41",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Confirming a number exchange so both people have it saved",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, let me text you right now so you actually have mine too.",
+        "id": "Bentar, aku chat kamu sekarang ya biar kamu beneran nyimpen nomorku juga."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, smart—just got it. Wait, did you really put a taco emoji next to your name?",
+        "id": "Oh, pinter—udah masuk nih. Bentar, kamu beneran nambahin emoji taco di sebelah namamu?"
+      },
+      {
+        "speaker": "A",
+        "en": "Gotta make sure I stand out in your contacts somehow!",
+        "id": "Biar gampang diinget dong di daftar kontak kamu!"
+      }
+    ],
+    "keyPhrase": "stand out",
+    "keyMeaningId": "menonjol / gampang diinget dibanding yang lain"
+  },
+  {
+    "id": "quick-16-42",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Complimenting someone's storytelling after they finish a wild story",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hold on, you're telling me all of that happened on one layover? You're a ridiculously good storyteller.",
+        "id": "Bentar, serius semua kejadian itu pas sekali transit doang? Kamu jago banget sih ceritanya."
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, I think I just have terrible travel luck and zero filter.",
+        "id": "Haha, kayaknya aku cuma lagi apes aja pas traveling dan nggak bisa diem."
+      },
+      {
+        "speaker": "A",
+        "en": "Well, I could listen to you talk for hours, honestly. What else happened on that trip?",
+        "id": "Yah, jujur aku betah banget dengerin kamu cerita berjam-jam. Kejadian apa lagi pas liburan itu?"
+      }
+    ],
+    "keyPhrase": "could listen to you talk for hours",
+    "keyMeaningId": "betah dengerin kamu ngomong berjam-jam"
+  },
+  {
+    "id": "quick-16-43",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Reaching for the same drink or snack at a social mixer",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Whoa, hands off—pretty sure I spotted the last lemon bar first!",
+        "id": "Eits, jangan disentuh dulu—kayaknya aku yang liat kue lemon terakhir itu duluan deh!"
+      },
+      {
+        "speaker": "B",
+        "en": "Oh really? Funny, I didn't see your name on it. Tell you what—we split it fifty-fifty.",
+        "id": "Oh ya? Aneh, nggak ada namamu tuh di kuenya. Gini aja deh—kita bagi dua sama rata."
+      },
+      {
+        "speaker": "A",
+        "en": "Smooth negotiator. Deal—I'm Claire, by the way.",
+        "id": "Jago nego juga ya. Oke sepakat—ngomong-ngomong aku Claire."
+      }
+    ],
+    "keyPhrase": "Smooth negotiator",
+    "keyMeaningId": "jago negosiasi / pinter nyari jalan tengah"
+  },
+  {
+    "id": "quick-16-44",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Inviting someone standing alone at a party into your group",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, you look like you came solo too—wanna come hang with our little corner over there?",
+        "id": "Hei, kayaknya kamu dateng sendirian juga ya—mau gabung ngobrol sama geng kecil kami di sana nggak?"
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, really? My friend's stuck in traffic, so I've been pretending to text for five minutes.",
+        "id": "Eh, seriusan? Temenku lagi kejebak macet soalnya, dari tadi aku pura-pura sibuk main HP udah lima menit."
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, we've all been there. Come on, we don't bite—and we have the good seating.",
+        "id": "Haha, semua orang pernah ngalamin itu. Ayo sini, kami nggak gigit kok—terus tempat duduknya paling enak di sana."
+      }
+    ],
+    "keyPhrase": "we've all been there",
+    "keyMeaningId": "kita semua pasti pernah ngalamin hal yang sama"
+  },
+  {
+    "id": "quick-16-45",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Complimenting your date on the restaurant or café they picked",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, how did you even find this place? The patio, the fairy lights—ten out of ten.",
+        "id": "Oke, kamu nemu tempat ini dari mana sih? Terasnya, lampu-lampunya—nilai sepuluh dari sepuluh deh."
+      },
+      {
+        "speaker": "B",
+        "en": "Phew, I'm glad you like it! I kind of scouted it out earlier this week so I wouldn't mess up.",
+        "id": "Fiuh, syukurlah kamu suka! Kemarin sempet aku survei dulu biar nggak salah pilih."
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, you scouted it out? Okay, that's actually really sweet.",
+        "id": "Bentar, kamu sempet survei dulu? Wah, niat banget dan manis banget sih itu."
+      }
+    ],
+    "keyPhrase": "scouted it out",
+    "keyMeaningId": "survei / cek tempatnya duluan"
+  },
+  {
+    "id": "quick-16-46",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Casually asking someone to dance when a great song comes on",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Oh man, this is my absolute jam! Don't tell me you're gonna sit through this one.",
+        "id": "Ya ampun, ini lagu favoritku banget! Jangan bilang kamu cuma mau duduk diem pas lagu ini diputer."
+      },
+      {
+        "speaker": "B",
+        "en": "I'm warning you, I've got zero rhythm—strictly awkward two-step over here.",
+        "id": "Aku kasih tau di awal ya, aku nggak punya bakat joget—paling cuma goyang kanan-kiri kaku doang."
+      },
+      {
+        "speaker": "A",
+        "en": "Even better, I won't look silly alone. Come on, just one song!",
+        "id": "Malah makin bagus, jadi aku nggak keliatan konyol sendirian. Ayo, satu lagu aja!"
+      }
+    ],
+    "keyPhrase": "this is my absolute jam",
+    "keyMeaningId": "ini lagu favorit / andalanku banget"
+  },
+  {
+    "id": "quick-16-47",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Wrapping up a really good first coffee date warmly",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, how has it already been two hours? I feel like we just sat down.",
+        "id": "Bentar, kok tau-tau udah dua jam aja sih? Perasaan kita baru duduk barusan."
+      },
+      {
+        "speaker": "B",
+        "en": "I know, right? I had such a good time—way better than staring at my inbox.",
+        "id": "Iya kan? Aku seneng banget hari ini—jauh lebih seru daripada melototin email kerjaan."
+      },
+      {
+        "speaker": "A",
+        "en": "Definitely. Let's do dinner next time—I'm already looking forward to round two.",
+        "id": "Pastinya. Lain kali kita makan malem bareng yuk—aku udah nggak sabar buat ketemuan kedua."
+      }
+    ],
+    "keyPhrase": "looking forward to round two",
+    "keyMeaningId": "nggak sabar buat ketemuan / kencan berikutnya"
+  },
+  {
+    "id": "quick-16-48",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Using someone's graphic tote bag as a friendly opener in line",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, love the tote bag—did you grab that at the film festival last spring?",
+        "id": "Hei, suka banget sama tote bag-nya—itu dapet dari festival film musim semi kemarin ya?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, good catch! Did you go too, or are you just into indie movies?",
+        "id": "Iya, jeli banget! Kamu dateng juga kemarin, atau emang suka film indie?"
+      },
+      {
+        "speaker": "A",
+        "en": "Both, actually! I missed the closing night though—how was it?",
+        "id": "Dua-duanya sih! Tapi kemarin aku kelewatan malem penutupannya—seru nggak?"
+      }
+    ],
+    "keyPhrase": "good catch",
+    "keyMeaningId": "jeli banget / pinter ngenalin detailnya"
+  },
+  {
+    "id": "quick-16-49",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Light flirting during a casual karaoke night",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, be real—did you just put down a 90s boyband ballad for our duet?",
+        "id": "Oke, jujur deh—barusan kamu masukin lagu balad boyband tahun 90-an buat duet kita berdua?"
+      },
+      {
+        "speaker": "B",
+        "en": "Don't pretend you don't know every single word! Plus, I think you secretly love the drama.",
+        "id": "Nggak usah pura-pura nggak hafal semua liriknya! Lagian kayaknya kamu diam-diam suka yang dramatis gitu."
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, fair—you caught me. Alright, grab the second mic, we're committing to this.",
+        "id": "Haha, bener—ketahuan deh. Yaudah ambil mic satunya, kita nyanyi totalitas aja sekalian."
+      }
+    ],
+    "keyPhrase": "committing to this",
+    "keyMeaningId": "ngejalanin dengan totalitas / nggak setengah-setengah"
+  },
+  {
+    "id": "quick-16-50",
+    "category": "Dating, Compliments & Social Icebreakers",
+    "situation": "Locking in weekend plans at the end of a late-night hangout",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Alright, if I don't leave now, I'm turning into a pumpkin. Tonight was honestly the best.",
+        "id": "Oke, kalau aku nggak pulang sekarang, besok bisa teler nih. Malem ini jujur seru banget."
+      },
+      {
+        "speaker": "B",
+        "en": "Same, I haven't laughed this much in weeks. You're still down for Sunday brunch, right?",
+        "id": "Sama, udah berminggu-minggu aku nggak ketawa lepas kayak gini. Minggu tetep jadi brunch bareng kan?"
+      },
+      {
+        "speaker": "A",
+        "en": "Hundred percent. I'll text you tomorrow so we can lock in a time—get home safe!",
+        "id": "Seratus persen jadi. Besok aku chat ya buat mastiin jamnya—ati-ati di jalan pulang!"
+      }
+    ],
+    "keyPhrase": "lock in a time",
+    "keyMeaningId": "mastiin / netapin jam ketemuan"
+  }
+]

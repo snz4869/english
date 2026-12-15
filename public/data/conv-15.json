@@ -1,0 +1,952 @@
+[
+  {
+    "id": "conv-15-1",
+    "title": "Smoothly Answering Friendly Immigration Questions",
+    "subtitle": "Cruising through passport control with warm, natural answers after a long flight",
+    "category": "Airports, Flights & Customs",
+    "level": "Everyday",
+    "setting": "Passport control desk at San Francisco International Airport after an overnight flight",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Officer Davis", "role": "Border & customs officer", "voiceGender": "male" },
+      { "id": "B", "name": "Nadia", "role": "Solo traveler on vacation", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Morning! Passport and boarding pass, please. Rough flight over?",
+        "id": "Pagi! Minta paspor sama boarding pass-nya, ya. Penerbangannya capek banget?",
+        "note": "'Rough flight over?' sapaan santai petugas buat basa-basi soal penerbangan jarak jauh.",
+        "chunks": ["boarding pass", "Rough flight over?"]
+      },
+      {
+        "speaker": "B",
+        "en": "Morning! Honestly, a little bit — red-eye flights always wreck me, so I'm kinda running on fumes.",
+        "id": "Pagi! Jujur agak sih — penerbangan malam tuh selalu bikin aku tepar, jadi ini nyawanya tinggal dikit.",
+        "note": "'Running on fumes' berarti bertahan padahal energi udah hampir habis banget.",
+        "chunks": ["red-eye flights", "running on fumes"]
+      },
+      {
+        "speaker": "A",
+        "en": "I hear you. Well, welcome to San Francisco! So what brings you out here — vacation or business?",
+        "id": "Paham banget rasanya. Selamat datang di San Francisco! Ke sini dalam rangka apa — liburan atau urusan kerja?",
+        "note": "'What brings you out here?' cara natural banget buat nanya tujuan kedatangan.",
+        "chunks": ["I hear you", "what brings you out here"]
+      },
+      {
+        "speaker": "B",
+        "en": "Strictly vacation, thank goodness. I'm taking two weeks off to visit a friend and road-trip down the coast.",
+        "id": "Murni liburan, untungnya. Aku lagi cuti dua minggu buat ketemu teman sekaligus road trip menyusuri pantai.",
+        "note": "'Strictly vacation' nunjukin kamu sama sekali nggak ada agenda kerja/bisnis.",
+        "chunks": ["Strictly vacation", "thank goodness", "taking two weeks off"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, nice! Highway 1 is gorgeous this time of year. Where are you crashing while you're in town?",
+        "id": "Wah, mantap! Highway 1 lagi cakep-cakepnya nih musim segini. Nginep di mana selama di kota ini?",
+        "note": "'Crashing' di sini artinya menginap sementara dengan santai (biasanya di rumah teman/hotel).",
+        "chunks": ["this time of year", "Where are you crashing"]
+      },
+      {
+        "speaker": "B",
+        "en": "At my friend's place in the Mission District for a few days, then we're grabbing hotels along the way.",
+        "id": "Di tempat temanku di Mission District beberapa hari, terus nanti kami pesan hotel di sepanjang jalan.",
+        "note": "'My friend's place' lebih natural daripada 'my friend's house/apartment'.",
+        "chunks": ["my friend's place", "along the way"]
+      },
+      {
+        "speaker": "A",
+        "en": "Gotcha. And how long did you say you're staying in the US total?",
+        "id": "Oke, paham. Terus tadi total rencana tinggal di Amerika berapa lama?",
+        "note": "'Gotcha' kependekan dari 'I got you', artinya 'oke, ngerti'.",
+        "chunks": ["Gotcha", "how long did you say"]
+      },
+      {
+        "speaker": "B",
+        "en": "Thirteen days. My return flight's actually on the twenty-eighth — I've got the confirmation right here if you need it.",
+        "id": "Tiga belas hari. Penerbangan pulangku tanggal dua puluh delapan — ini ada bukti konfirmasinya kalau perlu.",
+        "note": "Menyebut tanggal pulang langsung bikin petugas yakin kamu nggak bakal overstay.",
+        "chunks": ["return flight", "if you need it"]
+      },
+      {
+        "speaker": "A",
+        "en": "No need, you're good. Quick question though — bringing any snacks, fruit, or anything to declare?",
+        "id": "Nggak usah, aman kok. Satu pertanyaan cepat — ada bawa camilan, buah, atau barang yang perlu dilaporkan?",
+        "note": "'No need, you're good' artinya nggak perlu repot-repot nunjukin dokumennya.",
+        "chunks": ["No need, you're good", "anything to declare"]
+      },
+      {
+        "speaker": "B",
+        "en": "I mean, I've got some packaged coffee and spicy chips for my friend, all sealed and store-bought. Does that count?",
+        "id": "Hmm, aku ada bawa kopi kemasan sama keripik pedas buat temanku, semuanya masih tersegel dari toko. Itu kehitung nggak?",
+        "note": "'Sealed and store-bought' kata kunci aman buat makanan kemasan di bea cukai.",
+        "chunks": ["sealed and store-bought", "Does that count?"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, coffee and chips won't get you in trouble — as long as there's no fresh fruit or meat hiding in there.",
+        "id": "Haha, kopi sama keripik nggak bakal bikin kamu kena masalah kok — asal nggak ada buah segar atau daging nyelip di situ.",
+        "note": "'Get you in trouble' artinya bikin kamu kena masalah.",
+        "chunks": ["get you in trouble", "as long as"]
+      },
+      {
+        "speaker": "B",
+        "en": "Zero fruit, zero meat, I promise. I definitely didn't wanna test customs on day one.",
+        "id": "Nol buah, nol daging, janji deh. Aku jelas nggak mau nyari gara-gara sama bea cukai di hari pertama.",
+        "note": "'Test customs' maksudnya nekat ngetes aturan bea cukai.",
+        "chunks": ["I promise", "on day one"]
+      },
+      {
+        "speaker": "A",
+        "en": "Smart move. Look at the camera for me... perfect. Alright, you're all set. Have a blast on that road trip!",
+        "id": "Keputusan cerdas. Coba lihat ke kamera sebentar... sip. Oke, udah beres semua. Selamat bersenang-senang di road trip-nya!",
+        "note": "'Have a blast' ucapan semangat yang lebih hangat daripada 'Have a good trip'.",
+        "chunks": ["Smart move", "you're all set", "Have a blast"]
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks so much! Now I'm gonna go hunt down the strongest coffee in the terminal.",
+        "id": "Makasih banyak! Sekarang aku mau berburu kopi paling nendang di terminal ini.",
+        "note": "'Hunt down' artinya nyari sesuatu dengan niat banget.",
+        "chunks": ["hunt down", "strongest coffee"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "running on fumes",
+        "meaningId": "jalan terus walau tenaga/baterai udah hampir habis",
+        "textbookAlt": "extremely exhausted",
+        "tip": "Idiom dari mobil yang kehabisan bensin; cocok banget buat kondisi habis flight malam."
+      },
+      {
+        "phrase": "what brings you out here",
+        "meaningId": "apa tujuan kamu ke sini",
+        "textbookAlt": "what is the purpose of your visit",
+        "tip": "Pertanyaan khas imigrasi atau tuan rumah yang terdengar ramah dan santai."
+      },
+      {
+        "phrase": "strictly vacation",
+        "meaningId": "murni liburan aja",
+        "textbookAlt": "solely for tourism purposes",
+        "tip": "Jelas dan tegas tanpa terdengar kaku, petugas imigrasi suka jawaban to the point begini."
+      },
+      {
+        "phrase": "Where are you crashing?",
+        "meaningId": "Kamu nginep di mana?",
+        "textbookAlt": "Where will you be staying?",
+        "tip": "'Crash' artinya numpang tidur atau nginep santai; sangat umum di English Amerika."
+      },
+      {
+        "phrase": "sealed and store-bought",
+        "meaningId": "masih segel pabrik dan belinya di toko",
+        "textbookAlt": "commercially packaged and unopened",
+        "tip": "Frasa penyelamat pas ditanya soal oleh-oleh makanan di pos imigrasi/customs."
+      },
+      {
+        "phrase": "you're all set",
+        "meaningId": "semua udah beres / silakan jalan",
+        "textbookAlt": "everything is complete",
+        "tip": "Kalimat penutup standar petugas bandara, kasir, atau resepsionis saat urusan selesai."
+      },
+      {
+        "phrase": "have a blast",
+        "meaningId": "selamat bersenang-senang banget",
+        "textbookAlt": "have a wonderful time",
+        "tip": "Ekspresi hangat yang sering dipakai orang lokal saat melepas orang yang mau liburan."
+      }
+    ],
+    "culturalNote": "Petugas imigrasi di negara berbahasa Inggris (terutama AS, Kanada, dan Australia) sering ngajak ngobrol santai sambil tetap menilai kejujuranmu. Jawablah dengan singkat, jelas, jujur, dan nggak perlu defensif. Kalau bawa makanan kemasan seperti kopi atau snack, bilang aja terang-terangan ('sealed and store-bought') biar nggak dicurigai."
+  },
+  {
+    "id": "conv-15-2",
+    "title": "Asking Someone to Swap Airplane Seats Politely",
+    "subtitle": "Trading seats mid-boarding without making things awkward for your seatmate",
+    "category": "Airports, Flights & Customs",
+    "level": "Casual",
+    "setting": "Main cabin aisle during boarding on a packed flight to Tokyo",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Jordan", "role": "Passenger trying to sit with partner", "voiceGender": "male" },
+      { "id": "B", "name": "Chloe", "role": "Window-seat passenger", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, sorry to bug you while you're getting settled! Quick question — are you attached to your window seat?",
+        "id": "Hai, maaf nih ganggu pas kamu lagi nata barang! Mau nanya sebentar — kamu nempel banget nggak sama kursi jendelamu?",
+        "note": "'Attached to...' dipakai bercanda tapi sopan buat nanya orangnya sayang nggak kalau kursinya ditukar.",
+        "chunks": ["sorry to bug you", "getting settled", "attached to"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, depends! Wait, why — what seat are we talking about here?",
+        "id": "Ooh, tergantung sih! Bentar, kenapa emangnya — kursi yang mana nih yang mau ditukar?",
+        "note": "Penumpang berpengalaman biasanya langsung curiga dulu sebelum bilang iya.",
+        "chunks": ["depends!", "what seat are we talking about"]
+      },
+      {
+        "speaker": "A",
+        "en": "Fair question! My girlfriend got stuck in the middle seat next to you, and I'm two rows back in 26C — it's an aisle seat.",
+        "id": "Pertanyaan masuk akal! Pacarku kejebak di kursi tengah sebelahmu, terus aku dua baris di belakang di 26C — itu kursi lorong.",
+        "note": "'Got stuck in' artinya kebagian posisi yang nggak enak (kursi tengah).",
+        "chunks": ["Fair question", "got stuck in", "aisle seat"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, thank goodness, I thought you were gonna try to pawn a middle seat off on me!",
+        "id": "Oh, syukurlah, kirain kamu mau ngelempar kursi tengah ke aku!",
+        "note": "'Pawn something off on someone' artinya ngasih barang/posisi yang nggak enak ke orang lain.",
+        "chunks": ["thank goodness", "pawn ... off on me"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, no way! I wouldn't do that to you on an eleven-hour flight. That'd just be cruel.",
+        "id": "Haha, nggak lah! Aku nggak bakal tega ngelakuin itu ke kamu di penerbangan sebelas jam. Itu jahat banget sih.",
+        "note": "'I wouldn't do that to you' nunjukin empati biar lawan bicara merasa dihargai.",
+        "chunks": ["no way", "wouldn't do that to you"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, let me think for a sec. Honestly, on a flight this long, an aisle might actually save my knees.",
+        "id": "Bentar, mikir dulu ya. Jujur sih, di penerbangan sepanjang ini, kursi lorong kayaknya malah nyelametin lututku.",
+        "note": "Memberi alasan kenapa dia tertarik bikin obrolan jadi saling menguntungkan.",
+        "chunks": ["for a sec", "save my knees"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right? You don't have to climb over two sleeping strangers just to hit the bathroom.",
+        "id": "Bener kan? Kamu nggak perlu ngelangkahin dua orang asing yang lagi tidur cuma buat ke toilet.",
+        "note": "'Hit the bathroom' bahasa santai sehari-hari buat pergi ke toilet.",
+        "chunks": ["climb over", "hit the bathroom"]
+      },
+      {
+        "speaker": "B",
+        "en": "Sold! That happens to me every single time. Plus there's still room in the overhead bin back there?",
+        "id": "Deal! Kejadian itu selalu menimpaku tiap naik pesawat. Oh iya, bagasi kabin di belakang sana masih ada tempat?",
+        "note": "'Sold!' artinya langsung setuju tanpa ragu lagi (kayak barang langsung laku).",
+        "chunks": ["Sold!", "overhead bin"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yep, tons of space, and you can even leave your backpack right here if you want — I'll keep an eye on it.",
+        "id": "Iya, masih lega banget, malah tas ranselmu taruh sini aja kalau mau — nanti aku jagain.",
+        "note": "'Keep an eye on it' artinya nitip jagain/ngawasin barang sebentar.",
+        "chunks": ["tons of space", "keep an eye on it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Aw, you're a lifesaver. Let me just grab my headphones and neck pillow before I squeeze out.",
+        "id": "Wah, kamu penyelamat banget. Bentar aku ambil headphone sama bantal leher dulu sebelum keluar.",
+        "note": "'Squeeze out' artinya menyelip/keluar dari ruang yang sempit kayak deretan kursi pesawat.",
+        "chunks": ["you're a lifesaver", "squeeze out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Take your time, no rush at all. Seriously, thanks a million for being so chill about it.",
+        "id": "Santai aja, nggak buru-buru kok. Seriusan, makasih banyak udah baik dan santai banget soal ini.",
+        "note": "'Thanks a million' cara ekspresif buat bilang terima kasih banyak.",
+        "chunks": ["no rush at all", "thanks a million", "so chill about it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, good flight karma, right? Maybe someone'll upgrade me next time!",
+        "id": "Eh, itung-itung nabung karma penerbangan bagus, kan? Kali aja besok aku yang dapet upgrade!",
+        "note": "'Flight karma' candaan populer antar penumpang soal berbuat baik di pesawat.",
+        "chunks": ["good flight karma", "upgrade me"]
+      },
+      {
+        "speaker": "A",
+        "en": "I'm putting that energy out into the universe for you right now. Here's my seat number just in case — 26C.",
+        "id": "Aku bantu doain ke alam semesta sekarang juga deh. Ini nomor kursiku biar nggak lupa — 26C.",
+        "note": "'Putting that energy out into the universe' ungkapan gaul buat ngedoain/berharapin sesuatu yang baik.",
+        "chunks": ["putting that energy out", "just in case"]
+      },
+      {
+        "speaker": "B",
+        "en": "Awesome. Enjoy the flight, you two — try not to hog the armrest!",
+        "id": "Mantap. Selamat menikmati penerbangannya, kalian berdua — jangan rebutan sandaran tangan ya!",
+        "note": "'Hog the armrest' artinya nguasain sandaran tangan sendirian dan nggak bagi-bagi.",
+        "chunks": ["Enjoy the flight", "hog the armrest"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "sorry to bug you",
+        "meaningId": "maaf ganggu sebentar",
+        "textbookAlt": "excuse me for interrupting you",
+        "tip": "Pembuka yang super ramah dan nggak kaku saat mau minta tolong ke orang asing."
+      },
+      {
+        "phrase": "getting settled",
+        "meaningId": "lagi beres-beres dan duduk nyaman",
+        "textbookAlt": "organizing your belongings and seating yourself",
+        "tip": "Dipakai pas seseorang baru masuk pesawat, kamar hotel, atau meja kafe."
+      },
+      {
+        "phrase": "pawn something off on someone",
+        "meaningId": "ngelempar/ngasih hal yang nggak enak ke orang lain",
+        "textbookAlt": "unfairly give an undesirable item to someone else",
+        "tip": "Nada bercanda yang pas buat nunjukin kamu nggak mau dapet kursi tengah!"
+      },
+      {
+        "phrase": "Sold!",
+        "meaningId": "Oke, deal! / Setuju banget!",
+        "textbookAlt": "I completely agree to that proposal",
+        "tip": "Satu kata yang langsung nunjukin alasan lawan bicara udah berhasil meyakinkanmu."
+      },
+      {
+        "phrase": "keep an eye on",
+        "meaningId": "jagain / awasin sebentar",
+        "textbookAlt": "watch over",
+        "tip": "Wajib hafal buat nitip koper, laptop, atau tas di bandara dan kafe."
+      },
+      {
+        "phrase": "hog the armrest",
+        "meaningId": "nguasain sandaran tangan sendirian",
+        "textbookAlt": "monopolize the armrest",
+        "tip": "Kata 'hog' artinya serakah/ngambil jatah buat diri sendiri (misal: 'hog the blanket')."
+      }
+    ],
+    "culturalNote": "Aturan tidak tertulis pas minta tukar kursi pesawat di budaya Barat: selalu tawarkan kursi yang setara atau lebih bagus (misal aisle ditukar window), bukan nawarin kursi tengah buat gantiin kursi jendela/lorong. Selain itu, sampaikan di awal kalau orangnya boleh banget bilang nggak—itu bikin mereka jauh lebih nyaman buat bilang iya."
+  },
+  {
+    "id": "conv-15-3",
+    "title": "Dealing With an Overweight Carry-On Bag at Check-In",
+    "subtitle": "Laughing off a two-kilo luggage surprise and repacking fast at the counter",
+    "category": "Airports, Flights & Customs",
+    "level": "Everyday",
+    "setting": "Check-in counter at London Heathrow before a short-haul flight",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Hannah", "role": "Airline check-in agent", "voiceGender": "female" },
+      { "id": "B", "name": "Raka", "role": "Traveler with overpacked carry-on", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Alright, Raka, can you pop your carry-on up on the scale for me real quick?",
+        "id": "Oke, Raka, boleh taruh koper kabinnya di timbangan sebentar?",
+        "note": "'Pop ... up on the scale' artinya taruh cepat di atas timbangan dengan nada santai.",
+        "chunks": ["pop your carry-on", "real quick"]
+      },
+      {
+        "speaker": "B",
+        "en": "Sure thing — here we go. Wait, please tell me it's under seven kilos.",
+        "id": "Siap — ini dia. Duh, tolong bilang dong beratnya di bawah tujuh kilo.",
+        "note": "'Sure thing' jawaban ramah pengganti 'Yes, certainly'.",
+        "chunks": ["Sure thing", "here we go"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, almost! It's clocking in at nine point two, so you're just a tad over the limit.",
+        "id": "Waduh, dikit lagi! Ini nyentuh sembilan koma dua, jadi agak kelebihan sedikit dari batasnya.",
+        "note": "'Just a tad over' cara halus petugas buat bilang barangmu kelebihan sedikit.",
+        "chunks": ["clocking in at", "a tad over"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nine point two?! No way — it felt way lighter when I zipped it up this morning!",
+        "id": "Sembilan koma dua?! Masa sih — perasaan tadi pagi pas aku resleting enteng-enteng aja!",
+        "note": "'Zipped it up' artinya nutup resleting tas/koper.",
+        "chunks": ["No way", "zipped it up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, those sneaky souvenirs always add up. We can either check it through, or you can shift a couple things into your backpack.",
+        "id": "Haha, oleh-oleh yang nyelip itu emang suka nambah berat. Ini bisa kita masukin bagasi aja, atau kamu pindahin beberapa barang ke ransel.",
+        "note": "'Check it through' artinya masukin koper ke bagasi tercatat (checked baggage).",
+        "chunks": ["always add up", "check it through"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, would checking it cost extra, or do I get one free?",
+        "id": "Bentar, kalau masuk bagasi kena biaya tambahan nggak, atau dapet jatah gratis satu?",
+        "note": "'Cost extra' langsung nanya intinya apakah harus bayar lagi.",
+        "chunks": ["cost extra", "get one free"]
+      },
+      {
+        "speaker": "A",
+        "en": "Since you're on the basic fare, it'd be fifty pounds at the counter. Honestly, repacking takes two minutes and saves you the cash.",
+        "id": "Karena tiketmu tarif dasar, kenanya lima puluh pound kalau di konter. Jujur sih, bongkar-pasang dua menit aja udah ngemat uangmu.",
+        "note": "Petugas yang ramah sering ngasih saran hemat kayak gini biar penumpang nggak rugi.",
+        "chunks": ["basic fare", "saves you the cash"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fifty pounds?! Yeah, I'm definitely repacking. Give me thirty seconds — let me pull out my heavy stuff.",
+        "id": "Lima puluh pound?! Oke, aku pasti bongkar ulang. Kasih aku tiga puluh detik — aku keluarin barang-barang yang berat dulu.",
+        "note": "'Pull out' artinya ngeluarin barang dari dalam tas.",
+        "chunks": ["Give me thirty seconds", "pull out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Go for it! Step right over to the side so you've got room to spread out.",
+        "id": "Silakan! Geser dikit ke samping aja biar lega buat buka kopernya.",
+        "note": "'Spread out' artinya ngebuka/nyebar barang biar gampang diberesin.",
+        "chunks": ["Go for it!", "spread out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, here's a giant power bank, two paperbacks, and my winter parka. Guess I'm wearing this through security and sweating bullets.",
+        "id": "Oke, ini ada power bank gede, dua buku novel, sama jaket musim dingin. Kayaknya aku bakal pake jaket ini lewat keamanan sambil keringetan parah.",
+        "note": "'Sweating bullets' idiom kocak yang artinya keringetan deras banget (entah karena panas atau gugup).",
+        "chunks": ["sweating bullets", "through security"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, whatever works! Throw it back on the scale and let's see where we're at.",
+        "id": "Eh, yang penting berhasil kan! Coba taruh lagi di timbangan, kita lihat sekarang berapa.",
+        "note": "'Whatever works!' artinya 'apa pun caranya asal berhasil, gas aja!'.",
+        "chunks": ["whatever works", "where we're at"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fingers crossed... come on, six point eight! Beat the system!",
+        "id": "Semoga berhasil... ayo dong, enam koma delapan! Lolos juga akhirnya!",
+        "note": "'Fingers crossed' artinya berharap banget sesuatu berjalan lancar.",
+        "chunks": ["Fingers crossed", "Beat the system"]
+      },
+      {
+        "speaker": "A",
+        "en": "Six point eight on the dot! Nice job. Here's your boarding pass — you're flying out of Gate 14.",
+        "id": "Pas banget enam koma delapan! Keren. Ini boarding pass kamu — nanti berangkat dari Gate 14 ya.",
+        "note": "'On the dot' berarti pas tepat di angka itu.",
+        "chunks": ["on the dot", "flying out of Gate 14"]
+      },
+      {
+        "speaker": "B",
+        "en": "You're awesome, thank you! Now let me go take off this jacket before I melt.",
+        "id": "Kamu keren banget, makasih ya! Sekarang aku mau lepas jaket dulu sebelum meleleh.",
+        "note": "'Before I melt' hiperbola santai buat bilang kepanasan banget.",
+        "chunks": ["You're awesome", "before I melt"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "a tad over",
+        "meaningId": "agak kelebihan sedikit",
+        "textbookAlt": "slightly above the allowed limit",
+        "tip": "'A tad' artinya sedikit banget; bikin berita buruk terdengar jauh lebih ringan."
+      },
+      {
+        "phrase": "check it through",
+        "meaningId": "masukin ke bagasi tercatat",
+        "textbookAlt": "check the bag in as hold luggage",
+        "tip": "Istilah ringkas di konter maskapai pas ngomongin bagasi yang dikirim ke lambung pesawat."
+      },
+      {
+        "phrase": "basic fare",
+        "meaningId": "tiket kelas ekonomi paling dasar/hemat",
+        "textbookAlt": "economy ticket with no extras included",
+        "tip": "Biasanya tiket promo yang belum termasuk bagasi tercatat atau pilih kursi."
+      },
+      {
+        "phrase": "sweating bullets",
+        "meaningId": "keringetan parah / banjir keringat",
+        "textbookAlt": "perspiring heavily",
+        "tip": "Bisa dipakai pas kepanasan atau pas lagi deg-degan nunggu hasil sesuatu."
+      },
+      {
+        "phrase": "whatever works",
+        "meaningId": "yang penting berhasil lah ya",
+        "textbookAlt": "any method that succeeds is acceptable",
+        "tip": "Respon santai buat trik unik atau solusi darurat yang masuk akal."
+      },
+      {
+        "phrase": "fingers crossed",
+        "meaningId": "semoga aja berhasil / doain ya",
+        "textbookAlt": "hoping for a positive outcome",
+        "tip": "Sering diucapin pas nunggu angka timbangan, hasil tes, atau cuaca cerah."
+      },
+      {
+        "phrase": "on the dot",
+        "meaningId": "pas tepat (angka atau waktu)",
+        "textbookAlt": "precisely / exactly",
+        "tip": "Sering juga dipakai buat jam: 'Show up at 7 on the dot'."
+      }
+    ],
+    "culturalNote": "Di banyak maskapai Eropa atau maskapai hemat (low-cost carrier), batas berat kabin beneran ketat dan sering dicek ulang sebelum boarding. Kalau petugas ngasih tau koper kelebihan berat, tetap tenang dan tanyakan opsi memindahkan barang ke tas ransel atau jaket—staf konter biasanya nggak masalah selama angka timbangannya turun sesuai aturan."
+  },
+  {
+    "id": "conv-15-4",
+    "title": "Killing Time in the Airport Lounge Before Boarding",
+    "subtitle": "Snacking, checking flight updates, and surviving a delay with lounge perks",
+    "category": "Airports, Flights & Customs",
+    "level": "Expressive",
+    "setting": "A quiet airport lounge overlooking the runway during a two-hour layover",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Tessa", "role": "Travel buddy", "voiceGender": "female" },
+      { "id": "B", "name": "Ben", "role": "Travel buddy", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, I take back every complaint I ever made about your credit card annual fee. This lounge is elite.",
+        "id": "Oke, aku tarik balik semua omelanku soal iuran tahunan kartu kreditmu. Lounge ini kelas atas banget.",
+        "note": "'Take back every complaint' ungkapan dramatis tapi lucu pas mengakui kita salah nilai.",
+        "chunks": ["take back", "annual fee", "is elite"]
+      },
+      {
+        "speaker": "B",
+        "en": "See?! I told you! Free espresso, actual comfy chairs, and zero screaming toddlers near our gate.",
+        "id": "Tuh kan?! Udah kubilang! Espresso gratis, kursi beneran empuk, dan nol balita nangis di dekat kita.",
+        "note": "'See?! I told you!' ekspresi bangga yang santai antar teman.",
+        "chunks": ["See?! I told you!", "comfy chairs"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait — did you seriously grab four mini croissants and a bowl of mac and cheese at ten in the morning?",
+        "id": "Bentar — kamu seriusan ngambil empat croissant mini sama semangkuk mac and cheese jam sepuluh pagi?",
+        "note": "'Did you seriously...' dipakai buat nge-roast teman yang kelakuannya di luar dugaan.",
+        "chunks": ["did you seriously", "at ten in the morning"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, airport rules! Time isn't real here, calories don't count, and if it's on the buffet, I'm eating it.",
+        "id": "Eh, hukum bandara! Waktu itu semu di sini, kalori nggak dihitung, dan kalau udah di meja prasmanan, aku sikat.",
+        "note": "'Airport rules!' meme/candaan populer bahwa di bandara semua aturan jam makan biasa nggak berlaku.",
+        "chunks": ["airport rules", "calories don't count"]
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, fair enough. Speaking of time, let me check the departure board — I have a weird feeling.",
+        "id": "Jujur, masuk akal sih. Ngomong-ngomong soal waktu, aku cek papan keberangkatan dulu deh — perasaanku agak nggak enak.",
+        "note": "'Speaking of...' transisi paling natural buat pindah topik yang masih nyambung.",
+        "chunks": ["fair enough", "Speaking of time", "weird feeling"]
+      },
+      {
+        "speaker": "B",
+        "en": "Uh-oh, don't jinx us! What does the app say?",
+        "id": "Waduh, jangan bawa sial dong! Di aplikasinya tulisannya apa?",
+        "note": "'Don't jinx us!' artinya jangan ngomong yang jelek-jelek nanti kejadian beneran.",
+        "chunks": ["don't jinx us", "What does the app say?"]
+      },
+      {
+        "speaker": "A",
+        "en": "Welp... pushed back forty-five minutes. Late incoming aircraft. Classic.",
+        "id": "Yah... mundur empat puluh lima menit. Pesawat sebelumnya telat datang. Klasik banget.",
+        "note": "'Welp' variasi santai dari 'well' pas pasrah menerima kabar kurang enak.",
+        "chunks": ["pushed back", "incoming aircraft", "Classic"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, of course it is. Wait, on the bright side, more time to top up my laptop and steal a few more cookies.",
+        "id": "Dih, pasti lah ya. Eh, sisi baiknya, jadi punya waktu lebih buat ngecas laptop sama nyomot kue lagi.",
+        "note": "'On the bright side' cara natural buat nyari sisi positif dari situasi ngeselin.",
+        "chunks": ["on the bright side", "top up"]
+      },
+      {
+        "speaker": "A",
+        "en": "True. At least we aren't slumped on those freezing metal benches by Gate 22.",
+        "id": "Bener juga. Setidaknya kita nggak lunglai di bangku besi dingin dekat Gate 22.",
+        "note": "'Slumped on' menggambarkan posisi duduk yang udah capek dan males-malesan.",
+        "chunks": ["At least", "slumped on"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nightmare fuel. Hey, wanna do a quick lap through duty-free later, or are we just camping out here?",
+        "id": "Mimpi buruk tuh. Eh, nanti mau muter bentar ke duty-free nggak, atau kita ngejogrok di sini aja?",
+        "note": "'Camping out' artinya betah nongkrong di satu spot dalam waktu lama.",
+        "chunks": ["do a quick lap", "camping out here"]
+      },
+      {
+        "speaker": "A",
+        "en": "Let's camp out till about twenty minutes before boarding. If I walk into duty-free now, I'm gonna buy perfume I definitely don't need.",
+        "id": "Nongkrong di sini aja sampai dua puluh menitan sebelum boarding. Kalau aku masuk duty-free sekarang, pasti beli parfum yang sebenernya nggak perlu.",
+        "note": "Kontraksi 'till' sering dipakai di obrolan santai menggantikan 'until'.",
+        "chunks": ["camp out", "definitely don't need"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, valid. Oh, grab one of those outlets behind your chair before somebody snags it.",
+        "id": "Haha, masuk akal. Eh, colokin ke stopkontak di belakang kursimu tuh sebelum keduluan orang lain.",
+        "note": "'Valid' sering dipakai anak muda/profesional buat bilang 'poinmu bener/masuk akal banget'.",
+        "chunks": ["valid", "snags it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Already plugged in, way ahead of you. Want another coffee while I'm up?",
+        "id": "Udah kecolok dong, selangkah lebih maju. Mau kopi lagi nggak sekalian aku berdiri?",
+        "note": "'Way ahead of you' artinya aku udah kepikiran dan ngelakuin duluan sebelum kamu nyuruh.",
+        "chunks": ["way ahead of you", "while I'm up"]
+      },
+      {
+        "speaker": "B",
+        "en": "If I have a third espresso, I'm gonna vibrate right out of my seat. Just grab me a sparkling water, please!",
+        "id": "Kalau aku minum espresso ketiga, nanti aku gemeteran sampai mental dari kursi. Tolong ambilin air soda aja deh!",
+        "note": "'Vibrate right out of my seat' candaan lebay soal kebanyakan kafein.",
+        "chunks": ["vibrate right out of my seat", "sparkling water"]
+      },
+      {
+        "speaker": "A",
+        "en": "Smart choice. Guard the croissants with your life — I'll be right back.",
+        "id": "Pilihan cerdas. Jaga croissant-nya pakai nyawamu — aku balik sebentar lagi.",
+        "note": "'Guard ... with your life' bercanda dramatis pas nitip makanan/barang.",
+        "chunks": ["Guard ... with your life", "I'll be right back"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "take back",
+        "meaningId": "narik balik ucapan / meralat komplain",
+        "textbookAlt": "retract a previous statement",
+        "tip": "Dipakai saat kamu sadar penilaianmu sebelumnya ternyata salah."
+      },
+      {
+        "phrase": "don't jinx us",
+        "meaningId": "jangan ngomong jelek nanti kejadian beneran",
+        "textbookAlt": "do not bring bad luck upon us",
+        "tip": "Super umum pas lagi berharap flight tepat waktu atau cuaca bagus."
+      },
+      {
+        "phrase": "pushed back",
+        "meaningId": "diundur / dimundurin jadwalnya",
+        "textbookAlt": "rescheduled to a later time",
+        "tip": "Bisa dipakai buat jadwal pesawat, rapat, atau deadline."
+      },
+      {
+        "phrase": "on the bright side",
+        "meaningId": "kalau dilihat dari sisi baiknya",
+        "textbookAlt": "looking at the positive aspect",
+        "tip": "Cara asyik buat nyemangatin diri sendiri atau teman pas lagi ada masalah kecil."
+      },
+      {
+        "phrase": "do a quick lap",
+        "meaningId": "muter / jalan-jalan bentar",
+        "textbookAlt": "take a brief walk around",
+        "tip": "Cocok buat jalan keliling mal, bandara, atau area pameran."
+      },
+      {
+        "phrase": "camp out",
+        "meaningId": "nongkrong / netap lama di satu tempat",
+        "textbookAlt": "remain in one spot for an extended period",
+        "tip": "Aslinya berarti berkemah, tapi di percakapan santai berarti duduk manis lama di satu tempat."
+      },
+      {
+        "phrase": "way ahead of you",
+        "meaningId": "aku udah ngelakuin itu duluan",
+        "textbookAlt": "I have already thought of and done that",
+        "tip": "Balasan keren dan percaya diri pas teman ngasih saran yang udah kamu kerjain."
+      }
+    ],
+    "culturalNote": "Di bandara internasional, orang-orang punya candaan umum soal 'airport rules': di dalam terminal, waktu kayak nggak berlaku (orang santai minum bir jam 8 pagi atau makan burger tengah malam). Selain itu, meskipun lounge terlihat santai, tetap pantau aplikasi maskapai karena pengumuman boarding sering lebih cepat berubah di HP daripada di layar lounge."
+  },
+  {
+    "id": "conv-15-5",
+    "title": "Reporting a Delayed Suitcase at Baggage Claim",
+    "subtitle": "Filing a lost-bag report calmly and arranging hotel delivery without panicking",
+    "category": "Airports, Flights & Customs",
+    "level": "Casual",
+    "setting": "Baggage services desk next to Carousel 4 after a connecting flight",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Marco", "role": "Baggage service agent", "voiceGender": "male" },
+      { "id": "B", "name": "Sari", "role": "Tired traveler missing her suitcase", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi there — looks like the carousel stopped spinning. Missing a bag?",
+        "id": "Halo — kayaknya ban berjalannya udah berhenti muter nih. Ada koper yang belum keluar?",
+        "note": "'Stopped spinning' langsung menggambarkan kondisi klasik pas koper kita nggak nongol.",
+        "chunks": ["stopped spinning", "Missing a bag?"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, unfortunately. Everyone else grabbed their stuff and mine's still nowhere in sight.",
+        "id": "Iya nih, apesnya. Orang lain udah pada ngambil barangnya dan punyaku masih nggak kelihatan batang hidungnya.",
+        "note": "'Nowhere in sight' ungkapan natural banget buat barang yang belum muncul sama sekali.",
+        "chunks": ["grabbed their stuff", "nowhere in sight"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, hate when that happens. Let me scan your bag tag real quick so we can track it down.",
+        "id": "Duh, kesel banget kalau gitu. Sini aku scan stiker bagasimu sebentar biar bisa kita lacak.",
+        "note": "'Track it down' artinya melacak sampai ketemu.",
+        "chunks": ["hate when that happens", "bag tag", "track it down"]
+      },
+      {
+        "speaker": "B",
+        "en": "Here you go. I had a super tight connection in Doha, so I'm kinda worried it didn't make the switch.",
+        "id": "Ini dia. Tadi transitku di Doha mepet banget, jadi aku agak khawatir kopernya nggak keburu pindah pesawat.",
+        "note": "'Make the switch' maksudnya kopernya berhasil dipindahin ke pesawat lanjutan.",
+        "chunks": ["tight connection", "make the switch"]
+      },
+      {
+        "speaker": "A",
+        "en": "Good instinct — yeah, the system says it's still sitting in Doha. Looks like it missed the cutoff by ten minutes.",
+        "id": "Feeling kamu bener — iya, di sistem posisinya masih nyangkut di Doha. Kayaknya telat sepuluh menit pas bongkar muat.",
+        "note": "'Missed the cutoff' berarti lewat batas waktu pemrosesan.",
+        "chunks": ["Good instinct", "missed the cutoff"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ah, I knew a forty-five-minute layover was sketchy! So when's it actually gonna get here?",
+        "id": "Tuh kan, aku udah curiga transit empat puluh lima menit tuh rawan banget! Jadi kira-kira kapan nyampainya?",
+        "note": "'Sketchy' di sini maksudnya mencurigakan atau berisiko bikin masalah.",
+        "chunks": ["was sketchy", "get here"]
+      },
+      {
+        "speaker": "A",
+        "en": "It's already tagged for the next flight out, which lands around 11 PM tonight. You don't have to come back here, though — we'll courier it straight to your hotel.",
+        "id": "Udah dijadwalin masuk penerbangan berikutnya kok, mendaratnya sekitar jam 11 malam ini. Kamu nggak perlu balik ke bandara ya — nanti kami kuririn langsung ke hotelmu.",
+        "note": "Maskapai biasanya ngirim koper telat pakai kurir ke alamat menginap penumpang.",
+        "chunks": ["next flight out", "courier it straight to"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, thank goodness! Because dragging myself back to the airport tomorrow morning sounds brutal.",
+        "id": "Oh, syukurlah! Soalnya harus nyeret diri balik ke bandara besok pagi rasanya berat banget.",
+        "note": "'Dragging myself' nunjukin rasa capek yang luar biasa.",
+        "chunks": ["dragging myself", "sounds brutal"]
+      },
+      {
+        "speaker": "A",
+        "en": "Totally get it. Just jot down your hotel address and a local number on this form, and describe what the suitcase looks like.",
+        "id": "Paham banget. Tulis aja alamat hotel sama nomor lokal yang bisa dihubungi di formulir ini, terus kasih deskripsi bentuk kopernya.",
+        "note": "'Jot down' artinya nulis cepat catatan penting.",
+        "chunks": ["Totally get it", "jot down"]
+      },
+      {
+        "speaker": "B",
+        "en": "Got it. It's a dark green hardshell with a bright neon luggage strap — honestly impossible to miss.",
+        "id": "Oke. Kopernya hardcase hijau tua ada tali pengaman warna neon terang — jujur sih nggak mungkin nggak kelihatan.",
+        "note": "'Impossible to miss' artinya gampang banget dikenali.",
+        "chunks": ["luggage strap", "impossible to miss"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, smart move with the neon strap. Also, here's an overnight kit with a toothbrush and a clean tee, and you can expense up to seventy-five bucks for essentials.",
+        "id": "Haha, pinter banget pake tali neon. Nih sekalian ada paket menginap isi sikat gigi sama kaus bersih, terus kamu bisa klaim sampai tujuh puluh lima dolar buat beli kebutuhan darurat.",
+        "note": "'Expense ... for essentials' artinya beli barang penting dulu nanti diganti maskapai.",
+        "chunks": ["overnight kit", "clean tee", "expense up to"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, really? Just hang onto the receipts, right?",
+        "id": "Eh, beneran? Tinggal simpen struk belanjanya aja kan?",
+        "note": "'Hang onto' artinya nyimpen sesuatu dengan baik biar nggak hilang.",
+        "chunks": ["hang onto", "the receipts"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yep, keep the receipts and upload them using the QR code on this claim reference slip. You can track the delivery link live too.",
+        "id": "Iya, simpen struknya terus unggah lewat kode QR di slip referensi klaim ini. Kamu juga bisa pantau link pengirimannya secara langsung.",
+        "note": "'Claim reference slip' atau PIR (Property Irregularity Report) adalah bukti laporan koper wajib.",
+        "chunks": ["claim reference slip", "track the delivery"]
+      },
+      {
+        "speaker": "B",
+        "en": "You made this way less painful than I expected. Fingers crossed it shows up by breakfast!",
+        "id": "Kamu bikin urusan ini jauh lebih nggak nyebelin dari bayanganku. Semoga besok pas sarapan udah sampai!",
+        "note": "'Way less painful' ekspresi terima kasih karena prosesnya dibuat gampang dan nggak ribet.",
+        "chunks": ["way less painful", "shows up"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "nowhere in sight",
+        "meaningId": "nggak kelihatan sama sekali",
+        "textbookAlt": "completely absent from view",
+        "tip": "Bisa dipakai buat koper, bus yang telat, atau teman yang belum datang."
+      },
+      {
+        "phrase": "tight connection",
+        "meaningId": "waktu transit yang mepet banget",
+        "textbookAlt": "short layover between flights",
+        "tip": "Istilah standar traveler saat jarak antar-penerbangan kurang dari 1 jam."
+      },
+      {
+        "phrase": "missed the cutoff",
+        "meaningId": "ketinggalan batas waktu terakhir",
+        "textbookAlt": "failed to meet the deadline",
+        "tip": "Sering dipakai di logistik bandara, pendaftaran, atau pesanan makanan."
+      },
+      {
+        "phrase": "jot down",
+        "meaningId": "catat cepat / tulis singkat",
+        "textbookAlt": "write down quickly",
+        "tip": "Kedengeran jauh lebih santai daripada 'please write down'."
+      },
+      {
+        "phrase": "impossible to miss",
+        "meaningId": "gampang banget dikenali / mencolok",
+        "textbookAlt": "very easy to spot",
+        "tip": "Dipakai juga pas ngasih petunjuk arah ke orang: 'It's right next to the red sign, impossible to miss'."
+      },
+      {
+        "phrase": "hang onto",
+        "meaningId": "simpen baik-baik (jangan sampai hilang)",
+        "textbookAlt": "retain safely",
+        "tip": "Penting banget buat boarding pass, bag tag, dan struk belanja klaim bagasi."
+      }
+    ],
+    "culturalNote": "Kalau koper terlambat atau nggak keluar di baggage claim, jangan langsung keluar dari area kedatangan! Langsung datangi meja Baggage Services sebelum melewati pintu keluar biar kamu dapat Property Irregularity Report (PIR). Kebanyakan maskapai internasional juga menyediakan 'overnight kit' gratis atau jatah reimburse buat beli baju ganti dan alat mandi kalau kamu tanya dengan sopan."
+  },
+  {
+    "id": "conv-15-6",
+    "title": "Sharing Jet Lag Survival Tips After Landing",
+    "subtitle": "Stopping a sleep-deprived friend from crashing at 3 PM on day one",
+    "category": "Airports, Flights & Customs",
+    "level": "Expressive",
+    "setting": "Kitchen counter of an Airbnb in New York on the first afternoon after landing",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Elena", "role": "Seasoned frequent flyer", "voiceGender": "female" },
+      { "id": "B", "name": "Kevin", "role": "Sleep-deprived first-time long-haul traveler", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Whoa, hold on — step away from that couch! Don't you dare lie down right now.",
+        "id": "Eits, tahan dulu — menjauh dari sofa itu! Jangan berani-beraninya rebahan sekarang.",
+        "note": "'Don't you dare...' nada tegas tapi bercanda buat mencegah teman bikin kesalahan fatal.",
+        "chunks": ["step away from", "Don't you dare"]
+      },
+      {
+        "speaker": "B",
+        "en": "Elena, have mercy. My brain thinks it's three in the morning and my eyelids weigh like ten pounds each.",
+        "id": "Elena, kasihanin aku dong. Otakku masih mikir ini jam tiga pagi dan kelopak mataku beratnya kayak sepuluh kilo sebelah.",
+        "note": "'Have mercy' ungkapan dramatis penuh candaan pas lagi nggak kuat nahan kantuk.",
+        "chunks": ["have mercy", "three in the morning"]
+      },
+      {
+        "speaker": "A",
+        "en": "I know, I know, the jet lag crash is real. Trust me though — if you knock out at three PM, you'll be wide awake staring at the ceiling at two AM.",
+        "id": "Aku ngerti kok, hantaman jet lag tuh nyata banget. Tapi percaya deh — kalau kamu ketiduran jam tiga sore, jam dua pagi nanti kamu bakal melek melototin langit-langit.",
+        "note": "'Knock out' artinya langsung tidur pulas saking capeknya.",
+        "chunks": ["the jet lag crash", "knock out", "wide awake"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, but what if I just do a quick twenty-minute power nap? Set three alarms and everything?",
+        "id": "Oke, tapi gimana kalau aku tidur singkat dua puluh menit aja? Pasang tiga alarm sekalian?",
+        "note": "'Power nap' artinya tidur sebentar (15-20 menit) buat nyegerin otak.",
+        "chunks": ["power nap", "and everything"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, nice try. We both know 'twenty minutes' turns into waking up at midnight completely disoriented and starving.",
+        "id": "Haha, usaha yang bagus. Kita berdua tahu 'dua puluh menit' bakal berubah jadi kebangun tengah malam dalam keadaan linglung dan kelaparan.",
+        "note": "'Nice try' dipakai buat nolak alasan atau negosiasi teman sambil ketawa.",
+        "chunks": ["nice try", "completely disoriented"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, fine, you win. What's the magic game plan then, guru?",
+        "id": "Duh, oke deh, kamu menang. Jadi strategi ajaibnya apa nih, suhu?",
+        "note": "Manggil teman 'guru' di akhir kalimat nadanya bercanda memuji pengalamannya.",
+        "chunks": ["you win", "game plan"]
+      },
+      {
+        "speaker": "A",
+        "en": "Rule number one: get out in actual sunlight right now. Even a twenty-minute walk around the block resets your body clock faster than anything.",
+        "id": "Aturan nomor satu: keluar kena sinar matahari beneran sekarang juga. Jalan kaki dua puluh menit keliling blok aja udah nge-reset jam biologismu lebih cepat dari apa pun.",
+        "note": "'Body clock' istilah simpel dan natural buat ritme sirkadian tubuh.",
+        "chunks": ["around the block", "body clock"]
+      },
+      {
+        "speaker": "B",
+        "en": "Walk?! My legs still feel like jelly from sitting in economy for sixteen hours.",
+        "id": "Jalan kaki?! Kakiku aja masih lemes kayak agar-agar habis duduk di kelas ekonomi enam belas jam.",
+        "note": "'Feel like jelly' gambaran ekspresif buat kaki yang lemes nggak bertenaga.",
+        "chunks": ["feel like jelly", "sitting in economy"]
+      },
+      {
+        "speaker": "A",
+        "en": "That's exactly why walking helps! Plus we can swing by the bodega and chug some cold water — airplane air dries you out like crazy.",
+        "id": "Justru itu makanya jalan kaki ngebantu! Sekalian kita mampir ke warung pojok buat nenggak air dingin — udara pesawat bikin badan kering kerontang parah.",
+        "note": "'Chug' artinya minum cepet sampai habis; 'bodega' sebutan khas New York buat toko kelontong pojok jalan.",
+        "chunks": ["swing by", "chug some cold water", "like crazy"]
+      },
+      {
+        "speaker": "B",
+        "en": "True, I feel like a raisin right now. Wait — am I at least allowed a massive iced coffee to stay vertical?",
+        "id": "Bener sih, rasanya aku udah kayak kismis sekarang. Bentar — setidaknya aku boleh minum es kopi segede gaban nggak biar tetep melek?",
+        "note": "'Stay vertical' cara lucu buat bilang tetap bangun/berdiri dan nggak tumbang tidur.",
+        "chunks": ["feel like a raisin", "stay vertical"]
+      },
+      {
+        "speaker": "A",
+        "en": "Nope! Past two PM, caffeine is a trap. It'll wreck your deep sleep tonight and drag your jet lag into day three.",
+        "id": "Nggak boleh! Lewat jam dua siang, kafein itu jebakan. Nanti malah ngerusak tidur nyenyakmu malam ini dan bikin jet lag-nya molor sampai hari ketiga.",
+        "note": "'Is a trap' frasa populer buat ngingetin godaan yang efek belakangnya bahaya.",
+        "chunks": ["is a trap", "deep sleep"]
+      },
+      {
+        "speaker": "B",
+        "en": "You're breaking my heart here. Alright, how late do I actually have to hold out tonight?",
+        "id": "Kamu bikin hatiku hancur deh. Oke, sebenernya aku harus tahan melek sampai jam berapa malam ini?",
+        "note": "'Hold out' artinya bertahan nahan diri sebelum akhirnya menyerah.",
+        "chunks": ["breaking my heart", "hold out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Just make it to nine-thirty, take a hot shower, and pass out guilt-free. You'll wake up feeling human tomorrow, I promise.",
+        "id": "Bertahan aja sampai jam setengah sepuluh, mandi air hangat, terus tepar dengan tenang tanpa rasa bersalah. Besok paginya kamu bakal bangun kerasa kayak manusia lagi, janji deh.",
+        "note": "'Feeling human' candaan umum pas udah nggak kayak zombie lagi.",
+        "chunks": ["make it to", "pass out", "feeling human"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nine-thirty feels like a million years away, honestly. Better grab my sunglasses before I blind myself outside.",
+        "id": "Jam setengah sepuluh rasanya masih sejuta tahun lagi, jujur. Mending aku ambil kacamata hitam dulu sebelum silau di luar.",
+        "note": "'A million years away' hiperbola lucu buat waktu yang terasa lama banget.",
+        "chunks": ["a million years away", "blind myself"]
+      },
+      {
+        "speaker": "A",
+        "en": "Attaboy! Come on, I'll buy you a bagel on the walk so you have something to live for.",
+        "id": "Nah gitu dong! Ayo jalan, nanti aku beliin bagel sambil jalan biar kamu punya semangat hidup.",
+        "note": "'Attaboy!' seruan penyemangat santai ('nah, gitu dong!').",
+        "chunks": ["Attaboy!", "something to live for"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "Don't you dare",
+        "meaningId": "Jangan berani-beraninya kamu...",
+        "textbookAlt": "Do not attempt to",
+        "tip": "Bisa terdengar serius atau bercanda tergantung nada bicara; pas banget buat nyegah teman."
+      },
+      {
+        "phrase": "knock out",
+        "meaningId": "langsung ketiduran pulas / tepar",
+        "textbookAlt": "fall asleep immediately",
+        "tip": "Sangat ekspresif buat tidur karena kecapekan berat setelah perjalanan jauh."
+      },
+      {
+        "phrase": "nice try",
+        "meaningId": "usaha yang bagus (tapi nggak mempan)",
+        "textbookAlt": "that was a clever attempt, but no",
+        "tip": "Balasan santai dan kocak pas ada teman yang nyoba nawar atau nyari celah."
+      },
+      {
+        "phrase": "body clock",
+        "meaningId": "jam biologis tubuh",
+        "textbookAlt": "circadian rhythm",
+        "tip": "Jauh lebih sering dipakai dalam obrolan harian daripada istilah medisnya."
+      },
+      {
+        "phrase": "swing by",
+        "meaningId": "mampir sebentar",
+        "textbookAlt": "stop briefly at a place",
+        "tip": "Bisa diikuti nama tempat ('swing by the store') atau rumah orang ('swing by your place')."
+      },
+      {
+        "phrase": "hold out",
+        "meaningId": "bertahan (nahan kantuk/lapar/godaan)",
+        "textbookAlt": "endure without giving in",
+        "tip": "Cocok buat kondisi bertahan sebelum jam tidur atau jam makan tiba."
+      },
+      {
+        "phrase": "feeling human",
+        "meaningId": "ngerasa seger / normal lagi kayak manusia",
+        "textbookAlt": "feeling refreshed and normal again",
+        "tip": "Biasanya diucapkan habis mandi, minum kopi pagi, atau tidur cukup setelah jet lag."
+      }
+    ],
+    "culturalNote": "Di AS (terutama New York), toko kelontong kecil di pojok jalan yang buka sampai malam sering disebut 'bodega'. Selain itu, saat ngajak teman ngelawan jet lag, orang sana terbiasa pakai gaya bahasa hiperbolis yang lucu seperti 'feel like a raisin' atau 'wake up feeling human' biar suasana tetap seru walau lagi capek berat."
+  }
+]

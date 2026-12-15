@@ -1,0 +1,1272 @@
+[
+  {
+    "id": "quick-13-01",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Asking a friend for a quick Netflix recommendation over lunch",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, got any good Netflix recs? I'm totally out of stuff to watch.",
+        "id": "Hei, ada rekomendasi tontonan Netflix yang bagus nggak? Stok tontonanku udah habis total nih."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, have you checked out that new mystery miniseries yet? It's only six episodes.",
+        "id": "Oh, udah nonton miniseri misteri yang baru itu belum? Cuma enam episode kok."
+      },
+      {
+        "speaker": "A",
+        "en": "Six episodes? Perfect, I can knock that out this weekend.",
+        "id": "Enam episode? Pas banget, bisa kuhabisin akhir pekan ini."
+      }
+    ],
+    "keyPhrase": "knock [something] out",
+    "keyMeaningId": "menyelesaikan [sesuatu] dengan cepat"
+  },
+  {
+    "id": "quick-13-02",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Reacting with a friend after finishing a shocking season finale",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, tell me you watched the finale last night. My jaw literally hit the floor.",
+        "id": "Oke, bilang dong kalau kamu nonton episode terakhirnya semalam. Aku beneran melongo parah."
+      },
+      {
+        "speaker": "B",
+        "en": "Right?! I did not see that twist coming at all, not even a little bit.",
+        "id": "Iya kan?! Aku sama sekali nggak nyangka bakal ada plot twist kayak gitu, dikit pun nggak."
+      },
+      {
+        "speaker": "A",
+        "en": "Now we gotta wait a whole year for season two. Brutal.",
+        "id": "Sekarang kita harus nunggu setahun penuh buat musim kedua. Kejam banget."
+      }
+    ],
+    "keyPhrase": "my jaw hit the floor",
+    "keyMeaningId": "kaget banget sampai melongo"
+  },
+  {
+    "id": "quick-13-03",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Deciding whether to catch a movie at the cinema or wait for streaming",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Are we actually going to the movies tonight, or just waiting till it hits streaming?",
+        "id": "Kita jadi ke bioskop malam ini, atau nunggu aja sampai masuk layanan streaming?"
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, this one's all about the big screen and sound. Let's just grab tickets.",
+        "id": "Jujur, film yang satu ini emang wajib layar lebar sama suara bioskop sih. Yuk beli tiket aja."
+      },
+      {
+        "speaker": "A",
+        "en": "Fair enough! I'll check the showtimes if you're on popcorn duty.",
+        "id": "Masuk akal! Aku cek jadwal tayangnya ya, asal kamu yang kebagian beli popcorn."
+      }
+    ],
+    "keyPhrase": "hits streaming",
+    "keyMeaningId": "mulai tayang di platform streaming"
+  },
+  {
+    "id": "quick-13-04",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Admitting you stayed up all night binge-watching a show",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Rough morning? You look like you barely slept.",
+        "id": "Pagi yang berat ya? Mukamu kelihatan kayak kurang tidur banget."
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, don't ask. I told myself one more episode at midnight and accidentally binged the rest.",
+        "id": "Duh, jangan tanya. Aku bilang ke diri sendiri satu episode lagi pas tengah malam, eh malah bablas sampai tamat."
+      },
+      {
+        "speaker": "A",
+        "en": "Classic Netflix trap. Was it at least worth the zombie eyes?",
+        "id": "Jebakan klasik Netflix tuh. Setidaknya sepadan nggak nih sama mata panda?"
+      },
+      {
+        "speaker": "B",
+        "en": "One hundred percent. Zero regrets, just lots of coffee today.",
+        "id": "Seratus persen sepadan. Nggak nyesel sama sekali, hari ini tinggal hajar kopi yang banyak aja."
+      }
+    ],
+    "keyPhrase": "binged the rest",
+    "keyMeaningId": "nonton maraton sisanya sampai habis"
+  },
+  {
+    "id": "quick-13-05",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Complaining about scrolling forever on a streaming app without picking anything",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "So what did you end up watching last night?",
+        "id": "Jadi semalam akhirnya nonton apa?"
+      },
+      {
+        "speaker": "B",
+        "en": "Nothing! I spent forty minutes scrolling through trailers and then just fell asleep.",
+        "id": "Nggak ada! Aku habis empat puluh menit cuma geser-geser trailer terus ketiduran gitu aja."
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, decision fatigue is real. Next time just put on a cooking show.",
+        "id": "Haha, capek milih tuh nyata banget. Lain kali langsung putar acara masak aja."
+      }
+    ],
+    "keyPhrase": "decision fatigue",
+    "keyMeaningId": "kelelahan karena kebanyakan pilihan"
+  },
+  {
+    "id": "quick-13-06",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Talking about your go-to comfort rewatch show after a stressful week",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, are you rewatching The Office again?",
+        "id": "Eh, kamu nonton ulang The Office lagi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Look, my brain is fried from work. I need something I don't have to think about.",
+        "id": "Dengerin deh, otakku udah ngebul gara-gara kerjaan. Aku butuh tontonan yang nggak usah mikir."
+      },
+      {
+        "speaker": "A",
+        "en": "Totally get it. Sometimes background comfort TV is the best medicine.",
+        "id": "Paham banget kok. Kadang acara TV nyaman buat nemenin santai itu obat paling manjur."
+      }
+    ],
+    "keyPhrase": "my brain is fried",
+    "keyMeaningId": "otakku udah capek banget / nggak sanggup mikir"
+  },
+  {
+    "id": "quick-13-07",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Getting excited about a new movie trailer with a friend",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Did you see that sci-fi trailer that dropped this morning?",
+        "id": "Udah lihat trailer film fiksi ilmiah yang baru rilis pagi ini belum?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, I just watched it! The visuals look insane, and that soundtrack gave me chills.",
+        "id": "Udah, baru banget kutonton! Visualnya gila sih, terus soundtrack-nya bikin merinding."
+      },
+      {
+        "speaker": "A",
+        "en": "I'm praying it doesn't turn out to be all hype. Fingers crossed!",
+        "id": "Berdoa banget deh semoga nggak cuma menang di promosi doang. Mudah-mudahan bagus beneran!"
+      }
+    ],
+    "keyPhrase": "all hype",
+    "keyMeaningId": "cuma heboh promosinya tapi aslinya biasa aja"
+  },
+  {
+    "id": "quick-13-08",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Stopping a friend before they accidentally spoil an episode",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Oh man, when the detective finally found out who—",
+        "id": "Astaga, pas detektifnya akhirnya tahu siapa yang—"
+      },
+      {
+        "speaker": "B",
+        "en": "Whoa, hold up! Don't you dare spoil it, I'm still two episodes behind.",
+        "id": "Woy, berhenti! Awas ya kalau sampai nge-spoiler, aku masih ketinggalan dua episode."
+      },
+      {
+        "speaker": "A",
+        "en": "My bad, my bad! Lips are sealed. Hurry up and catch up though!",
+        "id": "Sori, sori! Mulutku terkunci rapat. Tapi buruan kejar ya nontonnya!"
+      }
+    ],
+    "keyPhrase": "lips are sealed",
+    "keyMeaningId": "dijamin nggak bakal bocorin / tutup mulut"
+  },
+  {
+    "id": "quick-13-09",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Debating whether a movie sequel was as good as the first one",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "So, honest verdict—did the sequel actually live up to the first movie?",
+        "id": "Jadi, penilaian jujurnya nih—sekuelnya beneran sebagus film pertamanya nggak?"
+      },
+      {
+        "speaker": "B",
+        "en": "It was fun, don't get me wrong, just felt a little dragged out in the middle.",
+        "id": "Seru sih, jangan salah paham ya, cuma bagian tengahnya kerasa agak kepanjangan aja."
+      },
+      {
+        "speaker": "A",
+        "en": "Gotcha. Still worth a watch on a Friday night though?",
+        "id": "Oh gitu. Tapi masih layak ditonton pas malam Sabtu kan?"
+      },
+      {
+        "speaker": "B",
+        "en": "Oh yeah, for sure. Just don't expect a masterpiece.",
+        "id": "Oh iya, pasti layak lah. Cuma jangan ngarep bakal jadi mahakarya aja."
+      }
+    ],
+    "keyPhrase": "live up to [something]",
+    "keyMeaningId": "memenuhi ekspektasi / sebanding dengan"
+  },
+  {
+    "id": "quick-13-10",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Recommending a gripping documentary you stumbled upon",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "I put on this random deep-sea documentary last night and got completely hooked.",
+        "id": "Semalam aku asal muter dokumenter laut dalam terus malah keterusan nonton sampai habis."
+      },
+      {
+        "speaker": "B",
+        "en": "Really? Usually documentaries put me straight to sleep.",
+        "id": "Seriusan? Biasanya film dokumenter tuh langsung bikin aku ketiduran."
+      },
+      {
+        "speaker": "A",
+        "en": "Not this one, I swear. The footage is wild—I'll text you the title.",
+        "id": "Yang ini beda, sumpah. Rekamannya gila-gila sih—nanti kukirim judulnya lewat chat."
+      }
+    ],
+    "keyPhrase": "got completely hooked",
+    "keyMeaningId": "langsung ketagihan / kepincut banget"
+  },
+  {
+    "id": "quick-13-11",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Asking a friend about a catchy song stuck in their head",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "You've been humming that same tune all afternoon. What song is that?",
+        "id": "Dari siang kamu bersenandung nada yang itu-itu mulu. Lagu apaan sih itu?"
+      },
+      {
+        "speaker": "B",
+        "en": "It's this upbeat pop track I heard at a cafe earlier. Total earworm.",
+        "id": "Ini lagu pop nge-beat yang kudenger di kafe tadi. Nempel banget di kepala."
+      },
+      {
+        "speaker": "A",
+        "en": "Great, now it's gonna be stuck in my head too. Send me the link!",
+        "id": "Bagus, sekarang bakal nempel di kepalaku juga nih. Kirim link-nya dong!"
+      }
+    ],
+    "keyPhrase": "total earworm",
+    "keyMeaningId": "lagu yang gampang banget terngiang di kepala"
+  },
+  {
+    "id": "quick-13-12",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Celebrating snagging concert tickets right before they sold out",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Tell me you got through the ticket queue! That site kept crashing on me.",
+        "id": "Bilang dong kamu tembus antrean tiketnya! Situsnya error mulu di aku."
+      },
+      {
+        "speaker": "B",
+        "en": "I did! Somehow snagged two floor seats literally seconds before it sold out.",
+        "id": "Dapet dong! Entah gimana caranya berhasil dapet dua tiket festival beberapa detik sebelum ludes."
+      },
+      {
+        "speaker": "A",
+        "en": "No way, you're a lifesaver! Already counting down the days.",
+        "id": "Seriusan?! Kamu penyelamat banget! Udah mulai ngitung mundur harinya nih."
+      }
+    ],
+    "keyPhrase": "snagged [something]",
+    "keyMeaningId": "berhasil mendapatkan [sesuatu] dengan cepat/susah payah"
+  },
+  {
+    "id": "quick-13-13",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Venting about ridiculous concert ticket fees and scalper prices",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Are you still thinking about going to that arena show next month?",
+        "id": "Kamu masih kepikiran buat nonton konser di stadion bulan depan?"
+      },
+      {
+        "speaker": "B",
+        "en": "I wanted to, until I saw resale prices going for triple face value. Hard pass.",
+        "id": "Tadinya mau, sampai aku lihat harga tiket calo tembus tiga kali lipat harga asli. Skip dulu deh."
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, ticket fees alone are daylight robbery these days.",
+        "id": "Duh, biaya admin tiketnya aja sekarang udah kayak perampokan terang-terangan."
+      }
+    ],
+    "keyPhrase": "hard pass",
+    "keyMeaningId": "tolak mentah-mentah / skip banget"
+  },
+  {
+    "id": "quick-13-14",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Sharing a chill study or work playlist with a classmate",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "What are you listening to? You look super zoned in.",
+        "id": "Lagi dengerin apa sih? Kelihatan fokus banget."
+      },
+      {
+        "speaker": "B",
+        "en": "Just this lo-fi jazz playlist. Keeps me focused without being distracting.",
+        "id": "Cuma playlist lo-fi jazz aja. Bikin fokus tanpa ngebuyarin konsentrasi."
+      },
+      {
+        "speaker": "A",
+        "en": "Mind dropping it in our group chat? I need all the focus I can get.",
+        "id": "Boleh bagi ke grup chat nggak? Aku butuh banget nih biar bisa fokus."
+      }
+    ],
+    "keyPhrase": "zoned in",
+    "keyMeaningId": "fokus banget / masuk ke zona konsentrasi"
+  },
+  {
+    "id": "quick-13-15",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Giving a quick first impression on a favorite artist's new album",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Have you spun the new album yet? Curious what you think.",
+        "id": "Udah dengerin album barunya belum? Penasaran pendapatmu gimana."
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, I gave it a listen on the train. Track four is an instant standout for me.",
+        "id": "Udah, kudengerin pas di kereta tadi. Lagu keempatnya langsung paling menonjol sih buatku."
+      },
+      {
+        "speaker": "A",
+        "en": "Same! The whole record grew on me after the second listen too.",
+        "id": "Sama! Keseluruhan albumnya juga makin enak pas kudengerin kedua kalinya."
+      }
+    ],
+    "keyPhrase": "grew on me",
+    "keyMeaningId": "lama-lama jadi makin suka"
+  },
+  {
+    "id": "quick-13-16",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Checking in with a friend the morning after a loud rock concert",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "How's the voice holding up after last night's gig?",
+        "id": "Suaramu aman nggak habis konser semalam?"
+      },
+      {
+        "speaker": "B",
+        "en": "Pretty much shot, and my ears are still ringing a little. Worth every penny though.",
+        "id": "Udah abis total sih, terus telingaku juga masih agak berdenging. Tapi puas banget, sepadan sama harganya."
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, that's how you know it was a killer show.",
+        "id": "Haha, dari situ ketahuan kalau konsernya emang pecah banget."
+      }
+    ],
+    "keyPhrase": "worth every penny",
+    "keyMeaningId": "sepadan banget sama setiap rupiah yang keluar"
+  },
+  {
+    "id": "quick-13-17",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Discovering a great indie band through a music app recommendation",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Found any cool new artists lately? My playlist is getting kinda stale.",
+        "id": "Akhir-akhir ini nemu musisi baru yang keren nggak? Playlist-ku mulai ngebosenin nih."
+      },
+      {
+        "speaker": "B",
+        "en": "Actually, Spotify randomly threw this indie band my way yesterday and they slap.",
+        "id": "Eh, kemarin Spotify tiba-tiba nyaranin band indie ini dan lagunya enak parah."
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, nice! Queue one up so I can hear their vibe.",
+        "id": "Wah, mantap! Masukin antrean dong biar aku bisa denger nuansa musiknya."
+      }
+    ],
+    "keyPhrase": "getting kinda stale",
+    "keyMeaningId": "mulai terasa basi / membosankan"
+  },
+  {
+    "id": "quick-13-18",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Reminiscing about the best live performance you've ever seen",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, was that festival set really better than seeing them indoors?",
+        "id": "Bentar, penampilan mereka di festival itu beneran lebih bagus daripada pas di gedung?"
+      },
+      {
+        "speaker": "B",
+        "en": "Hands down! When the crowd sang the whole chorus in the rain, I lost it.",
+        "id": "Jauh lebih bagus! Pas penonton nyanyi bareng satu reff penuh di tengah hujan, aku beneran merinding parah."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, you're officially making me jealous I skipped that weekend.",
+        "id": "Oke, kamu resmi bikin aku iri banget karena waktu itu nggak ikut."
+      }
+    ],
+    "keyPhrase": "hands down",
+    "keyMeaningId": "mutlak / tanpa diragukan lagi"
+  },
+  {
+    "id": "quick-13-19",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Deciding to pick up an old guitar again after years of neglecting it",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Is that your acoustic guitar by the couch? Didn't know you played!",
+        "id": "Itu gitar akustikmu di deket sofa? Nggak nyangka kamu bisa main gitar!"
+      },
+      {
+        "speaker": "B",
+        "en": "I'm super rusty, honestly. It's been gathering dust for years, so I'm easing back into it.",
+        "id": "Udah kaku banget jujur. Udah bertahun-tahun cuma ngumpulin debu, jadi ini baru pelan-pelan belajar lagi."
+      },
+      {
+        "speaker": "A",
+        "en": "Good for you! Muscle memory kicks back in faster than you think.",
+        "id": "Keren tuh! Ingatan jari bakal balik lebih cepet dari yang kamu kira kok."
+      }
+    ],
+    "keyPhrase": "gathering dust",
+    "keyMeaningId": "menganggur lama / cuma berdebu nggak dipakai"
+  },
+  {
+    "id": "quick-13-20",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Browsing crates at a local vinyl record shop with a friend",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Whoa, look at this original pressing! Been hunting for this record forever.",
+        "id": "Wah, lihat deh piringan hitam cetakan asli ini! Udah nyari album ini dari kapan tahu."
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, how's the sleeve? Check if the vinyl itself has any deep scratches.",
+        "id": "Bentar, sampulnya gimana? Cek dulu piringannya ada baret dalam nggak."
+      },
+      {
+        "speaker": "A",
+        "en": "Clean as a whistle. Sorry wallet, this one's coming home with me.",
+        "id": "Mulus banget. Maaf ya dompet, yang ini wajib kubawa pulang."
+      }
+    ],
+    "keyPhrase": "clean as a whistle",
+    "keyMeaningId": "mulus banget / bersih tanpa cacat"
+  },
+  {
+    "id": "quick-13-21",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Inviting a friend to jump on a multiplayer game tonight",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, are you hopping on tonight? We need a fourth for the squad.",
+        "id": "Hei, malam ini online nggak? Kita kurang satu orang nih buat skuad."
+      },
+      {
+        "speaker": "B",
+        "en": "Give me like thirty minutes to wrap up dinner, then I'm down.",
+        "id": "Kasih aku waktu sekitar tiga puluh menit buat kelarin makan malam, habis itu gas."
+      },
+      {
+        "speaker": "A",
+        "en": "Sweet, we'll warm up in casual mode till you jump in.",
+        "id": "Mantap, kita pemanasan di mode santai dulu sambil nunggu kamu masuk."
+      }
+    ],
+    "keyPhrase": "hopping on",
+    "keyMeaningId": "masuk ke game / mulai online bareng"
+  },
+  {
+    "id": "quick-13-22",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Laughing about staying up way too late because of 'one more match'",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, what time did you guys log off last night?",
+        "id": "Eh, semalam kalian keluar dari game jam berapa sih?"
+      },
+      {
+        "speaker": "B",
+        "en": "Don't judge me, it was three in the morning. We kept saying just one more match.",
+        "id": "Jangan nge-judge ya, jam tiga pagi. Kita bilang satu match lagi terus nggak berenti-berenti."
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, we've all been there. Especially if you end on a loss!",
+        "id": "Haha, semua pasti pernah ngalamin tuh. Apalagi kalau terakhirnya kalah!"
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly! You can't go to bed on a losing streak.",
+        "id": "Nah itu dia! Masa mau tidur pas lagi kalah beruntun."
+      }
+    ],
+    "keyPhrase": "a losing streak",
+    "keyMeaningId": "kalah beruntun"
+  },
+  {
+    "id": "quick-13-23",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Asking if a newly released video game is worth buying at full price",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "You grabbed that new RPG on launch day, right? Worth seventy bucks?",
+        "id": "Kamu beli game RPG baru itu pas hari rilis, kan? Sepadan nggak sama harga tujuh puluh dolar?"
+      },
+      {
+        "speaker": "B",
+        "en": "Gameplay's super fun, though it's still a little buggy. Maybe wait for a sale.",
+        "id": "Gameplay-nya seru banget sih, cuma masih agak banyak bug. Mending tunggu diskon aja deh."
+      },
+      {
+        "speaker": "A",
+        "en": "Good call, I'll let them patch it up first before diving in.",
+        "id": "Saran bagus, kubiarin mereka benerin bug-nya dulu baru aku main."
+      }
+    ],
+    "keyPhrase": "good call",
+    "keyMeaningId": "keputusan atau saran yang tepat"
+  },
+  {
+    "id": "quick-13-24",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Getting annoyed by a massive game update right when you want to play",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Ready to play? I just sent the party invite.",
+        "id": "Udah siap main? Aku baru aja kirim undangan party nih."
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, kill me now. There's a forty-gig update and my Wi-Fi is crawling.",
+        "id": "Duh, ngenes banget. Ada update empat puluh giga dan Wi-Fi-ku lagi lelet parah."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh no, classic! Go make some noodles, I'll hang out in the lobby.",
+        "id": "Yah, klasik banget! Bikin mi dulu sana, aku tungguin di lobi."
+      }
+    ],
+    "keyPhrase": "my Wi-Fi is crawling",
+    "keyMeaningId": "Wi-Fi-ku lemot banget / jalannya merangkak"
+  },
+  {
+    "id": "quick-13-25",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Celebrating finally beating a tough video game boss",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Did you finally get past that boss you've been stuck on all week?",
+        "id": "Akhirnya berhasil ngelewatin bos yang bikin kamu macet semingguan itu nggak?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes! Took me like thirty tries, and I had literally one sliver of health left.",
+        "id": "Berhasil! Butuh sekitar tiga puluh kali coba, dan darahku sisa setitik doang."
+      },
+      {
+        "speaker": "A",
+        "en": "Let's go! Nothing beats that rush when the boss finally drops.",
+        "id": "Mantap jiwa! Nggak ada yang ngalahin sensasi lega pas bosnya akhirnya tumbang."
+      }
+    ],
+    "keyPhrase": "a sliver of health",
+    "keyMeaningId": "sisa nyawa/HP tinggal setipis rambut"
+  },
+  {
+    "id": "quick-13-26",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Recommending a cozy handheld game for long train commutes",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "I need something chill for my Switch. Something I can play on the train.",
+        "id": "Aku butuh game santai buat Switch nih. Yang enak dimainin pas di kereta."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, you'd love Stardew Valley. Super cozy, zero stress, and time flies.",
+        "id": "Oh, kamu pasti suka Stardew Valley. Santai banget, nggak bikin stres, dan waktu kerasa cepet."
+      },
+      {
+        "speaker": "A",
+        "en": "Careful, if time flies too fast I'm gonna miss my stop!",
+        "id": "Hati-hati nih, kalau waktunya kecepetan nanti aku malah kelewatan stasiun!"
+      }
+    ],
+    "keyPhrase": "time flies",
+    "keyMeaningId": "waktu terasa berlalu cepat banget"
+  },
+  {
+    "id": "quick-13-27",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Complaining about controller stick drift while gaming",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Dude, why did your character just walk straight off the cliff?",
+        "id": "Bro, kenapa karaktermu barusan jalan lurus langsung jatuh ke jurang?"
+      },
+      {
+        "speaker": "B",
+        "en": "I swear that wasn't me! My controller's got awful stick drift again.",
+        "id": "Sumpah itu bukan aku! Stikku kena stick drift parah lagi nih."
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, sure, blame the controller. Time to treat yourself to a new one!",
+        "id": "Haha, iya deh, salahin aja stiknya. Waktunya beli yang baru tuh buat manjain diri!"
+      }
+    ],
+    "keyPhrase": "treat yourself to [something]",
+    "keyMeaningId": "menghadiahi/memanjakan diri sendiri dengan [sesuatu]"
+  },
+  {
+    "id": "quick-13-28",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Reminiscing about playing classic console games as kids",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, is that a retro Mario Kart poster? Man, that takes me back.",
+        "id": "Eh, itu poster Mario Kart jadul ya? Wah, jadi nostalgia banget."
+      },
+      {
+        "speaker": "B",
+        "en": "Right? My cousins and I used to crowd around one tiny TV for hours.",
+        "id": "Iya kan? Dulu aku sama sepupu-sepupuku suka ngumpul di depan satu TV kecil berjam-jam."
+      },
+      {
+        "speaker": "A",
+        "en": "Split-screen chaos was peak gaming. Nobody even cared about graphics back then.",
+        "id": "Rusuhnya layar bagi empat tuh puncak keseruan main game. Dulu nggak ada yang peduli soal grafis."
+      }
+    ],
+    "keyPhrase": "takes me back",
+    "keyMeaningId": "bikin nostalgia / keinget masa lalu"
+  },
+  {
+    "id": "quick-13-29",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Asking a friend for an addictive book recommendation before a flight",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "I've got a six-hour flight tomorrow. Got a real page-turner I should bring?",
+        "id": "Besok aku ada penerbangan enam jam. Ada rekomendasi buku yang seru banget buat dibawa nggak?"
+      },
+      {
+        "speaker": "B",
+        "en": "Read this sci-fi thriller I finished last week. I couldn't put it down.",
+        "id": "Baca deh novel thriller fiksi ilmiah yang kuselesain minggu lalu. Aku nggak bisa berenti bacanya."
+      },
+      {
+        "speaker": "A",
+        "en": "Awesome, I'll download it to my e-reader tonight before I pack.",
+        "id": "Asyik, nanti malam aku unduh ke e-reader sebelum beresin koper."
+      }
+    ],
+    "keyPhrase": "couldn't put it down",
+    "keyMeaningId": "seru banget sampai nggak bisa berhenti baca"
+  },
+  {
+    "id": "quick-13-30",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Admitting you're stuck in a reading slump and struggling to finish books",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "How's that novel going? You've been carrying it around for like a month.",
+        "id": "Gimana baca novelnya? Kamu udah bawa-bawa buku itu kayaknya sebulanan deh."
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, I'm in a massive reading slump. I read two pages and immediately pick up my phone.",
+        "id": "Duh, aku lagi males baca parah nih. Baru baca dua halaman langsung megang HP lagi."
+      },
+      {
+        "speaker": "A",
+        "en": "Don't force it! Try a short story collection or a comic just to reset.",
+        "id": "Jangan dipaksain! Coba baca kumpulan cerpen atau komik aja dulu buat nyegerin otak."
+      }
+    ],
+    "keyPhrase": "in a reading slump",
+    "keyMeaningId": "lagi fase malas atau susah fokus membaca"
+  },
+  {
+    "id": "quick-13-31",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Comparing a favorite novel to its recent movie adaptation",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Okay, be real with me—should I read the book first or just watch the movie?",
+        "id": "Oke, jujur sama aku—mending aku baca bukunya dulu atau langsung nonton filmnya aja?"
+      },
+      {
+        "speaker": "B",
+        "en": "Definitely read the book first. The movie cut out half the best subplots.",
+        "id": "Wajib baca bukunya dulu sih. Filmnya motong setengah alur cerita sampingan yang paling bagus."
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, they always do that! Alright, book first it is.",
+        "id": "Yah, emang selalu gitu deh! Oke, baca bukunya dulu kalau gitu."
+      }
+    ],
+    "keyPhrase": "be real with me",
+    "keyMeaningId": "jujur aja sama aku"
+  },
+  {
+    "id": "quick-13-32",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Talking about getting hooked on audiobooks while doing chores",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "I swear you finish like three books a week now. How do you find the time?",
+        "id": "Perasaan sekarang kamu kelar tiga buku seminggu deh. Nyari waktunya gimana sih?"
+      },
+      {
+        "speaker": "B",
+        "en": "Audiobooks! I listen while I'm doing dishes, folding laundry, or stuck in traffic.",
+        "id": "Audiobook dong! Aku dengerin pas lagi cuci piring, lipat baju, atau kejebak macet."
+      },
+      {
+        "speaker": "A",
+        "en": "Smart! Actually makes chores feel way less painful.",
+        "id": "Pinter juga! Jadi bikin kerjaan rumah kerasa nggak terlalu menyiksa ya."
+      }
+    ],
+    "keyPhrase": "makes [something] way less painful",
+    "keyMeaningId": "bikin [sesuatu] jauh lebih ringan dijalani"
+  },
+  {
+    "id": "quick-13-33",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Joking about buying way more books than you have time to read",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Did you seriously come back from the bookstore with four more paperbacks?",
+        "id": "Seriusan kamu pulang dari toko buku bawa empat novel lagi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Look, buying books and reading books are two completely different hobbies.",
+        "id": "Dengerin ya, beli buku sama baca buku itu dua hobi yang bener-bener beda."
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, tell that to your nightstand! That stack is taller than your lamp.",
+        "id": "Haha, bilang tuh sama meja sebelah kasurmu! Tumpukannya udah lebih tinggi dari lampu tidur."
+      }
+    ],
+    "keyPhrase": "two completely different hobbies",
+    "keyMeaningId": "dua hobi yang sama sekali berbeda"
+  },
+  {
+    "id": "quick-13-34",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Lending a prized paperback to a friend with playful conditions",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hey, mind if I borrow this? You keep raving about it.",
+        "id": "Hei, boleh pinjam buku ini nggak? Kamu muji-muji terus dari kemarin."
+      },
+      {
+        "speaker": "B",
+        "en": "Sure, just promise you won't crack the spine or dog-ear the pages!",
+        "id": "Boleh, asal janji jangan sampai punggung bukunya patah atau halamannya dilipat-lipat ya!"
+      },
+      {
+        "speaker": "A",
+        "en": "Scout's honor. I'll use a proper bookmark and treat it like gold.",
+        "id": "Janji banget. Aku bakal pakai pembatas buku beneran dan ngejagainnya kayak emas."
+      }
+    ],
+    "keyPhrase": "dog-ear the pages",
+    "keyMeaningId": "melipat ujung halaman buku sebagai penanda"
+  },
+  {
+    "id": "quick-13-35",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Getting completely absorbed in a manga or graphic novel series",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Whoa, you're already on volume eight? You just started that manga on Monday!",
+        "id": "Wih, udah jilid delapan aja? Padahal baru mulai baca manga itu hari Senin!"
+      },
+      {
+        "speaker": "B",
+        "en": "I know, I'm obsessed. Every chapter ends on a crazy cliffhanger.",
+        "id": "Iya nih, aku keranjingan banget. Tiap bab selalu ditutup sama adegan yang bikin penasaran parah."
+      },
+      {
+        "speaker": "A",
+        "en": "Well, good luck getting anything productive done until you catch up.",
+        "id": "Ya udah, selamat berjuang buat ngerjain hal lain sebelum kamu selesai baca sampai bab terbaru."
+      }
+    ],
+    "keyPhrase": "ends on a cliffhanger",
+    "keyMeaningId": "berakhir pas bagian paling bikin penasaran"
+  },
+  {
+    "id": "quick-13-36",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Bringing homemade sourdough bread to share with a coworker",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, you baked this sourdough from scratch? It smells amazing!",
+        "id": "Bentar, kamu bikin roti sourdough ini dari nol? Wanginya enak banget!"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, I finally got my starter working! Took me three flopped loaves to get here though.",
+        "id": "Iya, akhirnya biang rotinya berhasil juga! Tapi butuh tiga kali gagal bikin roti dulu sih baru bisa kayak gini."
+      },
+      {
+        "speaker": "A",
+        "en": "Well, practice paid off. Save me a slice before everyone devours it.",
+        "id": "Latihannya membuahkan hasil tuh. Sisain sepotong buatku sebelum dihabisin yang lain."
+      }
+    ],
+    "keyPhrase": "from scratch",
+    "keyMeaningId": "dari bahan dasar / dari nol"
+  },
+  {
+    "id": "quick-13-37",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Showing off a lucky thrift store jacket find",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Love that jacket! Where'd you pick it up?",
+        "id": "Keren banget jaketnya! Beli di mana tuh?"
+      },
+      {
+        "speaker": "B",
+        "en": "Believe it or not, I scored it at a thrift shop downtown for twelve bucks.",
+        "id": "Percaya nggak percaya, aku nemu ini di toko barang bekas pusat kota cuma dua belas dolar."
+      },
+      {
+        "speaker": "A",
+        "en": "Twelve bucks?! Shut up, it looks brand new! You have the best thrift luck.",
+        "id": "Dua belas dolar?! Seriusan, kelihatan kayak baru banget! Hoki banget sih kamu kalau thrifting."
+      }
+    ],
+    "keyPhrase": "scored [something]",
+    "keyMeaningId": "berhasil nemu/dapet [barang bagus] dengan harga miring"
+  },
+  {
+    "id": "quick-13-38",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Talking about a weekend morning hike and sore legs",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Why are you walking like a penguin? Everything okay?",
+        "id": "Kok jalanmu kayak penguin gitu sih? Aman nggak tuh?"
+      },
+      {
+        "speaker": "B",
+        "en": "Went on a brutal uphill hike yesterday morning. My calves are screaming at me.",
+        "id": "Kemarin pagi naik gunung yang tanjakannya sadis banget. Betisku rasanya mau copot."
+      },
+      {
+        "speaker": "A",
+        "en": "Oof, rough. Amazing view at the top at least?",
+        "id": "Aduh, pegelnya kerasa sampai sini. Tapi pemandangan di puncaknya bagus kan setidaknya?"
+      },
+      {
+        "speaker": "B",
+        "en": "Insanely good. Already looking up trails for next Saturday.",
+        "id": "Bagus gila. Ini aja udah mulai nyari jalur buat Sabtu depan."
+      }
+    ],
+    "keyPhrase": "my calves are screaming",
+    "keyMeaningId": "betisku pegal atau nyeri banget"
+  },
+  {
+    "id": "quick-13-39",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Getting into film photography and waiting for photos to develop",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Oh cool, is that an actual 35mm film camera?",
+        "id": "Wah keren, itu kamera film 35mm beneran ya?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah! Kinda pricey to develop, honestly, but waiting to see the shots is half the fun.",
+        "id": "Iya! Cuci cetaknya emang agak mahal sih jujur, tapi deg-degan nunggu hasil fotonya tuh bagian paling seru."
+      },
+      {
+        "speaker": "A",
+        "en": "Totally, it makes every shot feel way more intentional than phone pics.",
+        "id": "Bener banget, tiap jepretan jadi kerasa lebih niat daripada asal foto pakai HP."
+      }
+    ],
+    "keyPhrase": "half the fun",
+    "keyMeaningId": "separuh dari keseruannya"
+  },
+  {
+    "id": "quick-13-40",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Inviting someone to a surprisingly competitive weekend board game night",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "We're doing board games at my place this Saturday if you wanna swing by.",
+        "id": "Sabtu ini kita mau main board game di tempatku kalau kamu mau mampir."
+      },
+      {
+        "speaker": "B",
+        "en": "Sounds fun! Wait—is this a chill night or are friendships gonna end over Monopoly?",
+        "id": "Kayaknya seru! Bentar—ini main santai atau bakal ada yang putus pertemanan gara-gara Monopoli?"
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, we banned Monopoly! Mostly strategy and party games, I promise.",
+        "id": "Haha, Monopoli udah kita coret! Kebanyakan game strategi sama party game kok, janji."
+      }
+    ],
+    "keyPhrase": "swing by",
+    "keyMeaningId": "mampir sebentar"
+  },
+  {
+    "id": "quick-13-41",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Sharing how a first-ever pottery class went",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "How was that pottery class you signed up for? Did you make a mug?",
+        "id": "Gimana kelas bikin tembikar yang kamu ikutin? Jadi bikin gelas nggak?"
+      },
+      {
+        "speaker": "B",
+        "en": "Well, I aimed for a mug and ended up with a very lopsided bowl. Still proud of it though!",
+        "id": "Yah, niatnya bikin gelas malah jadinya mangkuk yang miring sebelah. Tapi tetep bangga sih!"
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, that just gives it handmade charm. You going back next week?",
+        "id": "Eh, justru itu yang bikin kerasa estetik buatan tangan. Minggu depan lanjut lagi?"
+      }
+    ],
+    "keyPhrase": "aimed for [X] and ended up with [Y]",
+    "keyMeaningId": "niatnya bikin [X] tapi malah jadinya [Y]"
+  },
+  {
+    "id": "quick-13-42",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Talking about getting surprisingly into taking care of houseplants",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Whoa, when did your apartment turn into a mini jungle?",
+        "id": "Wah, sejak kapan apartemenmu berubah jadi hutan mini gini?"
+      },
+      {
+        "speaker": "B",
+        "en": "I bought one pothos a few months ago and kinda spiraled from there.",
+        "id": "Beberapa bulan lalu beli satu sirih gading, eh lama-lama kebablasan nambah terus."
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, it looks super calming. Just teach me how not to kill mine!",
+        "id": "Jujur, kelihatannya adem banget sih. Ajarin aku dong gimana caranya biar tanamanku nggak mati!"
+      }
+    ],
+    "keyPhrase": "kinda spiraled from there",
+    "keyMeaningId": "lama-lama malah kebablasan terus"
+  },
+  {
+    "id": "quick-13-43",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Planning an early Saturday morning bike ride",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Still down for that river trail bike ride tomorrow morning?",
+        "id": "Masih jadi kan gowes di jalur pinggir sungai besok pagi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yep, just wanna roll out early before the sun gets brutal and traffic picks up.",
+        "id": "Jadi dong, cuma pengen berangkat pagian sebelum matahari terik banget dan jalanan mulai rame."
+      },
+      {
+        "speaker": "A",
+        "en": "Deal. Seven a.m. at the park entrance, and coffee's on me after.",
+        "id": "Sepakat. Jam tujuh pagi di pintu masuk taman, habis itu kopi aku yang traktir."
+      }
+    ],
+    "keyPhrase": "traffic picks up",
+    "keyMeaningId": "jalanan mulai ramai / padat"
+  },
+  {
+    "id": "quick-13-44",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Getting oddly obsessed with finishing a thousand-piece jigsaw puzzle",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Wait, have you been working on that puzzle all Sunday?",
+        "id": "Bentar, kamu ngerjain puzzle itu seharian pas hari Minggu?"
+      },
+      {
+        "speaker": "B",
+        "en": "I can't stop! It's weirdly therapeutic, except I'm starting to think one piece is missing.",
+        "id": "Nggak bisa berenti! Anehnya bikin tenang banget, cuma aku mulai curiga ada satu kepingan yang hilang nih."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh no, that's the worst feeling. Check under the couch before you lose your mind!",
+        "id": "Wah jangan sampai, itu perasaan paling ngeselin sih. Cek kolong sofa dulu sebelum stres!"
+      }
+    ],
+    "keyPhrase": "weirdly therapeutic",
+    "keyMeaningId": "anehnya terasa menenangkan / bikin rileks"
+  },
+  {
+    "id": "quick-13-45",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Picking up crocheting so you have something to do with your hands while watching TV",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Hold on, are you crocheting a beanie right now?",
+        "id": "Bentar, kamu lagi ngerajut kupluk sekarang?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, I wanted a hobby that keeps my hands busy so I stop doomscrolling at night.",
+        "id": "Iya, aku lagi nyari hobi biar tanganku ada kerjaan dan nggak scrolling berita buruk mulu tiap malam."
+      },
+      {
+        "speaker": "A",
+        "en": "That's actually genius. Plus you get free hats out of it!",
+        "id": "Jenius banget sih itu. Mana ujung-ujungnya dapet topi gratis pula!"
+      }
+    ],
+    "keyPhrase": "doomscrolling",
+    "keyMeaningId": "terus-terusan scrolling berita atau konten negatif di HP"
+  },
+  {
+    "id": "quick-13-46",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Bumping into a friend at a weekend flea market",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Fancy seeing you here! Hunting for anything specific today?",
+        "id": "Nggak nyangka ketemu kamu di sini! Lagi nyari barang tertentu hari ini?"
+      },
+      {
+        "speaker": "B",
+        "en": "Not really, just wandering around looking for cool vintage mugs or prints.",
+        "id": "Nggak juga sih, cuma jalan-jalan santai aja nyari gelas antik atau poster yang keren."
+      },
+      {
+        "speaker": "A",
+        "en": "Same, half the fun is stumbling on stuff you didn't know you needed.",
+        "id": "Sama, asyiknya tuh pas nggak sengaja nemu barang yang tadinya nggak kepikiran bakal butuh."
+      }
+    ],
+    "keyPhrase": "stumbling on [something]",
+    "keyMeaningId": "nggak sengaja menemukan [sesuatu]"
+  },
+  {
+    "id": "quick-13-47",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Asking for a podcast recommendation before a long drive",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "I'm driving up to see my parents later. Got a good podcast for the road?",
+        "id": "Nanti aku mau nyetir ke rumah orang tua. Ada rekomendasi podcast yang seru buat di jalan nggak?"
+      },
+      {
+        "speaker": "B",
+        "en": "Check out that comedy history show I mentioned. The hosts bounce off each other so well.",
+        "id": "Dengerin deh acara sejarah komedi yang pernah kuceritain. Pembawa acaranya klop banget pas ngobrol."
+      },
+      {
+        "speaker": "A",
+        "en": "Nice, downloading a few episodes now before I hit a dead zone.",
+        "id": "Sip, aku unduh beberapa episode sekarang sebelum masuk area susah sinyal."
+      }
+    ],
+    "keyPhrase": "bounce off each other",
+    "keyMeaningId": "saling nyambung dan nimpalin obrolan dengan asyik"
+  },
+  {
+    "id": "quick-13-48",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Laughing about a weekend cooking project that took way too long",
+    "level": "Expressive",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "So how'd the homemade ramen turn out? Worth the hype?",
+        "id": "Jadi gimana hasil ramen buatan sendirinya? Sesuai ekspektasi nggak?"
+      },
+      {
+        "speaker": "B",
+        "en": "Tasted amazing, not gonna lie—but it took four hours and trashed my whole kitchen.",
+        "id": "Rasanya enak banget, nggak bohong—tapi bikinnya empat jam dan dapurku langsung kayak kapal pecah."
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, classic weekend chef trap. Next time we're just ordering takeout.",
+        "id": "Haha, jebakan klasik koki akhir pekan tuh. Lain kali kita pesan antar aja."
+      }
+    ],
+    "keyPhrase": "trashed my whole kitchen",
+    "keyMeaningId": "bikin seluruh dapur berantakan parah"
+  },
+  {
+    "id": "quick-13-49",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Relaxing with a sketchbook and watercolors at a neighborhood park",
+    "level": "Everyday",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Ooh, I didn't know you painted! That skyline sketch looks awesome.",
+        "id": "Wah, nggak tahu kalau kamu bisa ngelukis! Sketsa pemandangan kotanya keren banget."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks! Honestly, I'm still figuring it out, just nice to get off screens for an hour.",
+        "id": "Makasih! Jujur masih belajar-belajar sih, cuma enak aja bisa lepas dari layar HP sejam."
+      },
+      {
+        "speaker": "A",
+        "en": "For real, we all need an offline hobby like that.",
+        "id": "Bener banget, kita semua emang butuh hobi tanpa gawai kayak gitu."
+      }
+    ],
+    "keyPhrase": "get off screens",
+    "keyMeaningId": "lepas sebentar dari layar HP atau laptop"
+  },
+  {
+    "id": "quick-13-50",
+    "category": "Movies, Shows, Music & Hobbies",
+    "situation": "Checking in with a friend about their ideal lazy Sunday routine",
+    "level": "Casual",
+    "turns": [
+      {
+        "speaker": "A",
+        "en": "Any big plans for Sunday, or are you keeping it low-key?",
+        "id": "Ada rencana besar buat hari Minggu, atau mau santai-santai aja?"
+      },
+      {
+        "speaker": "B",
+        "en": "Zero plans. Just good coffee, a vinyl spinning, and curling up with my book.",
+        "id": "Nggak ada rencana sama sekali. Cuma ngopi enak, muter piringan hitam, terus santai baca buku."
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, that sounds like absolute heaven. Enjoy every second!",
+        "id": "Jujur, kedengerannya kayak surga banget sih. Nikmatin tiap detiknya ya!"
+      }
+    ],
+    "keyPhrase": "curling up with [a book]",
+    "keyMeaningId": "duduk/rebahan nyaman sambil baca [buku]"
+  }
+]

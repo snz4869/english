@@ -1,0 +1,1616 @@
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import {
+  ArrowLeft,
+  CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
+  Eye,
+  EyeOff,
+  Headphones,
+  Info,
+  MessageCircle,
+  Mic,
+  Play,
+  Plus,
+  Repeat,
+  Search,
+  Sparkles,
+  Square,
+  Users,
+  Volume2,
+  Zap,
+} from 'lucide-react';
+import { HighlightText } from '../components/HighlightText';
+import { VoiceRecorder } from '../components/VoiceRecorder';
+import { useApp } from '../context/AppContext';
+import {
+  estimateShadowPauseMs,
+  evaluateSpokenLine,
+  isSpeechRecognitionSupported,
+  speakText,
+  startSpeechCheck,
+  stopSpeaking,
+  type SpeechEvaluation,
+} from '../lib/speech';
+import type { Conversation, Level, QuickExchange } from '../types/content';
+
+interface ConversationsPageProps {
+  conversations: Conversation[];
+  quickExchanges: QuickExchange[];
+  initialId?: string;
+  initialSubTab?: 'full' | 'quick';
+}
+
+type DisplayMode = 'both' | 'blur-id' | 'hide-en';
+type PlayMode = 'idle' | 'listen' | 'shadow' | 'roleplay';
+
+const FULL_PAGE_SIZE = 18;
+const QUICK_PAGE_SIZE = 20;
+
+export const ConversationsPage: React.FC<ConversationsPageProps> = ({
+  conversations,
+  quickExchanges,
+  initialId,
+  initialSubTab,
+}) => {
+  const {
+    progress,
+    toggleConversationDone,
+    toggleQuickExchangeDone,
+    incrementShadowing,
+    addXp,
+    addSrsCard,
+    isCardInDeck,
+  } = useApp();
+
+  const [subTab, setSubTab] = useState<'full' | 'quick'>(initialSubTab ?? 'full');
+  const [selectedId, setSelectedId] = useState<string | null>(initialId ?? null);
+  const [search, setSearch] = useState('');
+  const [category, setCategory] = useState('All');
+  const [levelFilter, setLevelFilter] = useState<'All' | Level>('All');
+  const [fullPage, setFullPage] = useState(1);
+
+  // Quick exchanges state
+  const [quickSearch, setQuickSearch] = useState('');
+  const [quickCat, setQuickCat] = useState('All');
+  const [quickLevel, setQuickLevel] = useState<'All' | Level>('All');
+  const [quickPage, setQuickPage] = useState(1);
+  const [quickDisplay, setQuickDisplay] = useState<DisplayMode>('both');
+  const [quickRevealed, setQuickRevealed] = useState<Record<string, boolean>>({});
+  const [activeQuickId, setActiveQuickId] = useState<string | null>(null);
+  const [activeQuickTurn, setActiveQuickTurn] = useState<number | null>(null);
+  const [quickCruiseActive, setQuickCruiseActive] = useState(false);
+  const [quickShadowGap, setQuickShadowGap] = useState(false);
+
+  // Studio controls (Full Dialogues)
+  const [displayMode, setDisplayMode] = useState<DisplayMode>(
+    progress.preferences.defaultDisplayMode
+  );
+  const [revealedLines, setRevealedLines] = useState<Record<number, boolean>>({});
+  const [speed, setSpeed] = useState(progress.preferences.speechRate);
+  const [playMode, setPlayMode] = useState<PlayMode>('idle');
+  const [roleplayUserSpeaker, setRoleplayUserSpeaker] = useState<'A' | 'B'>('B');
+  const [activeLineIdx, setActiveLineIdx] = useState<number | null>(null);
+  const [shadowState, setShadowState] = useState<{
+    phase: 'listening' | 'repeating';
+    progressPct: number;
+  } | null>(null);
+  const [showRecorder, setShowRecorder] = useState(false);
+
+  // Per-line ELSA-style speech recognition check
+  const [micLineIdx, setMicLineIdx] = useState<number | null>(null);
+  const [micTranscript, setMicTranscript] = useState('');
+  const [micEval, setMicEval] = useState<SpeechEvaluation | null>(null);
+  const stopMicRef = useRef<(() => void) | null>(null);
+
+  const playRunRef = useRef(0);
+  const lineRefs = useRef<(HTMLDivElement | null)[]>([]);
+
+  useEffect(() => {
+    if (initialId) {
+      setSubTab('full');
+      setSelectedId(initialId);
+    }
+  }, [initialId]);
+
+  useEffect(() => {
+    if (initialSubTab) setSubTab(initialSubTab);
+  }, [initialSubTab]);
+
+  useEffect(() => {
+    return () => {
+      playRunRef.current += 1;
+      stopSpeaking();
+      stopMicRef.current?.();
+    };
+  }, [selectedId, subTab]);
+
+  const categories = useMemo(
+    () => ['All', ...Array.from(new Set(conversations.map((c) => c.category)))],
+    [conversations]
+  );
+
+  const filtered = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    return conversations.filter((c) => {
+      if (category !== 'All' && c.category !== category) return false;
+      if (levelFilter !== 'All' && c.level !== levelFilter) return false;
+      if (!q) return true;
+      return (
+        c.title.toLowerCase().includes(q) ||
+        c.subtitle.toLowerCase().includes(q) ||
+        c.category.toLowerCase().includes(q) ||
+        c.keyChunks.some(
+          (k) =>
+            k.phrase.toLowerCase().includes(q) ||
+            k.meaningId.toLowerCase().includes(q)
+        )
+      );
+    });
+  }, [conversations, search, category, levelFilter]);
+
+  const fullTotalPages = Math.max(1, Math.ceil(filtered.length / FULL_PAGE_SIZE));
+  const safeFullPage = Math.min(fullPage, fullTotalPages);
+  const fullPageItems = filtered.slice(
+    (safeFullPage - 1) * FULL_PAGE_SIZE,
+    safeFullPage * FULL_PAGE_SIZE
+  );
+
+  // Quick exchanges filters
+  const quickCategories = useMemo(
+    () => ['All', ...Array.from(new Set(quickExchanges.map((q) => q.category)))],
+    [quickExchanges]
+  );
+
+  const filteredQuick = useMemo(() => {
+    const q = quickSearch.trim().toLowerCase();
+    return quickExchanges.filter((item) => {
+      if (quickCat !== 'All' && item.category !== quickCat) return false;
+      if (quickLevel !== 'All' && item.level !== quickLevel) return false;
+      if (!q) return true;
+      return (
+        item.situation.toLowerCase().includes(q) ||
+        item.category.toLowerCase().includes(q) ||
+        item.keyPhrase.toLowerCase().includes(q) ||
+        item.keyMeaningId.toLowerCase().includes(q) ||
+        item.turns.some(
+          (t) => t.en.toLowerCase().includes(q) || t.id.toLowerCase().includes(q)
+        )
+      );
+    });
+  }, [quickExchanges, quickSearch, quickCat, quickLevel]);
+
+  const quickTotalPages = Math.max(1, Math.ceil(filteredQuick.length / QUICK_PAGE_SIZE));
+  const safeQuickPage = Math.min(quickPage, quickTotalPages);
+  const quickPageItems = filteredQuick.slice(
+    (safeQuickPage - 1) * QUICK_PAGE_SIZE,
+    safeQuickPage * QUICK_PAGE_SIZE
+  );
+
+  const activeConv = useMemo(
+    () => conversations.find((c) => c.id === selectedId) ?? null,
+    [conversations, selectedId]
+  );
+
+  const stopPlayback = () => {
+    playRunRef.current += 1;
+    stopSpeaking();
+    setPlayMode('idle');
+    setActiveLineIdx(null);
+    setShadowState(null);
+    setActiveQuickId(null);
+    setActiveQuickTurn(null);
+    setQuickCruiseActive(false);
+  };
+
+  const waitWithProgress = (
+    ms: number,
+    runId: number,
+    onProgress: (pct: number) => void
+  ) =>
+    new Promise<boolean>((resolve) => {
+      const start = performance.now();
+      const tick = () => {
+        if (playRunRef.current !== runId) {
+          resolve(false);
+          return;
+        }
+        const elapsed = performance.now() - start;
+        const pct = Math.min(100, (elapsed / ms) * 100);
+        onProgress(pct);
+        if (elapsed >= ms) {
+          resolve(true);
+        } else {
+          window.requestAnimationFrame(tick);
+        }
+      };
+      window.requestAnimationFrame(tick);
+    });
+
+  const speakSingleLine = async (
+    conv: Conversation,
+    lineIndex: number,
+    customRate?: number
+  ) => {
+    const line = conv.lines[lineIndex];
+    const speaker = conv.speakers.find((s) => s.id === line.speaker) ?? conv.speakers[0];
+    const voiceName =
+      line.speaker === 'A'
+        ? progress.preferences.voiceNameA || undefined
+        : progress.preferences.voiceNameB || undefined;
+    const avoidVoiceName =
+      line.speaker === 'B'
+        ? progress.preferences.voiceNameA || undefined
+        : undefined;
+
+    await speakText(line.en, {
+      rate: customRate ?? speed,
+      gender: speaker.voiceGender,
+      voiceName,
+      avoidVoiceName,
+    });
+  };
+
+  const runSequence = async (mode: 'listen' | 'shadow' | 'roleplay') => {
+    if (!activeConv) return;
+    stopPlayback();
+    const runId = ++playRunRef.current;
+    setPlayMode(mode);
+
+    for (let i = 0; i < activeConv.lines.length; i++) {
+      if (playRunRef.current !== runId) return;
+      const line = activeConv.lines[i];
+      setActiveLineIdx(i);
+      lineRefs.current[i]?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+      const isUserRoleTurn = mode === 'roleplay' && line.speaker === roleplayUserSpeaker;
+
+      if (isUserRoleTurn) {
+        setShadowState({ phase: 'repeating', progressPct: 0 });
+        const gapMs = estimateShadowPauseMs(
+          line.en,
+          speed,
+          progress.preferences.shadowPauseMultiplier * 1.25
+        );
+        const ok = await waitWithProgress(gapMs, runId, (pct) =>
+          setShadowState({ phase: 'repeating', progressPct: pct })
+        );
+        if (!ok) return;
+      } else {
+        setShadowState({ phase: 'listening', progressPct: 0 });
+        await speakSingleLine(activeConv, i);
+        if (playRunRef.current !== runId) return;
+
+        if (mode === 'shadow') {
+          const gapMs = estimateShadowPauseMs(
+            line.en,
+            speed,
+            progress.preferences.shadowPauseMultiplier
+          );
+          const ok = await waitWithProgress(gapMs, runId, (pct) =>
+            setShadowState({ phase: 'repeating', progressPct: pct })
+          );
+          if (!ok) return;
+        } else {
+          const ok = await waitWithProgress(450, runId, () => {});
+          if (!ok) return;
+        }
+      }
+    }
+
+    if (playRunRef.current === runId) {
+      if (mode === 'shadow' || mode === 'roleplay') {
+        incrementShadowing();
+      } else {
+        addXp(10);
+      }
+      setPlayMode('idle');
+      setActiveLineIdx(null);
+      setShadowState(null);
+    }
+  };
+
+  // Play a single Quick Exchange (or cruise through the current page hands-free!)
+  const playQuickExchange = async (item: QuickExchange, shadow = false) => {
+    stopPlayback();
+    const runId = ++playRunRef.current;
+    await playQuickOne(item, runId, shadow);
+    if (playRunRef.current === runId) {
+      setActiveQuickId(null);
+      setActiveQuickTurn(null);
+    }
+  };
+
+  const playQuickOne = async (
+    item: QuickExchange,
+    runId: number,
+    shadow: boolean
+  ): Promise<boolean> => {
+    setActiveQuickId(item.id);
+    for (let t = 0; t < item.turns.length; t++) {
+      if (playRunRef.current !== runId) return false;
+      const turn = item.turns[t];
+      setActiveQuickTurn(t);
+      await speakText(turn.en, {
+        rate: speed,
+        gender: turn.speaker === 'A' ? 'female' : 'male',
+        voiceName:
+          turn.speaker === 'A'
+            ? progress.preferences.voiceNameA || undefined
+            : progress.preferences.voiceNameB || undefined,
+        avoidVoiceName:
+          turn.speaker === 'B'
+            ? progress.preferences.voiceNameA || undefined
+            : undefined,
+      });
+      if (playRunRef.current !== runId) return false;
+      const pauseMs = shadow
+        ? estimateShadowPauseMs(turn.en, speed, progress.preferences.shadowPauseMultiplier)
+        : 380;
+      const ok = await waitWithProgress(pauseMs, runId, () => {});
+      if (!ok) return false;
+    }
+    return true;
+  };
+
+  const startQuickCruise = async () => {
+    if (quickPageItems.length === 0) return;
+    stopPlayback();
+    const runId = ++playRunRef.current;
+    setQuickCruiseActive(true);
+    for (const item of quickPageItems) {
+      if (playRunRef.current !== runId) return;
+      const ok = await playQuickOne(item, runId, quickShadowGap);
+      if (!ok) return;
+      const gapOk = await waitWithProgress(850, runId, () => {});
+      if (!gapOk) return;
+    }
+    if (playRunRef.current === runId) {
+      addXp(15);
+      setQuickCruiseActive(false);
+      setActiveQuickId(null);
+      setActiveQuickTurn(null);
+    }
+  };
+
+  const toggleLineMic = (idx: number, targetText: string) => {
+    if (micLineIdx === idx) {
+      stopMicRef.current?.();
+      stopMicRef.current = null;
+      setMicLineIdx(null);
+      return;
+    }
+    stopPlayback();
+    stopMicRef.current?.();
+    setMicLineIdx(idx);
+    setMicTranscript('');
+    setMicEval(null);
+
+    const stopFn = startSpeechCheck(
+      (transcript) => {
+        setMicTranscript(transcript);
+        setMicEval(evaluateSpokenLine(targetText, transcript));
+      },
+      () => {
+        stopMicRef.current = null;
+      },
+      () => {
+        setMicLineIdx(null);
+      }
+    );
+    stopMicRef.current = stopFn;
+  };
+
+  // Detailed Full Dialogue Studio View
+  if (activeConv) {
+    const isDone = progress.completedConversations.includes(activeConv.id);
+    const speakerMap = {
+      A: activeConv.speakers.find((s) => s.id === 'A') ?? activeConv.speakers[0],
+      B: activeConv.speakers.find((s) => s.id === 'B') ?? activeConv.speakers[1],
+    };
+
+    return (
+      <div className="space-y-6">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <button
+            type="button"
+            onClick={() => {
+              stopPlayback();
+              setSelectedId(null);
+              setRevealedLines({});
+            }}
+            className="inline-flex items-center gap-2 text-sm font-semibold cursor-pointer hover:opacity-75"
+            style={{ color: 'var(--text-secondary)' }}
+          >
+            <ArrowLeft className="h-4 w-4" /> Back to Conversations
+          </button>
+
+          <button
+            type="button"
+            onClick={() => toggleConversationDone(activeConv.id)}
+            className="inline-flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-semibold cursor-pointer transition-colors"
+            style={{
+              backgroundColor: isDone ? 'var(--accent)' : 'var(--bg-subtle)',
+              color: isDone ? '#ffffff' : 'var(--text-primary)',
+            }}
+          >
+            <CheckCircle2 className="h-4 w-4" />
+            {isDone ? 'Completed (+25 XP)' : 'Mark as Practiced (+25 XP)'}
+          </button>
+        </div>
+
+        {/* Header Card */}
+        <div className="surface-card rounded-2xl p-5 sm:p-6 space-y-4">
+          <div className="flex flex-wrap items-center gap-2">
+            <span
+              className="text-xs font-semibold px-2.5 py-0.5 rounded-full"
+              style={{ backgroundColor: 'var(--bg-accent-soft)', color: 'var(--accent)' }}
+            >
+              {activeConv.category}
+            </span>
+            <span
+              className="text-xs font-semibold px-2.5 py-0.5 rounded-full"
+              style={{ backgroundColor: 'var(--bg-amber-soft)', color: 'var(--amber)' }}
+            >
+              {activeConv.level}
+            </span>
+            <span className="text-xs" style={{ color: 'var(--text-muted)' }}>
+              {activeConv.lines.length} lines • ~{activeConv.durationMin} min
+            </span>
+          </div>
+
+          <div>
+            <h1 className="text-xl sm:text-2xl font-extrabold">{activeConv.title}</h1>
+            <p className="text-sm mt-1" style={{ color: 'var(--text-secondary)' }}>
+              {activeConv.subtitle}
+            </p>
+            <p className="text-xs mt-2 italic" style={{ color: 'var(--text-muted)' }}>
+              Setting: {activeConv.setting}
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-3 pt-1">
+            {activeConv.speakers.map((sp) => (
+              <div
+                key={sp.id}
+                className="inline-flex items-center gap-2 rounded-xl px-3 py-1.5 text-xs"
+                style={{ backgroundColor: 'var(--bg-subtle)' }}
+              >
+                <span
+                  className="h-5 w-5 rounded-full flex items-center justify-center font-bold text-[11px] text-white"
+                  style={{
+                    backgroundColor: sp.id === 'A' ? 'var(--accent)' : 'var(--amber-bright)',
+                  }}
+                >
+                  {sp.id}
+                </span>
+                <span className="font-bold">{sp.name}</span>
+                <span style={{ color: 'var(--text-muted)' }}>({sp.role})</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Sticky Practice Toolbar */}
+        <div className="surface-card rounded-2xl p-4 sticky top-16 z-20 space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex flex-wrap items-center gap-2">
+              {playMode === 'idle' ? (
+                <>
+                  <button
+                    type="button"
+                    onClick={() => void runSequence('listen')}
+                    className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold text-white cursor-pointer"
+                    style={{ backgroundColor: 'var(--accent)' }}
+                  >
+                    <Play className="h-3.5 w-3.5 fill-current" /> Listen All
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => void runSequence('shadow')}
+                    className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold text-white cursor-pointer"
+                    style={{ backgroundColor: 'var(--amber-bright)' }}
+                    title="Plays each line, then pauses so you repeat aloud"
+                  >
+                    <Repeat className="h-3.5 w-3.5" /> Shadowing Mode
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => void runSequence('roleplay')}
+                    className="inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-bold cursor-pointer"
+                    style={{
+                      backgroundColor: 'var(--bg-subtle)',
+                      borderColor: 'var(--border-strong)',
+                    }}
+                  >
+                    <Users className="h-3.5 w-3.5" /> Roleplay as {speakerMap[roleplayUserSpeaker].name}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setRoleplayUserSpeaker((prev) => (prev === 'A' ? 'B' : 'A'))
+                    }
+                    className="text-[11px] font-semibold px-2 py-1.5 rounded-lg cursor-pointer hover:underline"
+                    style={{ color: 'var(--text-muted)' }}
+                  >
+                    Swap Role (A/B)
+                  </button>
+                </>
+              ) : (
+                <button
+                  type="button"
+                  onClick={stopPlayback}
+                  className="inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold text-white cursor-pointer"
+                  style={{ backgroundColor: 'var(--rose)' }}
+                >
+                  <Square className="h-3.5 w-3.5 fill-current" /> Stop ({playMode})
+                </button>
+              )}
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2">
+              <div
+                className="inline-flex rounded-xl p-0.5 text-xs"
+                style={{ backgroundColor: 'var(--bg-subtle)' }}
+              >
+                {[0.78, 0.94, 1.08].map((r) => (
+                  <button
+                    key={r}
+                    type="button"
+                    onClick={() => setSpeed(r)}
+                    className="px-2 py-1 rounded-lg font-mono font-semibold cursor-pointer"
+                    style={{
+                      backgroundColor: speed === r ? 'var(--bg-surface)' : 'transparent',
+                      color: speed === r ? 'var(--accent)' : 'var(--text-muted)',
+                    }}
+                  >
+                    {r === 0.78 ? 'Slow' : r === 0.94 ? 'Natural' : 'Fast'}
+                  </button>
+                ))}
+              </div>
+
+              <div
+                className="inline-flex rounded-xl p-0.5 text-xs"
+                style={{ backgroundColor: 'var(--bg-subtle)' }}
+              >
+                {(
+                  [
+                    ['both', 'EN + ID'],
+                    ['blur-id', 'Blur ID'],
+                    ['hide-en', 'Speak from ID'],
+                  ] as const
+                ).map(([modeKey, label]) => (
+                  <button
+                    key={modeKey}
+                    type="button"
+                    onClick={() => {
+                      setDisplayMode(modeKey);
+                      setRevealedLines({});
+                    }}
+                    className="px-2.5 py-1 rounded-lg font-semibold cursor-pointer"
+                    style={{
+                      backgroundColor:
+                        displayMode === modeKey ? 'var(--bg-surface)' : 'transparent',
+                      color:
+                        displayMode === modeKey ? 'var(--accent)' : 'var(--text-muted)',
+                    }}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setShowRecorder((v) => !v)}
+                className="inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-xs font-semibold cursor-pointer"
+                style={{
+                  backgroundColor: showRecorder ? 'var(--bg-amber-soft)' : 'transparent',
+                  borderColor: 'var(--border-subtle)',
+                  color: showRecorder ? 'var(--amber)' : 'var(--text-secondary)',
+                }}
+              >
+                <Mic className="h-3.5 w-3.5" /> Recorder
+              </button>
+            </div>
+          </div>
+
+          {shadowState && activeLineIdx !== null && (
+            <div className="space-y-1.5 pt-1">
+              <div className="flex items-center justify-between text-xs font-semibold">
+                <span
+                  style={{
+                    color:
+                      shadowState.phase === 'repeating'
+                        ? 'var(--amber)'
+                        : 'var(--accent)',
+                  }}
+                >
+                  {shadowState.phase === 'repeating'
+                    ? playMode === 'roleplay'
+                      ? `Your turn! Speak line #${activeLineIdx + 1} aloud...`
+                      : `Repeat line #${activeLineIdx + 1} aloud now!`
+                    : `Listening to line #${activeLineIdx + 1}...`}
+                </span>
+                <span style={{ color: 'var(--text-muted)' }}>
+                  Line {activeLineIdx + 1} / {activeConv.lines.length}
+                </span>
+              </div>
+              {shadowState.phase === 'repeating' && (
+                <div
+                  className="h-2 w-full rounded-full overflow-hidden"
+                  style={{ backgroundColor: 'var(--bg-subtle)' }}
+                >
+                  <div
+                    className="h-full transition-all duration-75 rounded-full"
+                    style={{
+                      width: `${shadowState.progressPct}%`,
+                      backgroundColor: 'var(--amber-bright)',
+                    }}
+                  />
+                </div>
+              )}
+            </div>
+          )}
+
+          {showRecorder && <VoiceRecorder compact />}
+        </div>
+
+        {/* Dialogue Lines */}
+        <div className="space-y-3">
+          {activeConv.lines.map((line, idx) => {
+            const sp = speakerMap[line.speaker];
+            const isActive = activeLineIdx === idx;
+            const isRevealed = Boolean(revealedLines[idx]);
+            const cardId = `conv:${activeConv.id}:${idx}`;
+            const inDeck = isCardInDeck(cardId);
+            const isRoleUser =
+              playMode === 'roleplay' && line.speaker === roleplayUserSpeaker;
+
+            return (
+              <div
+                key={idx}
+                ref={(el) => {
+                  lineRefs.current[idx] = el;
+                }}
+                className="surface-card rounded-2xl p-4 sm:p-5 transition-all"
+                style={{
+                  borderColor: isActive
+                    ? isRoleUser
+                      ? 'var(--amber-bright)'
+                      : 'var(--accent)'
+                    : 'var(--border-subtle)',
+                  boxShadow: isActive
+                    ? '0 0 0 2px rgba(15, 118, 110, 0.22)'
+                    : undefined,
+                }}
+              >
+                <div className="flex items-start justify-between gap-3">
+                  <div className="flex items-center gap-2">
+                    <span
+                      className="h-6 w-6 rounded-full flex items-center justify-center text-xs font-bold text-white shrink-0"
+                      style={{
+                        backgroundColor:
+                          line.speaker === 'A' ? 'var(--accent)' : 'var(--amber-bright)',
+                      }}
+                    >
+                      {line.speaker}
+                    </span>
+                    <span className="text-xs font-bold">{sp.name}</span>
+                    {isRoleUser && (
+                      <span
+                        className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full"
+                        style={{
+                          backgroundColor: 'var(--bg-amber-soft)',
+                          color: 'var(--amber)',
+                        }}
+                      >
+                        Your Line
+                      </span>
+                    )}
+                  </div>
+
+                  <div className="flex items-center gap-1">
+                    <button
+                      type="button"
+                      onClick={() => void speakSingleLine(activeConv, idx)}
+                      className="p-1.5 rounded-lg cursor-pointer hover:opacity-80"
+                      style={{
+                        backgroundColor: 'var(--bg-accent-soft)',
+                        color: 'var(--accent)',
+                      }}
+                      title="Play line"
+                    >
+                      <Volume2 className="h-4 w-4" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => void speakSingleLine(activeConv, idx, 0.74)}
+                      className="px-2 py-1 rounded-lg text-[11px] font-mono font-semibold cursor-pointer hover:opacity-80"
+                      style={{
+                        backgroundColor: 'var(--bg-subtle)',
+                        color: 'var(--text-secondary)',
+                      }}
+                      title="Play slowly (0.74x)"
+                    >
+                      0.7x
+                    </button>
+                    {isSpeechRecognitionSupported() && (
+                      <button
+                        type="button"
+                        onClick={() => toggleLineMic(idx, line.en)}
+                        className="p-1.5 rounded-lg cursor-pointer"
+                        style={{
+                          backgroundColor:
+                            micLineIdx === idx ? 'var(--rose)' : 'var(--bg-subtle)',
+                          color: micLineIdx === idx ? '#fff' : 'var(--text-secondary)',
+                        }}
+                        title="ELSA-style word-by-word speaking check"
+                      >
+                        <Mic className="h-4 w-4" />
+                      </button>
+                    )}
+                    <button
+                      type="button"
+                      disabled={inDeck}
+                      onClick={() =>
+                        addSrsCard({
+                          id: cardId,
+                          en: line.en,
+                          idText: line.id,
+                          note: line.note,
+                          source: 'conversation',
+                        })
+                      }
+                      className="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-semibold cursor-pointer disabled:opacity-50"
+                      style={{
+                        backgroundColor: 'var(--bg-subtle)',
+                        color: 'var(--accent)',
+                      }}
+                    >
+                      {inDeck ? (
+                        <CheckCircle2 className="h-3.5 w-3.5" />
+                      ) : (
+                        <Plus className="h-3.5 w-3.5" />
+                      )}
+                      Deck
+                    </button>
+                  </div>
+                </div>
+
+                <div className="mt-3 space-y-2">
+                  {displayMode === 'hide-en' && !isRevealed ? (
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setRevealedLines((prev) => ({ ...prev, [idx]: true }))
+                      }
+                      className="inline-flex items-center gap-2 rounded-xl border border-dashed px-3.5 py-2 text-xs font-semibold cursor-pointer"
+                      style={{
+                        borderColor: 'var(--border-strong)',
+                        color: 'var(--accent)',
+                      }}
+                    >
+                      <Eye className="h-3.5 w-3.5" /> Say it in English first — tap to reveal
+                    </button>
+                  ) : (
+                    <div className="text-base sm:text-[17px] font-medium leading-relaxed">
+                      <HighlightText
+                        text={line.en}
+                        highlights={line.chunks}
+                        speechRate={speed}
+                      />
+                    </div>
+                  )}
+
+                  <div
+                    onClick={() =>
+                      setRevealedLines((prev) => ({ ...prev, [idx]: !prev[idx] }))
+                    }
+                    className={`text-sm leading-relaxed ${
+                      displayMode === 'blur-id' && !isRevealed
+                        ? 'blur-reveal'
+                        : ''
+                    }`}
+                    style={{ color: 'var(--text-secondary)' }}
+                  >
+                    {line.id}
+                  </div>
+
+                  {line.note && (
+                    <div
+                      className="flex items-start gap-2 rounded-xl px-3 py-2 text-xs mt-2"
+                      style={{
+                        backgroundColor: 'var(--bg-subtle)',
+                        color: 'var(--text-secondary)',
+                      }}
+                    >
+                      <Info
+                        className="h-3.5 w-3.5 shrink-0 mt-0.5"
+                        style={{ color: 'var(--accent)' }}
+                      />
+                      <span>{line.note}</span>
+                    </div>
+                  )}
+
+                  {/* ELSA-style Word-by-Word Pronunciation Feedback */}
+                  {micLineIdx === idx && (
+                    <div
+                      className="rounded-xl p-3.5 text-xs space-y-2 mt-2"
+                      style={{
+                        backgroundColor: 'var(--bg-accent-soft)',
+                        border: '1px solid var(--border-subtle)',
+                      }}
+                    >
+                      <div className="flex items-center justify-between font-bold">
+                        <span style={{ color: 'var(--accent)' }}>
+                          {micTranscript
+                            ? 'Word-by-Word Clarity Check:'
+                            : 'Listening... speak the English line clearly!'}
+                        </span>
+                        {micEval && (
+                          <span
+                            className="font-mono px-2 py-0.5 rounded-full text-white"
+                            style={{
+                              backgroundColor:
+                                micEval.score >= 80
+                                  ? '#059669'
+                                  : micEval.score >= 55
+                                  ? '#d97706'
+                                  : '#be123c',
+                            }}
+                          >
+                            {micEval.score}% clarity
+                          </span>
+                        )}
+                      </div>
+                      {micEval && (
+                        <div className="flex flex-wrap gap-1">
+                          {micEval.words.map((w, wi) => (
+                            <span
+                              key={wi}
+                              className="px-1.5 py-0.5 rounded font-semibold"
+                              style={{
+                                backgroundColor: w.matched
+                                  ? 'rgba(16, 185, 129, 0.18)'
+                                  : 'rgba(225, 29, 72, 0.16)',
+                                color: w.matched ? '#047857' : '#be123c',
+                              }}
+                            >
+                              {w.raw}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                      {micTranscript && (
+                        <p className="italic opacity-80">
+                          Heard: &ldquo;{micTranscript}&rdquo;
+                        </p>
+                      )}
+                    </div>
+                  )}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* Key Native Chunks & Cultural Note */}
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <div className="surface-card rounded-2xl p-5 lg:col-span-2 space-y-3">
+            <h2 className="text-base font-bold flex items-center gap-2">
+              <Sparkles className="h-4 w-4" style={{ color: 'var(--amber)' }} />
+              Key Native Chunks from This Dialogue
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {activeConv.keyChunks.map((chunk, idx) => {
+                const cid = `chunk:${activeConv.id}:${idx}`;
+                const saved = isCardInDeck(cid);
+                return (
+                  <div
+                    key={idx}
+                    className="rounded-xl p-3.5 border space-y-1.5"
+                    style={{
+                      backgroundColor: 'var(--bg-subtle)',
+                      borderColor: 'var(--border-subtle)',
+                    }}
+                  >
+                    <div className="flex items-start justify-between gap-2">
+                      <span className="font-bold text-sm">{chunk.phrase}</span>
+                      <button
+                        type="button"
+                        onClick={() => void speakText(chunk.phrase, { rate: speed })}
+                        className="p-1 rounded-md cursor-pointer"
+                        style={{ color: 'var(--accent)' }}
+                      >
+                        <Volume2 className="h-3.5 w-3.5" />
+                      </button>
+                    </div>
+                    <p className="text-xs font-medium" style={{ color: 'var(--amber)' }}>
+                      {chunk.meaningId}
+                    </p>
+                    {chunk.textbookAlt && (
+                      <p className="text-[11px]" style={{ color: 'var(--text-muted)' }}>
+                        Textbook: <span className="line-through">{chunk.textbookAlt}</span>
+                      </p>
+                    )}
+                    {chunk.tip && (
+                      <p className="text-[11px]" style={{ color: 'var(--text-secondary)' }}>
+                        {chunk.tip}
+                      </p>
+                    )}
+                    <button
+                      type="button"
+                      disabled={saved}
+                      onClick={() =>
+                        addSrsCard({
+                          id: cid,
+                          en: chunk.phrase,
+                          idText: chunk.meaningId,
+                          note: chunk.tip,
+                          source: 'conversation',
+                        })
+                      }
+                      className="text-[11px] font-semibold inline-flex items-center gap-1 pt-1 cursor-pointer disabled:opacity-50"
+                      style={{ color: 'var(--accent)' }}
+                    >
+                      {saved ? 'Saved in Deck' : '+ Save to Deck'}
+                    </button>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="surface-card rounded-2xl p-5 space-y-3 h-fit">
+            <h2 className="text-base font-bold flex items-center gap-2">
+              <Headphones className="h-4 w-4" style={{ color: 'var(--accent)' }} />
+              Natural Speaking Vibe
+            </h2>
+            <p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+              {activeConv.culturalNote}
+            </p>
+            <div
+              className="rounded-xl p-3 text-xs space-y-1"
+              style={{ backgroundColor: 'var(--bg-amber-soft)', color: 'var(--amber)' }}
+            >
+              <div className="font-bold">Pro Speaking Loop (Speak Method):</div>
+              <div>1. Listen once with EN + ID</div>
+              <div>2. Shadow at Natural speed</div>
+              <div>3. Switch to &ldquo;Speak from ID&rdquo; or Roleplay!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  // Library View (Full Dialogues + 1,000 Quick Exchanges Switcher)
+  return (
+    <div className="space-y-6">
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <h1 className="text-2xl font-extrabold">
+            Natural Conversations ({(conversations.length + quickExchanges.length).toLocaleString()})
+          </h1>
+          <p className="text-sm mt-1" style={{ color: 'var(--text-secondary)' }}>
+            {conversations.length} deep multi-turn dialogues + {quickExchanges.length.toLocaleString()} rapid real-life exchanges with Indonesian translations, shadowing &amp; roleplay.
+          </p>
+        </div>
+
+        <div
+          className="inline-flex rounded-xl p-1 self-start sm:self-auto"
+          style={{ backgroundColor: 'var(--bg-subtle)' }}
+        >
+          <button
+            type="button"
+            onClick={() => setSubTab('full')}
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-bold cursor-pointer"
+            style={{
+              backgroundColor: subTab === 'full' ? 'var(--bg-surface)' : 'transparent',
+              color: subTab === 'full' ? 'var(--accent)' : 'var(--text-secondary)',
+            }}
+          >
+            <MessageCircle className="h-3.5 w-3.5" />
+            Full Dialogues ({conversations.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setSubTab('quick')}
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-bold cursor-pointer"
+            style={{
+              backgroundColor: subTab === 'quick' ? 'var(--bg-surface)' : 'transparent',
+              color: subTab === 'quick' ? 'var(--accent)' : 'var(--text-secondary)',
+            }}
+          >
+            <Zap className="h-3.5 w-3.5" />
+            Quick Dialogues ({quickExchanges.length.toLocaleString()})
+          </button>
+        </div>
+      </div>
+
+      {/* SUBTAB 1: FULL DIALOGUES */}
+      {subTab === 'full' && (
+        <>
+          <div className="surface-card rounded-2xl p-4 space-y-3">
+            <div className="flex flex-col sm:flex-row gap-3">
+              <div className="relative flex-1">
+                <Search
+                  className="h-4 w-4 absolute left-3 top-1/2 -translate-y-1/2"
+                  style={{ color: 'var(--text-muted)' }}
+                />
+                <input
+                  type="text"
+                  value={search}
+                  onChange={(e) => {
+                    setSearch(e.target.value);
+                    setFullPage(1);
+                  }}
+                  placeholder="Search topic, situation, or native phrase..."
+                  className="w-full rounded-xl border pl-9 pr-3 py-2 text-sm outline-none"
+                  style={{
+                    backgroundColor: 'var(--bg-subtle)',
+                    borderColor: 'var(--border-subtle)',
+                    color: 'var(--text-primary)',
+                  }}
+                />
+              </div>
+
+              <div className="flex items-center gap-1.5">
+                {(['All', 'Everyday', 'Casual', 'Expressive'] as const).map((lv) => (
+                  <button
+                    key={lv}
+                    type="button"
+                    onClick={() => {
+                      setLevelFilter(lv);
+                      setFullPage(1);
+                    }}
+                    className="px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer"
+                    style={{
+                      backgroundColor:
+                        levelFilter === lv ? 'var(--accent)' : 'var(--bg-subtle)',
+                      color: levelFilter === lv ? '#fff' : 'var(--text-secondary)',
+                    }}
+                  >
+                    {lv}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto pr-1">
+              {categories.map((cat) => (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => {
+                    setCategory(cat);
+                    setFullPage(1);
+                  }}
+                  className="px-3 py-1 rounded-full text-xs font-semibold cursor-pointer transition-colors"
+                  style={{
+                    backgroundColor:
+                      category === cat ? 'var(--bg-accent-soft)' : 'var(--bg-subtle)',
+                    color: category === cat ? 'var(--accent)' : 'var(--text-secondary)',
+                    border:
+                      category === cat
+                        ? '1px solid var(--accent)'
+                        : '1px solid transparent',
+                  }}
+                >
+                  {cat}
+                </button>
+              ))}
+            </div>
+
+            <div className="text-xs flex items-center justify-between" style={{ color: 'var(--text-muted)' }}>
+              <span>
+                Showing <strong>{filtered.length}</strong> dialogues (page {safeFullPage} of {fullTotalPages})
+              </span>
+              <span>
+                Practiced: <strong>{progress.completedConversations.length}</strong> / {conversations.length}
+              </span>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {fullPageItems.map((conv) => {
+              const done = progress.completedConversations.includes(conv.id);
+              return (
+                <div
+                  key={conv.id}
+                  onClick={() => setSelectedId(conv.id)}
+                  className="surface-card rounded-2xl p-5 flex flex-col justify-between gap-4 hover:-translate-y-0.5 transition-all cursor-pointer group"
+                >
+                  <div className="space-y-2.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <span
+                        className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full truncate max-w-[70%]"
+                        style={{
+                          backgroundColor: 'var(--bg-accent-soft)',
+                          color: 'var(--accent)',
+                        }}
+                      >
+                        {conv.category}
+                      </span>
+                      <div className="flex items-center gap-1.5">
+                        <span
+                          className="text-[11px] font-semibold"
+                          style={{ color: 'var(--amber)' }}
+                        >
+                          {conv.level}
+                        </span>
+                        {done && <CheckCircle2 className="h-4 w-4 text-emerald-500" />}
+                      </div>
+                    </div>
+
+                    <h3 className="text-base font-bold group-hover:underline">
+                      {conv.title}
+                    </h3>
+                    <p
+                      className="text-xs leading-relaxed line-clamp-2"
+                      style={{ color: 'var(--text-secondary)' }}
+                    >
+                      {conv.subtitle}
+                    </p>
+
+                    <div className="flex flex-wrap gap-1 pt-1">
+                      {conv.keyChunks.slice(0, 3).map((k, i) => (
+                        <span
+                          key={i}
+                          className="text-[10px] px-2 py-0.5 rounded-md font-medium"
+                          style={{
+                            backgroundColor: 'var(--bg-subtle)',
+                            color: 'var(--text-secondary)',
+                          }}
+                        >
+                          {k.phrase}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div
+                    className="flex items-center justify-between pt-3 border-t text-xs"
+                    style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-muted)' }}
+                  >
+                    <span>
+                      {conv.speakers[0].name} &amp; {conv.speakers[1].name} • {conv.lines.length} lines
+                    </span>
+                    <span className="font-semibold" style={{ color: 'var(--accent)' }}>
+                      Practice →
+                    </span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          {fullTotalPages > 1 && (
+            <div className="flex items-center justify-center gap-3 pt-2">
+              <button
+                type="button"
+                disabled={safeFullPage <= 1}
+                onClick={() => {
+                  setFullPage((p) => Math.max(1, p - 1));
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                className="inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer disabled:opacity-40"
+                style={{
+                  backgroundColor: 'var(--bg-surface)',
+                  borderColor: 'var(--border-strong)',
+                }}
+              >
+                <ChevronLeft className="h-4 w-4" /> Prev
+              </button>
+              <span className="text-xs font-mono font-semibold">
+                {safeFullPage} / {fullTotalPages}
+              </span>
+              <button
+                type="button"
+                disabled={safeFullPage >= fullTotalPages}
+                onClick={() => {
+                  setFullPage((p) => Math.min(fullTotalPages, p + 1));
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                className="inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer disabled:opacity-40"
+                style={{
+                  backgroundColor: 'var(--bg-surface)',
+                  borderColor: 'var(--border-strong)',
+                }}
+              >
+                Next <ChevronRight className="h-4 w-4" />
+              </button>
+            </div>
+          )}
+
+          {filtered.length === 0 && (
+            <div className="surface-card rounded-2xl p-10 text-center space-y-2">
+              <EyeOff className="h-6 w-6 mx-auto" style={{ color: 'var(--text-muted)' }} />
+              <p className="text-sm font-semibold">No conversations matched your filter.</p>
+            </div>
+          )}
+        </>
+      )}
+
+      {/* SUBTAB 2: 1,000+ QUICK REAL-LIFE CONVERSATIONS */}
+      {subTab === 'quick' && (
+        <>
+          <div className="surface-card rounded-2xl p-4 space-y-3">
+            <div className="flex flex-col md:flex-row gap-3">
+              <div className="relative flex-1">
+                <Search
+                  className="h-4 w-4 absolute left-3 top-1/2 -translate-y-1/2"
+                  style={{ color: 'var(--text-muted)' }}
+                />
+                <input
+                  type="text"
+                  value={quickSearch}
+                  onChange={(e) => {
+                    setQuickSearch(e.target.value);
+                    setQuickPage(1);
+                  }}
+                  placeholder="Search 1,000+ quick exchanges (English, Indonesian, or situation)..."
+                  className="w-full rounded-xl border pl-9 pr-3 py-2 text-sm outline-none"
+                  style={{
+                    backgroundColor: 'var(--bg-subtle)',
+                    borderColor: 'var(--border-subtle)',
+                    color: 'var(--text-primary)',
+                  }}
+                />
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2">
+                {!quickCruiseActive ? (
+                  <button
+                    type="button"
+                    onClick={() => void startQuickCruise()}
+                    className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold text-white cursor-pointer"
+                    style={{ backgroundColor: 'var(--accent)' }}
+                  >
+                    <Headphones className="h-3.5 w-3.5" /> Hands-Free Play Page
+                  </button>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={stopPlayback}
+                    className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold text-white cursor-pointer"
+                    style={{ backgroundColor: 'var(--rose)' }}
+                  >
+                    <Square className="h-3.5 w-3.5 fill-current" /> Stop Cruise
+                  </button>
+                )}
+
+                <label className="inline-flex items-center gap-1.5 text-xs font-semibold cursor-pointer px-2.5 py-2 rounded-xl" style={{ backgroundColor: 'var(--bg-subtle)' }}>
+                  <input
+                    type="checkbox"
+                    checked={quickShadowGap}
+                    onChange={(e) => setQuickShadowGap(e.target.checked)}
+                    className="accent-teal-600"
+                  />
+                  Shadow Pause
+                </label>
+
+                <div
+                  className="inline-flex rounded-xl p-0.5 text-xs"
+                  style={{ backgroundColor: 'var(--bg-subtle)' }}
+                >
+                  {(
+                    [
+                      ['both', 'EN + ID'],
+                      ['blur-id', 'Blur ID'],
+                      ['hide-en', 'Speak ID'],
+                    ] as const
+                  ).map(([k, lbl]) => (
+                    <button
+                      key={k}
+                      type="button"
+                      onClick={() => {
+                        setQuickDisplay(k);
+                        setQuickRevealed({});
+                      }}
+                      className="px-2 py-1 rounded-lg font-semibold cursor-pointer"
+                      style={{
+                        backgroundColor:
+                          quickDisplay === k ? 'var(--bg-surface)' : 'transparent',
+                        color: quickDisplay === k ? 'var(--accent)' : 'var(--text-muted)',
+                      }}
+                    >
+                      {lbl}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto pr-1">
+              {quickCategories.map((cat) => (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => {
+                    setQuickCat(cat);
+                    setQuickPage(1);
+                  }}
+                  className="px-3 py-1 rounded-full text-xs font-semibold cursor-pointer"
+                  style={{
+                    backgroundColor:
+                      quickCat === cat ? 'var(--bg-amber-soft)' : 'var(--bg-subtle)',
+                    color: quickCat === cat ? 'var(--amber)' : 'var(--text-secondary)',
+                    border:
+                      quickCat === cat
+                        ? '1px solid var(--amber-bright)'
+                        : '1px solid transparent',
+                  }}
+                >
+                  {cat}
+                </button>
+              ))}
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs" style={{ color: 'var(--text-muted)' }}>
+              <span>
+                Showing <strong>{filteredQuick.length.toLocaleString()}</strong> quick conversations (page {safeQuickPage} of {quickTotalPages})
+              </span>
+              <div className="flex items-center gap-1.5">
+                {(['All', 'Everyday', 'Casual', 'Expressive'] as const).map((lv) => (
+                  <button
+                    key={lv}
+                    type="button"
+                    onClick={() => {
+                      setQuickLevel(lv);
+                      setQuickPage(1);
+                    }}
+                    className="px-2 py-0.5 rounded-lg text-[11px] font-semibold cursor-pointer"
+                    style={{
+                      backgroundColor:
+                        quickLevel === lv ? 'var(--accent)' : 'var(--bg-subtle)',
+                      color: quickLevel === lv ? '#fff' : 'var(--text-secondary)',
+                    }}
+                  >
+                    {lv}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {/* Quick Exchange Cards */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            {quickPageItems.map((item) => {
+              const isPlayingCard = activeQuickId === item.id;
+              const isDone = progress.completedQuickExchanges.includes(item.id);
+              const deckId = `quick:${item.id}`;
+              const inDeck = isCardInDeck(deckId);
+              const revealed = Boolean(quickRevealed[item.id]);
+
+              return (
+                <div
+                  key={item.id}
+                  className="surface-card rounded-2xl p-4 sm:p-5 space-y-3 transition-all"
+                  style={{
+                    borderColor: isPlayingCard
+                      ? 'var(--accent)'
+                      : isDone
+                      ? 'rgba(16, 185, 129, 0.45)'
+                      : 'var(--border-subtle)',
+                    boxShadow: isPlayingCard
+                      ? '0 0 0 2px rgba(15, 118, 110, 0.22)'
+                      : undefined,
+                  }}
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="space-y-1">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span
+                          className="text-[10px] font-semibold px-2 py-0.5 rounded-full"
+                          style={{
+                            backgroundColor: 'var(--bg-accent-soft)',
+                            color: 'var(--accent)',
+                          }}
+                        >
+                          {item.category}
+                        </span>
+                        <span
+                          className="text-[10px] font-semibold"
+                          style={{ color: 'var(--amber)' }}
+                        >
+                          {item.level}
+                        </span>
+                      </div>
+                      <h3 className="text-sm font-bold leading-snug">{item.situation}</h3>
+                    </div>
+
+                    <div className="flex items-center gap-1 shrink-0">
+                      <button
+                        type="button"
+                        onClick={() => void playQuickExchange(item, false)}
+                        className="p-2 rounded-xl cursor-pointer hover:opacity-80"
+                        style={{
+                          backgroundColor: 'var(--bg-accent-soft)',
+                          color: 'var(--accent)',
+                        }}
+                        title="Play mini dialogue"
+                      >
+                        <Play className="h-3.5 w-3.5 fill-current" />
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => void playQuickExchange(item, true)}
+                        className="p-2 rounded-xl cursor-pointer hover:opacity-80"
+                        style={{
+                          backgroundColor: 'var(--bg-amber-soft)',
+                          color: 'var(--amber)',
+                        }}
+                        title="Shadow this mini dialogue (with repeat pauses)"
+                      >
+                        <Repeat className="h-3.5 w-3.5" />
+                      </button>
+                    </div>
+                  </div>
+
+                  {/* Turns */}
+                  <div className="space-y-2">
+                    {item.turns.map((turn, ti) => {
+                      const activeT = isPlayingCard && activeQuickTurn === ti;
+                      return (
+                        <div
+                          key={ti}
+                          className="rounded-xl px-3 py-2 text-xs space-y-0.5 transition-colors"
+                          style={{
+                            backgroundColor: activeT
+                              ? 'var(--bg-accent-soft)'
+                              : 'var(--bg-subtle)',
+                          }}
+                        >
+                          <div className="flex items-start gap-2">
+                            <span
+                              className="h-4 w-4 rounded-full flex items-center justify-center text-[10px] font-bold text-white shrink-0 mt-0.5"
+                              style={{
+                                backgroundColor:
+                                  turn.speaker === 'A'
+                                    ? 'var(--accent)'
+                                    : 'var(--amber-bright)',
+                              }}
+                            >
+                              {turn.speaker}
+                            </span>
+                            <div className="flex-1 space-y-0.5">
+                              {quickDisplay === 'hide-en' && !revealed ? (
+                                <button
+                                  type="button"
+                                  onClick={() =>
+                                    setQuickRevealed((prev) => ({
+                                      ...prev,
+                                      [item.id]: true,
+                                    }))
+                                  }
+                                  className="text-[11px] font-semibold underline cursor-pointer"
+                                  style={{ color: 'var(--accent)' }}
+                                >
+                                  Tap to reveal English
+                                </button>
+                              ) : (
+                                <p className="text-[13px] font-semibold leading-snug">
+                                  {turn.en}
+                                </p>
+                              )}
+                              <p
+                                onClick={() =>
+                                  setQuickRevealed((prev) => ({
+                                    ...prev,
+                                    [item.id]: !prev[item.id],
+                                  }))
+                                }
+                                className={
+                                  quickDisplay === 'blur-id' && !revealed
+                                    ? 'blur-reveal'
+                                    : ''
+                                }
+                                style={{ color: 'var(--text-secondary)' }}
+                              >
+                                {turn.id}
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+
+                  {/* Footer: Key chunk + actions */}
+                  <div
+                    className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t text-[11px]"
+                    style={{ borderColor: 'var(--border-subtle)' }}
+                  >
+                    <div className="truncate max-w-[65%]">
+                      <span className="font-bold" style={{ color: 'var(--amber)' }}>
+                        ★ {item.keyPhrase}
+                      </span>{' '}
+                      <span style={{ color: 'var(--text-muted)' }}>
+                        — {item.keyMeaningId}
+                      </span>
+                    </div>
+
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => toggleQuickExchangeDone(item.id)}
+                        className="inline-flex items-center gap-1 font-semibold cursor-pointer"
+                        style={{
+                          color: isDone ? '#059669' : 'var(--text-muted)',
+                        }}
+                      >
+                        <CheckCircle2 className="h-3.5 w-3.5" />
+                        {isDone ? 'Done' : '+5 XP'}
+                      </button>
+
+                      <button
+                        type="button"
+                        disabled={inDeck}
+                        onClick={() =>
+                          addSrsCard({
+                            id: deckId,
+                            en: item.keyPhrase,
+                            idText: item.keyMeaningId,
+                            contextEn: item.turns.map((t) => `${t.speaker}: ${t.en}`).join(' / '),
+                            contextId: item.turns.map((t) => `${t.speaker}: ${t.id}`).join(' / '),
+                            source: 'conversation',
+                          })
+                        }
+                        className="font-semibold cursor-pointer disabled:opacity-50"
+                        style={{ color: 'var(--accent)' }}
+                      >
+                        {inDeck ? 'In Deck' : '+ Deck'}
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          {quickTotalPages > 1 && (
+            <div className="flex items-center justify-center gap-3 pt-2">
+              <button
+                type="button"
+                disabled={safeQuickPage <= 1}
+                onClick={() => {
+                  stopPlayback();
+                  setQuickPage((p) => Math.max(1, p - 1));
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                className="inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer disabled:opacity-40"
+                style={{
+                  backgroundColor: 'var(--bg-surface)',
+                  borderColor: 'var(--border-strong)',
+                }}
+              >
+                <ChevronLeft className="h-4 w-4" /> Prev
+              </button>
+              <span className="text-xs font-mono font-semibold">
+                {safeQuickPage} / {quickTotalPages}
+              </span>
+              <button
+                type="button"
+                disabled={safeQuickPage >= quickTotalPages}
+                onClick={() => {
+                  stopPlayback();
+                  setQuickPage((p) => Math.min(quickTotalPages, p + 1));
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                className="inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer disabled:opacity-40"
+                style={{
+                  backgroundColor: 'var(--bg-surface)',
+                  borderColor: 'var(--border-strong)',
+                }}
+              >
+                Next <ChevronRight className="h-4 w-4" />
+              </button>
+            </div>
+          )}
+        </>
+      )}
+    </div>
+  );
+};

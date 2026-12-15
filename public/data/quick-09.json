@@ -1,0 +1,655 @@
+[
+  {
+    "id": "quick-09-01",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Checking in a bag that is slightly over the weight limit",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Ooh, looks like your suitcase is sitting at 24 kilos—two over the limit.", "id": "Wah, koper kamu 24 kilo nih—kelebihan dua kilo dari batasnya." },
+      { "speaker": "B", "en": "Ah, my bad. Lemme just pull my heavy boots out and toss 'em in my backpack.", "id": "Aduh, maaf. Bentar ya, aku keluarin sepatu botku yang berat terus masukin ke ransel aja." },
+      { "speaker": "A", "en": "No rush, go right ahead. That should put you right under.", "id": "Santai aja, silakan. Harusnya itu udah pas di bawah batas kok." }
+    ],
+    "keyPhrase": "put [someone] right under",
+    "keyMeaningId": "membuat [berat/jumlah] pas di bawah batas"
+  },
+  {
+    "id": "quick-09-02",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Asking for a window seat at the check-in counter",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey there, any chance there's still a window seat open on this flight?", "id": "Halo, kira-kira masih ada kursi dekat jendela yang kosong nggak ya di penerbangan ini?" },
+      { "speaker": "B", "en": "Let's see... yup, I've got 19A free if you don't mind being right behind the wing.", "id": "Coba cek ya... yup, ada 19A kosong kalau kamu nggak masalah duduk persis di belakang sayap." },
+      { "speaker": "A", "en": "That's totally fine by me. Appreciate it!", "id": "Nggak masalah sama sekali. Makasih banyak ya!" }
+    ],
+    "keyPhrase": "any chance [something is open/available]",
+    "keyMeaningId": "kira-kira masih ada peluang/kemungkinan [sesuatu tersedia] nggak"
+  },
+  {
+    "id": "quick-09-03",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Forgetting to take a laptop out at airport security",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, do we still have to pull laptops out here, or can they stay inside?", "id": "Eh, di sini laptop masih harus dikeluarin, atau boleh tetap di dalam tas?" },
+      { "speaker": "B", "en": "At this lane, yeah, electronics gotta come out into a separate bin.", "id": "Di jalur ini masih harus, elektronik wajib dikeluarin ke baki terpisah." },
+      { "speaker": "A", "en": "Gotcha, glad I asked before my bag went in.", "id": "Oke sip, untung nanya sebelum tasku masuk mesin." }
+    ],
+    "keyPhrase": "glad I asked",
+    "keyMeaningId": "untung tadi aku nanya"
+  },
+  {
+    "id": "quick-09-04",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Getting stopped at security over a travel-sized liquid",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Is this your gray backpack? Something liquid flagged on the screen.", "id": "Ini ransel abu-abu punya kamu? Ada cairan yang kedeteksi di layar nih." },
+      { "speaker": "B", "en": "Oh shoot, I totally forgot there's a half-full water bottle in the side pocket.", "id": "Ya ampun, lupa banget masih ada botol air setengah penuh di kantong samping." },
+      { "speaker": "A", "en": "Happens all the time. Wanna chug it or toss it?", "id": "Sering banget kejadian kok. Mau dihabisin sekarang atau dibuang aja?" },
+      { "speaker": "B", "en": "I'll just toss it—don't wanna hold up the line.", "id": "Buang aja deh, nggak enak bikin antrean ketahan." }
+    ],
+    "keyPhrase": "hold up the line",
+    "keyMeaningId": "menghambat atau memperlama antrean"
+  },
+  {
+    "id": "quick-09-05",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Double-checking the bag drop queue with another traveler",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, is this the bag drop line, or is this for folks who haven't checked in yet?", "id": "Permisi, ini antrean buat taruh bagasi aja, atau buat yang belum check-in juga?" },
+      { "speaker": "B", "en": "Just bag drop! If you've already got your boarding pass, you're in the right spot.", "id": "Khusus taruh bagasi aja! Kalau udah punya boarding pass, antreannya bener di sini." },
+      { "speaker": "A", "en": "Awesome, thanks. That line next door looks brutal.", "id": "Mantap, makasih ya. Antrean sebelah kelihatannya parah banget soalnya." }
+    ],
+    "keyPhrase": "you're in the right spot",
+    "keyMeaningId": "kamu udah di tempat/antrean yang benar"
+  },
+  {
+    "id": "quick-09-06",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Struggling with a self-check-in kiosk that won't scan a passport",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, this kiosk is refusing to read my passport for the third time.", "id": "Duh, mesin kiosk-nya nggak mau baca pasporku udah tiga kali nih." },
+      { "speaker": "B", "en": "Try flipping it face-down and pressing the spine flat against the glass.", "id": "Coba balik menghadap ke bawah terus tekan bagian tengah paspornya biar rata sama kaca." },
+      { "speaker": "A", "en": "Oh, there it goes! You're a lifesaver.", "id": "Nah, akhirnya kebaca! Penyelamat banget deh." }
+    ],
+    "keyPhrase": "there it goes",
+    "keyMeaningId": "nah, akhirnya jalan/berhasil juga"
+  },
+  {
+    "id": "quick-09-07",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Offering to help someone lift a heavy bag onto the X-ray belt",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, that carry-on looks packed to the brim. Want a hand getting it up there?", "id": "Wah, koper kabinnya kelihatan penuh sesak banget. Mau dibantu angkat ke atas?" },
+      { "speaker": "B", "en": "Oh, would you? My shoulder's been acting up all morning.", "id": "Boleh banget kalau nggak ngerepotin, bahuku lagi pegal dari pagi." },
+      { "speaker": "A", "en": "All set. Safe travels!", "id": "Sip, beres. Hati-hati di jalan ya!" }
+    ],
+    "keyPhrase": "packed to the brim",
+    "keyMeaningId": "penuh sesak sampai nggak muat lagi"
+  },
+  {
+    "id": "quick-09-08",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Checking where to pick up a gate-checked stroller",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Quick question—when we land, do we grab the stroller at the jet bridge or baggage claim?", "id": "Nanya bentar—nanti pas mendarat, stroller-nya diambil di garbarata atau di pengambilan bagasi?" },
+      { "speaker": "B", "en": "Right outside the plane door! Just hang tight by the gate for a couple minutes.", "id": "Persis di luar pintu pesawat kok! Tunggu aja sebentar di dekat pintu keluar." },
+      { "speaker": "A", "en": "Oh good, that makes life way easier.", "id": "Syukurlah, jadi jauh lebih gampang nih." }
+    ],
+    "keyPhrase": "hang tight",
+    "keyMeaningId": "tunggu sebentar / jangan ke mana-mana dulu"
+  },
+  {
+    "id": "quick-09-09",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Setting off the airport metal detector twice",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, I took my watch and belt off—how am I still beeping?!", "id": "Lho, jam sama ikat pinggang udah dilepas—kok masih bunyi juga sih?!" },
+      { "speaker": "B", "en": "Could be the metal zipper on your boots, or maybe coins in your back pocket?", "id": "Bisa jadi ritsleting besi di sepatu bot kamu, atau ada koin di kantong belakang?" },
+      { "speaker": "A", "en": "Oh my god, it's my chapstick tube wrapped in foil. Every single time!", "id": "Ya ampun, bungkus permen sama lip balm di kantong belakang. Selalu aja gini!" }
+    ],
+    "keyPhrase": "every single time",
+    "keyMeaningId": "selalu aja kejadian terus tiap kali"
+  },
+  {
+    "id": "quick-09-10",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Asking an agent about getting on an earlier standby flight",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I finished my meeting early—any shot I can hop on the 2 PM flight standby?", "id": "Halo, rapatkuku kelar lebih cepat nih—kira-kira bisa ikut standby di penerbangan jam 2 nggak ya?" },
+      { "speaker": "B", "en": "Let me check the load. Looks pretty tight right now, there are already four ahead of you.", "id": "Bentar aku cek kapasitasnya ya. Agak mepet nih sekarang, udah ada empat orang di depan kamu." },
+      { "speaker": "A", "en": "Eh, worth a shot. Put me on the list anyway if it doesn't mess up my original seat.", "id": "Yah, nggak apa-apa dicoba dulu. Masukin namaku aja asal kursi asliku nggak hilang." },
+      { "speaker": "B", "en": "You're covered—your 5 PM seat stays locked in unless you clear.", "id": "Aman kok—kursi jam 5 kamu tetap aman selama belum dapat kursi pengganti." }
+    ],
+    "keyPhrase": "worth a shot",
+    "keyMeaningId": "layak dicoba / nggak ada salahnya dicoba"
+  },
+  {
+    "id": "quick-09-11",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Asking a stranger at the boarding gate to watch your bag briefly",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry to bother you—mind keeping an eye on my bag for two minutes while I grab coffee?", "id": "Eh, maaf ganggu—boleh nitip lihatin tasku dua menit nggak? Mau beli kopi bentar." },
+      { "speaker": "B", "en": "Yeah, sure thing! Just don't take too long—they look like they're about to pre-board.", "id": "Iya, boleh banget! Jangan lama-lama ya—kelihatannya bentar lagi mau mulai boarding nih." },
+      { "speaker": "A", "en": "I'll sprint right back, thanks so much!", "id": "Aku lari bolak-balik kok, makasih banyak ya!" }
+    ],
+    "keyPhrase": "keep an eye on [something]",
+    "keyMeaningId": "mengawasi atau menjaga [sesuatu] sebentar"
+  },
+  {
+    "id": "quick-09-12",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Reacting to a sudden boarding gate change across the terminal",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Did they just say our flight moved from B4 to D22?!", "id": "Barusan mereka bilang penerbangan kita pindah dari B4 ke D22 ya?!" },
+      { "speaker": "B", "en": "Yup, just popped up on the app. That's like a fifteen-minute trek from here.", "id": "Iya tuh, baru muncul di aplikasi. Jalan ke sana bisa lima belas menit sendiri dari sini." },
+      { "speaker": "A", "en": "Great, guess we're getting our steps in today. Let's roll!", "id": "Mantap, sekalian olahraga jalan kaki hari ini. Yuk cabut!" }
+    ],
+    "keyPhrase": "get [one's] steps in",
+    "keyMeaningId": "sekalian jalan kaki banyak / nambah jumlah langkah"
+  },
+  {
+    "id": "quick-09-13",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Finding out your flight is delayed by two hours",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "No way... pushed back another two hours because of incoming weather?", "id": "Nggak mungkin... diundur dua jam lagi gara-gara cuaca di rute kedatangan?" },
+      { "speaker": "B", "en": "Ugh, I knew it was coming when the plane still wasn't at the gate.", "id": "Duh, udah feeling sih pas lihat pesawatnya belum parkir juga di gate." },
+      { "speaker": "A", "en": "Well, silver lining—at least now I can actually sit down and eat real food.", "id": "Ya sudahlah, sisi positifnya—minimal sekarang bisa duduk santai sambil makan beneran." }
+    ],
+    "keyPhrase": "silver lining",
+    "keyMeaningId": "sisi positif atau hikmah di balik kejadian buruk"
+  },
+  {
+    "id": "quick-09-14",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Checking what boarding group is currently lining up",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, did they call Group 3 yet, or is this still Group 2?", "id": "Eh, Grup 3 udah dipanggil belum ya, atau ini masih antrean Grup 2?" },
+      { "speaker": "B", "en": "Still Group 2—they're moving kinda slow today.", "id": "Masih Grup 2 kok—hari ini geraknya agak lambat memang." },
+      { "speaker": "A", "en": "Cool, I'll hang back and wait till they actually call us.", "id": "Oke deh, aku nunggu di belakang aja sampai beneran dipanggil." }
+    ],
+    "keyPhrase": "hang back",
+    "keyMeaningId": "tetap menunggu di belakang / nggak ikut maju dulu"
+  },
+  {
+    "id": "quick-09-15",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Politely asking a passenger to swap seats on the plane",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, totally fine if not, but would you be open to swapping for 14C? My partner's right next to you.", "id": "Halo, nggak apa-apa banget kalau nggak mau, tapi mau tukar sama 14C nggak? Pasanganku duduk persis di sebelahmu." },
+      { "speaker": "B", "en": "Wait, is 14C an aisle seat too? If it's aisle-for-aisle, yeah, I don't mind at all.", "id": "Eh, 14C kursi lorong juga nggak? Kalau sama-sama di lorong, ayo aja, aku nggak masalah." },
+      { "speaker": "A", "en": "Yup, exact same row, just across the aisle. Seriously, thank you!", "id": "Iya, barisnya persis sama, cuma seberang lorong aja. Makasih banget ya!" }
+    ],
+    "keyPhrase": "totally fine if not",
+    "keyMeaningId": "nggak masalah banget kok kalau nggak bisa/nggak mau"
+  },
+  {
+    "id": "quick-09-16",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Struggling to find overhead bin space while boarding",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Is there any room left up there, or is this bin completely maxed out?", "id": "Di atas masih ada sisa tempat nggak, atau udah penuh mentok?" },
+      { "speaker": "B", "en": "Wait—if I turn my duffel sideways, your roller bag should slide right in.", "id": "Bentar—kalau tas jinjingku aku putar menyamping, kopermu harusnya bisa masuk pas tuh." },
+      { "speaker": "A", "en": "Oh nice, fits like a glove. Thanks!", "id": "Wah mantap, masuknya pas banget. Makasih ya!" }
+    ],
+    "keyPhrase": "fit like a glove",
+    "keyMeaningId": "muat atau pas banget ukurannya"
+  },
+  {
+    "id": "quick-09-17",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Asking a flight attendant for a blanket in a freezing cabin",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, do you guys happen to have any extra blankets? It's freezing back here.", "id": "Permisi, masih ada selimut cadangan nggak ya? Di belakang sini dingin banget." },
+      { "speaker": "B", "en": "I know, right? Let me go check the galley—I'll bring one right over if we've got spares.", "id": "Iya kan? Bentar aku cek ke dapur pesawat ya—aku ambilin kalau masih ada stok." },
+      { "speaker": "A", "en": "Awesome, and maybe a hot tea whenever you do the drink cart!", "id": "Makasih banyak, sekalian teh hangat nanti kalau udah bagiin minuman!" }
+    ],
+    "keyPhrase": "do you guys happen to have [something]",
+    "keyMeaningId": "kebetulan ada [sesuatu] nggak ya"
+  },
+  {
+    "id": "quick-09-18",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Realizing you sat in the wrong row on the plane",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Uh, hi—sorry, I think I'm in 22F? Wait, let me double-check my pass.", "id": "Eh, hai—maaf, kayaknya aku duduk di 22F ya? Bentar, aku cek ulang tiketku." },
+      { "speaker": "B", "en": "Oh, you're good! Actually, look up—this row is 21, I think you're one back.", "id": "Oh, santai aja! Coba lihat atas—ini baris 21, kayaknya kamu satu baris di belakang." },
+      { "speaker": "A", "en": "Oh man, I'm so sorry! Brain's completely fried from the red-eye.", "id": "Aduh, maaf banget! Otak udah nggak konek gara-gara penerbangan subuh." }
+    ],
+    "keyPhrase": "brain's completely fried",
+    "keyMeaningId": "otak lagi capek banget / susah mikir"
+  },
+  {
+    "id": "quick-09-19",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Sitting stuck on the tarmac waiting for takeoff clearance",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Didn't the pilot say ten minutes like half an hour ago?", "id": "Bukannya tadi pilot bilang sepuluh menit sekitar setengah jam yang lalu ya?" },
+      { "speaker": "B", "en": "Right? At this rate, we're gonna burn through my whole downloaded playlist before we even take off.", "id": "Iya kan? Kalau begini terus, playlist yang udah aku download keburu habis sebelum pesawatnya lepas landas." },
+      { "speaker": "A", "en": "Wait—looks like we're finally taxiing. Fingers crossed!", "id": "Eh—kayaknya akhirnya mulai jalan nih. Semoga langsung terbang!" }
+    ],
+    "keyPhrase": "at this rate",
+    "keyMeaningId": "kalau begini terus keadaannya"
+  },
+  {
+    "id": "quick-09-20",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Worrying about making a tight connecting flight",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, with this delay I've only got 25 minutes to make my connection in Denver. Do I stand a chance?", "id": "Mbak, gara-gara delay ini aku cuma punya 25 menit buat ngejar transit di Denver. Kira-kira keburu nggak ya?" },
+      { "speaker": "B", "en": "Oof, that's tight, but our gates are usually in the same concourse. Let a flight attendant know so you can slip off first.", "id": "Waduh, mepet sih, tapi gate kita biasanya masih satu gedung. Bilang ke pramugari aja biar bisa turun duluan." },
+      { "speaker": "A", "en": "Good call, I'll flag someone down right before we land.", "id": "Ide bagus, nanti aku panggil kru sebelum mendarat." }
+    ],
+    "keyPhrase": "do [I] stand a chance",
+    "keyMeaningId": "masih ada harapan atau peluang nggak sih"
+  },
+  {
+    "id": "quick-09-21",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Waiting at baggage claim when the carousel stops",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait—why did the belt just stop?! My bag hasn't come out yet.", "id": "Lho—kenapa ban berjalannya berhenti?! Koperku belum keluar sama sekali." },
+      { "speaker": "B", "en": "Ugh, same. Hang on, sometimes they dump the oversized or late carts five minutes later.", "id": "Duh, sama nih. Tunggu bentar, kadang bagasi susulan baru keluar lima menit lagi." },
+      { "speaker": "A", "en": "Hope you're right, 'cause I do not have the energy for the lost-luggage desk right now.", "id": "Semoga bener deh, soalnya aku udah nggak ada tenaga ngurusin laporan bagasi hilang." }
+    ],
+    "keyPhrase": "not have the energy for [something]",
+    "keyMeaningId": "udah nggak kuat / nggak punya tenaga buat ngadepin [sesuatu]"
+  },
+  {
+    "id": "quick-09-22",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Accidentally grabbing someone else's identical suitcase",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, hold on—I think you might've grabbed my suitcase by mistake. Mine's got a little green ribbon on the handle.", "id": "Eh, sebentar—kayaknya kamu salah ambil koperku deh. Punyaku ada pita hijau kecil di pegangannya." },
+      { "speaker": "B", "en": "Oh, shoot! You're totally right—our bags are literal twins. My bad!", "id": "Ya ampun! Bener banget—koper kita kembar persis soalnya. Maaf banget ya!" },
+      { "speaker": "A", "en": "No worries at all, happens to everyone with black luggage.", "id": "Santai aja, sering banget kejadian kalau kopernya sama-sama hitam." }
+    ],
+    "keyPhrase": "by mistake",
+    "keyMeaningId": "nggak sengaja / keliru"
+  },
+  {
+    "id": "quick-09-23",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Reporting a broken suitcase wheel at the baggage claim office",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, my bag just came off the belt missing an entire wheel—can I file a damage report here?", "id": "Permisi, koperku baru turun dari bagasi udah hilang satu rodanya—bisa bikin laporan kerusakan di sini?" },
+      { "speaker": "B", "en": "Aw man, yeah, we'll take care of that. Lemme just snap a quick photo and scan your bag tag.", "id": "Aduh, iya bisa, biar kami proses. Aku fotoin dulu ya sama scan stiker bagasinya." },
+      { "speaker": "A", "en": "Thanks—I've still got two trains to catch, so dragging it on three wheels is gonna be fun.", "id": "Makasih ya—aku masih harus naik dua kereta lagi soalnya, seru banget nih nyeret koper tiga roda." }
+    ],
+    "keyPhrase": "take care of [something]",
+    "keyMeaningId": "mengurus atau membereskan [sesuatu]"
+  },
+  {
+    "id": "quick-09-24",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Trying to find the rideshare pickup zone outside arrivals",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, where do Uber and Grab pick up? The app keeps telling me Door 4, but I only see taxis.", "id": "Permisi, titik jemput Uber sama Grab di mana ya? Di aplikasi tulisannya Pintu 4, tapi kok taksi semua." },
+      { "speaker": "B", "en": "Yeah, it's confusing—cross this crosswalk into the parking garage and follow the green signs.", "id": "Iya, emang agak membingungkan—nyebrang aja ke gedung parkir terus ikutin papan hijau." },
+      { "speaker": "A", "en": "Got it, thank you! Would've been standing here forever.", "id": "Oke paham, makasih ya! Bisa nunggu selamanya tadi kalau nggak nanya." }
+    ],
+    "keyPhrase": "would've been [doing X] forever",
+    "keyMeaningId": "tadi pasti bakal kelamaan banget [melakukan sesuatu]"
+  },
+  {
+    "id": "quick-09-25",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Borrowing a pen at customs to fill out an arrival form",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, random question—do you happen to have a spare pen I could borrow for two seconds?", "id": "Eh, maaf nanya mendadak—kebetulan bawa pulpen lebih nggak? Pinjam bentar aja." },
+      { "speaker": "B", "en": "Yeah, here ya go. Keep it if you need—I always pack like five for flights.", "id": "Ada nih, silakan. Ambil aja kalau butuh—aku emang selalu bawa lima kalau naik pesawat." },
+      { "speaker": "A", "en": "Smart move. Thanks, I'll hand it right back once I jot down my hotel address.", "id": "Pinter banget. Makasih ya, nanti langsung aku balikin habis nyatet alamat hotel." }
+    ],
+    "keyPhrase": "jot down",
+    "keyMeaningId": "mencatat cepat"
+  },
+  {
+    "id": "quick-09-26",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Learning your luggage didn't make your connecting flight",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, so my suitcase is literally still sitting in Singapore right now?", "id": "Sebentar, jadi koperku beneran masih ketinggalan di Singapura sekarang?" },
+      { "speaker": "B", "en": "Yeah, looks like it missed the transfer, I'm so sorry. It's scheduled on the next flight in tonight, and we'll courier it straight to your hotel.", "id": "Iya, kelihatannya nggak sempat keangkut pas transit, maaf banget ya. Nanti masuk penerbangan berikutnya malam ini, terus langsung kami antar ke hotel kamu." },
+      { "speaker": "A", "en": "Ugh, okay—just make sure I get a tracking link so I know I'm not wearing these jeans three days straight.", "id": "Aduh, oke deh—pastikan aku dapat link lacaknya ya biar nggak pakai celana jins ini tiga hari berturut-turut." }
+    ],
+    "keyPhrase": "miss the transfer",
+    "keyMeaningId": "tertinggal saat pemindahan bagasi antarpesawat"
+  },
+  {
+    "id": "quick-09-27",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Buying a tourist SIM card at the airport arrivals hall",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm here for a week—what's the easiest data plan you've got?", "id": "Halo, aku di sini seminggu—paket data yang paling simpel apa ya?" },
+      { "speaker": "B", "en": "Our 7-day unlimited one is 15 bucks, and if your phone takes eSIM, we can set it up in a minute.", "id": "Paket unlimited 7 hari harganya 15 dolar, kalau HP kamu support eSIM, semenit juga udah aktif." },
+      { "speaker": "A", "en": "Oh yeah, let's do the eSIM. Saves me from losing my regular SIM card.", "id": "Oh iya, pakai eSIM aja. Biar kartu asliku nggak hilang kalau dicopot." }
+    ],
+    "keyPhrase": "saves me from [doing X]",
+    "keyMeaningId": "menghindarkan aku dari kerepotan/masalah [X]"
+  },
+  {
+    "id": "quick-09-28",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Offering to split a taxi with another traveler heading downtown",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, couldn't help overhearing—are you heading into downtown too?", "id": "Eh, maaf nggak sengaja dengar—kamu juga mau ke pusat kota ya?" },
+      { "speaker": "B", "en": "Yeah, near Central Station. Why, wanna split a cab? The Uber surge right now is insane.", "id": "Iya, dekat Stasiun Pusat. Kenapa, mau patungan taksi? Tarif Uber sekarang lagi gila-gilaan sih." },
+      { "speaker": "A", "en": "Yes please! Fifty bucks each beats paying a hundred solo.", "id": "Mau banget! Mending patungan lima puluh dolar daripada bayar seratus sendirian." }
+    ],
+    "keyPhrase": "couldn't help overhearing",
+    "keyMeaningId": "maaf nggak sengaja kedengaran"
+  },
+  {
+    "id": "quick-09-29",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Asking airport staff where the city express train leaves from",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi there, quick question—is the airport express train downstairs, or out by the bus bays?", "id": "Permisi, nanya bentar—kereta ekspres bandara turun ke lantai bawah, atau keluar ke arah halte bus?" },
+      { "speaker": "B", "en": "Head straight down the escalator right behind you, and buy a ticket at the blue machines before you tap through.", "id": "Langsung turun eskalator di belakang kamu aja, terus beli tiket di mesin biru sebelum tap masuk." },
+      { "speaker": "A", "en": "Got it, appreciate the clear directions!", "id": "Oke siap, makasih petunjuknya jelas banget!" }
+    ],
+    "keyPhrase": "tap through",
+    "keyMeaningId": "tempel kartu/tiket buat lewat gerbang masuk"
+  },
+  {
+    "id": "quick-09-30",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Picking the slowest line at immigration",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "I swear, every single time I pick a line at customs, it stops moving completely.", "id": "Serius deh, tiap kali aku milih antrean imigrasi, pasti langsung macet total." },
+      { "speaker": "B", "en": "Haha, classic. Look at the lane next to us—they've cleared like ten people while we've moved three feet.", "id": "Haha, klasik banget. Lihat jalur sebelah—mereka udah lewat sepuluh orang sementara kita cuma maju semeter." },
+      { "speaker": "A", "en": "Don't even tempt me to switch, 'cause the second I do, this one will speed up.", "id": "Jangan mancing aku pindah deh, soalnya begitu aku pindah, jalur ini pasti langsung lancar." }
+    ],
+    "keyPhrase": "the second I [do X]",
+    "keyMeaningId": "begitu aku langsung [melakukan X]"
+  },
+  {
+    "id": "quick-09-31",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Arriving at a hotel early and hoping a room is already clean",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I know check-in isn't until three, but any chance a room happened to open up early?", "id": "Halo, aku tahu check-in baru jam tiga sih, tapi kira-kira ada kamar yang udah siap lebih awal nggak ya?" },
+      { "speaker": "B", "en": "Let's check for you... you're in luck! Housekeeping just wrapped up one on the fifth floor.", "id": "Aku cek dulu ya... wah lagi hoki nih! Petugas baru aja beresin satu kamar di lantai lima." },
+      { "speaker": "A", "en": "Oh, amazing! You have no idea how badly I need a shower.", "id": "Wah, mantap banget! Kamu nggak kebayang betapa butuhnya aku mandi sekarang." }
+    ],
+    "keyPhrase": "you're in luck",
+    "keyMeaningId": "kamu lagi beruntung nih"
+  },
+  {
+    "id": "quick-09-32",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Storing luggage at the hotel bell desk before check-in",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Since my room's not ready yet, can I stash my bags here for a few hours while I grab lunch?", "id": "Karena kamarku belum siap, boleh titip koper di sini beberapa jam sambil aku cari makan siang?" },
+      { "speaker": "B", "en": "Of course! I'll tag 'em and give you this claim ticket—just swing by whenever you're back.", "id": "Boleh banget! Aku kasih label ya sama kupon ambilnya—tinggal mampir aja nanti pas udah balik." },
+      { "speaker": "A", "en": "Sweet, thanks a bunch. See you around four!", "id": "Oke sip, makasih banyak ya. Sampai ketemu sekitar jam empat!" }
+    ],
+    "keyPhrase": "swing by",
+    "keyMeaningId": "mampir sebentar"
+  },
+  {
+    "id": "quick-09-33",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Getting locked out because the hotel key card stopped working",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry—my key card just blinked red at the door. Think my phone wiped it again.", "id": "Halo, maaf—kartu kamarku kedip merah terus di pintu. Kayaknya ke-reset gara-gara nempel HP lagi." },
+      { "speaker": "B", "en": "Yeah, magnets and phones love doing that. Lemme see your ID real quick and I'll reprogram a fresh pair.", "id": "Iya, magnet sama HP sering bikin gitu emang. Boleh lihat KTP-nya sebentar? Biar aku bikin ulang dua kartu baru." },
+      { "speaker": "A", "en": "Awesome, I'll actually keep it in a separate pocket this time.", "id": "Sip, kali ini beneran aku pisahin kantongnya deh." }
+    ],
+    "keyPhrase": "blink red",
+    "keyMeaningId": "berkedip merah (tanda ditolak/error di kunci pintu)"
+  },
+  {
+    "id": "quick-09-34",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Requesting a late checkout at the hotel front desk",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, my flight doesn't leave till tonight—could I push checkout back to 1 or 2 PM?", "id": "Halo, pesawatku baru berangkat nanti malam—bisa mundurin jam checkout ke jam 1 atau jam 2 siang nggak ya?" },
+      { "speaker": "B", "en": "Let me look at tomorrow's arrivals... I can definitely comp you until 1:30.", "id": "Bentar aku cek jadwal tamu besok ya... aku kasih gratis sampai jam 1:30 bisa banget." },
+      { "speaker": "A", "en": "1:30 works great, thank you so much!", "id": "Jam 1:30 udah pas banget, makasih banyak ya!" }
+    ],
+    "keyPhrase": "push [something] back",
+    "keyMeaningId": "memundurkan jadwal [sesuatu]"
+  },
+  {
+    "id": "quick-09-35",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Calling down because the hotel room AC isn't cooling",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey, it's Room 812—I've had the AC cranked down for an hour and it's still blowing warm air.", "id": "Halo, ini dari Kamar 812—AC-nya udah aku turunin maksimal sejam lalu tapi masih keluar angin hangat nih." },
+      { "speaker": "B", "en": "Ugh, I'm sorry about that. Let me send maintenance up right now, or I can move you across the hall if it's a quick fix issue.", "id": "Duh, maaf banget ya. Aku kirim teknisi ke atas sekarang, atau aku pindahin ke kamar seberang kalau susah dibenerin cepat." },
+      { "speaker": "A", "en": "Honestly, if there's an empty room with working AC, I'd rather just swap.", "id": "Jujur, kalau ada kamar kosong yang AC-nya dingin, aku mending pindah aja deh." }
+    ],
+    "keyPhrase": "cranked down",
+    "keyMeaningId": "disetel mentok ke paling rendah/dingin"
+  },
+  {
+    "id": "quick-09-36",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Asking the front desk for extra pillows and toiletries late at night",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry to bug you so late—any chance you've got an extra pillow and a toothbrush kit?", "id": "Halo, maaf ganggu malam-malam—masih ada bantal ekstra sama sikat gigi nggak ya?" },
+      { "speaker": "B", "en": "No problem at all, we're here 24/7. Want me to send it up, or do you wanna grab it?", "id": "Nggak masalah sama sekali, kami jaga 24 jam kok. Mau dianter ke atas, atau kamu ambil langsung?" },
+      { "speaker": "A", "en": "I'm actually right down in the lobby, so I'll grab it—thanks!", "id": "Aku kebetulan lagi di lobi nih, jadi aku ambil aja—makasih ya!" }
+    ],
+    "keyPhrase": "sorry to bug you",
+    "keyMeaningId": "maaf mengganggu kamu"
+  },
+  {
+    "id": "quick-09-37",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Mentioning loud construction or street noise from the hotel room",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, is there any room available on the courtyard side? The street noise outside 304 is pretty intense.", "id": "Halo, masih ada kamar yang menghadap taman dalam nggak ya? Suara jalanan di luar kamar 304 kenceng banget." },
+      { "speaker": "B", "en": "Oh yeah, the trash trucks hit that alley around 5 AM. Let's get you moved to the back side—way quieter.", "id": "Oh iya, truk sampah suka lewat gang situ sekitar jam 5 pagi. Yuk aku pindahin ke sisi belakang—jauh lebih tenang." },
+      { "speaker": "A", "en": "Thank you, I'm a super light sleeper so that'll save my night.", "id": "Makasih banget, aku gampang kebangun soalnya jadi ini ngebantu banget." }
+    ],
+    "keyPhrase": "light sleeper",
+    "keyMeaningId": "orang yang tidurnya gampang terbangun oleh suara kecil"
+  },
+  {
+    "id": "quick-09-38",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Getting a surprise free room upgrade at check-in",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "So good news—we actually bumped you up to a corner suite on the 14th floor, no extra charge.", "id": "Ada kabar baik nih—kamu kami upgrade ke kamar corner suite di lantai 14 tanpa biaya tambahan." },
+      { "speaker": "B", "en": "Wait, seriously?! That just made my whole trip!", "id": "Seriusan nih?! Langsung bikin liburanku makin mantap!" },
+      { "speaker": "A", "en": "Enjoy the view—just let us know if you need anything.", "id": "Selamat menikmati pemandangannya—tinggal kabari aja kalau butuh apa-apa." }
+    ],
+    "keyPhrase": "bump [someone] up to [something]",
+    "keyMeaningId": "menaikkan kelas/level [seseorang] ke [sesuatu yang lebih bagus]"
+  },
+  {
+    "id": "quick-09-39",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Asking about hotel breakfast hours and coffee availability",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Quick question—what time does breakfast wrap up tomorrow morning?", "id": "Nanya bentar—sarapan besok pagi tutup jam berapa ya?" },
+      { "speaker": "B", "en": "We run from 6:30 till 10:00, though coffee and pastries stay out by the lobby until 11.", "id": "Mulai jam 6:30 sampai jam 10:00, tapi kopi sama kue-kue masih ada di dekat lobi sampai jam 11." },
+      { "speaker": "A", "en": "Good to know, I'm definitely not waking up at 6:30 on vacation.", "id": "Oke sip, aku jelas nggak bakal bangun jam 6:30 pas lagi liburan." }
+    ],
+    "keyPhrase": "wrap up",
+    "keyMeaningId": "selesai / berakhir / tutup"
+  },
+  {
+    "id": "quick-09-40",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Questioning an unexpected minibar charge at checkout",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, checking over the bill—there's a $14 minibar charge here, and I didn't touch anything in the fridge.", "id": "Halo, aku lagi cek tagihan nih—kok ada biaya minibar 14 dolar ya, padahal aku nggak nyentuh apa pun di kulkas." },
+      { "speaker": "B", "en": "Oh, sometimes the weight sensors trigger if you just move a bottle to chill your own water. Let me knock that right off for you.", "id": "Oh, kadang sensor beratnya ke-trigger kalau kamu cuma geser botol buat masukin air minum sendiri. Biar langsung aku hapus aja ya." },
+      { "speaker": "A", "en": "Haha, guilty—I did move the sodas to fit my leftovers. Thanks for clearing that up!", "id": "Haha, ketahuan deh—tadi emang geser kaleng soda buat naruh sisa makanan. Makasih udah diberesin!" }
+    ],
+    "keyPhrase": "knock [something] right off",
+    "keyMeaningId": "langsung menghapus atau memotong [biaya/tagihan]"
+  },
+  {
+    "id": "quick-09-41",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Booking an early-morning airport taxi through the front desk",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Could I schedule a cab for 4:45 AM tomorrow? I'm worried rideshares will be dead that early.", "id": "Bisa pesenin taksi buat besok jam 4:45 subuh nggak? Takutnya ojek/taksi online masih sepi jam segitu." },
+      { "speaker": "B", "en": "Smart—I'll lock in a flat-rate airport taxi for you. Just be down about five minutes early.", "id": "Bener juga—aku bookingin taksi bandara tarif tetap aja ya. Turunnya lima menit lebih awal aja." },
+      { "speaker": "A", "en": "Perfect, I'll set two alarms just in case.", "id": "Sip, aku pasang dua alarm buat jaga-jaga." }
+    ],
+    "keyPhrase": "lock in",
+    "keyMeaningId": "mengamankan atau memastikan jadwal/harga terlebih dahulu"
+  },
+  {
+    "id": "quick-09-42",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Realizing you left your phone charger in the hotel room after checkout",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, I'm halfway to the station and I just realized I left my charger plugged in next to the bed!", "id": "Aduh, aku udah setengah jalan ke stasiun baru sadar charger HP-ku masih nempel di colokan sebelah kasur!" },
+      { "speaker": "B", "en": "Hang on, what room were you in? I'll radio housekeeping right now before they strip the room.", "id": "Bentar, tadi di kamar nomor berapa? Aku kontak petugas kebersihan sekarang sebelum kamarnya dibersihin." },
+      { "speaker": "A", "en": "609! If they find it, can I swing back in ten minutes?", "id": "609! Kalau ketemu, aku balik ke situ sepuluh menit lagi boleh ya?" },
+      { "speaker": "B", "en": "Yep, just got word—they've got it at the desk waiting for you.", "id": "Sip, baru dapat kabar—udah diamanin di meja resepsionis buat kamu." }
+    ],
+    "keyPhrase": "get word",
+    "keyMeaningId": "mendapat kabar atau informasi terbaru"
+  },
+  {
+    "id": "quick-09-43",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Asking the hotel receptionist for a non-touristy dinner spot",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Where do locals actually eat around here? Everything on the main strip looks super touristy.", "id": "Orang lokal sini biasanya makan di mana sih? Tempat di jalan utama kelihatannya turis banget semua." },
+      { "speaker": "B", "en": "Skip the main road and walk two blocks behind us to Oak Street—there's a tiny noodle place with a blue awning that's unreal.", "id": "Lewatin jalan utama aja terus jalan dua blok ke belakang ke Jalan Oak—ada warung mi kecil tenda biru yang enak banget." },
+      { "speaker": "A", "en": "Blue awning on Oak Street—sold. Thank you!", "id": "Tenda biru di Jalan Oak—siap meluncur. Makasih banyak!" }
+    ],
+    "keyPhrase": "sold",
+    "keyMeaningId": "langsung sepakat / langsung tertarik ikut saran"
+  },
+  {
+    "id": "quick-09-44",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Asking a local barista for neighborhood recommendations",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "First time in town—if I've got an afternoon to kill, what neighborhood's good for just wandering around?", "id": "Baru pertama kali ke kota ini—kalau punya waktu senggang sore ini, kawasan mana yang asyik buat jalan santai?" },
+      { "speaker": "B", "en": "Honestly, hop on the tram down to the riverfront. Tons of cool indie shops and zero crowds on weekdays.", "id": "Jujur, naik trem aja ke arah tepi sungai. Banyak toko unik keren dan sepi kalau hari kerja." },
+      { "speaker": "A", "en": "Sounds right up my alley. Thanks for the tip!", "id": "Kedengarannya cocok banget sama seleraku. Makasih infonya!" }
+    ],
+    "keyPhrase": "right up my alley",
+    "keyMeaningId": "cocok banget sama selera/minatku"
+  },
+  {
+    "id": "quick-09-45",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Asking a city bus driver if the bus goes near a landmark",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, does this bus go anywhere near the Old Market, or did I get the direction backwards?", "id": "Pak, bus ini lewat dekat Pasar Lama nggak, atau aku salah arah?" },
+      { "speaker": "B", "en": "You're good! Hop on—it's about five stops down. I'll give you a shout when we're close.", "id": "Bener kok! Naik aja—sekitar lima halte lagi. Nanti aku kasih tahu kalau udah dekat." },
+      { "speaker": "A", "en": "Awesome, really appreciate it!", "id": "Mantap, makasih banyak ya Pak!" }
+    ],
+    "keyPhrase": "give [someone] a shout",
+    "keyMeaningId": "memanggil atau memberi tahu [seseorang]"
+  },
+  {
+    "id": "quick-09-46",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Figuring out how the local metro payment works",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Sorry, quick question—do I need to buy a metro card, or can I just tap my credit card at the gate?", "id": "Maaf nanya bentar—harus beli kartu metro dulu, atau bisa langsung tap kartu kredit di gerbang?" },
+      { "speaker": "B", "en": "You can just tap your phone or credit card straight on the reader—just make sure you use the same one on the way out.", "id": "Tinggal tap HP atau kartu kredit langsung di mesinnya—pastikan aja pakai kartu yang sama pas keluar nanti." },
+      { "speaker": "A", "en": "Oh sweet, way easier than I thought.", "id": "Wah asyik, jauh lebih gampang dari yang aku kira." }
+    ],
+    "keyPhrase": "way easier than I thought",
+    "keyMeaningId": "jauh lebih gampang dari perkiraanku"
+  },
+  {
+    "id": "quick-09-47",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Getting caught in sudden rain while sightseeing",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, that downpour came out of nowhere! Mind if I stand under your awning for a sec?", "id": "Wah, hujannya deras mendadak banget! Nggak apa-apa ya aku berteduh sebentar di bawah tenda toko kamu?" },
+      { "speaker": "B", "en": "Come on in, you're getting soaked! It usually blows over in ten minutes.", "id": "Masuk aja, nanti basah kuyup lho! Biasanya sepuluh menit juga reda." },
+      { "speaker": "A", "en": "Thanks—guess I'll browse around while I wait it out.", "id": "Makasih ya—sekalian lihat-lihat barang deh sambil nunggu reda." }
+    ],
+    "keyPhrase": "blow over",
+    "keyMeaningId": "reda atau berlalu (tentang hujan/badai)"
+  },
+  {
+    "id": "quick-09-48",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Asking the concierge whether you need local cash",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Should I bother pulling out cash, or does pretty much everywhere take card?", "id": "Perlu repot-repot tarik uang tunai nggak ya, atau hampir semua tempat udah terima kartu?" },
+      { "speaker": "B", "en": "Card works almost everywhere, though having a bit of cash on hand helps for street food and night markets.", "id": "Kartu kepakai hampir di mana-mana sih, tapi pegang sedikit uang tunai berguna buat jajan pinggir jalan sama pasar malam." },
+      { "speaker": "A", "en": "Gotcha, I'll grab twenty bucks at the ATM just to be safe.", "id": "Sip paham, aku tarik dua puluh dolar aja di ATM buat jaga-jaga." }
+    ],
+    "keyPhrase": "on hand",
+    "keyMeaningId": "tersedia / siap di tangan saat dibutuhkan"
+  },
+  {
+    "id": "quick-09-49",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Trading travel tips in a hostel common room",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, you skipped the main cable car? How'd you get that sunset shot of the city?", "id": "Eh, kamu nggak naik kereta gantung utama? Kok bisa dapat foto sunset kota kayak gitu?" },
+      { "speaker": "B", "en": "There's a quiet trail behind the old church—took like twenty minutes up and there wasn't a soul up there.", "id": "Ada jalur sepi di belakang gereja tua—naiknya sekitar dua puluh menit dan nggak ada orang sama sekali di atas." },
+      { "speaker": "A", "en": "No way! Drop me the pin on Maps, I'm totally doing that tomorrow.", "id": "Serius?! Kirim titik lokasinya di Maps dong, besok wajib ke sana banget." }
+    ],
+    "keyPhrase": "not a soul",
+    "keyMeaningId": "sepi banget / nggak ada satu orang pun"
+  },
+  {
+    "id": "quick-09-50",
+    "category": "Travel, Airports & Hotels",
+    "situation": "Asking hotel staff the fastest route to the airport during rush hour",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "If I leave at 5 PM, am I better off taking a cab or jumping on the train to the airport?", "id": "Kalau aku berangkat jam 5 sore, mending naik taksi atau langsung naik kereta ke bandara?" },
+      { "speaker": "B", "en": "Definitely the train—highway traffic at 5 is an absolute parking lot.", "id": "Pasti kereta dong—tol jam 5 sore itu macetnya udah kayak parkiran mobil." },
+      { "speaker": "A", "en": "Train it is! Glad I didn't risk it in a car.", "id": "Oke naik kereta! Untung nggak nekat naik mobil." }
+    ],
+    "keyPhrase": "be better off [doing X]",
+    "keyMeaningId": "lebih baik / lebih aman [melakukan X]"
+  }
+]

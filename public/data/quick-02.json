@@ -1,0 +1,656 @@
+[
+  {
+    "id": "quick-02-01",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Ordering an iced oat latte at a busy counter",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, how's it going? What can I get started for you?", "id": "Hei, apa kabar? Mau pesan apa hari ini?" },
+      { "speaker": "B", "en": "Hey! Could I do a medium iced latte with oat milk, please?", "id": "Hei! Boleh pesan es latte ukuran medium pakai oat milk?" },
+      { "speaker": "A", "en": "You got it. Anything else for you today?", "id": "Siap, boleh. Ada tambahan lain hari ini?" },
+      { "speaker": "B", "en": "No, that's gonna be it. Thanks!", "id": "Nggak, itu aja. Makasih ya!" }
+    ],
+    "keyPhrase": "Could I do [X]?",
+    "keyMeaningId": "Boleh pesan [X]? (cara santai dan natural memesan di kafe)"
+  },
+  {
+    "id": "quick-02-02",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking if an espresso drink can be made decaf",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Can you guys do a decaf flat white, or is it regular espresso only?", "id": "Di sini bisa bikin flat white decaf nggak, atau cuma espresso biasa aja?" },
+      { "speaker": "B", "en": "Yeah, totally! We've got decaf beans ready to go.", "id": "Bisa banget! Biji kopi decaf kita lagi ready kok." },
+      { "speaker": "A", "en": "Awesome, I'll take one of those. It's way too late for caffeine.", "id": "Mantap, aku pesan satu ya. Udah kesorean soalnya buat minum kafein." }
+    ],
+    "keyPhrase": "ready to go",
+    "keyMeaningId": "sudah siap sedia / langsung bisa dibuat"
+  },
+  {
+    "id": "quick-02-03",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Requesting less syrup in a flavored coffee",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I'd love a vanilla iced coffee, just not too sweet if that's cool.", "id": "Aku mau es kopi vanila, tapi jangan terlalu manis ya kalau boleh." },
+      { "speaker": "B", "en": "For sure. Want me to do half the pumps, or just a tiny splash?", "id": "Siap. Mau takarannya setengah aja, atau dikit banget aja nih?" },
+      { "speaker": "A", "en": "Half sweet is perfect, thanks!", "id": "Setengah manis aja pas banget, makasih!" }
+    ],
+    "keyPhrase": "half sweet",
+    "keyMeaningId": "setengah manis / takaran gula atau sirup dikurangi setengah"
+  },
+  {
+    "id": "quick-02-04",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking for light ice in an iced Americano",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Can I get a large iced Americano, light on the ice?", "id": "Boleh pesan es Americano ukuran large, esnya dikit aja ya?" },
+      { "speaker": "B", "en": "Sure thing. Want me to top it off with extra water so it's full?", "id": "Boleh banget. Mau ditambahin air lagi biar gelasnya penuh?" },
+      { "speaker": "A", "en": "Yeah, please—otherwise I'm just paying for a cup of ice.", "id": "Iya tolong—kalau nggak, berasa beli es batu doang soalnya." }
+    ],
+    "keyPhrase": "light on the [X]",
+    "keyMeaningId": "minta [X] lebih sedikit dari biasanya (mis. es, sirup, susu)"
+  },
+  {
+    "id": "quick-02-05",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Checking if a bakery pastry contains nuts",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, quick question—do those blueberry muffins have any nuts in 'em?", "id": "Permisi, mau tanya bentar—muffin blueberry itu ada kacangnya nggak ya?" },
+      { "speaker": "B", "en": "No nuts in the batter, though they're baked on the same trays as our almond scones.", "id": "Di adonannya nggak ada kacang sih, tapi dipanggangnya satu loyang sama scone almond kita." },
+      { "speaker": "A", "en": "Gotcha, better safe than sorry. I'll skip it just in case.", "id": "Oke deh, mending cari aman aja. Aku skip dulu kalau gitu." }
+    ],
+    "keyPhrase": "better safe than sorry",
+    "keyMeaningId": "lebih baik hati-hati daripada menyesal nanti"
+  },
+  {
+    "id": "quick-02-06",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking the barista to warm up a croissant",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "And can I grab one of those ham and cheese croissants?", "id": "Terus sekalian mau ambil satu croissant ham dan keju itu ya." },
+      { "speaker": "B", "en": "You bet. Would you like me to toss that in the oven for you?", "id": "Siap. Mau sekalian aku angetin di oven nggak?" },
+      { "speaker": "A", "en": "Oh yes, please! Warm and flaky is the whole point.", "id": "Oh iya banget! Justru enaknya pas masih anget dan renyah gitu." }
+    ],
+    "keyPhrase": "toss [something] in the oven",
+    "keyMeaningId": "masukin sebentar ke oven buat dihangatkan"
+  },
+  {
+    "id": "quick-02-07",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Finding out the bakery just sold the last almond croissant",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Tell me you still have an almond croissant hiding in the back.", "id": "Bilang dong kalau kalian masih nyimpen stok croissant almond di belakang." },
+      { "speaker": "B", "en": "Ugh, I wish! The guy right ahead of you literally just snagged the last one.", "id": "Duh, pengennya gitu! Mas-mas barusan di depanmu baru aja ngambil yang paling terakhir." },
+      { "speaker": "A", "en": "No way, story of my life. Fine, hit me with a cinnamon roll instead.", "id": "Seriusan, apes banget nasibku. Ya udah deh, kasih cinnamon roll aja gantinya." }
+    ],
+    "keyPhrase": "snagged the last one",
+    "keyMeaningId": "berhasil dapet / ngambil stok yang paling terakhir"
+  },
+  {
+    "id": "quick-02-08",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking for the cafe Wi-Fi password",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Sorry to bug you, what's the Wi-Fi password here?", "id": "Maaf ganggu, password Wi-Fi di sini apa ya?" },
+      { "speaker": "B", "en": "No bother at all! It's actually printed right at the bottom of your receipt.", "id": "Nggak ganggu sama sekali! Sebenernya udah kecetak di bagian bawah strukmu tuh." },
+      { "speaker": "A", "en": "Oh duh, right in front of my face. Appreciate it!", "id": "Oh iya ampun, tepat di depan mata padahal. Makasih banyak ya!" }
+    ],
+    "keyPhrase": "Sorry to bug you",
+    "keyMeaningId": "Maaf mengganggu sebentar"
+  },
+  {
+    "id": "quick-02-09",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking a stranger if a cafe table seat is taken",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, is anyone sitting here, or is this spot free?", "id": "Permisi, ini kursinya ada yang duduk, atau kosong ya?" },
+      { "speaker": "B", "en": "All yours! My friend bailed last minute, so go right ahead.", "id": "Kosong kok, silakan! Temenku barusan batal dateng, jadi pakai aja." },
+      { "speaker": "A", "en": "Oh awesome, thanks so much. It's packed in here today.", "id": "Wah mantap, makasih banyak ya. Rame banget di dalem hari ini." }
+    ],
+    "keyPhrase": "bailed last minute",
+    "keyMeaningId": "membatalkan janji di detik-detik terakhir"
+  },
+  {
+    "id": "quick-02-10",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking a nearby customer to watch your laptop",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, real quick—mind keeping an eye on my stuff while I hit the restroom?", "id": "Eh, bentar ya—boleh nitip liatin barangku sebentar nggak pas aku ke toilet?" },
+      { "speaker": "B", "en": "Yeah, of course. Take your time, I'm not going anywhere.", "id": "Iya, tentu aja. Santai aja, aku belum mau ke mana-mana kok." },
+      { "speaker": "A", "en": "You're a lifesaver, I'll be right back.", "id": "Penyelamat banget sih, aku bentar doang kok." }
+    ],
+    "keyPhrase": "keep an eye on [something]",
+    "keyMeaningId": "tolong jagain / awasin [sesuatu] sebentar"
+  },
+  {
+    "id": "quick-02-11",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Borrowing an extra chair from a neighboring table",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, are you guys using this extra chair?", "id": "Permisi, kursi kosong yang ini dipakai nggak ya?" },
+      { "speaker": "B", "en": "Nope, feel free to grab it.", "id": "Nggak kok, silakan ambil aja." },
+      { "speaker": "A", "en": "Sweet, thank you!", "id": "Oke sip, makasih ya!" }
+    ],
+    "keyPhrase": "feel free to grab it",
+    "keyMeaningId": "silakan ambil saja / jangan sungkan pakai"
+  },
+  {
+    "id": "quick-02-12",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Looking for a working power outlet near a booth",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, does that outlet under your bench actually work? Mine's totally dead.", "id": "Eh, colokan di bawah bangkumu nyala nggak sih? Punyaku mati total nih." },
+      { "speaker": "B", "en": "Let me check... yeah, my charger's blinking, so it's live. Want to scoot over and share?", "id": "Bentar aku cek... iya, chargerku nyala kok lampunya. Mau geser ke sini aja biar barengan?" },
+      { "speaker": "A", "en": "Yes please, my laptop's sitting at four percent.", "id": "Mau banget, laptopku tinggal empat persen nih soalnya." }
+    ],
+    "keyPhrase": "scoot over",
+    "keyMeaningId": "geser sedikit (untuk memberi ruang)"
+  },
+  {
+    "id": "quick-02-13",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Checking if a drink on the pickup counter is your mobile order",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, is this iced matcha for Sam? The sticker got smudged.", "id": "Mas/Mbak, ini es matcha buat Sam bukan ya? Stikernya agak luntur nih." },
+      { "speaker": "B", "en": "Let's see... yep, iced matcha, oat milk, for Sam! That one's yours.", "id": "Coba lihat... bener, es matcha pakai oat milk buat Sam! Itu punyamu." },
+      { "speaker": "A", "en": "Perfect, thanks a bunch!", "id": "Pas banget, makasih banyak ya!" }
+    ],
+    "keyPhrase": "got smudged",
+    "keyMeaningId": "tulisannya luntur / ketimpa atau tercoreng"
+  },
+  {
+    "id": "quick-02-14",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Laughing off a misspelled name on a coffee cup",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Okay, I've gotta know—did you spell my name 'Breeanna' or 'Brain'?", "id": "Oke, aku penasaran banget—ini nulis namaku 'Breeanna' apa 'Brain' sih?" },
+      { "speaker": "B", "en": "Oh man, I definitely butchered that, didn't I? My bad!", "id": "Waduh, parah banget salah tulisnya ya? Maaf banget!" },
+      { "speaker": "A", "en": "Haha, honestly 'Brain' gives me a solid chuckle on a Tuesday morning.", "id": "Haha, jujur panggilan 'Brain' lumayan bikin ketawa sih pagi-pagi Selasa gini." }
+    ],
+    "keyPhrase": "butchered that",
+    "keyMeaningId": "salah total / merusak (sering dipakai untuk salah mengeja nama)"
+  },
+  {
+    "id": "quick-02-15",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Politely letting the barista know your drink was made hot instead of iced",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry—I think I ordered this iced, and it came out hot.", "id": "Permisi, maaf—kayaknya tadi aku pesennya yang dingin deh, tapi ini jadinya panas." },
+      { "speaker": "B", "en": "Oh shoot, my mistake! Let me remake that over ice real quick for you.", "id": "Ya ampun, salahku! Bentar aku bikinin ulang yang pake es ya." },
+      { "speaker": "A", "en": "No rush at all, thanks for fixing it!", "id": "Nggak usah buru-buru kok, makasih udah dibikinin ulang!" }
+    ],
+    "keyPhrase": "came out [hot/wrong]",
+    "keyMeaningId": "keluarnya / jadinya malah [panas/salah] pas disajikan"
+  },
+  {
+    "id": "quick-02-16",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Checking if the milk in your latte is dairy or almond",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, just double-checking—was this made with almond milk? It tastes kinda creamy.", "id": "Permisi, mau mastiin aja—ini beneran pakai almond milk kan? Rasanya agak creamy soalnya." },
+      { "speaker": "B", "en": "Wait, let me check the ticket... oh yikes, they used whole milk. Don't drink that! I'll pull a fresh shot right now.", "id": "Bentar aku cek struknya... waduh, keisi susu full cream tuh. Jangan diminum dulu! Aku bikinin yang baru sekarang." },
+      { "speaker": "A", "en": "Whew, glad I asked! Thank you so much.", "id": "Untung banget aku nanya! Makasih banyak ya." }
+    ],
+    "keyPhrase": "just double-checking",
+    "keyMeaningId": "cuma mau mastiin lagi aja"
+  },
+  {
+    "id": "quick-02-17",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking for a cup sleeve and splash stick for a hot coffee",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, could I snag a sleeve and one of those little green stoppers?", "id": "Permisi, boleh minta selongsong gelas sama penutup lubang yang ijo kecil itu nggak?" },
+      { "speaker": "B", "en": "Here you go. Yeah, those cups get crazy hot without a sleeve.", "id": "Ini dia. Iya, gelasnya panas banget kalau nggak pakai pelindung." },
+      { "speaker": "A", "en": "Tell me about it, I nearly dropped it walking to the counter. Thanks!", "id": "Bener banget, tadi hampir kejatohan pas jalan ke meja. Makasih!" }
+    ],
+    "keyPhrase": "Tell me about it",
+    "keyMeaningId": "Setuju banget / tahu banget rasanya (ekspresi mengiyakan)"
+  },
+  {
+    "id": "quick-02-18",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking for a drink carrier for a big office coffee run",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Any chance you've got a four-cup carrier? There's no way I'm juggling all these.", "id": "Ada tempat tentengan buat empat gelas nggak ya? Nggak mungkin bisa bawa semuanya sekaligus nih." },
+      { "speaker": "B", "en": "Haha, yeah, don't risk it. Lemme grab one from underneath for you.", "id": "Haha, iya jangan ambil risiko deh. Bentar aku ambilin dari bawah meja." },
+      { "speaker": "A", "en": "Awesome, appreciate it. My coworkers owe you one.", "id": "Mantap, makasih banyak. Rekan kerjaku berhutang budi nih sama kamu." }
+    ],
+    "keyPhrase": "Any chance you've got [X]?",
+    "keyMeaningId": "Kira-kira punya / ada [X] nggak ya?"
+  },
+  {
+    "id": "quick-02-19",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking the cafe staff to cut a bagel in half",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Could you slice that everything bagel in half for us? We're splitting it.", "id": "Bagel yang rasa campur itu boleh tolong dipotong dua nggak? Kita mau bagi dua soalnya." },
+      { "speaker": "B", "en": "Sure, want it toasted with cream cheese on both halves, or on the side?", "id": "Boleh, mau dipanggang terus cream cheese-nya dioles di kedua sisi, atau dipisah aja?" },
+      { "speaker": "A", "en": "Spread right on there is great, thanks!", "id": "Langsung diolesin aja nggak apa-apa, makasih!" },
+      { "speaker": "B", "en": "Got it, coming right up!", "id": "Siap, sebentar lagi jadi ya!" }
+    ],
+    "keyPhrase": "We're splitting it",
+    "keyMeaningId": "Kita mau makan berdua / bagi dua"
+  },
+  {
+    "id": "quick-02-20",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking the barista about today's single-origin espresso",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "What are you guys pulling for espresso today? Anything bright?", "id": "Hari ini lagi pakai biji kopi apa buat espresso-nya? Ada yang rasanya agak seger/asam nggak?" },
+      { "speaker": "B", "en": "We've got a washed Ethiopian on hopper two—super floral with a little citrus kick.", "id": "Kita lagi ada kopi Ethiopia proses washed di grinder dua—aromanya floral banget sama ada hint jeruknya dikit." },
+      { "speaker": "A", "en": "Ooh, that sounds right up my alley. Let's do a double espresso of that.", "id": "Wah, kedengerannya pas banget sama seleraku. Aku pesan double espresso pakai itu deh." }
+    ],
+    "keyPhrase": "right up my alley",
+    "keyMeaningId": "cocok banget sama selera atau minatku"
+  },
+  {
+    "id": "quick-02-21",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Ordering a pour-over and being warned about the wait",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Can I get a pour-over of the Colombia?", "id": "Boleh pesan manual brew pour-over yang biji Kolombia?" },
+      { "speaker": "B", "en": "Totally, just a heads-up it takes about five minutes to brew. You good with waiting?", "id": "Boleh banget, cuma info aja nyeduhnya sekitar lima menitan ya. Nggak masalah nunggu?" },
+      { "speaker": "A", "en": "Yeah, zero rush. I'm parked at the window table right over there.", "id": "Iya, santai banget kok. Aku duduk di meja dekat jendela sebelah sana ya." }
+    ],
+    "keyPhrase": "just a heads-up",
+    "keyMeaningId": "sekadar info / pemberitahuan di awal"
+  },
+  {
+    "id": "quick-02-22",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking for a cup of tap water with an espresso",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Could I also get a small cup of tap water on the side?", "id": "Boleh minta segelas kecil air putih biasa juga sekalian?" },
+      { "speaker": "B", "en": "Sure! Actually, we've got a self-serve water station right around the corner by the napkins.", "id": "Boleh! Sebenernya kita ada dispenser air ambil sendiri di pojokan sebelah tisu tuh." },
+      { "speaker": "A", "en": "Oh got it, I'll grab some myself. Thanks!", "id": "Oh sip, aku ambil sendiri aja kalau gitu. Makasih ya!" }
+    ],
+    "keyPhrase": "right around the corner",
+    "keyMeaningId": "persis di belokan / di pojokan dekat situ"
+  },
+  {
+    "id": "quick-02-23",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Dealing with the awkward tip screen on a card reader",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Alright, it's just gonna ask you a quick question on the screen before you tap.", "id": "Oke, nanti bakal ada pilihan sebentar di layar sebelum kamu tap kartunya." },
+      { "speaker": "B", "en": "Haha, the classic 'it's gonna ask you a question' moment. Here you go.", "id": "Haha, jurus klasik 'bakal ada pertanyaan di layar' ya. Nih udah aku pilih." },
+      { "speaker": "A", "en": "Hey, thank you! Your drink'll be down at the end in just a sec.", "id": "Eh makasih banyak ya! Minumannya bakal keluar di ujung sana bentar lagi." }
+    ],
+    "keyPhrase": "in just a sec",
+    "keyMeaningId": "sebentar lagi / dalam beberapa detik"
+  },
+  {
+    "id": "quick-02-24",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking if a bakery takes Apple Pay or contactless payment",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, do you guys take Apple Pay? I totally left my wallet in the car.", "id": "Permisi, di sini bisa bayar pakai Apple Pay nggak? Dompetku ketinggalan di mobil nih." },
+      { "speaker": "B", "en": "Yep, tap away! Right on the little reader there.", "id": "Bisa kok, langsung tap aja! Di mesin kecil sebelah situ ya." },
+      { "speaker": "A", "en": "Oh thank goodness. Saved me a walk back to the parking garage.", "id": "Duh syukurlah. Nggak jadi jalan balik ke parkiran deh." }
+    ],
+    "keyPhrase": "tap away",
+    "keyMeaningId": "silakan langsung tap / bayar pakai kartu atau HP"
+  },
+  {
+    "id": "quick-02-25",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Checking if there is a card minimum for a single cookie",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Do you guys have a card minimum? I'm literally just getting this one cookie.", "id": "Di sini ada minimal transaksi kartu nggak? Aku cuma beli satu kukis ini doang soalnya." },
+      { "speaker": "B", "en": "Nah, no minimum anymore. Card's totally fine for two bucks.", "id": "Nggak ada minimal lagi kok sekarang. Bayar dua dolar pakai kartu aman aja." },
+      { "speaker": "A", "en": "Sweet, I never carry cash on me anymore.", "id": "Mantap, soalnya aku udah jarang banget bawa uang tunai sekarang." }
+    ],
+    "keyPhrase": "carry cash on me",
+    "keyMeaningId": "bawa uang tunai di dompet / kantong"
+  },
+  {
+    "id": "quick-02-26",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking what is inside a cafe's seasonal special drink",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "What's actually in the Brown Sugar Cardamom Latte? Is it super syrupy?", "id": "Menu Brown Sugar Cardamom Latte itu isinya apa aja sih? Manis banget nggak?" },
+      { "speaker": "B", "en": "Not really—it's house-made brown sugar syrup with real crushed cardamom, so it's more spiced than sweet.", "id": "Nggak terlalu sih—pakai sirup gula aren buatan sendiri sama kapulaga tumbuk asli, jadi lebih berasa rempahnya daripada manisnya." },
+      { "speaker": "A", "en": "Sold. Make that a small iced, please.", "id": "Oke deal, bungkus. Bikin yang kecil pakai es ya." }
+    ],
+    "keyPhrase": "Sold",
+    "keyMeaningId": "Oke jadi / langsung kepincut mau beli (respon singkat)"
+  },
+  {
+    "id": "quick-02-27",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Guessing a friend's coffee order while standing in line",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, didn't Maya text you her order? We're almost at the register.", "id": "Eh, Maya belum nge-chat pesanannya ke kamu ya? Kita udah hampir di kasir nih." },
+      { "speaker": "B", "en": "Still nothing. Should we just guess and get her a plain iced chai?", "id": "Belum dibales juga. Tebak aja kali ya, beliin dia es chai biasa gitu?" },
+      { "speaker": "A", "en": "Yeah, she drinks that every single day anyway. She'll survive.", "id": "Iya, tiap hari juga dia minumnya itu terus kok. Aman lah pasti." }
+    ],
+    "keyPhrase": "She'll survive",
+    "keyMeaningId": "Nggak bakal kenapa-napa / bakal aman aja kok (bercanda)"
+  },
+  {
+    "id": "quick-02-28",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Offering to pick up coffee for a coworker on a coffee run",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm making a quick coffee run down the street. Want anything?", "id": "Eh, aku mau beli kopi bentar ke kedai depan. Titip sesuatu nggak?" },
+      { "speaker": "B", "en": "Ooh, don't tempt me. Actually, yeah—could you grab me an iced cold brew? I'll Venmo you.", "id": "Duh, jangan goda aku dong. Eh boleh deh—nitip cold brew dingin satu ya? Nanti aku transfer." },
+      { "speaker": "A", "en": "You got it. Black or with cream?", "id": "Siap. Hitam aja atau pakai krim?" },
+      { "speaker": "B", "en": "Just black is great, thanks!", "id": "Hitam aja cukup, makasih ya!" }
+    ],
+    "keyPhrase": "making a coffee run",
+    "keyMeaningId": "pergi sebentar buat beli kopi (biasanya sekalian buat teman)"
+  },
+  {
+    "id": "quick-02-29",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Finding out the person ahead of you paid for your coffee",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Oh, actually you're all set! The guy in the blue jacket just covered yours.", "id": "Oh, sebenernya udah beres nih! Mas-mas jaket biru tadi baru aja bayarin pesananmu." },
+      { "speaker": "B", "en": "Wait, seriously? What a legend! Did he leave already?", "id": "Lho, seriusan? Keren banget! Orangnya udah pergi ya?" },
+      { "speaker": "A", "en": "Yeah, he literally just walked out the door. Nice little Friday surprise, huh?", "id": "Iya, barusan banget keluar pintu. Kejutan kecil yang asik di hari Jumat ya kan?" }
+    ],
+    "keyPhrase": "you're all set",
+    "keyMeaningId": "semuanya sudah beres / sudah lunas / selesai"
+  },
+  {
+    "id": "quick-02-30",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking a friend to try a sip of their matcha latte",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Okay, that lavender matcha actually looks insane. Can I try a sip?", "id": "Eh, matcha lavender itu kelihatannya enak parah deh. Boleh cicip dikit nggak?" },
+      { "speaker": "B", "en": "Go for it! Just stir it a bit first, the lavender's all at the bottom.", "id": "Cobain aja! Aduk dikit dulu tapi, sirup lavendernya ngendap di bawah tuh." },
+      { "speaker": "A", "en": "Mmm, okay wait—that's weirdly good. Definitely getting that next time.", "id": "Mmm, eh bentar—ini anehnya enak banget sih. Fix pesen ini lain kali." }
+    ],
+    "keyPhrase": "Go for it",
+    "keyMeaningId": "Silakan aja / coba aja"
+  },
+  {
+    "id": "quick-02-31",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Politely asking a barista to re-whisk a clumpy iced matcha",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry to be picky, there's still a bunch of matcha clumps floating on top—could you give it another shake?", "id": "Permisi, maaf agak rewel, ini bubuk matchanya masih banyak yang gumpal di atas—boleh tolong dikocok lagi?" },
+      { "speaker": "B", "en": "Oh, totally! My bad, let me whisk that down properly for you.", "id": "Oh, boleh banget! Maaf ya, biar aku kocok ulang biar beneran larut." },
+      { "speaker": "A", "en": "Thanks so much, really appreciate it.", "id": "Makasih banyak ya, ngebantu banget." }
+    ],
+    "keyPhrase": "sorry to be picky",
+    "keyMeaningId": "maaf kalau kesannya rewel / banyak maunya"
+  },
+  {
+    "id": "quick-02-32",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Deciding to switch from 'for here' to 'to go' because the cafe is packed",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, there isn't a single open seat in here. Should we just take these to go?", "id": "Wah, nggak ada satu pun kursi kosong di dalem. Kita bawa pulang aja kali ya?" },
+      { "speaker": "B", "en": "Yeah, it's way too loud to focus anyway. Let's grab paper cups and walk to the park.", "id": "Iya, berisik banget juga buat kerja. Minta gelas kertas aja terus jalan ke taman yuk." },
+      { "speaker": "A", "en": "Way better idea. Let's ask at the bar.", "id": "Ide jauh lebih bagus. Ayo minta ke barnya." }
+    ],
+    "keyPhrase": "take these to go",
+    "keyMeaningId": "minta bungkus / bawa pergi aja"
+  },
+  {
+    "id": "quick-02-33",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Commentating on how freezing the air conditioning is inside the cafe",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Is it just me, or is it an absolute icebox in here?", "id": "Perasaanku doang atau di dalem sini dinginnya kayak kulkas sih?" },
+      { "speaker": "B", "en": "No, I'm literally shivering. Why did I order an iced coffee?", "id": "Nggak, aku sampai menggigil beneran nih. Ngapain juga tadi pesen es kopi coba?" },
+      { "speaker": "A", "en": "Haha, rookie mistake. Let's move to the sunny spot by the door.", "id": "Haha, kesalahan pemula tuh. Yuk pindah ke spot yang kena matahari deket pintu." }
+    ],
+    "keyPhrase": "Is it just me, or...",
+    "keyMeaningId": "Perasaanku aja, atau emang..."
+  },
+  {
+    "id": "quick-02-34",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking if the outdoor patio seating is open today",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, is the back patio open today, or is it still closed off?", "id": "Permisi, area duduk di halaman belakang hari ini dibuka nggak, atau masih ditutup?" },
+      { "speaker": "B", "en": "It's wide open! Just push through that side door—it's gorgeous out there right now.", "id": "Dibuka kok! Tinggal dorong aja pintu samping itu—cuacanya lagi enak banget di luar." },
+      { "speaker": "A", "en": "Awesome, we'll head out there then. Thanks!", "id": "Mantap, kita ke luar aja kalau gitu. Makasih ya!" }
+    ],
+    "keyPhrase": "wide open",
+    "keyMeaningId": "terbuka bebas / sudah dibuka untuk umum"
+  },
+  {
+    "id": "quick-02-35",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking if dogs are allowed on the patio and getting a pup cup",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Quick check—are dogs cool on the front patio?", "id": "Mau tanya bentar—anjing boleh dibawa duduk di teras depan nggak ya?" },
+      { "speaker": "B", "en": "Oh yeah, we love dogs! Want a little pup cup of whipped cream for this guy?", "id": "Oh boleh banget, kita suka anjing! Mau sekalian minta pup cup isi whipped cream buat si manis ini?" },
+      { "speaker": "A", "en": "Wait, really? He would lose his mind. Yes please!", "id": "Lho, seriusan? Dia bakal seneng banget sih. Mau banget dong!" }
+    ],
+    "keyPhrase": "lose [one's] mind",
+    "keyMeaningId": "heboh / kegirangan banget (bisa juga berarti kaget atau kesal)"
+  },
+  {
+    "id": "quick-02-36",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Bringing your own reusable tumbler for a discount",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Do you guys still do a discount if I use my own tumbler?", "id": "Di sini masih dapet diskon nggak kalau aku bawa tumbler sendiri?" },
+      { "speaker": "B", "en": "Yep, fifty cents off! Just pop the lid off and set it right on the tray.", "id": "Masih kok, potongan lima puluh sen! Buka aja tutupnya terus taruh di nampan itu." },
+      { "speaker": "A", "en": "Sweet, fifty cents is fifty cents.", "id": "Asik, lumayan lah lima puluh sen juga." }
+    ],
+    "keyPhrase": "pop the lid off",
+    "keyMeaningId": "buka tutupnya sebentar"
+  },
+  {
+    "id": "quick-02-37",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Picking up a large coffee traveler box for a team meeting",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I called ahead for a coffee box under Jordan?", "id": "Permisi, tadi aku udah telepon pesan satu kotak kopi besar atas nama Jordan." },
+      { "speaker": "B", "en": "Oh right! We're just finishing packing the cups, lids, and creamer bag. Give me one minute.", "id": "Oh iya! Ini lagi beresin gelas, tutup, sama kantong krimernya. Tunggu semenit ya." },
+      { "speaker": "A", "en": "Sounds good, take your time.", "id": "Oke siap, santai aja." }
+    ],
+    "keyPhrase": "called ahead",
+    "keyMeaningId": "telepon duluan / pesan lewat telepon sebelumnya"
+  },
+  {
+    "id": "quick-02-38",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking when the next fresh batch of cinnamon rolls comes out",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, it smells unreal in here. What's coming out of the oven?", "id": "Wah, wanginya gila banget di dalem sini. Lagi manggang apa tuh?" },
+      { "speaker": "B", "en": "Fresh batch of brown butter cinnamon rolls! They'll be cool enough to glaze in like ten minutes.", "id": "Kloter baru cinnamon roll pakai brown butter! Sekitar sepuluh menit lagi dingin dikit buat dikasih glaze." },
+      { "speaker": "A", "en": "Okay, I'm officially hanging around for ten minutes. Put me down for one!", "id": "Oke, fix aku nunggu sepuluh menit di sini. Catat aku pesan satu ya!" }
+    ],
+    "keyPhrase": "put me down for [X]",
+    "keyMeaningId": "catat aku pesan [X] / masukin aku ke daftar pesanan"
+  },
+  {
+    "id": "quick-02-39",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Checking if a bakery has any vegan or gluten-free pastries",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi! Do you have anything vegan in the pastry case today?", "id": "Hai! Hari ini ada kue yang vegan di etalase nggak ya?" },
+      { "speaker": "B", "en": "We do! The chocolate banana bread on the bottom shelf and the sesame cookies are both vegan.", "id": "Ada kok! Roti pisang cokelat di rak paling bawah sama kukis wijen itu dua-duanya vegan." },
+      { "speaker": "A", "en": "Ooh, the banana bread looks amazing. I'll grab a slice of that.", "id": "Wah, roti pisangnya kelihatan enak banget. Aku ambil sepotong itu ya." }
+    ],
+    "keyPhrase": "in the pastry case",
+    "keyMeaningId": "di etalase kue / lemari pajangan roti"
+  },
+  {
+    "id": "quick-02-40",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Asking for extra napkins and stirrers when the condiment bar is out",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, looks like the condiment bar's out of napkins—could I grab a couple?", "id": "Permisi, kayaknya meja tisu sama gula lagi kehabisan tisu deh—boleh minta beberapa lembar?" },
+      { "speaker": "B", "en": "Oh thanks for the heads-up! Here's a stack, and I'll go restock that bin right now.", "id": "Oh makasih udah ngasih tahu! Ini segepok ya, sekalian aku isi ulang tempatnya sekarang." },
+      { "speaker": "A", "en": "No problem, thank you!", "id": "Sama-sama, makasih ya!" }
+    ],
+    "keyPhrase": "out of [something]",
+    "keyMeaningId": "kehabisan [sesuatu]"
+  },
+  {
+    "id": "quick-02-41",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Letting the staff know the cream carafe is empty",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, I think the half-and-half pitcher over there is running on fumes.", "id": "Permisi, kayaknya teko susu half-and-half di sebelah sana udah hampir habis deh." },
+      { "speaker": "B", "en": "Gotcha, let me swap that out with a fresh cold one. Give me two seconds.", "id": "Siap, biar aku ganti sama yang baru dan masih dingin ya. Tunggu dua detik." },
+      { "speaker": "A", "en": "Awesome, appreciate it!", "id": "Mantap, makasih banyak!" }
+    ],
+    "keyPhrase": "running on fumes",
+    "keyMeaningId": "hampir habis total / tinggal sisa-sisa terakhir"
+  },
+  {
+    "id": "quick-02-42",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Noticing the cafe is closing soon and wrapping up",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey folks, just letting you know we're closing up in about fifteen minutes!", "id": "Permisi semuanya, sekadar info kita bakal tutup sekitar lima belas menit lagi ya!" },
+      { "speaker": "B", "en": "Oh shoot, didn't even realize how late it got! We'll pack up right now.", "id": "Waduh, nggak kerasa udah sesore ini! Kita langsung beres-beres sekarang kok." },
+      { "speaker": "A", "en": "No rush, you've still got plenty of time to finish your drinks.", "id": "Santai aja, masih cukup waktu kok buat ngabisin minumannya." }
+    ],
+    "keyPhrase": "closing up",
+    "keyMeaningId": "mau tutup toko / beres-beres tutup"
+  },
+  {
+    "id": "quick-02-43",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Using a loyalty stamp card for a free coffee",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, I think my punch card's finally full! Does this get me a freebie?", "id": "Eh, kayaknya kartu stempelku akhirnya penuh nih! Ini berarti dapet gratis kan?" },
+      { "speaker": "B", "en": "Let's count... yep, ten stamps! Any regular-sized drink is on the house today.", "id": "Coba hitung... bener, sepuluh stempel! Minuman ukuran reguler apa aja gratis hari ini." },
+      { "speaker": "A", "en": "Best feeling ever. Let's make it an oat mocha then!", "id": "Perasaan paling mantap sedunia. Bikin oat mocha aja kalau gitu!" }
+    ],
+    "keyPhrase": "on the house",
+    "keyMeaningId": "gratis (ditanggung oleh pihak kafe/toko)"
+  },
+  {
+    "id": "quick-02-44",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Clarifying the difference between a cortado and a flat white",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Quick question—if I want something milky but still punchy, should I go cortado or flat white?", "id": "Nanya bentar—kalau mau yang ada susunya tapi kopinya masih nendang, enakan cortado atau flat white ya?" },
+      { "speaker": "B", "en": "Cortado's equal parts espresso and warm milk in a tiny four-ounce glass, so it's way bolder.", "id": "Cortado itu perbandingan espresso sama susu hangatnya satu banding satu di gelas kecil, jadi rasa kopinya jauh lebih kuat." },
+      { "speaker": "A", "en": "Cortado it is. Need all the help I can get today.", "id": "Cortado aja deh. Lagi butuh dorongan ekstra banget hari ini." }
+    ],
+    "keyPhrase": "[X] it is",
+    "keyMeaningId": "Oke pilih [X] aja kalau gitu (keputusan langsung)"
+  },
+  {
+    "id": "quick-02-45",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Dealing with an espresso machine breakdown during the morning rush",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey, heads-up before you wait in line—our espresso machine just threw an error, so it's drip and cold brew only for a bit.", "id": "Hai, info dulu sebelum ngantre—mesin espresso kita barusan error, jadi sementara cuma ada kopi tubruk/drip sama cold brew ya." },
+      { "speaker": "B", "en": "Oof, brutal timing for a Monday morning! Good thing I'm a cold brew person anyway.", "id": "Duh, apes banget pas Senin pagi gini! Untung emang tim cold brew sih aku." },
+      { "speaker": "A", "en": "Right? Pray for our technician, he's on his way now.", "id": "Kan? Doain teknisi kita deh, dia lagi di jalan sekarang." }
+    ],
+    "keyPhrase": "brutal timing",
+    "keyMeaningId": "waktunya nggak pas banget / apes banget momennya"
+  },
+  {
+    "id": "quick-02-46",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Spilling coffee on the counter and asking for a rag",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh gosh, I'm so sorry—my cup slipped and splashed a bit on the table.", "id": "Ya ampun, maaf banget—gelasku kepeleset terus agak tumpah di meja." },
+      { "speaker": "B", "en": "Hey, don't even sweat it! Happens ten times a day. I'll grab a towel.", "id": "Eh, santai aja nggak usah dipikirin! Sehari kejadian sepuluh kali kok. Biar aku ambilin lap." },
+      { "speaker": "A", "en": "Still, I feel awful—thanks for being cool about it.", "id": "Tetep aja nggak enak—makasih ya udah maklum." }
+    ],
+    "keyPhrase": "don't even sweat it",
+    "keyMeaningId": "nggak usah dipikirin / santai aja, nggak masalah"
+  },
+  {
+    "id": "quick-02-47",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Chatting with a stranger in a long Saturday morning bakery line",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Man, this line's out the door already. Is it always like this on Saturdays?", "id": "Busyet, antreannya udah sampai luar pintu aja. Tiap Sabtu selalu serame ini ya?" },
+      { "speaker": "B", "en": "Pretty much, yeah—the pistachio croissants usually draw a crowd around nine. Totally worth the wait though.", "id": "Kurang lebih gitu sih—croissant pistachio-nya emang suka bikin rame jam sembilan. Tapi beneran sepadan sama nunggunya." },
+      { "speaker": "A", "en": "Alright, you convinced me. I'm sticking it out.", "id": "Oke deh, kamu berhasil meyakinkanku. Aku lanjut ngantre kalau gitu." }
+    ],
+    "keyPhrase": "sticking it out",
+    "keyMeaningId": "tetap bertahan / lanjut nunggu sampai selesai"
+  },
+  {
+    "id": "quick-02-48",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Debating an afternoon espresso shot during the 3 PM slump",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Talk me out of getting an extra shot at three-thirty in the afternoon.", "id": "Cegah aku dong biar nggak nambah extra shot jam setengah empat sore gini." },
+      { "speaker": "B", "en": "I'm the wrong person to ask—I just ordered a double cold brew. Do what you gotta do.", "id": "Salah orang kalau nanya ke aku—aku barusan aja pesen double cold brew. Lakuin aja apa yang perlu dilakuin." },
+      { "speaker": "A", "en": "You're a terrible influence. Barista, throw an extra shot in there!", "id": "Pengaruh buruk banget sih kamu. Kak, tambahin satu shot lagi deh di situ!" }
+    ],
+    "keyPhrase": "Talk me out of [doing X]",
+    "keyMeaningId": "Tolong larang / bujuk aku biar nggak jadi [melakukan X]"
+  },
+  {
+    "id": "quick-02-49",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Buying a bag of coffee beans and asking to have it ground",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Can I grab this bag of house blend too? And could you grind it for me?", "id": "Aku sekalian beli sebungkus biji house blend ini ya? Terus boleh tolong digilingin?" },
+      { "speaker": "B", "en": "For sure! What kind of setup are you brewing with at home?", "id": "Boleh banget! Di rumah nyeduhnya pakai alat apa?" },
+      { "speaker": "A", "en": "Just a standard French press, so pretty coarse.", "id": "Pakai French press biasa aja, jadi giling kasar aja ya." },
+      { "speaker": "B", "en": "Coarse for French press, got it. Give me thirty seconds.", "id": "Giling kasar buat French press, siap. Tunggu tiga puluh detik ya." }
+    ],
+    "keyPhrase": "What kind of setup",
+    "keyMeaningId": "Pakai alat / perlengkapan apa"
+  },
+  {
+    "id": "quick-02-50",
+    "category": "Coffee, Cafes & Ordering",
+    "situation": "Ordering sourdough toast with butter and jam on the side",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Could I do an order of the thick sourdough toast, with butter and jam on the side?", "id": "Boleh pesan roti panggang sourdough tebal itu satu, mentega sama selainya dipisah aja ya?" },
+      { "speaker": "B", "en": "You got it. Strawberry or fig jam today?", "id": "Siap. Mau selai stroberi atau buah ara hari ini?" },
+      { "speaker": "A", "en": "Ooh, fig sounds amazing. Let's do that!", "id": "Wah, selai buah ara kedengeran enak banget. Pakai itu aja!" }
+    ],
+    "keyPhrase": "on the side",
+    "keyMeaningId": "disajikan terpisah (tidak langsung dicampur/dioles)"
+  }
+]

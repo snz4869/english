@@ -1,0 +1,987 @@
+[
+  {
+    "id": "conv-17-1",
+    "title": "Warming Up Before the Interview",
+    "subtitle": "Easing the awkward two-minute wait before a video interview officially kicks off",
+    "category": "Job Interviews & Career Moves",
+    "level": "Everyday",
+    "setting": "A Zoom call two minutes before a product marketing interview starts",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Claire", "role": "Hiring manager", "voiceGender": "female" },
+      { "id": "B", "name": "Jordan", "role": "Marketing candidate", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey Jordan! Can you hear me alright? My headset's been acting up all morning.",
+        "id": "Hai Jordan! Suaraku kedengeran aman nggak? Headset-ku lagi agak rewel dari tadi pagi.",
+        "note": "'Acting up' artinya alat/mesin lagi error atau nggak beres kerjanya.",
+        "chunks": ["hear me alright", "acting up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Loud and clear! Honestly, I'm just glad my Wi-Fi decided to behave today.",
+        "id": "Jelas banget kok! Jujur, aku bersyukur aja Wi-Fi-ku hari ini lagi nggak ngadat.",
+        "note": "'Loud and clear' respon standar yang ramah waktu ngecek audio; 'behave' dipakai bercanda buat teknologi yang lagi lancar.",
+        "chunks": ["Loud and clear", "decided to behave"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, tell me about it. Nothing spikes your heart rate faster than a spinning wheel right before a call.",
+        "id": "Duh, jangan ditanya deh. Nggak ada yang bikin deg-degan lebih cepet dari loading muter-muter pas mau meeting.",
+        "note": "'Spikes your heart rate' bikin jantung langsung deg-degan kenceng.",
+        "chunks": ["tell me about it", "spikes your heart rate"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right? I actually rebooted my router twenty minutes ago just to play it safe.",
+        "id": "Kan? Aku malah sempet restart router dua puluh menit lalu buat jaga-jaga aja.",
+        "note": "'Play it safe' artinya main aman atau ambil langkah pencegahan.",
+        "chunks": ["play it safe"]
+      },
+      {
+        "speaker": "A",
+        "en": "Smart move. Wait — is that a giant mug of coffee or soup? No judgment either way.",
+        "id": "Langkah pinter tuh. Eh bentar — itu gelas gede isinya kopi atau sup sih? Santai, aku nggak nge-judge kok.",
+        "note": "'No judgment' cara santai dan hangat buat bercanda tanpa bikin lawan bicara kikuk.",
+        "chunks": ["Smart move", "No judgment either way"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, it's definitely coffee. Second cup, if I'm being completely honest.",
+        "id": "Haha, jelas kopi dong. Gelas kedua malah, kalau boleh jujur banget.",
+        "note": "'If I'm being completely honest' filler natural sebelum ngaku hal kecil yang relatable.",
+        "chunks": ["if I'm being completely honest"]
+      },
+      {
+        "speaker": "A",
+        "en": "Respect. I'm running on matcha and sheer willpower at this point.",
+        "id": "Salute sih. Aku cuma bertenaga matcha sama niat doang sekarang ini.",
+        "note": "'Running on...' artinya bertahan hidup/jalan cuma bermodalkan sesuatu (kafein, tidur dikit, dll).",
+        "chunks": ["running on", "sheer willpower"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, now I don't feel so bad! How's your week been treating you so far?",
+        "id": "Oke, sekarang aku nggak merasa bersalah lagi! Minggumu sejauh ini gimana?",
+        "note": "'How's your week been treating you?' cara yang lebih hangat daripada sekadar 'how are you?'.",
+        "chunks": ["don't feel so bad", "treating you so far"]
+      },
+      {
+        "speaker": "A",
+        "en": "Pretty jam-packed, honestly — we're wrapping up a big launch on Friday, so everyone's kinda scrambling.",
+        "id": "Lumayan padet banget sih jujur — kita lagi ngebut beresin peluncuran besar hari Jumat, jadi semua agak keteteran.",
+        "note": "'Jam-packed' penuh sesak jadwalnya; 'kinda scrambling' agak kelabakan ngejar deadline.",
+        "chunks": ["jam-packed", "wrapping up", "kinda scrambling"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh man, launch weeks are intense. Hopefully you get to unplug a bit over the weekend.",
+        "id": "Wah, minggu peluncuran emang berat sih. Semoga pas akhir pekan nanti kamu sempet istirahat total ya.",
+        "note": "'Unplug' artinya rehat total dari kerjaan dan layar/notifikasi.",
+        "chunks": ["launch weeks", "get to unplug"]
+      },
+      {
+        "speaker": "A",
+        "en": "Fingers crossed! Anyway, thanks for hopping on a couple minutes early. Wanna take a quick breath before we dive in?",
+        "id": "Semoga aja ya! Ngomong-ngomong, makasih udah join beberapa menit lebih awal. Mau tarik napas bentar sebelum kita mulai?",
+        "note": "'Hopping on' masuk ke call/meeting online; 'dive in' langsung masuk ke topik inti.",
+        "chunks": ["Fingers crossed", "hopping on", "dive in"]
+      },
+      {
+        "speaker": "B",
+        "en": "Actually, I'm good to go whenever you are! I've been looking forward to chatting with you.",
+        "id": "Sebenernya aku udah siap kapan aja kok! Dari kemarin udah nungguin banget ngobrol sama kamu.",
+        "note": "'Good to go' siap jalan/mulai; 'looking forward to' antusias menantikan.",
+        "chunks": ["good to go", "looking forward to"]
+      },
+      {
+        "speaker": "A",
+        "en": "Love to hear that. Just so you know, this isn't gonna be a stiff interrogation — I mostly wanna learn how you think.",
+        "id": "Seneng dengernya. Biar kamu tahu aja, ini nggak bakal kayak sesi interogasi kaku kok — aku cuma pengen tahu cara berpikirmu.",
+        "note": "'Just so you know' ngasih info biar lawan bicara tenang dan tahu konteksnya.",
+        "chunks": ["Love to hear that", "Just so you know", "stiff interrogation"]
+      },
+      {
+        "speaker": "B",
+        "en": "That definitely takes the edge off. Appreciate you saying that.",
+        "id": "Itu beneran bikin agak lega sih. Makasih banyak udah bilang gitu.",
+        "note": "'Takes the edge off' ngurangin rasa tegang atau gugup.",
+        "chunks": ["takes the edge off", "Appreciate you saying that"]
+      },
+      {
+        "speaker": "A",
+        "en": "Awesome. Alright, let's get into it — first off, what caught your eye about this role?",
+        "id": "Sip banget. Oke, yuk kita mulai — pertama-tama, apa nih yang bikin kamu tertarik sama posisi ini?",
+        "note": "'Let's get into it' transisi mulus dari basa-basi ke wawancara inti; 'caught your eye' langsung menarik perhatianmu.",
+        "chunks": ["let's get into it", "caught your eye"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "acting up",
+        "meaningId": "lagi rewel / error / nggak beres (alat atau badan)",
+        "textbookAlt": "malfunctioning",
+        "tip": "Dipakai santai untuk laptop, mic, Wi-Fi, atau bahkan lutut yang lagi nyeri."
+      },
+      {
+        "phrase": "play it safe",
+        "meaningId": "main aman / ambil langkah pencegahan",
+        "textbookAlt": "take precautions",
+        "tip": "Ungkapan populer buat jelasin kenapa kamu nyiapin plan B."
+      },
+      {
+        "phrase": "running on ...",
+        "meaningId": "bertahan cuma bermodalkan ...",
+        "textbookAlt": "relying solely on",
+        "tip": "Biasanya diikuti 'coffee', 'two hours of sleep', atau 'sheer willpower' buat humor ringan."
+      },
+      {
+        "phrase": "jam-packed",
+        "meaningId": "padat merayap / penuh banget jadwalnya",
+        "textbookAlt": "extremely busy",
+        "tip": "Jauh lebih hidup daripada bilang 'my schedule is very full'."
+      },
+      {
+        "phrase": "dive in",
+        "meaningId": "langsung terjun / mulai masuk ke inti bahasan",
+        "textbookAlt": "begin the main discussion",
+        "tip": "Cocok dipakai pewawancara atau kandidat saat transisi dari small talk."
+      },
+      {
+        "phrase": "takes the edge off",
+        "meaningId": "ngurangin rasa tegang / bikin lebih rileks",
+        "textbookAlt": "reduces my anxiety",
+        "tip": "Kedengeran sangat natural kalau interviewer bilang wawancara ini bakal santai."
+      },
+      {
+        "phrase": "caught your eye",
+        "meaningId": "menarik perhatianmu",
+        "textbookAlt": "attracted your interest",
+        "tip": "Cara kasual buat tanya kenapa seseorang ngelamar ke lowongan tertentu."
+      }
+    ],
+    "culturalNote": "Di budaya kerja Barat—terutama di perusahaan modern atau tech—dua menit pertama sebelum interview bukan cuma formalitas kosong. Pewawancara sering sengaja lempar candaan ringan soal kopi atau Wi-Fi buat ngecek apakah kamu enak diajak kerja bareng. Jawab aja dengan hangat, singkat, dan jangan kaku!"
+  },
+  {
+    "id": "conv-17-2",
+    "title": "Answering 'Tell Me About Yourself' Like a Human",
+    "subtitle": "Turning the classic interview opener into a natural story instead of a memorized script",
+    "category": "Job Interviews & Career Moves",
+    "level": "Expressive",
+    "setting": "A sunlit glass conference room during a second-round UX interview",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Devon", "role": "Design lead", "voiceGender": "male" },
+      { "id": "B", "name": "Nadia", "role": "UX researcher candidate", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "So I've looked over your resume, of course, but I'd love the real version — tell me a bit about yourself.",
+        "id": "Aku udah baca CV kamu sih pastinya, tapi aku pengen denger versi aslinya — cerita dikit dong tentang kamu.",
+        "note": "'The real version' ngajak kandidat lepas dari bahasa CV yang kaku.",
+        "chunks": ["looked over", "the real version"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, sure! Honestly, my path here wasn't exactly a straight line.",
+        "id": "Haha, siap! Jujur ya, perjalananku sampai ke sini tuh nggak lurus-lurus amat sih.",
+        "note": "'Wasn't exactly a straight line' cara elegan bilang karierku sempat belok atau pindah jalur.",
+        "chunks": ["wasn't exactly a straight line"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, those are always the best stories. Where'd you start out?",
+        "id": "Wah, cerita kayak gitu tuh selalu paling seru. Awalnya kamu mulai dari mana?",
+        "note": "'Where'd you start out?' bentuk lisan dari 'Where did you start out?'.",
+        "chunks": ["start out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Believe it or not, I actually started in customer support at a healthcare startup right out of college.",
+        "id": "Percaya nggak percaya, aku tuh awalnya mulai dari customer support di startup kesehatan pas baru lulus kuliah.",
+        "note": "'Believe it or not' pembuka seru buat fakta yang agak mengejutkan; 'right out of college' pas baru banget lulus.",
+        "chunks": ["Believe it or not", "right out of college"]
+      },
+      {
+        "speaker": "A",
+        "en": "No way. Wait — how'd that lead to UX research?",
+        "id": "Seriusan? Bentar — kok bisa nyambung ke UX research?",
+        "note": "'No way' ekspresi kaget yang antusias, bukan berarti nggak percaya beneran.",
+        "chunks": ["No way", "lead to"]
+      },
+      {
+        "speaker": "B",
+        "en": "Well, I spent eight hours a day listening to people get frustrated with the exact same booking screen. After a while, I couldn't unsee it.",
+        "id": "Ya gitu, aku delapan jam sehari dengerin orang kesel sama layar booking yang sama terus. Lama-lama, aku nggak bisa pura-pura nggak lihat masalahnya.",
+        "note": "'Couldn't unsee it' sekali sadar ada masalah, kepikiran terus dan nggak bisa diabaikan.",
+        "chunks": ["After a while", "couldn't unsee it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, I feel that. Once you spot bad UX, it drives you crazy.",
+        "id": "Haha, paham banget rasanya. Sekali lihat UX yang jelek, pasti bikin gemes banget.",
+        "note": "'I feel that' artinya aku paham banget rasanya; 'drives you crazy' bikin geregetan.",
+        "chunks": ["I feel that", "drives you crazy"]
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly! So I started keeping a messy little spreadsheet of user complaints and pitched a few fixes to the product team.",
+        "id": "Persis! Jadi aku mulai bikin spreadsheet kecil yang agak berantakan isinya keluhan user, terus iseng ngajuin beberapa perbaikan ke tim produk.",
+        "note": "'Pitched a few fixes' ngajuin ide perbaikan secara ringkas biar tim lain tertarik.",
+        "chunks": ["pitched a few fixes"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, and they actually listened? That's awesome.",
+        "id": "Eh, terus mereka beneran dengerin? Keren banget sih itu.",
+        "note": "'Actually listened' nunjukin rasa kagum karena biasanya tim produk sibuk sama roadmap sendiri.",
+        "chunks": ["actually listened"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, the PM ended up pulling me into user interviews, and it just kinda clicked. Like, 'Oh, getting paid to ask why people do weird things? Sign me up.'",
+        "id": "Iya, PM-nya malah ngajak aku ikut wawancara user, dan langsung ngerasa klop aja gitu. Kayak, 'Oh, dibayar buat nanya kenapa orang ngelakuin hal aneh? Mau banget!'",
+        "note": "'It just kinda clicked' langsung terasa pas/klop; 'Sign me up' ungkapan antusias buat ikut sesuatu.",
+        "chunks": ["ended up pulling me into", "kinda clicked", "Sign me up"]
+      },
+      {
+        "speaker": "A",
+        "en": "That is genuinely the best summary of UX research I've heard all year.",
+        "id": "Itu beneran rangkuman UX research paling oke yang pernah kudenger tahun ini sih.",
+        "note": "'Genuinely' dipakai buat nunjukin pujiannya tulus, bukan basa-basi.",
+        "chunks": ["genuinely the best"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, thanks! So fast-forward three years, I've been leading research for our mobile app, mostly figuring out how to make messy workflows feel effortless.",
+        "id": "Haha, makasih! Singkat cerita tiga tahun kemudian, aku pegang riset buat aplikasi mobile kami, kebanyakan nyari cara biar alur kerja yang ribet terasa gampang.",
+        "note": "'Fast-forward three years' cara cepat dan enak buat lompat waktu saat bercerita.",
+        "chunks": ["fast-forward three years", "feel effortless"]
+      },
+      {
+        "speaker": "A",
+        "en": "Love that. And what's making you look around right now, if you don't mind me asking?",
+        "id": "Keren sih. Terus apa yang bikin kamu mulai cari-cari peluang baru sekarang, kalau boleh nanya?",
+        "note": "'Look around' maksudnya mulai ngelirik lowongan baru secara halus; 'if you don't mind me asking' pelumas biar pertanyaan sensitif terasa sopan.",
+        "chunks": ["look around", "if you don't mind me asking"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, I've learned tons there, but I'm a team of one. I'm really craving a bigger design crew where I can bounce ideas off other researchers.",
+        "id": "Jujur, aku belajar banyak banget di sana, tapi aku kerja sendirian. Aku lagi pengen banget gabung tim desain yang lebih gede biar bisa tukar pikiran sama peneliti lain.",
+        "note": "'Team of one' kerja sendirian tanpa rekan satu divisi; 'bounce ideas off' lempar ide buat didiskusiin bareng.",
+        "chunks": ["learned tons", "team of one", "bounce ideas off"]
+      },
+      {
+        "speaker": "A",
+        "en": "Fair enough! Well, we've got four researchers here who never stop debating, so you'd definitely be in good company.",
+        "id": "Masuk akal banget! Kebetulan di sini kita ada empat researcher yang nggak pernah berhenti debat, jadi kamu bakal nemu temen yang sefrekuensi deh.",
+        "note": "'Fair enough' sangat wajar/masuk akal; 'in good company' berada di lingkungan orang-orang yang tepat/cocok.",
+        "chunks": ["Fair enough", "in good company"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "wasn't a straight line",
+        "meaningId": "jalur kariernya nggak lurus / sempat pindah bidang",
+        "textbookAlt": "my career path was unconventional",
+        "tip": "Buka jawaban pakai kalimat ini kalau kamu pernah switch career — langsung bikin interviewer penasaran."
+      },
+      {
+        "phrase": "couldn't unsee it",
+        "meaningId": "nggak bisa pura-pura nggak lihat lagi (kepikiran terus)",
+        "textbookAlt": "could no longer ignore the issue",
+        "tip": "Bagus buat jelasin momen kesadaran yang mendorong kamu ambil inisiatif."
+      },
+      {
+        "phrase": "it just kinda clicked",
+        "meaningId": "langsung klop / langsung ngerasa pas",
+        "textbookAlt": "I realized it was the right fit",
+        "tip": "Ringan dan emosional, nunjukin ketertarikan tulus tanpa kedengeran kayak hafalan."
+      },
+      {
+        "phrase": "fast-forward (three years)",
+        "meaningId": "singkat cerita (tiga tahun berlalu)",
+        "textbookAlt": "skipping ahead to the present",
+        "tip": "Penyelamat biar cerita 'Tell me about yourself' nggak kepanjangan bahas masa lalu."
+      },
+      {
+        "phrase": "look around",
+        "meaningId": "mulai cari-cari lowongan / peluang baru",
+        "textbookAlt": "seeking new employment opportunities",
+        "tip": "Cara halus dan santai di dunia kerja buat bilang lagi buka opsi pindah kerja."
+      },
+      {
+        "phrase": "bounce ideas off (someone)",
+        "meaningId": "lempar ide / tukar pikiran sama seseorang",
+        "textbookAlt": "brainstorm and discuss concepts with",
+        "tip": "Menunjukkan kamu suka kolaborasi, bukan sekadar kerja sendiri."
+      },
+      {
+        "phrase": "in good company",
+        "meaningId": "berada di lingkaran orang-orang yang cocok/sefrekuensi",
+        "textbookAlt": "surrounded by like-minded colleagues",
+        "tip": "Kalimat hangat buat meyakinkan seseorang kalau mereka bakal betah di tim."
+      }
+    ],
+    "culturalNote": "Saat ditanya 'Tell me about yourself' dalam wawancara bahasa Inggris, jangan pernah bacain ulang isi CV baris per baris! Pewawancara udah punya CV kamu. Yang mereka cari adalah benang merah cerita: mulai dari mana, momen 'aha!'-nya apa, lagi fokus apa sekarang, dan kenapa posisi ini langkah berikutnya yang masuk akal."
+  },
+  {
+    "id": "conv-17-3",
+    "title": "Negotiating Pay and Start Date Naturally",
+    "subtitle": "Having a calm, collaborative salary and timeline conversation after getting the offer",
+    "category": "Job Interviews & Career Moves",
+    "level": "Expressive",
+    "setting": "A follow-up phone call after receiving a verbal job offer",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Priya", "role": "Senior talent partner", "voiceGender": "female" },
+      { "id": "B", "name": "Ethan", "role": "Incoming operations lead", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey Ethan! Thanks for hopping back on with me. Have you had a chance to look over the written offer?",
+        "id": "Hai Ethan! Makasih ya udah sempetin nelpon lagi. Udah sempet lihat penawaran tertulisnya?",
+        "note": "'Look over' ngecek atau baca sekilas dokumen penawaran kerja.",
+        "chunks": ["hopping back on", "look over"]
+      },
+      {
+        "speaker": "B",
+        "en": "I did, yeah! First off, I'm super excited — the team was awesome and the role feels like a great fit.",
+        "id": "Udah kok! Pertama-tama, aku seneng banget — timnya asyik dan perannya berasa cocok banget buat aku.",
+        "note": "Mulai negosiasi dengan antusiasme tulus bikin suasana tetap kooperatif, bukan konfrontatif.",
+        "chunks": ["First off", "a great fit"]
+      },
+      {
+        "speaker": "A",
+        "en": "So glad to hear it! They were genuinely thrilled on their end too. Any questions or thoughts on the details?",
+        "id": "Seneng banget dengernya! Dari tim sana juga antusias banget kok. Ada pertanyaan atau catatan soal detailnya?",
+        "note": "'On their end' dari sisi mereka (tim pewawancara).",
+        "chunks": ["genuinely thrilled", "on their end"]
+      },
+      {
+        "speaker": "B",
+        "en": "Actually, yeah — there were just two small things I wanted to talk through, if you're open to it.",
+        "id": "Ada sih dikit — cuma dua hal kecil yang pengen aku obrolin bareng, kalau kamu terbuka buat diskusi.",
+        "note": "'Talk through' bahas pelan-pelan bareng; 'if you're open to it' bikin nada tetap kolaboratif.",
+        "chunks": ["talk through", "open to it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Of course, lay it on me. That's what these calls are for.",
+        "id": "Tentu dong, keluarin aja semuanya. Emang itu gunanya telepon ini.",
+        "note": "'Lay it on me' ungkapan santai artinya 'silakan bilang aja, aku siap dengerin'.",
+        "chunks": ["lay it on me"]
+      },
+      {
+        "speaker": "B",
+        "en": "Appreciate that. So looking at the base salary — ninety-two is definitely solid, don't get me wrong — based on my last role and the scope here, I was hoping to land closer to ninety-eight.",
+        "id": "Makasih banget. Jadi lihat gaji pokoknya — sembilan dua juta/ribu itu udah oke banget, jangan salah paham ya — tapi lihat pengalamanku sebelumnya sama tanggung jawab di sini, aku sebenernya ngarep bisa di angka sembilan delapan.",
+        "note": "'Don't get me wrong' biar nggak terkesan nggak bersyukur; 'land closer to' mencapai angka yang diharapkan.",
+        "chunks": ["don't get me wrong", "land closer to"]
+      },
+      {
+        "speaker": "A",
+        "en": "Gotcha. Let me be upfront with you — ninety-eight might be pushing the top of our band for this level, though let me check how much wiggle room we have.",
+        "id": "Oke, paham. Aku terus terang aja ya — angka sembilan delapan mungkin udah mepet batas atas rentang gaji level ini, tapi coba nanti aku cek dulu seberapa banyak ruang geraknya.",
+        "note": "'Upfront' jujur terbuka; 'wiggle room' ruang gerak atau kelonggaran untuk negosiasi.",
+        "chunks": ["be upfront with you", "wiggle room"]
+      },
+      {
+        "speaker": "B",
+        "en": "Totally fair. Honestly, if ninety-five base works better on your side, maybe we could bridge the gap with a small sign-on bonus?",
+        "id": "Wajar banget kok. Jujur, kalau gaji pokok sembilan lima lebih masuk di pihak kalian, mungkin sisanya bisa ditutup pakai bonus gabung kecil?",
+        "note": "'Bridge the gap' nutup selisih antara dua angka biar ketemu jalan tengah.",
+        "chunks": ["Totally fair", "bridge the gap"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, I like how you think. That's actually way easier for me to pitch to finance than stretching the base.",
+        "id": "Wah, aku suka cara mikirmu. Itu sebenernya jauh lebih gampang aku ajuin ke tim finance daripada maksa naikin gaji pokok.",
+        "note": "'Pitch to finance' ngajuin usulan supaya disetujui bagian keuangan.",
+        "chunks": ["pitch to finance", "stretching the base"]
+      },
+      {
+        "speaker": "B",
+        "en": "Awesome, yeah — just whatever makes the math work on both ends!",
+        "id": "Sip banget, iya — pokoknya yang bikin hitungannya masuk buat dua belah pihak deh!",
+        "note": "'On both ends' di kedua belah pihak (kandidat dan perusahaan).",
+        "chunks": ["makes the math work", "on both ends"]
+      },
+      {
+        "speaker": "A",
+        "en": "Cool. And what was the second thing? Hit me.",
+        "id": "Oke. Terus hal keduanya apa nih? Bilang aja.",
+        "note": "'Hit me' gaya kasual bilang 'ayo lanjut, bilang aja poin berikutnya'.",
+        "chunks": ["Hit me"]
+      },
+      {
+        "speaker": "B",
+        "en": "It's the start date. Right now it says the second of next month, which wouldn't leave me any breathing room after giving my two weeks' notice.",
+        "id": "Soal tanggal mulai kerja. Sekarang tertulis tanggal dua bulan depan, dan itu nggak ngasih aku jeda napas sama sekali setelah ngasih surat resign dua minggu sebelumnya.",
+        "note": "'Breathing room' ruang bernapas atau jeda istirahat; 'two weeks' notice' pemberitahuan resign dua minggu sebelum keluar.",
+        "chunks": ["breathing room", "two weeks' notice"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, good catch. You definitely don't wanna jump straight from one desk to another with zero break. Would pushing it back two weeks work?",
+        "id": "Oh, bener juga. Kamu pasti nggak mau langsung loncat dari satu kerjaan ke kerjaan lain tanpa libur sama sekali. Kalau diundur dua minggu gimana?",
+        "note": "'Pushing it back' mengundur jadwal ke tanggal lebih lambat.",
+        "chunks": ["good catch", "pushing it back"]
+      },
+      {
+        "speaker": "B",
+        "en": "Two weeks would be a lifesaver, honestly. Gives me time to wrap things up cleanly and actually take a breath.",
+        "id": "Mundur dua minggu bakal ngebantu banget sih jujur. Biar aku sempet beresin kerjaan lama dengan rapi dan beneran tarik napas bentar.",
+        "note": "'A lifesaver' penolong banget; 'wrap things up cleanly' membereskan urusan tanpa ninggalin masalah.",
+        "chunks": ["a lifesaver", "wrap things up cleanly"]
+      },
+      {
+        "speaker": "A",
+        "en": "Done deal on the start date — that's easy. Give me till tomorrow afternoon to run the comp numbers up the chain, okay?",
+        "id": "Tanggal mulainya beres ya — itu gampang. Kasih aku waktu sampai besok sore buat bawa angka kompensasi ini ke atasan dulu, oke?",
+        "note": "'Done deal' udah fix/sepakat; 'run ... up the chain' ajuin ke jajaran pengambil keputusan di atas.",
+        "chunks": ["Done deal", "run the comp numbers up the chain"]
+      },
+      {
+        "speaker": "B",
+        "en": "Sounds like a plan! Thanks so much for going to bat for me, Priya.",
+        "id": "Mantap! Makasih banyak udah mau bantu perjuangin buat aku ya, Priya.",
+        "note": "'Going to bat for me' membela atau memperjuangkan kepentingan kita di hadapan pihak lain.",
+        "chunks": ["Sounds like a plan", "going to bat for me"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "don't get me wrong",
+        "meaningId": "jangan salah paham ya",
+        "textbookAlt": "please do not misunderstand my appreciation",
+        "tip": "Penting banget pas negosiasi gaji supaya penawaran awal nggak terkesan diremehkan."
+      },
+      {
+        "phrase": "wiggle room",
+        "meaningId": "ruang gerak / kelonggaran buat dinego",
+        "textbookAlt": "flexibility in the budget",
+        "tip": "Istilah paling sering dipakai rekruter pas bahas batas fleksibilitas gaji."
+      },
+      {
+        "phrase": "bridge the gap",
+        "meaningId": "nutup selisih / nyari jalan tengah",
+        "textbookAlt": "compromise on the difference",
+        "tip": "Menunjukkan kamu solutif — kalau gaji pokok mentok, bisa lewat bonus atau tunjangan."
+      },
+      {
+        "phrase": "breathing room",
+        "meaningId": "jeda napas / ruang longgar (waktu atau uang)",
+        "textbookAlt": "sufficient buffer time",
+        "tip": "Cocok dipakai saat minta undur tanggal masuk kerja biar nggak burnout."
+      },
+      {
+        "phrase": "pushing it back",
+        "meaningId": "mengundur jadwal",
+        "textbookAlt": "postponing the start date",
+        "tip": "Jauh lebih kasual daripada 'deferring' atau 'postponing'."
+      },
+      {
+        "phrase": "run it up the chain",
+        "meaningId": "minta persetujuan ke pihak atasan/manajemen",
+        "textbookAlt": "escalate for executive approval",
+        "tip": "Rekruter sering bilang ini saat mereka nggak bisa mutusin angka sendiri."
+      },
+      {
+        "phrase": "go to bat for someone",
+        "meaningId": "membela atau memperjuangkan seseorang",
+        "textbookAlt": "advocate on someone's behalf",
+        "tip": "Ucapan terima kasih yang bikin rekruter ngerasa dihargai dan makin semangat ngebantu."
+      }
+    ],
+    "culturalNote": "Di AS dan banyak perusahaan global, negosiasi offer itu hal yang wajar banget—rekruter bahkan udah mengantisipasinya! Kuncinya adalah nada kolaboratif: pakai frasa seperti 'I'm super excited', 'if you're open to it', dan 'bridge the gap' supaya kesannya kalian lagi bareng-bareng cari solusi, bukan lagi tawar-menawar sengit."
+  },
+  {
+    "id": "conv-17-4",
+    "title": "Asking a Former Boss for a Reference",
+    "subtitle": "Reaching out warmly to a past manager so they're ready to vouch for you",
+    "category": "Job Interviews & Career Moves",
+    "level": "Everyday",
+    "setting": "A quick mid-afternoon phone catch-up with a former manager",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Tessa", "role": "Former data analyst", "voiceGender": "female" },
+      { "id": "B", "name": "Marcus", "role": "Engineering director", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey Marcus! Thanks so much for squeezing me in — I know your calendar's usually a nightmare.",
+        "id": "Hai Marcus! Makasih banyak udah sempetin nerima teleponku — aku tahu jadwalmu biasanya rame banget.",
+        "note": "'Squeezing me in' nyempilin waktu buat kita di tengah jadwal yang padat.",
+        "chunks": ["squeezing me in", "usually a nightmare"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey Tessa! Never too busy for one of my favorite ex-teammates. How's life treating you?",
+        "id": "Hai Tessa! Nggak bakal terlalu sibuk lah buat salah satu mantan tim favoritku. Gimana kabarnya sekarang?",
+        "note": "Balasan hangat yang langsung nyairin suasana kalau kamu emang punya hubungan kerja yang baik.",
+        "chunks": ["How's life treating you"]
+      },
+      {
+        "speaker": "A",
+        "en": "Pretty good, actually! Busy, though — I've been interviewing for a senior analyst spot at Northstar, and somehow I made it to the final round.",
+        "id": "Lumayan baik sih! Agak sibuk tapi — aku lagi ikut wawancara buat posisi senior analyst di Northstar, dan entah gimana udah tembus ke tahap akhir.",
+        "note": "'Somehow I made it' gaya merendah yang santai waktu nyampein kabar bagus.",
+        "chunks": ["made it to the final round"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, 'somehow'? Come on, you crushed it when you were on my team. Congrats, that's huge!",
+        "id": "Eh, kok 'entah gimana'? Ayolah, kamu tuh keren banget dulu pas di timku. Selamat ya, itu pencapaian gede banget!",
+        "note": "'Crushed it' ngerjain sesuatu dengan sangat bagus/brilian.",
+        "chunks": ["crushed it", "that's huge"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, okay, thanks for the pep talk! Anyway, they just asked for two references, and you were honestly the first person who came to mind.",
+        "id": "Haha, oke, makasih semangatinnya! Ngomong-ngomong, mereka baru minta dua referensi, dan jujur kamu orang pertama yang kepikiran sama aku.",
+        "note": "'Pep talk' obrolan singkat buat naikin semangat; 'came to mind' langsung terlintas di pikiran.",
+        "chunks": ["pep talk", "came to mind"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, I'd be happy to! Do they want a phone call, or one of those endless online forms?",
+        "id": "Oh, dengan senang hati dong! Mereka maunya ditelepon langsung, atau ngisi formulir online yang panjang banget itu?",
+        "note": "Pertanyaan praktis yang nunjukin mantan bos udah terbiasa jadi pemberi referensi.",
+        "chunks": ["I'd be happy to"]
+      },
+      {
+        "speaker": "A",
+        "en": "Just a quick fifteen-minute call with the hiring manager, probably sometime early next week. Would you be cool with that?",
+        "id": "Cuma telepon singkat lima belas menit sama manajer perekrutannya kok, mungkin awal minggu depan. Kamu aman nggak kalau gitu?",
+        "note": "'Would you be cool with that?' cara sopan tapi tetap kasual buat pastiin kesediaan.",
+        "chunks": ["Would you be cool with that"]
+      },
+      {
+        "speaker": "B",
+        "en": "Totally cool with it. Just shoot me the recruiter's name and a heads-up on what they're really looking for.",
+        "id": "Aman banget. Kirim aja nama rekruternya sama bocoran dikit soal apa yang lagi mereka cari banget.",
+        "note": "'Shoot me...' kirim ke aku (lewat chat/email); 'a heads-up' info awal/bocoran konteks.",
+        "chunks": ["shoot me", "a heads-up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, smart — yeah, they're super focused on building self-serve dashboards right now, which reminds me of that billing project we did together.",
+        "id": "Oh, bener juga — iya, mereka lagi fokus banget bikin dashboard mandiri buat tim lain, jadi inget proyek billing yang dulu kita kerjain bareng.",
+        "note": "Selalu kasih 'contekan' proyek spesifik biar mantan bos gampang muji hal yang relevan.",
+        "chunks": ["reminds me of"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, the one that saved Ops like six hours a week? Oh, I'm definitely bringing that up.",
+        "id": "Ooh, yang berhasil ngehemat waktu tim Ops sekitar enam jam seminggu itu? Wah, pasti bakal aku angkat tuh.",
+        "note": "'Bringing that up' ngangkat atau nyebutin topik itu dalam obrolan nanti.",
+        "chunks": ["bringing that up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, yes, that exact one! I'll email you the job description too so you don't have to guess anything.",
+        "id": "Haha, iya, persis yang itu! Nanti aku email juga deskripsi kerjanya biar kamu nggak perlu nebak-nebak.",
+        "note": "'Guess anything' nebak-nebak tanpa konteks yang jelas.",
+        "chunks": ["that exact one"]
+      },
+      {
+        "speaker": "B",
+        "en": "Perfect. Tell you what — if they ask about any weaknesses, should I mention your slight obsession with color-coding every chart?",
+        "id": "Mantap. Gini deh — kalau mereka nanya kekuranganmu, perlu aku sebutin nggak kebiasaanmu yang agak terobsesi ngasih kode warna di tiap grafik?",
+        "note": "'Tell you what' cara playful buat ngasih ide atau godaan ringan.",
+        "chunks": ["Tell you what", "slight obsession"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey! Good color contrast is a public service, Marcus, and you know it.",
+        "id": "Heh! Kontras warna yang bagus itu pengabdian masyarakat tahu, Marcus, dan kamu tahu itu.",
+        "note": "Balasan bercanda ringan ('is a public service') buat nunjukin kedekatan yang sehat.",
+        "chunks": ["and you know it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, fair point. Seriously though, I've got your back. Keep me posted once you hear back!",
+        "id": "Haha, ada benernya juga. Tapi serius nih, aku dukung penuh. Kabarin aku terus ya kalau udah ada kabar dari mereka!",
+        "note": "'I've got your back' aku siap pasang badan/dukung kamu; 'Keep me posted' terus kabarin perkembangannya.",
+        "chunks": ["fair point", "I've got your back", "Keep me posted"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "squeezing me in",
+        "meaningId": "nyempilin waktu buat aku di jadwal yang padat",
+        "textbookAlt": "making time for me in your busy schedule",
+        "tip": "Ucapan pembuka yang sopan banget saat minta waktu atasan atau orang sibuk."
+      },
+      {
+        "phrase": "crushed it",
+        "meaningId": "sukses berat / ngerjainnya keren banget",
+        "textbookAlt": "performed exceptionally well",
+        "tip": "Bahasa kerja modern buat muji performa seseorang dengan santai."
+      },
+      {
+        "phrase": "pep talk",
+        "meaningId": "obrolan penyemangat",
+        "textbookAlt": "words of encouragement",
+        "tip": "Cocok dipakai saat teman atau mantan bos ngingetin kita soal kemampuan kita sendiri."
+      },
+      {
+        "phrase": "a heads-up",
+        "meaningId": "info awal / bocoran konteks sebelumnya",
+        "textbookAlt": "advance notice or context",
+        "tip": "Selalu kasih 'a heads-up' ke pemberi referensi sebelum tim HR nelpon mereka."
+      },
+      {
+        "phrase": "bring (something) up",
+        "meaningId": "ngangkat atau nyebutin topik tertentu",
+        "textbookAlt": "mention during the conversation",
+        "tip": "Phrasal verb wajib tahu buat diskusi rapat maupun telepon referensi."
+      },
+      {
+        "phrase": "I've got your back",
+        "meaningId": "aku dukung penuh / siap belain kamu",
+        "textbookAlt": "you can count on my full support",
+        "tip": "Hangat dan meyakinkan — bikin kandidat tenang sebelum tahap reference check."
+      }
+    ],
+    "culturalNote": "Di dunia kerja berbahasa Inggris, etika paling penting soal referensi adalah JANGAN pernah nyantumin nama mantan bos tanpa izin dan briefing dulu. Selain nggak sopan kalau mereka tiba-tiba ditelepon HR tanpa tahu apa-apa, ngasih 'heads-up' soal posisi yang dilamar bikin mereka bisa cerita pencapaianmu yang paling nyambung."
+  },
+  {
+    "id": "conv-17-5",
+    "title": "Weighing Two Very Different Job Offers",
+    "subtitle": "Talking through a classic career crossroads: scrappy startup chaos vs. big-company comfort",
+    "category": "Job Interviews & Career Moves",
+    "level": "Casual",
+    "setting": "A busy neighborhood ramen spot on a Friday evening",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Leo", "role": "Software engineer with two offers", "voiceGender": "male" },
+      { "id": "B", "name": "Hannah", "role": "Close friend & mentor", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, I officially have two offers sitting in my inbox, and I'm low-key losing my mind.",
+        "id": "Oke, sekarang resmi ada dua surat penawaran nongkrong di inbox-ku, dan aku agak mulai stres mikirinnya.",
+        "note": "'Low-key losing my mind' agak stres/bingung tapi masih dibahas dengan nada santai.",
+        "chunks": ["low-key", "losing my mind"]
+      },
+      {
+        "speaker": "B",
+        "en": "First of all, what a good problem to have! Break it down for me — what are we looking at?",
+        "id": "Pertama-tama, itu masalah yang enak banget punya! Coba jabarin deh — opsinya kayak gimana?",
+        "note": "'What a good problem to have' reaksi suportif pas teman bingung milih hal-hal bagus.",
+        "chunks": ["good problem to have", "Break it down for me"]
+      },
+      {
+        "speaker": "A",
+        "en": "Alright, Offer A is a twelve-person startup. Super cool AI product, tons of ownership, and they're offering equity.",
+        "id": "Oke, Tawaran A itu startup isi dua belas orang. Produk AI-nya keren banget, tanggung jawabnya gede, dan mereka ngasih saham juga.",
+        "note": "'Tons of ownership' punya wewenang dan pengaruh langsung yang besar atas produknya.",
+        "chunks": ["tons of ownership"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, nice. What's the catch?",
+        "id": "Oke, menarik. Tapi minusnya apa nih?",
+        "note": "'What's the catch?' pertanyaan langsung buat nanya sisi negatif atau jebakan yang terselubung.",
+        "chunks": ["What's the catch?"]
+      },
+      {
+        "speaker": "A",
+        "en": "The base pay is kinda meh, and honestly, it looks like everyone's wearing five different hats at once.",
+        "id": "Gaji pokoknya agak biasa aja sih, dan jujur, kelihatannya semua orang lagi ngerangkap lima peran sekaligus.",
+        "note": "'Kinda meh' biasa aja, kurang wah; 'wearing five different hats' ngerjain banyak peran di luar job desk utama.",
+        "chunks": ["kinda meh", "wearing five different hats"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oof, classic early-stage hustle. And Offer B?",
+        "id": "Waduh, khas kerja rodi startup awal banget tuh. Terus Tawaran B gimana?",
+        "note": "'Hustle' kerja keras serba cepat penuh tekanan.",
+        "chunks": ["early-stage hustle"]
+      },
+      {
+        "speaker": "A",
+        "en": "Total opposite. Massive enterprise company — twenty percent higher salary, killer benefits, and nobody works past five.",
+        "id": "Kebalikannya total. Perusahaan gede banget — gaji dua puluh persen lebih tinggi, tunjangannya mantap, dan nggak ada yang lembur lewat jam lima.",
+        "note": "'Killer benefits' fasilitas/tunjangan yang bagus banget.",
+        "chunks": ["Total opposite", "killer benefits"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, why are you even hesitating then? Sounds like a no-brainer on paper.",
+        "id": "Bentar, terus kenapa kamu masih ragu kalau gitu? Di atas kertas kedengerannya jelas banget pilihannya.",
+        "note": "'No-brainer' keputusan yang gampang banget tanpa perlu mikir lama.",
+        "chunks": ["no-brainer", "on paper"]
+      },
+      {
+        "speaker": "A",
+        "en": "I know, right? On paper, Offer B wins hands down. I'm just worried I'll get bored out of my mind moving tiny buttons around for six months.",
+        "id": "Iya kan? Di atas kertas, Tawaran B menang telak. Aku cuma takut bosen setengah mati kerjaannya cuma geser-geser tombol kecil selama enam bulan.",
+        "note": "'Wins hands down' menang mutlak; 'bored out of my mind' bosen parah.",
+        "chunks": ["wins hands down", "bored out of my mind"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fair. You definitely don't wanna coast if you're still hungry to learn. Wait — did you vibe with the hiring manager at either place?",
+        "id": "Masuk akal. Kamu pasti nggak mau kerja santai doang kalau masih laper pengen belajar. Eh — di antara dua tempat itu, kamu paling klik sama manajer yang mana?",
+        "note": "'Coast' kerja santai-santai di zona nyaman tanpa tantangan; 'vibe with' ngerasa klop/nyambung secara personal.",
+        "chunks": ["coast", "vibe with"]
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, the startup CTO felt like someone I'd actually grab a beer with. At the big company, the manager seemed nice, just kinda corporate.",
+        "id": "Jujur, CTO startup-nya berasa kayak orang yang bakal asyik diajak nongkrong santai. Kalau di perusahaan gede, manajernya kelihatan baik sih, cuma agak kaku korporat gitu.",
+        "note": "'Kinda corporate' gayanya agak formal dan birokratis khas kantor besar.",
+        "chunks": ["grab a beer with", "kinda corporate"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oof, that matters way more than people think. Look, where's your gut leaning right now — ignoring the money for two seconds?",
+        "id": "Duh, itu ngaruh banget sih daripada yang orang kira. Gini deh, intuisi kamu sebenernya condong ke mana sekarang — lupain uangnya dua detik aja?",
+        "note": "'Where's your gut leaning?' kata hati/insting kamu sebenernya milih yang mana?",
+        "chunks": ["gut leaning"]
+      },
+      {
+        "speaker": "A",
+        "en": "If I'm real with myself? The startup. Even knowing it's gonna be messy.",
+        "id": "Kalau aku jujur sama diri sendiri? Yang startup sih. Walaupun tahu bakal riweuh banget.",
+        "note": "'If I'm real with myself' kalau aku jujur sepenuhnya sama diriku sendiri.",
+        "chunks": ["real with myself"]
+      },
+      {
+        "speaker": "B",
+        "en": "There's your answer! You've got savings, no kids yet — if you're ever gonna take a swing on a chaotic startup, now's the time.",
+        "id": "Nah itu jawabannya! Kamu ada tabungan, belum punya tanggungan anak — kalau kapan-kapan mau nekat ambil risiko di startup yang heboh, ya sekarang waktunya.",
+        "note": "'Take a swing on' berani nyoba ambil peluang berisiko.",
+        "chunks": ["take a swing on"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, why did you just make that sound so obvious? Could I still counter Offer A for a tiny bump, though?",
+        "id": "Eh, kok barusan kamu bikin ini kedengeran jelas banget sih? Tapi kira-kira aku masih bisa nego naik dikit nggak ya ke Tawaran A?",
+        "note": "'Counter' ngajuin penawaran balik; 'tiny bump' kenaikan gaji sedikit.",
+        "chunks": ["counter", "tiny bump"]
+      },
+      {
+        "speaker": "B",
+        "en": "A hundred percent! You literally have a competing offer in hand — use it nicely and see what happens.",
+        "id": "Seratus persen bisa! Kamu beneran lagi pegang tawaran saingan di tangan — manfaatin aja dengan sopan terus lihat hasilnya.",
+        "note": "'Competing offer' tawaran kerja lain dari kompetitor/perusahaan berbeda yang bikin posisi tawar kita kuat.",
+        "chunks": ["A hundred percent", "competing offer"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "What's the catch?",
+        "meaningId": "Apa minusnya / jebakannya di balik hal bagus itu?",
+        "textbookAlt": "What are the hidden disadvantages?",
+        "tip": "Langsung nanya kekurangan sesuatu yang kedengeran terlalu bagus."
+      },
+      {
+        "phrase": "wearing multiple hats",
+        "meaningId": "ngerangkap banyak peran/kerjaan sekaligus",
+        "textbookAlt": "handling diverse responsibilities",
+        "tip": "Sangat umum dipakai untuk menggambarkan budaya kerja di startup kecil."
+      },
+      {
+        "phrase": "a no-brainer",
+        "meaningId": "pilihan yang jelas banget tanpa perlu mikir keras",
+        "textbookAlt": "an obvious decision",
+        "tip": "Sering dipasangkan dengan 'on paper' saat logika bilang A tapi perasaan masih bimbang."
+      },
+      {
+        "phrase": "wins hands down",
+        "meaningId": "menang telak / unggul jauh",
+        "textbookAlt": "is clearly superior",
+        "tip": "Cara ekspresif buat ngebandingin dua pilihan di mana yang satu jauh lebih unggul."
+      },
+      {
+        "phrase": "coast",
+        "meaningId": "kerja santai di zona nyaman tanpa ngejar pertumbuhan",
+        "textbookAlt": "work with minimal effort",
+        "tip": "Dalam konteks karier, 'coasting' bisa jadi positif (butuh istirahat) atau negatif (stagnan)."
+      },
+      {
+        "phrase": "where's your gut leaning?",
+        "meaningId": "insting atau kata hatimu condong ke mana?",
+        "textbookAlt": "what is your intuition telling you?",
+        "tip": "Pertanyaan jitu buat bantu teman yang kebanyakan mikir pro-kontra."
+      },
+      {
+        "phrase": "take a swing on",
+        "meaningId": "berani ambil risiko buat nyoba peluang",
+        "textbookAlt": "take a calculated risk on",
+        "tip": "Diambil dari istilah baseball — cocok buat pilihan karier yang berani."
+      }
+    ],
+    "culturalNote": "Di percakapan karier antar teman, membandingkan dua offer nggak melulu soal angka gaji. Orang sering pakai istilah seperti 'on paper' (secara hitungan logis di atas kertas) versus 'gut feeling' (insting soal budaya tim dan manajer). Selain itu, punya 'competing offer' dianggap posisi tawar yang wajar dan profesional banget buat minta penyesuaian gaji."
+  },
+  {
+    "id": "conv-17-6",
+    "title": "Onboarding Coffee Chat With a Teammate",
+    "subtitle": "Getting the real scoop on team habits, Slack culture, and lunch spots on day three",
+    "category": "Job Interviews & Career Moves",
+    "level": "Casual",
+    "setting": "A cozy lounge area near the office kitchen on day three of a new job",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Rina", "role": "New frontend developer", "voiceGender": "female" },
+      { "id": "B", "name": "Caleb", "role": "Onboarding buddy", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, I survived day three! Though my brain definitely feels like mush right now.",
+        "id": "Oke, akhirnya lolos hari ketiga! Walau otakku rasanya udah kayak bubur sekarang.",
+        "note": "'Feels like mush' capek banget sampai susah mikir jernih karena kebanyakan informasi baru.",
+        "chunks": ["survived day three", "feels like mush"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, welcome to onboarding week! It really is like drinking from a firehose.",
+        "id": "Haha, selamat datang di minggu orientasi! Emang berasa kayak dijejelin info seabrek-abrek sekaligus sih.",
+        "note": "'Drinking from a firehose' menerima terlalu banyak informasi dalam waktu singkat.",
+        "chunks": ["drinking from a firehose"]
+      },
+      {
+        "speaker": "A",
+        "en": "Seriously. Every time I open Slack, there are twelve new acronyms I've never seen in my life.",
+        "id": "Beneran deh. Tiap buka Slack, pasti ada dua belas singkatan baru yang seumur hidup belum pernah kulihat.",
+        "note": "Keluhan super relatable pas baru masuk kantor baru.",
+        "chunks": ["never seen in my life"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, don't sweat it — half of us just nod along and Google them quietly afterward. Seriously, ping me anytime if something sounds like gibberish.",
+        "id": "Oh, santai aja — setengah dari kita juga cuma manggut-manggut terus diam-diam nyari artinya abis itu. Serius, chat aku aja kapan pun kalau ada istilah yang kedengeran nggak jelas.",
+        "note": "'Don't sweat it' nggak usah dipusingin; 'gibberish' omongan yang nggak masuk akal atau susah dipahami.",
+        "chunks": ["don't sweat it", "nod along", "sounds like gibberish"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, thank you! Actually, since you're my official buddy, can I ask you a slightly random question?",
+        "id": "Wah, makasih ya! Eh, mumpung kamu buddy resmiku, boleh nanya satu hal yang agak random nggak?",
+        "note": "Onboarding buddy itu rekan satu tim yang ditugaskan bantuin anak baru adaptasi di minggu-minggu awal.",
+        "chunks": ["slightly random question"]
+      },
+      {
+        "speaker": "B",
+        "en": "Always. Hit me with the weird ones — those are the best.",
+        "id": "Boleh banget. Lempar aja pertanyaan yang aneh-aneh — itu justru paling seru.",
+        "note": "'Hit me with...' ayo lempar/tanyain aja.",
+        "chunks": ["Hit me with"]
+      },
+      {
+        "speaker": "A",
+        "en": "What's the actual vibe around logging off? Like, the handbook says flexible hours, but I saw people active on Slack at seven last night.",
+        "id": "Kebiasaan aslinya soal jam pulang/offline gimana sih? Maksudku, buku panduannya bilang jam kerja fleksibel, tapi semalem aku lihat ada yang masih aktif di Slack jam tujuh malam.",
+        "note": "'Actual vibe' budaya aslinya di lapangan (yang nggak tertulis di buku panduan).",
+        "chunks": ["actual vibe", "logging off"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, good question! Honestly, some folks here are total night owls who start around eleven and log off late. Nobody expects instant replies after five-thirty.",
+        "id": "Oh, pertanyaan bagus! Jujur, beberapa orang di sini emang tipe begadang yang baru mulai kerja jam sebelas siang jadi selesainya malem. Nggak ada yang ngarep dibales cepet lewat jam setengah enam kok.",
+        "note": "'Night owls' orang yang lebih aktif dan produktif pas malam hari.",
+        "chunks": ["night owls", "instant replies"]
+      },
+      {
+        "speaker": "A",
+        "en": "Phew, okay! I was kinda worried I looked lazy closing my laptop right at five-fifteen.",
+        "id": "Fuh, syukurlah! Aku sempet agak khawatir kelihatan males gara-gara nutup laptop pas jam lima lewat lima belas.",
+        "note": "'Phew' suara helaan napas lega.",
+        "chunks": ["kinda worried", "closing my laptop"]
+      },
+      {
+        "speaker": "B",
+        "en": "Not at all! Just mute notifications when you're off the clock — we're big on protecting evenings here.",
+        "id": "Sama sekali nggak! Matiin aja notifikasinya pas udah selesai jam kerja — di sini kita jaga banget waktu istirahat sore ke malam.",
+        "note": "'Off the clock' di luar jam kerja; 'big on...' sangat peduli atau mementingkan hal tertentu.",
+        "chunks": ["off the clock", "big on"]
+      },
+      {
+        "speaker": "A",
+        "en": "Love that. Also, how do code reviews usually go around here? Friendly, or brace-yourself brutal?",
+        "id": "Suka banget dengernya. Oh ya, terus code review di sini biasanya gimana? Ramah, atau tipe yang bikin harus siap mental karena pedes?",
+        "note": "'Brace-yourself brutal' jenis kritik pedas yang bikin harus siap mental duluan.",
+        "chunks": ["code reviews", "brace-yourself brutal"]
+      },
+      {
+        "speaker": "B",
+        "en": "Definitely friendly! Lots of 'nit:' comments for tiny stuff, zero ego. Everybody just wants the code clean before it ships.",
+        "id": "Jelas ramah kok! Banyak komentar 'nit:' buat hal-hal sepele aja, nggak ada ego pribadi. Semua cuma pengen kodenya rapi sebelum rilis.",
+        "note": "'Nit' (nitpick) komentar kecil yang sifatnya saran minor dan nggak wajib bikin minder.",
+        "chunks": ["zero ego", "before it ships"]
+      },
+      {
+        "speaker": "A",
+        "en": "Awesome, that takes a load off. One last crucial question — where's the best lunch spot within walking distance?",
+        "id": "Mantap, jadi lega dengernya. Satu pertanyaan krusial terakhir — tempat makan siang paling enak yang deket jalan kaki di mana nih?",
+        "note": "'Takes a load off' ngurangin beban pikiran.",
+        "chunks": ["takes a load off", "within walking distance"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, now we're talking! There's a taco truck two blocks down that'll change your life. Wanna grab lunch there tomorrow?",
+        "id": "Wah, baru ini obrolan bener! Ada truk taco dua blok dari sini yang rasanya bakal ngubah hidupmu. Mau makan siang di sana bareng besok?",
+        "note": "'Now we're talking!' nah, ini baru topik seru!; 'change your life' hiperbola santai buat makanan enak banget.",
+        "chunks": ["now we're talking", "change your life"]
+      },
+      {
+        "speaker": "A",
+        "en": "Say less — I'm already sold. Same time tomorrow?",
+        "id": "Nggak usah dijelasin lagi — aku udah langsung mau. Jam yang sama besok?",
+        "note": "'Say less' nggak perlu banyak alasan lagi, aku langsung setuju; 'I'm sold' aku udah yakin/tertarik banget.",
+        "chunks": ["Say less", "I'm already sold"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "drinking from a firehose",
+        "meaningId": "kebanjiran informasi terlalu banyak sekaligus",
+        "textbookAlt": "overwhelmed with new information",
+        "tip": "Idiom paling klasik untuk minggu pertama kerja di mana semua hal baru dateng barengan."
+      },
+      {
+        "phrase": "don't sweat it",
+        "meaningId": "nggak usah dipusingin / santai aja",
+        "textbookAlt": "do not worry about it",
+        "tip": "Cara hangat buat nenangin rekan kerja baru yang lagi sungkan atau bingung."
+      },
+      {
+        "phrase": "off the clock",
+        "meaningId": "di luar jam kerja",
+        "textbookAlt": "outside of working hours",
+        "tip": "Berguna banget buat ngebahas batasan kerja dan istirahat dengan natural."
+      },
+      {
+        "phrase": "big on (something)",
+        "meaningId": "sangat mementingkan / suka banget sama sesuatu",
+        "textbookAlt": "strongly committed to",
+        "tip": "Bisa dipakai buat budaya tim ('big on work-life balance') atau selera pribadi ('big on coffee')."
+      },
+      {
+        "phrase": "takes a load off",
+        "meaningId": "bikin lega / ngurangin beban pikiran",
+        "textbookAlt": "gives me great relief",
+        "tip": "Singkatan dari 'takes a load off my mind', enak dipakai pas dapat kepastian baik."
+      },
+      {
+        "phrase": "Say less",
+        "meaningId": "nggak usah ngomong panjang lagi, aku langsung ikut!",
+        "textbookAlt": "say no more, I agree",
+        "tip": "Ekspresi modern kasual yang nunjukin kamu langsung antusias tanpa ragu."
+      }
+    ],
+    "culturalNote": "Banyak perusahaan modern punya program 'onboarding buddy'—rekan kerja selevel (bukan bos) yang tugasnya jadi tempat aman buat nanya hal-hal 'bodoh' atau budaya tak tertulis kantor, seperti jam pulang asli, arti singkatan Slack, sampai tempat makan siang enak. Coffee chat santai kayak gini justru sering lebih ngebantu adaptasi daripada baca dokumen ratusan halaman."
+  }
+]

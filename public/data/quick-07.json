@@ -1,0 +1,657 @@
+[
+  {
+    "id": "quick-07-01",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Hearing a friend's coworker quit dramatically",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, did you hear? Jake just walked out mid-meeting and quit.", "id": "Eh, denger nggak? Jake barusan keluar di tengah rapat terus langsung resign." },
+      { "speaker": "B", "en": "No way! You're messing with me, right?", "id": "Masa sih?! Kamu lagi bercanda, kan?" },
+      { "speaker": "A", "en": "Dead serious. Dropped his badge on the table and everything.", "id": "Seriusan. Dia taruh kartu aksesnya di meja gitu aja lagi." }
+    ],
+    "keyPhrase": "You're messing with me",
+    "keyMeaningId": "Kamu lagi bercanda / ngerjain aku, kan"
+  },
+  {
+    "id": "quick-07-02",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Teasing a friend who is always late",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Well, look who finally decided to grace us with his presence.", "id": "Wah, lihat nih siapa yang akhirnya sudi datang." },
+      { "speaker": "B", "en": "Hey, traffic was a nightmare, okay? Give me a break.", "id": "Hei, macetnya parah banget, oke? Jangan digituin dong." },
+      { "speaker": "A", "en": "Uh-huh. You're only forty minutes late, practically early for you.", "id": "Iya deh. Telatnya cuma empat puluh menit, itu udah lumayan cepet buat kamu." }
+    ],
+    "keyPhrase": "Give me a break",
+    "keyMeaningId": "Jangan gitu dong / kasih kelonggaran dikitlah"
+  },
+  {
+    "id": "quick-07-03",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Laughing about waving at someone who wasn't waving at you",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I just waved enthusiastically at a guy waving to his girlfriend behind me.", "id": "Aku barusan dadah-dadah heboh ke cowok yang ternyata lagi dadah ke pacarnya di belakangku." },
+      { "speaker": "B", "en": "Oof. Tell me you turned it into a fake hair fix.", "id": "Aduh. Bilang dong kamu langsung pura-pura benerin rambut." },
+      { "speaker": "A", "en": "Nope. Just froze and power-walked straight out of the mall.", "id": "Nggak. Cuma bengong terus jalan ngebut langsung keluar mal." }
+    ],
+    "keyPhrase": "power-walked",
+    "keyMeaningId": "jalan cepat / ngebut jalan kaki"
+  },
+  {
+    "id": "quick-07-04",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Spilling juicy neighborhood gossip",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Okay, promise not to freak out, but our quiet neighbor is apparently a famous DJ.", "id": "Oke, janji jangan kaget ya, tapi tetangga kita yang pendiam itu katanya DJ terkenal." },
+      { "speaker": "B", "en": "Shut up! Mr. Henderson?! The guy who waters his lawn at 6 a.m.?", "id": "Boong banget! Pak Henderson?! Yang nyiram rumput jam 6 pagi itu?" },
+      { "speaker": "A", "en": "I swear! My sister saw him headlining a festival last weekend.", "id": "Sumpah! Kakakku lihat dia jadi bintang utama festival akhir pekan kemarin." },
+      { "speaker": "B", "en": "I literally cannot process that right now.", "id": "Beneran nggak masuk akal di kepalaku sekarang." }
+    ],
+    "keyPhrase": "Shut up!",
+    "keyMeaningId": "Masa sih! / Ah yang bener! (ekspresi kaget tidak percaya)"
+  },
+  {
+    "id": "quick-07-05",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Sarcastic reaction to unexpected rain right after washing a car",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Guess who just spent forty bucks getting their car detailed this morning?", "id": "Tebak siapa yang barusan ngabisin empat puluh dolar buat salon mobil tadi pagi?" },
+      { "speaker": "B", "en": "And now it's pouring. Classic. The universe really said 'not today.'", "id": "Dan sekarang hujan deres. Klasik banget. Semesta kayak bilang 'nggak dulu deh.'" },
+      { "speaker": "A", "en": "Yeah, I'm thrilled. Couldn't have timed it better.", "id": "Iya, seneng banget nih. Waktunya pas banget emang." }
+    ],
+    "keyPhrase": "Couldn't have timed it better",
+    "keyMeaningId": "Waktunya pas banget (sarkas karena apes)"
+  },
+  {
+    "id": "quick-07-06",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to a friend sending an embarrassing text to the wrong person",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Please tell me I didn't just send a meme complaining about my boss... to my boss.", "id": "Tolong bilang kalau aku barusan nggak kirim meme ngeluh soal bos... ke bosku sendiri." },
+      { "speaker": "B", "en": "Oh no. Did you unsend it?!", "id": "Ya ampun. Udah ditarik lagi belum pesannya?!" },
+      { "speaker": "A", "en": "Too late. He already left me on read. I'm moving to another country.", "id": "Telat. Udah di-read doang sama dia. Aku mau pindah negara aja deh." }
+    ],
+    "keyPhrase": "left me on read",
+    "keyMeaningId": "cuma dibaca doang / di-read tanpa dibalas"
+  },
+  {
+    "id": "quick-07-07",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Teasing a friend who dressed up way too nicely for a casual hangout",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, okay! Did we get invited to a red carpet, or are we still getting tacos?", "id": "Wih, oke! Kita diundang ke acara red carpet apa tetep jadi makan taco nih?" },
+      { "speaker": "B", "en": "What? I just felt like putting in a little effort today!", "id": "Apaan sih? Aku cuma lagi pengen dandan rapi dikit hari ini!" },
+      { "speaker": "A", "en": "A little effort? You're making the rest of us look homeless.", "id": "Dikit apanya? Kamu bikin kita semua kelihatan kayak gembel tahu nggak." }
+    ],
+    "keyPhrase": "putting in a little effort",
+    "keyMeaningId": "usaha dikit / dandan rapi dikit"
+  },
+  {
+    "id": "quick-07-08",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to an outrageously expensive restaurant bill",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hold on, eighty bucks for two salads and sparkling water?", "id": "Bentar, delapan puluh dolar buat dua salad sama air soda doang?" },
+      { "speaker": "B", "en": "Right?! Did they sprinkle gold flakes on the lettuce or something?", "id": "Kan?! Emangnya seladanya ditaburin serpihan emas apa gimana?" },
+      { "speaker": "A", "en": "Seriously. Next time we're eating at home.", "id": "Serius deh. Lain kali kita makan di rumah aja." }
+    ],
+    "keyPhrase": "Right?!",
+    "keyMeaningId": "Iya kan?! / Bener banget kan?!"
+  },
+  {
+    "id": "quick-07-09",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Hearing a friend accidentally stayed unmuted on a video call",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "So I loudly complained about how boring the webinar was... and realized my mic was hot.", "id": "Jadi aku ngomel kenceng soal betapa ngeboseninnya webinar tadi... terus baru sadar mikku nyala." },
+      { "speaker": "B", "en": "Nooo! How many people were on the call?", "id": "Tidaaak! Ada berapa orang di rapat itu?" },
+      { "speaker": "A", "en": "About sixty. The host just paused and went, 'Noted, thanks, Sam.'", "id": "Sekitar enam puluh. Pembawa acaranya langsung diem terus bilang, 'Oke dicatat, makasih ya, Sam.'" },
+      { "speaker": "B", "en": "I'm cringing so hard for you right now.", "id": "Aku ikut malu banget ngebayanginnya sekarang." }
+    ],
+    "keyPhrase": "my mic was hot",
+    "keyMeaningId": "mikrofonku ternyata nyala / belum di-mute"
+  },
+  {
+    "id": "quick-07-10",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Sarcastic banter about an obvious piece of advice",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, if you're tired, maybe you should try going to bed earlier.", "id": "Eh, kalau capek, mungkin coba tidur lebih cepet deh." },
+      { "speaker": "B", "en": "Oh, groundbreaking! Never would've thought of that on my own.", "id": "Wah, penemuan luar biasa! Nggak kepikiran sama sekali lho aku." },
+      { "speaker": "A", "en": "Hey, I'm just here to share my wisdom.", "id": "Hei, aku kan cuma mau berbagi kebijaksanaan." }
+    ],
+    "keyPhrase": "groundbreaking",
+    "keyMeaningId": "penemuan baru banget / luar biasa (sering dipakai sarkas)"
+  },
+  {
+    "id": "quick-07-11",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to a friend's wild online dating story",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "So halfway through dinner, he pulls out a PowerPoint of his five-year life plan.", "id": "Jadi pas lagi makan malam, tiba-tiba dia ngeluarin PowerPoint rencana hidup lima tahunnya." },
+      { "speaker": "B", "en": "Wait, like on a tablet?! You're joking!", "id": "Bentaaar, maksudnya di tablet?! Kamu bercanda kan!" },
+      { "speaker": "A", "en": "I wish! He even had pie charts for 'vacation priorities.'", "id": "Maunya sih bercanda! Dia bahkan bikin diagram lingkaran buat 'prioritas liburan.'" }
+    ],
+    "keyPhrase": "I wish!",
+    "keyMeaningId": "Andai aja begitu! / Maunya sih cuma bercanda!"
+  },
+  {
+    "id": "quick-07-12",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Laughing off a cooking disaster",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Okay, don't laugh, but I somehow set the toaster on fire making a bagel.", "id": "Oke, jangan ketawa, tapi aku entah gimana bikin pemanggang roti kebakar pas manggang bagel." },
+      { "speaker": "B", "en": "How do you even manage that? It literally has one job!", "id": "Gimana caranya coba? Alat itu tugasnya cuma satu doang lho!" },
+      { "speaker": "A", "en": "Look, I'm talented like that. Anyway, pizza?", "id": "Denger ya, aku emang berbakat soal beginian. Ngomong-ngomong, pesan pizza yuk?" }
+    ],
+    "keyPhrase": "How do you even manage that?",
+    "keyMeaningId": "Kok bisa-bisanya kejadian gitu sih?"
+  },
+  {
+    "id": "quick-07-13",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Sharing shocking office gossip about a secret couple",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Okay, keep this on the down-low, but Maya and Leo from accounting are totally dating.", "id": "Oke, simpan baik-baik ya jangan bilang siapa-siapa, tapi Maya sama Leo dari akunting kayaknya pacaran beneran." },
+      { "speaker": "B", "en": "Get out! They act like they can't stand each other!", "id": "Ah masa?! Mereka kan aktingnya kayak benci banget satu sama lain!" },
+      { "speaker": "A", "en": "I saw them holding hands at that café across town yesterday.", "id": "Aku lihat mereka pegangan tangan di kafe ujung kota kemarin." }
+    ],
+    "keyPhrase": "keep this on the down-low",
+    "keyMeaningId": "simpan rahasia ini / jangan heboh-heboh dulu"
+  },
+  {
+    "id": "quick-07-14",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Teasing a friend who claimed they don't like spicy food but ordered extra hot",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "You're sweating through your shirt. Still think level-five spice was 'no big deal'?", "id": "Kamu sampai keringetan tembus baju gitu. Masih mikir pedes level lima itu 'biasa aja'?" },
+      { "speaker": "B", "en": "I'm fine. My tongue is just... mildly numb.", "id": "Aku nggak apa-apa. Lidahku cuma... agak mati rasa dikit." },
+      { "speaker": "A", "en": "Sure, tough guy. Here, drink your milk.", "id": "Iya deh, jagoan. Nih, minum susumu." }
+    ],
+    "keyPhrase": "no big deal",
+    "keyMeaningId": "nggak masalah / biasa aja"
+  },
+  {
+    "id": "quick-07-15",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to a sudden plot twist in a show you're watching together",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait a second—HE'S the mole?!", "id": "Tunggu sebentar—DIA pengkhianatnya?!" },
+      { "speaker": "B", "en": "I knew it! I called it back in episode two!", "id": "Udah kuduga! Aku udah nebak dari episode dua!" },
+      { "speaker": "A", "en": "You did not! You thought it was the bartender!", "id": "Nggak ada ya! Kamu kemarin ngiranya itu si bartender!" }
+    ],
+    "keyPhrase": "I called it",
+    "keyMeaningId": "Bener kan tebakanku / Udah aku prediksi dari awal"
+  },
+  {
+    "id": "quick-07-16",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Funny fail trying to look cool while tripping on stairs",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Did you just trip going UP the stairs?", "id": "Kamu barusan kesandung pas lagi NAIK tangga?" },
+      { "speaker": "B", "en": "No, I was just testing gravity. Looks like it's still working.", "id": "Nggak, aku cuma lagi ngetes gravitasi. Kayaknya masih berfungsi normal." },
+      { "speaker": "A", "en": "Smooth recovery. Nobody saw except that entire table over there.", "id": "Ngelesnya mulus. Nggak ada yang lihat kok kecuali satu meja penuh di sebelah sana." }
+    ],
+    "keyPhrase": "Smooth recovery",
+    "keyMeaningId": "Ngelesnya mulus / nutupin malunya rapi"
+  },
+  {
+    "id": "quick-07-17",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Sarcastic reaction to a boss calling an unnecessary meeting",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "So that entire hour-long meeting could've literally been a two-line email.", "id": "Jadi rapat sejam penuh tadi sebenernya cukup lewat email dua baris doang." },
+      { "speaker": "B", "en": "Tell me about it. At least we got to stare at the same slide for forty minutes.", "id": "Setuju banget. Setidaknya kita dapet kesempatan mandangin slide yang sama selama empat puluh menit." },
+      { "speaker": "A", "en": "Yeah, truly peak productivity.", "id": "Iya, bener-bener puncak produktivitas." }
+    ],
+    "keyPhrase": "Tell me about it",
+    "keyMeaningId": "Iya banget, nggak usah ditanya lagi"
+  },
+  {
+    "id": "quick-07-18",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Shocked reaction to seeing how much an old collectible is worth",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, check this out. That old Pokémon card in my closet sells for three grand now.", "id": "Eh, lihat deh. Kartu Pokémon lama di lemariku sekarang harganya laku tiga ribu dolar." },
+      { "speaker": "B", "en": "Are you kidding me?! Three thousand bucks for a piece of cardboard?!", "id": "Seriusan nih?! Tiga ribu dolar buat selembar karton?!" },
+      { "speaker": "A", "en": "I'm literally shaking. Good thing I didn't let my little cousin trade it.", "id": "Aku sampai gemeteran nih. Untung dulu nggak kukasih tuker sama sepupuku." }
+    ],
+    "keyPhrase": "Are you kidding me?!",
+    "keyMeaningId": "Kamu bercanda ya?! / Seriusan nih?!"
+  },
+  {
+    "id": "quick-07-19",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Teasing a friend about their massive online shopping habit",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Another package on your porch? At this point the delivery guy should pay rent.", "id": "Ada paket lagi di terasmu? Lama-lama kurirnya harus ikut bayar sewa rumah nih." },
+      { "speaker": "B", "en": "Hey, it was on flash sale! I'm practically saving money.", "id": "Hei, itu lagi flash sale! Aku tuh itungannya lagi hemat uang." },
+      { "speaker": "A", "en": "Right, keep telling yourself that.", "id": "Iya deh, terusin aja ngeyakinin diri sendiri begitu." }
+    ],
+    "keyPhrase": "keep telling yourself that",
+    "keyMeaningId": "ya udah, percaya aja terus sama alasanmu sendiri"
+  },
+  {
+    "id": "quick-07-20",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to a friend calling the teacher or boss 'Mom' by accident",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I just wrapped up a call with my manager and said 'Love you, bye' before hanging up.", "id": "Aku barusan nutup telepon sama manajerku terus keceplosan bilang 'Sayang kamu, dadah' sebelum nutup." },
+      { "speaker": "B", "en": "No! Oh my god, how did he react?", "id": "Nggak mungkin! Ya ampun, terus reaksi dia gimana?" },
+      { "speaker": "A", "en": "He hesitated for two seconds and went, '...Love you too, buddy.'", "id": "Dia sempat bengong dua detik terus jawab, '...Sayang kamu juga, sob.'" },
+      { "speaker": "B", "en": "Okay, honestly, that's hilarious. Best possible outcome.", "id": "Oke, jujur itu kocak banget. Itu akhir cerita paling aman sih." }
+    ],
+    "keyPhrase": "Best possible outcome",
+    "keyMeaningId": "Hasil paling bagus / paling aman yang bisa kejadian"
+  },
+  {
+    "id": "quick-07-21",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Wild news about someone winning a random raffle",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Remember that raffle ticket I bought just to be polite? I won the espresso machine.", "id": "Inget kupon undian yang kubeli cuma karena nggak enak nolak? Aku menang mesin espreso." },
+      { "speaker": "B", "en": "Shut the front door! You never win anything!", "id": "Gila sih! Kamu kan nggak pernah menang apa-apa!" },
+      { "speaker": "A", "en": "I know! Guess I'm opening a café in my kitchen now.", "id": "Tahu tuh! Kayaknya aku bakal buka kafe di dapurku sekarang." }
+    ],
+    "keyPhrase": "Shut the front door!",
+    "keyMeaningId": "Gila! / Masa sih! (ungkapan kaget versi santai & lucu)"
+  },
+  {
+    "id": "quick-07-22",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Sarcastic banter about bad weather ruining weekend plans",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Look at that hail outside. Still up for that picnic?", "id": "Lihat tuh hujan es di luar. Masih jadi piknik nggak?" },
+      { "speaker": "B", "en": "Oh totally, nothing says 'relaxing afternoon' like dodging ice chunks.", "id": "Oh jelas dong, nggak ada yang lebih 'santai di sore hari' daripada ngehindarin bongkahan es." },
+      { "speaker": "A", "en": "Cool, I'll grab the helmets.", "id": "Sip, aku ambilin helmnya ya." }
+    ],
+    "keyPhrase": "Still up for [X]?",
+    "keyMeaningId": "Masih mau / masih jadi [X] nggak?"
+  },
+  {
+    "id": "quick-07-23",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Teasing a friend who suddenly got super into fitness",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, you woke up at 5 a.m. to run ten kilometers? Who are you and what have you done with my friend?", "id": "Bentaaar, kamu bangun jam 5 pagi buat lari sepuluh kilometer? Kamu siapa dan kamu apain temenku?" },
+      { "speaker": "B", "en": "I'm in my wellness era, okay? Don't judge.", "id": "Aku lagi masuk fase hidup sehat, oke? Jangan nge-judge." },
+      { "speaker": "A", "en": "Give it three days. You'll be back on the couch eating chips by Friday.", "id": "Kasih waktu tiga hari deh. Hari Jumat juga udah balik rebahan makan keripik lagi." }
+    ],
+    "keyPhrase": "Who are you and what have you done with [X]?",
+    "keyMeaningId": "Kamu siapa sih, kok berubah banget dari biasanya?"
+  },
+  {
+    "id": "quick-07-24",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to an autocorrect disaster in a group chat",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Did you just see what Tom texted in the family group chat?!", "id": "Kamu barusan lihat apa yang Tom kirim di grup keluarga nggak?!" },
+      { "speaker": "B", "en": "Yeah! Please tell me that was autocorrect.", "id": "Lihat! Tolong bilang itu cuma typo autocorrect." },
+      { "speaker": "A", "en": "It had to be! Grandma replied with three question marks.", "id": "Pasti sih! Nenek sampai bales pakai tiga tanda tanya." }
+    ],
+    "keyPhrase": "It had to be",
+    "keyMeaningId": "Pasti iya / nggak mungkin bukan"
+  },
+  {
+    "id": "quick-07-25",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Hearing unbelievable celebrity or influencer drama",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, so the guy preaching minimalism online actually owns four mansions?", "id": "Eh, jadi orang yang ceramah soal hidup minimalis di internet itu sebenernya punya empat rumah mewah?" },
+      { "speaker": "B", "en": "Yup! Each one only has one chair, though, so technically...", "id": "Iya! Tapi tiap rumah isinya cuma satu kursi sih, jadi secara teknis..." },
+      { "speaker": "A", "en": "Oh, my bad. Totally relatable.", "id": "Oh, salahku deh. Masuk akal banget ya." }
+    ],
+    "keyPhrase": "Oh, my bad",
+    "keyMeaningId": "Oh, maaf deh salahku (sering juga dipakai sarkas)"
+  },
+  {
+    "id": "quick-07-26",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Funny fail when trying to catch something and making it worse",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I tried to catch my falling phone with my foot and ended up punting it across the room.", "id": "Aku tadi nyoba nangkep HP yang jatuh pakai kaki, eh malah ketendang melayang ke seberang ruangan." },
+      { "speaker": "B", "en": "Oof, goalie instincts kicking in at the worst time. Did it survive?", "id": "Aduh, refleks kipernya keluar di saat yang paling salah. Masih selamet nggak HP-nya?" },
+      { "speaker": "A", "en": "Screen's fine, pride is shattered.", "id": "Layarnya aman, harga diriku yang hancur." }
+    ],
+    "keyPhrase": "kicking in",
+    "keyMeaningId": "mulai bekerja / muncul refleksnya"
+  },
+  {
+    "id": "quick-07-27",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to someone eating something bizarre",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait. Are you dipping French fries into your milkshake?", "id": "Bentar. Kamu lagi nyocol kentang goreng ke milkshake?" },
+      { "speaker": "B", "en": "Don't knock it till you try it! Sweet and salty is elite.", "id": "Jangan ngejek sebelum nyoba! Manis campur asin tuh juara." },
+      { "speaker": "A", "en": "I'm calling the food police. That's a crime.", "id": "Aku telepon polisi kuliner nih. Itu udah kejahatan." }
+    ],
+    "keyPhrase": "Don't knock it till you try it",
+    "keyMeaningId": "Jangan ngejek / ngeremehin sebelum nyoba sendiri"
+  },
+  {
+    "id": "quick-07-28",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Shocked that a friend actually stayed up till 4 a.m. on a work night",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "You went to bed at 4 a.m. and we have an 8 a.m. presentation?", "id": "Kamu tidur jam 4 pagi padahal kita ada presentasi jam 8?" },
+      { "speaker": "B", "en": "Listen, one TikTok led to a three-hour deep dive into ancient bridges.", "id": "Denger ya, gara-gara satu TikTok malah keterusan tiga jam nontonin sejarah jembatan kuno." },
+      { "speaker": "A", "en": "Unbelievable. Go chug a double espresso right now.", "id": "Nggak habis pikir. Cepet tenggak double espresso sekarang." }
+    ],
+    "keyPhrase": "deep dive",
+    "keyMeaningId": "nonton/baca kepo mendalam sampai keterusan"
+  },
+  {
+    "id": "quick-07-29",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Teasing a friend who pretends they weren't scared during a horror movie",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Admit it, that last jump scare totally got you.", "id": "Ngaku deh, adegan kaget terakhir tadi bikin kamu jantungan kan." },
+      { "speaker": "B", "en": "What? No, I just flinched because the AC blew on my neck.", "id": "Apaan? Nggak kok, aku tadi kaget gara-gara angin AC kena leher." },
+      { "speaker": "A", "en": "Yeah, and you spilled half your popcorn into the air because of the AC too?", "id": "Iya deh, terus setengah popcorn-mu tumpah ke udara juga gara-gara AC?" }
+    ],
+    "keyPhrase": "totally got you",
+    "keyMeaningId": "beneran kena / berhasil bikin kamu kaget"
+  },
+  {
+    "id": "quick-07-30",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to wild gossip about an ex getting married super fast",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, didn't they literally meet two months ago?!", "id": "Eh bentar, bukannya mereka baru ketemu dua bulan lalu?!" },
+      { "speaker": "B", "en": "Yep! And now they're already picking out wedding venues.", "id": "Iya! Dan sekarang udah milih-milih tempat resepsi." },
+      { "speaker": "A", "en": "Whoa, talk about moving at warp speed.", "id": "Wih, cepetnya udah kayak kecepatan cahaya." }
+    ],
+    "keyPhrase": "moving at warp speed",
+    "keyMeaningId": "geraknya cepet banget / ngebut parah"
+  },
+  {
+    "id": "quick-07-31",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Sarcastic response to someone complaining about a minor inconvenience",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, the coffee shop ran out of oat milk, so I had to get almond milk.", "id": "Duh, kedai kopinya kehabisan oat milk, jadinya aku terpaksa pakai almond milk." },
+      { "speaker": "B", "en": "Oh, the humanity! How will you ever recover from this tragedy?", "id": "Ya ampun, kasihan banget! Gimana cara kamu bangkit dari tragedi ini?" },
+      { "speaker": "A", "en": "Okay, okay, I hear myself. Shut up.", "id": "Oke, oke, aku sadar kedengerannya lebay. Diem ah." }
+    ],
+    "keyPhrase": "I hear myself",
+    "keyMeaningId": "aku sadar ucapanku sendiri kedengeran lebay/konyol"
+  },
+  {
+    "id": "quick-07-32",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Funny fail realizing you walked into the wrong car",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "So I hopped into the passenger seat of a silver Honda and started complaining about my day...", "id": "Jadi aku langsung naik ke kursi penumpang Honda silver terus mulai curhat soal hariku..." },
+      { "speaker": "B", "en": "Don't tell me it wasn't your Uber.", "id": "Jangan bilang itu bukan Uber pesananmu." },
+      { "speaker": "A", "en": "Nope. Just some random dad waiting for his kid. We both screamed.", "id": "Bukan. Cuma bapak-bapak random yang lagi nunggu anaknya. Kita berdua sama-sama teriak." }
+    ],
+    "keyPhrase": "hopped into",
+    "keyMeaningId": "langsung naik / masuk ke (mobil)"
+  },
+  {
+    "id": "quick-07-33",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Shocked reaction to a friend secretly knowing how to play an instrument amazingly",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hold on, since when do you shred on the guitar like that?!", "id": "Bentar, sejak kapan kamu jago banget main gitar kayak gitu?!" },
+      { "speaker": "B", "en": "Oh, I just mess around sometimes. Nothing crazy.", "id": "Oh, aku cuma iseng-iseng aja kok kadang. Biasa aja." },
+      { "speaker": "A", "en": "Dude, stop being humble, that was insane!", "id": "Bro, nggak usah merendah gitu, tadi gila keren banget!" }
+    ],
+    "keyPhrase": "mess around",
+    "keyMeaningId": "iseng main-main / coba-coba santai"
+  },
+  {
+    "id": "quick-07-34",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Teasing a friend who is way too competitive at a casual board game",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Why are you glaring at me like that? It's Uno, not the Olympics!", "id": "Ngapain kamu melotot ke aku gitu? Ini cuma main Uno, bukan Olimpiade!" },
+      { "speaker": "B", "en": "You hit me with a Draw Four. That's personal.", "id": "Kamu ngasih aku kartu +4. Itu udah urusan pribadi." },
+      { "speaker": "A", "en": "Alright, calm down, champ. Here's another +2 for the road.", "id": "Ya udah, santai dong, juara. Nih bonus +2 lagi buat oleh-oleh." }
+    ],
+    "keyPhrase": "That's personal",
+    "keyMeaningId": "Itu udah nyerang pribadi / urusan dendam pribadi (candaan)"
+  },
+  {
+    "id": "quick-07-35",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to wild news about a massive coincidence",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Turned out the new intern used to live in my exact childhood bedroom.", "id": "Ternyata anak magang baru itu dulu tinggal di kamar masa kecilku yang sama persis." },
+      { "speaker": "B", "en": "Wait, seriously? What are the odds of that?!", "id": "Bentar, seriusan? Peluangnya sekecil apa coba bisa gitu?!" },
+      { "speaker": "A", "en": "Right? Small world doesn't even cover it.", "id": "Kan? Kalimat 'dunia sempit' aja kayaknya kurang pas." }
+    ],
+    "keyPhrase": "What are the odds",
+    "keyMeaningId": "Kebetulan macam apa itu / peluangnya kecil banget"
+  },
+  {
+    "id": "quick-07-36",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Sarcastic banter when a DIY project goes crooked",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "So... does that bookshelf look slightly crooked to you, or is it just me?", "id": "Jadi... rak buku itu kelihatan agak miring nggak sih di matamu, apa perasaanku aja?" },
+      { "speaker": "B", "en": "Nah, it's not crooked, it's 'avant-garde.' Adds character.", "id": "Nggak kok, itu bukan miring, itu gaya 'avant-garde.' Nambah karakter." },
+      { "speaker": "A", "en": "Yeah, until all my books slide onto the floor at 3 a.m.", "id": "Iya deh, sampai semua bukuku meluncur ke lantai jam 3 pagi." }
+    ],
+    "keyPhrase": "is it just me?",
+    "keyMeaningId": "apa perasaanku doang ya?"
+  },
+  {
+    "id": "quick-07-37",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Laughing about putting salt instead of sugar in coffee",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Why did you just spit your coffee back into the mug?!", "id": "Kenapa kamu barusan nyemburin kopi balik ke gelas?!" },
+      { "speaker": "B", "en": "Because apparently the white jar by the stove is salt, not sugar.", "id": "Soalnya ternyata toples putih di deket kompor itu garam, bukan gula." },
+      { "speaker": "A", "en": "Oh man, rough way to wake up. At least you're alert now!", "id": "Waduh, cara bangun tidur yang sadis. Setidaknya langsung melek kan sekarang!" }
+    ],
+    "keyPhrase": "rough way to wake up",
+    "keyMeaningId": "cara bangun pagi yang apes / berat banget"
+  },
+  {
+    "id": "quick-07-38",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to gossip about a classmate's bizarre excuse",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Did you hear why Kevin skipped the exam? He told the professor a raccoon stole his backpack.", "id": "Denger nggak kenapa Kevin bolos ujian? Dia bilang ke dosennya tasnya dicuri rakun." },
+      { "speaker": "B", "en": "Stop! He did NOT say that with a straight face!", "id": "Bohong! Dia nggak mungkin ngomong gitu tanpa ketawa!" },
+      { "speaker": "A", "en": "He even attached a blurry photo of a trash can as 'evidence.'", "id": "Dia bahkan ngelampirin foto tempat sampah burem sebagai 'barang bukti.'" },
+      { "speaker": "B", "en": "Okay, honestly, I respect the commitment.", "id": "Oke, jujur, aku salut sama totalitasnya." }
+    ],
+    "keyPhrase": "with a straight face",
+    "keyMeaningId": "dengan muka datar / tanpa ketawa sedikit pun"
+  },
+  {
+    "id": "quick-07-39",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Teasing a friend who always orders the exact same thing at restaurants",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Why are you even staring at the menu? We both know you're getting chicken tenders.", "id": "Ngapain juga kamu melototin buku menu? Kita berdua udah tahu ujung-ujungnya kamu pesan chicken tenders." },
+      { "speaker": "B", "en": "Hey, maybe I'm feeling adventurous today!", "id": "Hei, siapa tahu hari ini aku lagi pengen nyoba hal baru!" },
+      { "speaker": "A", "en": "Uh-huh. Five bucks says you order chicken tenders with ranch.", "id": "Halah. Taruhan lima dolar kamu tetep pesan chicken tenders pakai saus ranch." }
+    ],
+    "keyPhrase": "Five bucks says",
+    "keyMeaningId": "Taruhan lima dolar pasti..."
+  },
+  {
+    "id": "quick-07-40",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to an unexpected huge discount at checkout",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait—these boots rang up for fifteen bucks?! The tag said ninety!", "id": "Bentar—sepatu bot ini pas discan cuma lima belas dolar?! Di labelnya tadi sembilan puluh!" },
+      { "speaker": "B", "en": "Don't say a word! Pay and run before they notice!", "id": "Jangan ngomong apa-apa! Bayar terus cabut sebelum mereka sadar!" },
+      { "speaker": "A", "en": "Way ahead of you. Card's already tapped.", "id": "Udah duluan. Kartunya udah kutempel barusan." }
+    ],
+    "keyPhrase": "Way ahead of you",
+    "keyMeaningId": "Udah kepikiran dan kulakuin duluan"
+  },
+  {
+    "id": "quick-07-41",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Sarcastic banter about Monday morning energy",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Morning! Ready to crush it this week?", "id": "Pagi! Siap ngeberesin semua kerjaan minggu ini?" },
+      { "speaker": "B", "en": "Oh yeah, just overflowing with enthusiasm. Can't you tell by my eye bags?", "id": "Oh jelas, lagi meluap-luap nih semangatnya. Kelihatan kan dari kantung mataku?" },
+      { "speaker": "A", "en": "Fair enough. Let's survive till noon first.", "id": "Masuk akal sih. Bertahan sampai siang dulu aja yuk." }
+    ],
+    "keyPhrase": "Can't you tell",
+    "keyMeaningId": "Kelihatan jelas kan"
+  },
+  {
+    "id": "quick-07-42",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Funny fail realizing you wore mismatched shoes all day",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Um... did you mean to wear one black sneaker and one navy one?", "id": "Mmm... kamu emang sengaja pakai sepatu satu item satu biru dongker?" },
+      { "speaker": "B", "en": "Wait, what?! No!! I got dressed in the dark at 6 a.m.!", "id": "Bentar, apaan?! Nggak!! Aku tadi pakai baju gelap-gelapan jam 6 pagi!" },
+      { "speaker": "A", "en": "Just tell people it's a bold fashion statement. They'll buy it.", "id": "Bilang aja ke orang-orang itu gaya fesyen nyentrik. Pasti pada percaya." }
+    ],
+    "keyPhrase": "They'll buy it",
+    "keyMeaningId": "Mereka bakal percaya kok"
+  },
+  {
+    "id": "quick-07-43",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to wild news about a friend meeting a celebrity at a grocery store",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "I just bumped into Chris Evans in the frozen pizza aisle.", "id": "Aku barusan papasan sama Chris Evans di lorong pizza beku." },
+      { "speaker": "B", "en": "Excuse me?! And you didn't get a selfie?!", "id": "Permisi, gimana?! Terus kamu nggak minta selfie?!" },
+      { "speaker": "A", "en": "I panicked, dropped my frozen peas, and just gave him a thumbs-up!", "id": "Aku panik, ngejatuhin kacang polong beku, terus cuma ngasih jempol doang!" }
+    ],
+    "keyPhrase": "I panicked",
+    "keyMeaningId": "Aku panik / mendadak gugup"
+  },
+  {
+    "id": "quick-07-44",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Teasing a friend who fell asleep at a party by 9:30 p.m.",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, party animal. Thanks for blacking out on the beanbag at 9:30.", "id": "Hei, anak pesta. Makasih ya udah tepar duluan di beanbag jam setengah sepuluh." },
+      { "speaker": "B", "en": "Look, I worked a double shift! And that beanbag was ridiculously comfy.", "id": "Denger ya, aku abis kerja dua shift! Lagian beanbag-nya empuk kebangetan." },
+      { "speaker": "A", "en": "Sure, grandpa. Want me to tuck you in tonight too?", "id": "Iya deh, kakek. Mau kuselimutin juga nggak malam ini?" }
+    ],
+    "keyPhrase": "tuck you in",
+    "keyMeaningId": "nyelimutin sebelum tidur (buat ledekan)"
+  },
+  {
+    "id": "quick-07-45",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Shocked reaction to seeing a friend's brand-new extreme haircut",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Whoa! You actually shaved it all off?!", "id": "Wih! Kamu beneran nyukur habis rambutmu?!" },
+      { "speaker": "B", "en": "Yep! Said I'd do it if we hit our sales goal, and here we are.", "id": "Iya! Kan udah janji bakal botak kalau target penjualan tembus, ya udah kejadian." },
+      { "speaker": "A", "en": "Man, you're a person of your word. Actually suits you though!", "id": "Gila, kamu beneran nepatin janji. Tapi cocok juga kok ternyata!" }
+    ],
+    "keyPhrase": "person of your word",
+    "keyMeaningId": "orang yang nepatin janji"
+  },
+  {
+    "id": "quick-07-46",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Sarcastic banter about a terrible parking job",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Nice parking job. Only took up two and a half spots.", "id": "Parkirnya mantap banget. Cuma ngabisin dua setengah slot doang." },
+      { "speaker": "B", "en": "Hey, I was in a rush! Nobody's gonna notice.", "id": "Hei, aku lagi buru-buru! Nggak ada yang bakal merhatiin." },
+      { "speaker": "A", "en": "Sure, except the security guard walking over right now.", "id": "Iya deh, kecuali satpam yang lagi jalan ke sini sekarang." },
+      { "speaker": "B", "en": "Crap. Okay, moving it, moving it!", "id": "Sial. Oke, kupindahin sekarang, pindahin!" }
+    ],
+    "keyPhrase": "took up",
+    "keyMeaningId": "menghabiskan / makan tempat"
+  },
+  {
+    "id": "quick-07-47",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Laughing at your own forgetfulness looking for sunglasses on your head",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Have you seen my sunglasses? I've torn my whole bag apart looking for them.", "id": "Lihat kacamata hitamku nggak? Udah kubongkar semua isi tasku nyariin itu." },
+      { "speaker": "B", "en": "Um... maybe check the top of your head?", "id": "Mmm... coba cek di atas kepalamu deh?" },
+      { "speaker": "A", "en": "Oh, come on! Why do I always do this to myself?", "id": "Ya ampun, parah banget! Kenapa aku selalu begini sih?" }
+    ],
+    "keyPhrase": "torn [something] apart",
+    "keyMeaningId": "ngubek-ubek / bongkar habis-habisan"
+  },
+  {
+    "id": "quick-07-48",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Hearing shocking news about an unexpected workplace promotion",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, so they actually promoted Ben to regional manager?", "id": "Eh, jadi mereka beneran naikin jabatan Ben jadi manajer wilayah?" },
+      { "speaker": "B", "en": "Yeah! Wild, right? He started as an intern like two years ago.", "id": "Iya! Gila kan? Padahal dia baru mulai jadi anak magang sekitar dua tahun lalu." },
+      { "speaker": "A", "en": "Good for him, honestly. Guy works his butt off.", "id": "Baguslah buat dia, jujur. Orangnya emang kerja keras banget sih." }
+    ],
+    "keyPhrase": "works his butt off",
+    "keyMeaningId": "kerja keras banget / banting tulang"
+  },
+  {
+    "id": "quick-07-49",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Teasing a friend who dramatically exaggerates a mild cold",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "If I don't make it through the night, tell my mom I love her.", "id": "Kalau aku nggak selamat malam ini, bilang ke mamaku aku sayang dia." },
+      { "speaker": "B", "en": "Dude, you have the sniffles. You'll survive.", "id": "Bro, kamu cuma pilek doang. Bakal selamet kok." },
+      { "speaker": "A", "en": "Don't downplay my suffering! Bring me soup!", "id": "Jangan remehin penderitaanku! Bawain aku sup!" }
+    ],
+    "keyPhrase": "Don't downplay",
+    "keyMeaningId": "Jangan remehin / jangan anggap enteng"
+  },
+  {
+    "id": "quick-07-50",
+    "category": "Reactions, Shock & Humor",
+    "situation": "Reacting to a friend pulling off a last-minute miracle on a deadline",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, you actually finished the entire report and sent it two minutes before midnight?!", "id": "Bentar, kamu beneran nyelesein semua laporan dan ngirimnya dua menit sebelum tengah malam?!" },
+      { "speaker": "B", "en": "Pure adrenaline and sheer panic, baby. Never doubted myself for a second.", "id": "Murni modal adrenalin sama panik tingkat dewa, bos. Nggak pernah ragu sedetik pun." },
+      { "speaker": "A", "en": "You're a lunatic, I swear. Go get some sleep!", "id": "Kamu bener-bener gila sumpah. Udah sana tidur!" }
+    ],
+    "keyPhrase": "Never doubted myself for a second",
+    "keyMeaningId": "Nggak pernah ragu sedetik pun (sering dipakai bercanda abis mepet)"
+  }
+]

@@ -1,0 +1,974 @@
+[
+  {
+    "id": "conv-13-1",
+    "title": "Surviving Post-Leg Day Stairs",
+    "subtitle": "Two coworkers bond over brutal muscle soreness after a heavy gym session",
+    "category": "Fitness, Sports & Wellness",
+    "level": "Everyday",
+    "setting": "An office stairwell and break room on a Tuesday morning",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Chloe", "role": "UX researcher", "voiceGender": "female" },
+      { "id": "B", "name": "Devon", "role": "Product manager", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Whoa, easy there — why are you walking down the stairs like a penguin?",
+        "id": "Waduh, pelan-pelan dong — kenapa kamu turun tangganya jalan kayak pinguin gitu?",
+        "note": "'Easy there' dipakai santai buat nyuruh orang pelan-pelan atau hati-hati.",
+        "chunks": ["easy there", "walking down the stairs"]
+      },
+      {
+        "speaker": "B",
+        "en": "Don't even talk to me right now. Yesterday was leg day and I seriously overdid it.",
+        "id": "Jangan ajak aku ngomong dulu deh. Kemarin jadwalnya leg day dan aku beneran kebablasan.",
+        "note": "'Seriously overdid it' artinya beneran kelewatan batas pas latihan.",
+        "chunks": ["Don't even talk to me", "seriously overdid it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oof, second-day soreness? Wait, did you do those Bulgarian split squats again?",
+        "id": "Duh, pegel hari kedua ya? Bentar, kamu ngelakuin Bulgarian split squats itu lagi ya?",
+        "note": "'Oof' adalah bunyi reaksi spontan pas ikut ngerasa ngilu atau iba.",
+        "chunks": ["second-day soreness", "Wait, did you"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, four sets to failure. Honestly, my quads feel like straight-up jelly.",
+        "id": "Iya, empat set sampe beneran habis tenaga. Jujur, paha depanku rasanya kayak agar-agar banget.",
+        "note": "'To failure' istilah gym pas angkat beban sampai otot nggak kuat satu repetisi lagi.",
+        "chunks": ["to failure", "feel like straight-up jelly"]
+      },
+      {
+        "speaker": "A",
+        "en": "No wonder you're gripping the handrail for dear life. I'm taking the elevator next time if I were you.",
+        "id": "Pantesan kamu megangin pegangan tangga kayak nyawa taruhannya. Jadi kamu sih, lain kali aku naik lift aja.",
+        "note": "'For dear life' ekspresi hiperbola lucu pas megang sesuatu erat banget.",
+        "chunks": ["No wonder", "for dear life"]
+      },
+      {
+        "speaker": "B",
+        "en": "I tried! The elevator's out of order, so I'm basically trapped on the third floor forever.",
+        "id": "Udah nyoba! Liftnya lagi rusak, jadi yaudah aku kayak kejebak di lantai tiga selamanya.",
+        "note": "'Out of order' frasa standar untuk mesin atau lift yang lagi rusak.",
+        "chunks": ["out of order", "basically trapped"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, fair enough. Hey, did you at least stretch or foam roll after?",
+        "id": "Haha, masuk akal sih. Eh, setidaknya kemarin kamu sempet stretching atau foam rolling nggak habis itu?",
+        "note": "'Fair enough' dipakai buat nerima alasan teman tanpa debat.",
+        "chunks": ["fair enough", "at least"]
+      },
+      {
+        "speaker": "B",
+        "en": "Not gonna lie, I skipped the cooldown completely. I just grabbed a shake and crashed on my couch.",
+        "id": "Nggak bohong deh, aku skip pendinginan sama sekali. Langsung ambil protein shake terus tepar di sofa.",
+        "note": "'Not gonna lie' (NGL) pembuka jujur yang santai banget sebelum ngakuin kesalahan kecil.",
+        "chunks": ["Not gonna lie", "crashed on my couch"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ah, rookie mistake! You're gonna pay for that every time you sit down today.",
+        "id": "Yah, kesalahan pemula tuh! Kamu bakal ngerasain akibatnya tiap kali mau duduk hari ini.",
+        "note": "'Rookie mistake' sindiran bercanda buat kesalahan klasik yang sering kejadian.",
+        "chunks": ["rookie mistake", "pay for that"]
+      },
+      {
+        "speaker": "B",
+        "en": "Tell me about it. Getting off the toilet this morning took a whole pep talk.",
+        "id": "Jangan ditanya lagi deh. Bangun dari kloset tadi pagi aja butuh nyemangatin diri sendiri dulu.",
+        "note": "'Pep talk' artinya kata-kata penyemangat sebelum melakukan sesuatu yang berat.",
+        "chunks": ["Tell me about it", "a whole pep talk"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, that's actually hilarious. Try walking around a bit at lunch though — it helps flush the stiffness out.",
+        "id": "Oke, itu asli ngakak sih. Tapi coba jalan-jalan dikit pas jam makan siang deh — itu ngebantu ngilangin kakunya.",
+        "note": "'Flush ... out' di konteks olahraga berarti ngebantu ngurangin pegal atau asam laktat.",
+        "chunks": ["actually hilarious", "flush the stiffness out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, really? The last thing I wanna do is move my legs more.",
+        "id": "Eh, seriusan? Hal terakhir yang pengen aku lakuin sekarang tuh ngerakin kaki lagi.",
+        "note": "'The last thing I wanna do' penekanan kuat kalau kamu paling ogah ngelakuin hal itu.",
+        "chunks": ["The last thing I wanna do"]
+      },
+      {
+        "speaker": "A",
+        "en": "Trust me on this. Active recovery beats just sitting stiff at your desk all day.",
+        "id": "Percaya deh sama aku. Pemulihan aktif jauh lebih ampuh daripada duduk kaku di meja seharian.",
+        "note": "'Trust me on this' cara meyakinkan teman berdasarkan pengalaman.",
+        "chunks": ["Trust me on this", "beats just sitting"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, fine. Walk with me to grab coffee, just please set the pace at grandma speed.",
+        "id": "Oke deh, baiklah. Temenin aku jalan beli kopi ya, tapi tolong kecepatannya disetel ke mode nenek-nenek.",
+        "note": "'Set the pace' artinya nentuin tempo atau kecepatan jalan/lari.",
+        "chunks": ["Alright, fine", "set the pace"]
+      },
+      {
+        "speaker": "A",
+        "en": "Deal. I promise I won't leave you in the dust.",
+        "id": "Deal. Janji aku nggak bakal ninggalin kamu jauh di belakang.",
+        "note": "'Leave someone in the dust' idiom santai yang artinya ninggalin jauh saat jalan atau lomba.",
+        "chunks": ["leave you in the dust"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "seriously overdid it",
+        "meaningId": "beneran kebablasan / terlalu memaksakan diri",
+        "textbookAlt": "exercised too intensely",
+        "tip": "Bisa dipakai untuk olahraga, makan pedas, atau kerja lembur sampai kecapekan."
+      },
+      {
+        "phrase": "feel like straight-up jelly",
+        "meaningId": "rasanya lemes banget kayak agar-agar",
+        "textbookAlt": "my muscles feel very weak",
+        "tip": "'Straight-up' bikin kalimat kasual terasa lebih ekspresif."
+      },
+      {
+        "phrase": "for dear life",
+        "meaningId": "sekuat tenaga seakan hidup mati",
+        "textbookAlt": "very tightly",
+        "tip": "Cocok untuk efek dramatis yang lucu pas pegangan tangga atau naik wahana."
+      },
+      {
+        "phrase": "not gonna lie",
+        "meaningId": "jujur nih ya / nggak bohong",
+        "textbookAlt": "to be honest with you",
+        "tip": "Sering muncul di awal kalimat sebelum ngakuin kebiasaan malas atau konyol."
+      },
+      {
+        "phrase": "rookie mistake",
+        "meaningId": "kesalahan klasik pemula",
+        "textbookAlt": "a beginner's error",
+        "tip": "Dipakai dengan nada bercanda ke teman yang udah sering latihan tapi masih lupa."
+      },
+      {
+        "phrase": "the last thing I wanna do",
+        "meaningId": "hal yang paling ogah aku lakuin",
+        "textbookAlt": "what I want to do least",
+        "tip": "Jauh lebih natural buat nolak ide yang terasa berat pas lagi capek."
+      },
+      {
+        "phrase": "leave someone in the dust",
+        "meaningId": "ninggalin jauh di belakang",
+        "textbookAlt": "walk much faster than someone",
+        "tip": "Sering dipakai di konteks lari, balapan, atau jalan bareng."
+      }
+    ],
+    "culturalNote": "Di budaya gym berbahasa Inggris, ngeluh soal DOMS (Delayed Onset Muscle Soreness) atau 'leg day' hampir kayak ritual wajib buat nyambung obrolan. Orang sering bercanda hiperbolis kayak 'my legs are jelly' atau cerita susah duduk, dan respon yang paling pas biasanya empati plus ledekan ringan."
+  },
+  {
+    "id": "conv-13-2",
+    "title": "Signing Up for Our First 5K",
+    "subtitle": "Two friends hype each other up to register for a charity neighborhood run",
+    "category": "Fitness, Sports & Wellness",
+    "level": "Casual",
+    "setting": "Sitting at a kitchen island scrolling on laptops after dinner",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Nina", "role": "Graphic designer", "voiceGender": "female" },
+      { "id": "B", "name": "Marco", "role": "Elementary school teacher", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, hear me out before you say no — what if we sign up for that harbor 5K next month?",
+        "id": "Oke, dengerin aku dulu sebelum kamu nolak — gimana kalau kita daftar lari 5K di pelabuhan bulan depan?",
+        "note": "'Hear me out' dipakai pas mau ngajuin ide yang mungkin kedengeran gila.",
+        "chunks": ["hear me out", "sign up for"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, a 5K? Nina, the only running I've done lately is chasing the bus.",
+        "id": "Bentar, 5K? Nina, lari yang aku lakuin akhir-akhir ini cuma ngejar bus doang.",
+        "note": "Humor merendah kayak gini umum banget buat ngerespons ajakan olahraga.",
+        "chunks": ["the only running I've done"]
+      },
+      {
+        "speaker": "A",
+        "en": "Same! That's kinda the whole point. We keep saying we want a fitness goal, right?",
+        "id": "Sama! Justru itu intinya. Kita kan terus-terusan bilang pengen punya target olahraga, ya nggak?",
+        "note": "'Kinda the whole point' artinya justru itu tujuan utamanya.",
+        "chunks": ["kinda the whole point", "fitness goal"]
+      },
+      {
+        "speaker": "B",
+        "en": "I mean, yeah, true. How far is five kilometers again? Three-ish miles?",
+        "id": "Maksudku, iya sih bener. Lima kilometer tuh seberapa jauh sih? Sekitar tiga mil ya?",
+        "note": "Akhiran '-ish' bikin angka jadi perkiraan santai ('kira-kira').",
+        "chunks": ["I mean, yeah", "Three-ish miles"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yep, just over three miles. Plus it's super flat, and you get a free bagel at the finish line.",
+        "id": "Yap, tiga mil lebih dikit. Lagian rutenya datar banget, terus dapet bagel gratis di garis finis.",
+        "note": "'Just over' artinya sedikit lebih dari angka yang disebut.",
+        "chunks": ["just over", "at the finish line"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hold on, you had me at free bagel. When's the actual race day?",
+        "id": "Tunggu dulu, aku langsung kepincut pas denger bagel gratis. Hari lombanya kapan emang?",
+        "note": "'You had me at...' candaan populer pas satu poin aja udah cukup bikin kita setuju.",
+        "chunks": ["Hold on", "you had me at"]
+      },
+      {
+        "speaker": "A",
+        "en": "Six weeks from Saturday. That gives us plenty of time to ease into it without dying.",
+        "id": "Enam minggu lagi hari Sabtu. Itu ngasih kita banyak waktu buat mulai pelan-pelan tanpa tepar.",
+        "note": "'Ease into it' artinya membiasakan diri secara bertahap.",
+        "chunks": ["Six weeks from Saturday", "ease into it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, are we actually gonna train together, or are you gonna ditch me halfway?",
+        "id": "Eh, kita beneran bakal latihan bareng nih, atau kamu bakal ninggalin aku di tengah jalan?",
+        "note": "'Ditch someone' bahasa gaul buat ninggalin atau nge-ghosting teman pas lagi bareng.",
+        "chunks": ["ditch me halfway"]
+      },
+      {
+        "speaker": "A",
+        "en": "No way, we stick together! Even if we end up doing a run-walk combo, we finish together.",
+        "id": "Nggak mungkin lah, kita bareng terus! Kalaupun ujung-ujungnya lari campur jalan, kita finis bareng.",
+        "note": "'End up doing...' nunjukin hasil akhir yang nggak terlalu dipaksain.",
+        "chunks": ["stick together", "end up doing"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, I like the run-walk safety net. What's the entry fee looking like?",
+        "id": "Oke deh, aku suka tuh opsi aman lari-jalan. Biaya pendaftarannya berapa kira-kira?",
+        "note": "'Safety net' artinya cadangan atau opsi aman biar nggak terbebani.",
+        "chunks": ["safety net", "looking like"]
+      },
+      {
+        "speaker": "A",
+        "en": "Thirty-five bucks if we register tonight before early bird ends.",
+        "id": "Tiga puluh lima dolar kalau kita daftar malam ini sebelum harga promo awal habis.",
+        "note": "'Bucks' sebutan kasual sehari-hari untuk dolar.",
+        "chunks": ["Thirty-five bucks", "early bird"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, thirty-five isn't bad at all, especially if it goes to a local charity.",
+        "id": "Wah, tiga puluh lima nggak mahal sama sekali sih, apalagi kalau disumbangin ke amal lokal.",
+        "note": "'Isn't bad at all' cara santai bilang harganya oke atau terjangkau.",
+        "chunks": ["isn't bad at all", "goes to"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right? So, are we doing this? Put your credit card down before you chicken out!",
+        "id": "Kan? Jadi, kita gas nih? Masukin kartu kreditmu sekarang sebelum kamu ciut duluan!",
+        "note": "'Chicken out' artinya mundur karena takut atau ragu di saat terakhir.",
+        "chunks": ["are we doing this", "chicken out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fine, you twisted my arm. Clicking submit right now — no turning back!",
+        "id": "Yaudah iya, berhasil juga kamu ngerayu aku. Klik daftar sekarang nih — nggak bisa mundur lagi!",
+        "note": "'You twisted my arm' idiom lucu pas kita pura-pura terpaksa setuju padahal sebenernya mau.",
+        "chunks": ["you twisted my arm", "no turning back"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yes! Let's kick off training tomorrow with a super chill twenty-minute jog.",
+        "id": "Yes! Yuk mulai latihan besok pakai jogging super santai dua puluh menit aja.",
+        "note": "'Kick off' artinya memulai suatu rangkaian kegiatan.",
+        "chunks": ["kick off", "super chill"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "hear me out",
+        "meaningId": "dengerin aku dulu ya",
+        "textbookAlt": "listen to my idea first",
+        "tip": "Pakai di awal kalimat kalau merasa teman bakal langsung nolak sebelum tahu detailnya."
+      },
+      {
+        "phrase": "you had me at...",
+        "meaningId": "aku langsung setuju pas denger...",
+        "textbookAlt": "that single detail convinced me",
+        "tip": "Referensi pop culture yang udah jadi ungkapan sehari-hari buat hal yang langsung bikin kepincut."
+      },
+      {
+        "phrase": "ease into it",
+        "meaningId": "mulai pelan-pelan biar badan adaptasi",
+        "textbookAlt": "start gradually",
+        "tip": "Pas banget buat bahas olahraga baru, jadwal tidur baru, atau kerjaan baru."
+      },
+      {
+        "phrase": "ditch someone",
+        "meaningId": "ninggalin temen (tanpa nungguin)",
+        "textbookAlt": "abandon someone",
+        "tip": "Sangat kasual dan sering dipakai antar teman dekat atau pasangan."
+      },
+      {
+        "phrase": "chicken out",
+        "meaningId": "ciut / batalin gara-gara takut",
+        "textbookAlt": "lose courage and withdraw",
+        "tip": "Nada bercandanya kerasa banget kalau dipakai buat tantangan bareng teman."
+      },
+      {
+        "phrase": "you twisted my arm",
+        "meaningId": "yaudah deh, berhasil juga kamu bujuk aku",
+        "textbookAlt": "you persuaded me",
+        "tip": "Bukan berarti beneran dipelintir tangannya, tapi tanda nyerah setuju dengan senang hati."
+      }
+    ],
+    "culturalNote": "Di negara berbahasa Inggris, ajang lari 5K komunitas sangat ramah pemula dan sering berkonsep santai atau amal ('fun run'). Istilah kayak 'run-walk' udah sangat normal, dan hadiah makanan di garis finis (seperti bagel, donat, atau kopi) sering jadi motivasi utama orang ikut daftar."
+  },
+  {
+    "id": "conv-13-3",
+    "title": "First Time Bouldering",
+    "subtitle": "Two friends catch their breath and laugh about their jelly forearms after an intro climbing class",
+    "category": "Fitness, Sports & Wellness",
+    "level": "Expressive",
+    "setting": "Sitting on the benches by the locker room of an indoor bouldering gym",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Tessa", "role": "Barista and art student", "voiceGender": "female" },
+      { "id": "B", "name": "Jay", "role": "Video editor", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, why is my heart still racing? That last climb completely wiped me out!",
+        "id": "Oke, kenapa jantungku masih deg-degan kenceng ya? Panjatan terakhir tadi beneran nguras tenagaku!",
+        "note": "'Wiped me out' ekspresi kuat pas tenaga rasanya habis total.",
+        "chunks": ["heart still racing", "wiped me out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Dude, look at my hands — I can't even uncurl my fingers right now. They're locked in claw mode!",
+        "id": "Bro, lihat tanganku deh — aku bahkan nggak bisa ngelurusin jariku sekarang. Kayak ke-lock di mode cakar!",
+        "note": "'Dude' sering dipakai santai ke teman cowok maupun cewek pas lagi heboh.",
+        "chunks": ["can't even", "locked in claw mode"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, same! Nobody warned me that bouldering is basically ninety percent grip strength.",
+        "id": "Haha, sama! Nggak ada yang ngasih tau kalau bouldering tuh intinya sembilan puluh persen kekuatan genggaman.",
+        "note": "'Basically' sering dipakai untuk merangkum sesuatu secara santai.",
+        "chunks": ["Nobody warned me", "basically"]
+      },
+      {
+        "speaker": "B",
+        "en": "For real! Watching those regulars fly up the wall made it look effortless, and then I couldn't even get past the second hold.",
+        "id": "Beneran! Ngeliat orang-orang yang udah biasa manjat kayak enteng banget, eh pas aku coba malah nggak lewat pegangan kedua.",
+        "note": "'For real' penegas setuju yang super ekspresif.",
+        "chunks": ["For real", "made it look effortless"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, you totally nailed that green route on your third try though! That little jump move was sick.",
+        "id": "Eh, tapi kamu berhasil banget nyelesein jalur hijau di percobaan ketiga tuh! Gerakan lompat kecilnya keren banget.",
+        "note": "'Sick' dalam bahasa gaul artinya keren banget, bukan sakit.",
+        "chunks": ["totally nailed", "was sick"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh man, I thought I was gonna eat it on the mat for a second there. My legs were shaking like crazy.",
+        "id": "Waduh, tadi aku kirain bakal jatoh tengkurep di matras. Kakiku gemeteran parah banget.",
+        "note": "'Eat it' slang kasual yang artinya jatoh keras atau kepeleset.",
+        "chunks": ["eat it", "shaking like crazy"]
+      },
+      {
+        "speaker": "A",
+        "en": "At least the pads are super thick. Honestly, falling off was kinda the fun part once I stopped panicking.",
+        "id": "Untungnya matrasnya tebel banget. Jujur, jatohnya malah agak seru pas aku udah nggak panik lagi.",
+        "note": "'At least' buat nyari sisi positif dari situasi yang menantang.",
+        "chunks": ["At least", "once I stopped panicking"]
+      },
+      {
+        "speaker": "B",
+        "en": "Speak for yourself! My pride took a hit when that ten-year-old casually flashed the route I'd been staring at for ten minutes.",
+        "id": "Kamu doang kali! Harga diriku langsung jatoh pas bocah sepuluh tahun dengan santainya namatin jalur yang udah aku pelototin sepuluh menit.",
+        "note": "'Speak for yourself' candaan pas pengalaman kita beda sama teman. 'Flash' istilah panjat tebing untuk langsung berhasil di percobaan pertama.",
+        "chunks": ["Speak for yourself", "took a hit"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh no, climbing gym kids are built different. Don't even compare yourself to them.",
+        "id": "Ya ampun, anak-anak di tempat panjat tebing emang beda spesies. Jangan pernah bandingin diri sama mereka.",
+        "note": "'Built different' meme/slang populer buat muji orang yang kemampuannya di luar nalar.",
+        "chunks": ["built different", "compare yourself to"]
+      },
+      {
+        "speaker": "B",
+        "en": "True, they weigh like nothing. Still, I'm kinda hooked already — like, my brain already wants to figure out that blue overhang.",
+        "id": "Bener juga, berat badan mereka enteng banget. Tapi tetep sih, aku kayak udah ketagihan — otakku udah kepikiran gimana cara nyelesain jalur biru yang miring itu.",
+        "note": "'Kinda hooked' artinya mulai ketagihan atau kepincut.",
+        "chunks": ["kinda hooked", "figure out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right?! It's like a puzzle, except your whole body's sore while you solve it.",
+        "id": "Kan?! Rasanya kayak main teka-teki, bedanya seluruh badan pegel pas nyoba mecahinnya.",
+        "note": "'Right?!' intonasi antusias buat nyambung rasa setuju sama teman.",
+        "chunks": ["It's like a puzzle"]
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. Wait, how are we gonna hold a fork at dinner tonight? I can barely unzip my jacket.",
+        "id": "Persis banget. Bentar, nanti malem gimana kita megang garpu pas makan? Buka ritsleting jaket aja aku hampir nggak kuat.",
+        "note": "'I can barely...' nunjukin kondisi yang udah hampir nggak mampu ngelakuin hal kecil.",
+        "chunks": ["I can barely"]
+      },
+      {
+        "speaker": "A",
+        "en": "Good point — we're definitely ordering something handheld, like tacos or burgers.",
+        "id": "Bener juga — kita wajib banget pesen makanan yang tinggal pegang tangan, kayak taco atau burger.",
+        "note": "'Good point' pengakuan singkat bahwa ucapan teman ada benarnya.",
+        "chunks": ["Good point", "definitely"]
+      },
+      {
+        "speaker": "B",
+        "en": "Tacos sound incredible right now. So, same time next week once our forearms recover?",
+        "id": "Taco kedengeran nikmat banget sekarang. Jadi, jam segini lagi minggu depan pas lengan bawah kita udah pulih?",
+        "note": "'Sound incredible' ekspresi antusias pas bayangin makanan enak habis olahraga.",
+        "chunks": ["sound incredible", "same time next week"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hundred percent, I'm down. Just remind me to trim my nails before we come back!",
+        "id": "Seratus persen gas! Ingetin aku aja buat potong kuku sebelum ke sini lagi!",
+        "note": "'I'm down' cara singkat dan keren buat bilang 'aku ikut/setuju'.",
+        "chunks": ["I'm down", "remind me to"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "wiped me out",
+        "meaningId": "bikin tenagaku habis total",
+        "textbookAlt": "made me completely exhausted",
+        "tip": "Lebih hidup daripada 'I am very tired', cocok habis olahraga berat atau hari yang panjang."
+      },
+      {
+        "phrase": "made it look effortless",
+        "meaningId": "kelihatannya gampang banget pas mereka yang lakuin",
+        "textbookAlt": "made it appear very easy",
+        "tip": "Cocok buat muji orang yang udah jago banget di satu skill."
+      },
+      {
+        "phrase": "eat it",
+        "meaningId": "jatuh keras / kepeleset parah",
+        "textbookAlt": "fall down hard",
+        "tip": "Slang olahraga ekstrem (skateboarding, climbing, ski) untuk momen hampir atau beneran jatuh."
+      },
+      {
+        "phrase": "speak for yourself",
+        "meaningId": "kamu aja kali (aku sih nggak)",
+        "textbookAlt": "that applies only to you",
+        "tip": "Sering dipakai dengan nada bercanda kalau kita punya pengalaman yang berkebalikan."
+      },
+      {
+        "phrase": "built different",
+        "meaningId": "speknya beda / di luar nalar",
+        "textbookAlt": "exceptionally talented or strong",
+        "tip": "Slang modern yang sering muncul di obrolan santai maupun medsos."
+      },
+      {
+        "phrase": "kinda hooked",
+        "meaningId": "agak ketagihan / mulai kepincut",
+        "textbookAlt": "starting to really enjoy it",
+        "tip": "Pas buat cerita soal hobi baru, serial TV, atau kelas olahraga yang bikin pengen balik lagi."
+      },
+      {
+        "phrase": "I'm down",
+        "meaningId": "aku ikut / gas",
+        "textbookAlt": "I agree to participate",
+        "tip": "Salah satu ungkapan paling sering dipakai anak muda dan dewasa muda untuk bilang setuju."
+      }
+    ],
+    "culturalNote": "Di gym bouldering, komunitasnya terkenal santai dan suportif banget — orang asing aja sering ngasih semangat atau diskusi cara mecahin jalur ('beta'). Istilah 'flash' (berhasil di percobaan pertama) dan 'pumped' (lengan bawah tegang kaku) sering banget terdengar di obrolan santai habis manjat."
+  },
+  {
+    "id": "conv-13-4",
+    "title": "Beating the 3 PM Energy Crash",
+    "subtitle": "Two friends compare chaotic sleep habits and afternoon energy slumps",
+    "category": "Fitness, Sports & Wellness",
+    "level": "Everyday",
+    "setting": "A sunny corner table at a neighborhood cafe during an afternoon break",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Priya", "role": "Content strategist", "voiceGender": "female" },
+      { "id": "B", "name": "Ben", "role": "Architecture intern", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, third yawn in five minutes — did you pull an all-nighter or something?",
+        "id": "Oke, udah nguap tiga kali dalam lima menit — kamu begadang semalaman atau gimana?",
+        "note": "'Pull an all-nighter' artinya melek semalaman tanpa tidur sama sekali.",
+        "chunks": ["pull an all-nighter", "or something"]
+      },
+      {
+        "speaker": "B",
+        "en": "Almost. I finally got in bed at eleven, then scrolled on my phone till two a.m.",
+        "id": "Hampir. Akhirnya udah naik kasur jam sebelas, eh malah scrolling HP sampe jam dua pagi.",
+        "note": "'Got in bed' fokus pada masuk ke tempat tidur (belum tentu langsung tidur).",
+        "chunks": ["got in bed", "scrolled on my phone"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oof, classic revenge bedtime procrastination. I feel like my brain shuts off around three p.m. anyway.",
+        "id": "Aduh, klasik banget tuh balas dendam begadang sebelum tidur. Aku juga ngerasa otakku tetep mati gaya sekitar jam tiga sore sih.",
+        "note": "'Shuts off' kiasan santai pas otak udah nggak bisa diajak mikir jernih.",
+        "chunks": ["shuts off", "around three p.m."]
+      },
+      {
+        "speaker": "B",
+        "en": "Same, that afternoon slump hits me like a truck. I usually end up grabbing another espresso just to function.",
+        "id": "Sama, rasa ngantuk sore tuh ngehantamnya kayak ditabrak truk. Ujung-ujungnya aku biasa beli espresso lagi cuma biar bisa berfungsi normal.",
+        "note": "'Hits me like a truck' gambaran pas rasa lelah datang tiba-tiba dan berat banget.",
+        "chunks": ["afternoon slump", "hits me like a truck"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, doesn't late coffee totally wreck your sleep later that night though?",
+        "id": "Bentar, tapi kopi kesorean gitu bukannya malah ngerusak tidurmu malemnya ya?",
+        "note": "'Totally wreck' artinya bener-bener ngerusak atau ngancurin jadwal tidur.",
+        "chunks": ["totally wreck"]
+      },
+      {
+        "speaker": "B",
+        "en": "Probably, yeah. It's kinda a vicious cycle at this point, and I don't even know how to break it.",
+        "id": "Kayaknya iya deh. Udah jadi lingkaran setan sih sekarang, dan aku aja nggak tau cara mutusnya gimana.",
+        "note": "'Vicious cycle' istilah tepat untuk masalah berulang yang saling memperparah.",
+        "chunks": ["vicious cycle", "at this point"]
+      },
+      {
+        "speaker": "A",
+        "en": "I used to be like that too until I started stepping outside for ten minutes right after lunch.",
+        "id": "Dulu aku juga gitu kok sampe akhirnya aku mulai keluar ruangan sepuluh menit tepat habis makan siang.",
+        "note": "'Stepping outside' kedengeran lebih ringan dan natural daripada 'going outdoors'.",
+        "chunks": ["used to be like that", "stepping outside"]
+      },
+      {
+        "speaker": "B",
+        "en": "Just standing in the sun? Does that actually wake you up?",
+        "id": "Cuma berdiri kena matahari gitu? Emang itu beneran bikin melek?",
+        "note": "'Wake you up' bisa dipakai untuk segala hal yang bikin kita segar lagi.",
+        "chunks": ["actually wake you up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Way more than I expected. Sunlight plus a bit of fresh air kinda resets my head.",
+        "id": "Jauh lebih ngefek dari yang aku kira. Sinar matahari plus udara segar tuh kayak me-reset kepala.",
+        "note": "'Way more than I expected' artinya jauh melampaui ekspektasi.",
+        "chunks": ["Way more than I expected", "resets my head"]
+      },
+      {
+        "speaker": "B",
+        "en": "Huh, maybe I'll give that a shot instead of chugging cold brew at four.",
+        "id": "Hmm, mungkin aku bakal nyoba itu deh daripada nenggak cold brew jam empat sore.",
+        "note": "'Give that a shot' cara kasual bilang 'aku bakal nyoba cara itu'.",
+        "chunks": ["give that a shot", "chugging cold brew"]
+      },
+      {
+        "speaker": "A",
+        "en": "Also, have you tried leaving your phone charger across the room? Game changer, seriously.",
+        "id": "Terus, pernah nyoba naruh charger HP di ujung kamar lain nggak? Ngaruh banget, seriusan.",
+        "note": "'Game changer' dipakai untuk trik simpel yang efeknya gede banget.",
+        "chunks": ["across the room", "Game changer"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, that's actually smart — except my alarm's on my phone, and I'm terrified I'll sleep right through it.",
+        "id": "Eh, itu pinter sih — cuma alarmku kan di HP, dan aku takut banget bakal kebablasan tidur nggak denger.",
+        "note": "'Sleep right through it' artinya tetap pulas meski ada suara keras atau alarm.",
+        "chunks": ["terrified", "sleep right through it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Even better! Having to get out of bed to turn it off stops you from hitting snooze five times.",
+        "id": "Justru makin bagus! Harus bangun dari kasur buat matiin alarm bikin kamu nggak mencet snooze lima kali.",
+        "note": "'Hitting snooze' kebiasaan nekan tombol tunda alarm pagi-pagi.",
+        "chunks": ["Even better", "hitting snooze"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, you win. Tonight I'm plugging my phone by the door and aiming for a real eight hours.",
+        "id": "Oke deh, kamu menang. Malam ini aku bakal colok HP deket pintu dan ngincer tidur beneran delapan jam.",
+        "note": "'Aiming for' artinya menargetkan sesuatu secara santai tapi niat.",
+        "chunks": ["you win", "aiming for"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "pull an all-nighter",
+        "meaningId": "begadang semalaman penuh tanpa tidur",
+        "textbookAlt": "stay awake all night",
+        "tip": "Dipakai baik buat kerja/belajar semalaman maupun kebablasan main game atau nonton."
+      },
+      {
+        "phrase": "hits me like a truck",
+        "meaningId": "datangnya langsung berat banget / bikin tumbang",
+        "textbookAlt": "affects me very suddenly and strongly",
+        "tip": "Bisa dipakai untuk rasa kantuk, jet lag, flu, atau pegal-pegal."
+      },
+      {
+        "phrase": "vicious cycle",
+        "meaningId": "lingkaran setan (masalah yang saling muter)",
+        "textbookAlt": "a repeating negative pattern",
+        "tip": "Pas banget pas bahas kurang tidur, minum kopi sore, lalu susah tidur lagi."
+      },
+      {
+        "phrase": "give that a shot",
+        "meaningId": "nyoba cara itu / cobain dulu",
+        "textbookAlt": "try doing that",
+        "tip": "Jauh lebih natural dalam percakapan daripada 'I will attempt that'."
+      },
+      {
+        "phrase": "game changer",
+        "meaningId": "hal yang ngubah segalanya / ngefek banget",
+        "textbookAlt": "a very effective improvement",
+        "tip": "Sering diucapkan singkat aja: 'Total game changer!'"
+      },
+      {
+        "phrase": "sleep right through it",
+        "meaningId": "tetap tidur pulas nggak kedengeran sama sekali",
+        "textbookAlt": "fail to wake up from",
+        "tip": "Cocok buat cerita soal alarm, petir, atau paket datang pas lagi tidur."
+      }
+    ],
+    "culturalNote": "Istilah 'revenge bedtime procrastination' makin sering dipakai di obrolan keseharian buat ngegambarin kebiasaan begadang scrolling HP karena merasa waktu siang habis buat kerja. Saat ngobrol soal wellness, orang lebih suka tukeran 'life hacks' kecil yang gampang dicoba daripada ceramah panjang soal kesehatan."
+  },
+  {
+    "id": "conv-13-5",
+    "title": "Sweating Through the Final Minutes",
+    "subtitle": "Two friends react in real time to a nail-biting semifinal match on TV",
+    "category": "Fitness, Sports & Wellness",
+    "level": "Expressive",
+    "setting": "A living room couch with snacks on the coffee table during stoppage time",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Leo", "role": "Sound engineer", "voiceGender": "male" },
+      { "id": "B", "name": "Hannah", "role": "Physical therapist", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Oh, come on, ref! How is that not a foul?! He literally took his legs out!",
+        "id": "Yah, ayolah wasit! Masa kayak gitu bukan pelanggaran sih?! Dia beneran nyapu kakinya!",
+        "note": "'Ref' kependekan dari referee (wasit), hampir selalu dipakai pas nonton bareng.",
+        "chunks": ["come on, ref", "took his legs out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, look at the replay — okay, maybe he got a tiny touch on the ball first, still sketchy though.",
+        "id": "Bentar, lihat tayangan ulangnya — oke, mungkin dia sempet nyentuh bola dikit duluan, tapi tetep aja mencurigakan.",
+        "note": "'Still sketchy though' artinya tetap kerasa nggak bersih atau agak curang.",
+        "chunks": ["look at the replay", "still sketchy though"]
+      },
+      {
+        "speaker": "A",
+        "en": "I don't care, my heart cannot handle extra time. Only four minutes left and we're still tied.",
+        "id": "Nggak peduli ah, jantungku nggak sanggup kalau sampai perpanjangan waktu. Sisa empat menit lagi dan skornya masih seri.",
+        "note": "'Cannot handle...' ekspresi dramatis pas pertandingan terlalu menegangkan.",
+        "chunks": ["cannot handle", "still tied"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right? Pass the chips, I'm stress-eating at this point. Why do we even put ourselves through this?",
+        "id": "Kan? Oper keripiknya dong, aku udah makan gara-gara stres nih. Ngapain sih kita nyiksa diri nonton beginian?",
+        "note": "'Put ourselves through this' ungkapan pas nonton tim kesayangan bikin senam jantung.",
+        "chunks": ["stress-eating", "put ourselves through this"]
+      },
+      {
+        "speaker": "A",
+        "en": "Because we're loyal, Hannah! Look, look, look — they've got space on the wing! Cross it!",
+        "id": "Karena kita setia, Hannah! Lihat, lihat, lihat — mereka punya ruang di sayap! Umpan silang dong!",
+        "note": "Kalimat pendek berulang ('Look, look, look') nunjukin emosi yang meledak real-time.",
+        "chunks": ["got space on the wing", "Cross it"]
+      },
+      {
+        "speaker": "B",
+        "en": "No way — oh!! So close! That clipped the crossbar by like an inch!",
+        "id": "Nggak mungkin — oh!! Dikit lagi! Tadi nyenggol mistar gawang cuma beda seinci doang!",
+        "note": "'Clipped the crossbar' artinya bola nyerempet mistar gawang atas.",
+        "chunks": ["So close", "by like an inch"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, I literally jumped off the couch for nothing! Tell me we're not gonna blow this in stoppage time.",
+        "id": "Aduh, aku beneran udah lompat dari sofa tapi zonk! Bilangin dong kita nggak bakal nyia-nyiain ini di menit tambahan.",
+        "note": "'Blow this' artinya gagal menang padahal udah deket banget atau unggul.",
+        "chunks": ["for nothing", "blow this"]
+      },
+      {
+        "speaker": "B",
+        "en": "Don't jinx it! Look, their keeper is totally stalling on this goal kick.",
+        "id": "Jangan ngomong pamali gitu ah! Lihat tuh, kiper mereka sengaja banget ngulur-ngulur waktu pas tendangan gawang.",
+        "note": "'Don't jinx it' diucapin cepat pas teman ngomong hal buruk yang takut jadi kenyataan.",
+        "chunks": ["Don't jinx it", "totally stalling"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait — intercept! Yes! Go, go, go, he's one-on-one with the keeper!",
+        "id": "Bentar — direbut! Yes! Lari, lari, lari, dia satu lawan satu sama kipernya!",
+        "note": "'One-on-one' situasi duel langsung penyerang lawan kiper.",
+        "chunks": ["one-on-one"]
+      },
+      {
+        "speaker": "B",
+        "en": "SHOOT IT!! OH MY GOD, HE PUT IT IN THE TOP CORNER!!",
+        "id": "TENDANG!! YA AMPUN, MASUK KE POJOK ATAS!!",
+        "note": "'Put it in' cara natural bilang nyetak gol tanpa selalu pakai kata 'scored'.",
+        "chunks": ["SHOOT IT", "TOP CORNER"]
+      },
+      {
+        "speaker": "A",
+        "en": "LET'S GOOO!! What a clutch finish! Wait, hold on — check the flag, please don't be offside!",
+        "id": "GASSS!! Penyelesaian yang krusial banget! Eh bentar, tunggu — cek bendera hakim garis, plis jangan offside!",
+        "note": "'Clutch' artinya tampil luar biasa tepat di momen genting penghabisan.",
+        "chunks": ["LET'S GOOO", "clutch finish"]
+      },
+      {
+        "speaker": "B",
+        "en": "No flag! The ref's pointing to the center circle — it stands! We're actually going to the final!",
+        "id": "Nggak ada bendera! Wasitnya nunjuk titik tengah — sah! Kita beneran lolos ke final!",
+        "note": "'It stands' dipakai untuk keputusan atau gol yang dinyatakan sah.",
+        "chunks": ["it stands", "going to the final"]
+      },
+      {
+        "speaker": "A",
+        "en": "Dude, I nearly knocked over the whole bowl of salsa! Give me a high five!",
+        "id": "Bro, aku hampir numpahin semangkuk penuh saus salsa tadi! Sini tos dulu!",
+        "note": "'Knocked over' artinya nyenggol sampai tumpah atau jatuh.",
+        "chunks": ["nearly knocked over", "high five"]
+      },
+      {
+        "speaker": "B",
+        "en": "My throat's already sore from screaming. Worth it though — what an insane match!",
+        "id": "Tenggorokanku udah sakit gara-gara teriak. Tapi sepadan banget sih — gila banget pertandingannya!",
+        "note": "'Worth it though' penutup santai bahwa capeknya kebayar lunas.",
+        "chunks": ["Worth it though", "what an insane match"]
+      },
+      {
+        "speaker": "A",
+        "en": "A hundred percent worth it. Alright, now I actually need water before I pass out.",
+        "id": "Seratus persen sepadan. Oke, sekarang aku beneran butuh air minum sebelum pingsan.",
+        "note": "'Pass out' di sini hiperbola bercanda karena habis heboh teriak-teriak.",
+        "chunks": ["pass out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Same! Let's catch the post-game highlights while we calm down.",
+        "id": "Sama! Yuk sekalian nonton cuplikan habis laga sambil nenangin diri.",
+        "note": "'Catch the highlights' artinya nonton ringkasan momen terbaik pertandingan.",
+        "chunks": ["catch the post-game highlights", "calm down"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "still sketchy though",
+        "meaningId": "tapi tetep aja mencurigakan / agak curang",
+        "textbookAlt": "it still seems questionable",
+        "tip": "'Sketchy' sering dipakai buat hal yang meragukan, entah pelanggaran wasit atau tawaran aneh."
+      },
+      {
+        "phrase": "blow this",
+        "meaningId": "nyia-nyiain / gagal di menit akhir",
+        "textbookAlt": "ruin our chance to win",
+        "tip": "Dipakai pas tim udah di atas angin tapi terancam kalah konyol."
+      },
+      {
+        "phrase": "don't jinx it",
+        "meaningId": "jangan ngomong pamali / nanti kejadian beneran",
+        "textbookAlt": "don't bring bad luck by saying that",
+        "tip": "Salah satu frasa paling klasik di momen olahraga atau nunggu kabar penting."
+      },
+      {
+        "phrase": "clutch finish",
+        "meaningId": "gol/aksi penentu di momen genting",
+        "textbookAlt": "a decisive goal under pressure",
+        "tip": "Kata 'clutch' sangat populer buat muji pemain yang tenang dan tajam di detik terakhir."
+      },
+      {
+        "phrase": "it stands",
+        "meaningId": "keputusannya sah / golnya dihitung",
+        "textbookAlt": "the goal is officially valid",
+        "tip": "Lawan katanya adalah 'it's overturned' atau 'it's disallowed'."
+      },
+      {
+        "phrase": "nearly knocked over",
+        "meaningId": "hampir nyenggol sampai jatuh/tumpah",
+        "textbookAlt": "almost accidentally tipped over",
+        "tip": "Sering muncul di suasana heboh atau meja yang penuh makanan."
+      },
+      {
+        "phrase": "for nothing",
+        "meaningId": "sia-sia / zonk",
+        "textbookAlt": "without achieving anything",
+        "tip": "Pas banget pas udah teriak duluan tapi bolanya nggak masuk."
+      }
+    ],
+    "culturalNote": "Waktu nonton bareng pertandingan olahraga, kalimat penonton hampir nggak pernah utuh dan rapi — penuh interupsi, teriakan perintah ke TV ('Shoot it!', 'Cross it!'), dan takhayul ringan kayak 'don't jinx it'. Pakai kata 'we' waktu nyebut tim favorit juga super wajar meski kita cuma duduk di sofa."
+  },
+  {
+    "id": "conv-13-6",
+    "title": "Lazy Sunday Meal Prep Swap",
+    "subtitle": "Two friends compare simple, high-protein recipes after a weekend grocery run",
+    "category": "Fitness, Sports & Wellness",
+    "level": "Casual",
+    "setting": "Walking to the parking lot outside a grocery store with reusable tote bags",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Sofia", "role": "Nurse practitioner", "voiceGender": "female" },
+      { "id": "B", "name": "Owen", "role": "Freelance photographer", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Whoa, look at all those veggies — are you actually doing a Sunday meal prep today?",
+        "id": "Wah, lihat tuh sayurannya banyak banget — kamu beneran mau meal prep hari Minggu ini?",
+        "note": "'Meal prep' singkatan yang udah umum banget untuk masak porsi banyak buat stok seminggu.",
+        "chunks": ["actually doing", "meal prep"]
+      },
+      {
+        "speaker": "B",
+        "en": "Trying to! I spent way too much on takeout last week, so I need a realistic game plan.",
+        "id": "Lagi nyoba nih! Minggu lalu aku boros banget jajan makanan pesan antar, jadi butuh rencana yang masuk akal.",
+        "note": "'Game plan' pinjaman istilah olahraga yang dipakai untuk strategi kegiatan sehari-hari.",
+        "chunks": ["spent way too much", "realistic game plan"]
+      },
+      {
+        "speaker": "A",
+        "en": "I hear you. The trick is keeping it stupidly simple — otherwise you'll burn out by Wednesday.",
+        "id": "Paham banget. Triknya tuh dibikin sesimpel mungkin — kalau nggak, Rabu aja udah males duluan.",
+        "note": "'Stupidly simple' artinya saking gampangnya sampai nggak bikin ribet.",
+        "chunks": ["I hear you", "stupidly simple", "burn out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly! Last time I made some fancy five-step bowl and hated my life doing dishes at nine p.m.",
+        "id": "Bener banget! Terakhir kali aku bikin rice bowl ribet lima tahap dan langsung nyesel pas cuci piring jam sembilan malem.",
+        "note": "'Hated my life' hiperbola santai buat nunjukin rasa males atau tersiksa banget.",
+        "chunks": ["hated my life"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, been there. Lately I just do sheet-pan chicken thighs, sweet potatoes, and broccoli all on one tray.",
+        "id": "Haha, pernah ngalamin. Akhir-akhir ini aku tinggal panggang paha ayam, ubi, sama brokoli di satu loyang aja.",
+        "note": "'Sheet-pan' gaya masak praktis di mana semua bahan dipanggang bareng di satu loyang datar.",
+        "chunks": ["been there", "all on one tray"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, one tray means basically zero cleanup. How do you keep it from tasting boring by day four?",
+        "id": "Eh, satu loyang berarti hampir nggak ada cucian piring dong. Gimana caranya biar nggak bosen pas hari keempat?",
+        "note": "'Zero cleanup' cara menarik buat bilang hampir nggak perlu bersih-bersih.",
+        "chunks": ["zero cleanup", "keep it from tasting boring"]
+      },
+      {
+        "speaker": "A",
+        "en": "Easy — switch up the sauce! Garlic yogurt one day, spicy chili crisp the next.",
+        "id": "Gampang — ganti-ganti aja sausnya! Hari ini yogurt bawang putih, besoknya chili oil pedas.",
+        "note": "'Switch up' artinya ngevariasiin biar nggak monoton.",
+        "chunks": ["switch up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, chili crisp fixes everything. Okay, what about breakfast? I always skip it and then crash before lunch.",
+        "id": "Wah, chili crisp emang penyelamat segalanya. Oke, kalau sarapan gimana? Aku selalu skip terus lemes sebelum makan siang.",
+        "note": "'Crash' di sini berarti tenaga mendadak drop karena belum makan.",
+        "chunks": ["fixes everything", "crash before lunch"]
+      },
+      {
+        "speaker": "A",
+        "en": "Overnight oats are my go-to. Five minutes to prep, grab-and-go in the morning, and super filling.",
+        "id": "Overnight oats andalanku sih. Cuma butuh lima menit nyiapinnya, pagi tinggal bawa kabur, dan kenyangnya awet.",
+        "note": "'Go-to' berarti pilihan andalan yang paling sering dipakai.",
+        "chunks": ["my go-to", "grab-and-go", "super filling"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, do you eat them cold? I'm not sure how I feel about cold oatmeal.",
+        "id": "Bentar, makannya dingin gitu ya? Aku agak ragu nih soal oatmeal dingin.",
+        "note": "'I'm not sure how I feel about...' cara sopan dan santai buat bilang 'kayaknya aku kurang sreg deh'.",
+        "chunks": ["I'm not sure how I feel about"]
+      },
+      {
+        "speaker": "A",
+        "en": "Trust me, add Greek yogurt, chia seeds, and berries — it tastes more like dessert than porridge.",
+        "id": "Percaya deh, tambahin Greek yogurt, chia seed, sama buah beri — rasanya lebih kayak dessert daripada bubur.",
+        "note": "'More like A than B' struktur simpel buat ngebandingin rasa atau kesan.",
+        "chunks": ["Trust me", "more like dessert"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, you sold me. I'll grab a tub of Greek yogurt before I head to my car.",
+        "id": "Oke, aku kebeli deh sama promosimu. Aku ambil sekotak Greek yogurt dulu sebelum ke mobil.",
+        "note": "'You sold me' artinya penjelasanmu sukses bikin aku yakin dan tertarik.",
+        "chunks": ["you sold me", "head to my car"]
+      },
+      {
+        "speaker": "A",
+        "en": "Do it! Oh, and text me a pic of how your sheet-pan batch turns out tonight.",
+        "id": "Gas! Oh ya, WA aku fotonya ya hasil masakan loyangmu nanti malem.",
+        "note": "'Turns out' artinya hasil jadinya gimana nanti.",
+        "chunks": ["text me a pic", "turns out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Will do — as long as I don't accidentally char the broccoli into charcoal.",
+        "id": "Siap — asal brokolinya nggak sengaja aku panggang sampe jadi arang aja.",
+        "note": "'Will do' jawaban singkat paling umum untuk 'siap, bakal aku lakuin'.",
+        "chunks": ["Will do", "as long as"]
+      },
+      {
+        "speaker": "A",
+        "en": "Set a timer! Have fun chef-ing it up, catch you later!",
+        "id": "Pasang timer! Selamat jadi koki dadakan, sampai ketemu lagi ya!",
+        "note": "'Catch you later' salam perpisahan santai antar teman.",
+        "chunks": ["Set a timer", "catch you later"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "stupidly simple",
+        "meaningId": "simpel kebangetan / gampang banget",
+        "textbookAlt": "extremely uncomplicated",
+        "tip": "Kombinasi kata yang sering dipakai di percakapan santai biar terdengar modern."
+      },
+      {
+        "phrase": "switch up",
+        "meaningId": "ganti variasi / ubah biar nggak bosen",
+        "textbookAlt": "change for variety",
+        "tip": "Bisa dipakai untuk saus makanan, rutinitas gym, atau playlist lagu."
+      },
+      {
+        "phrase": "my go-to",
+        "meaningId": "pilihan andalanku",
+        "textbookAlt": "my usual reliable choice",
+        "tip": "Ringkas banget — bisa jadi kata benda ('my go-to') atau sifat ('my go-to breakfast')."
+      },
+      {
+        "phrase": "grab-and-go",
+        "meaningId": "praktis tinggal ambil dan bawa",
+        "textbookAlt": "convenient to take away quickly",
+        "tip": "Sering dipakai untuk sarapan cepat atau camilan buat orang sibuk."
+      },
+      {
+        "phrase": "I'm not sure how I feel about...",
+        "meaningId": "aku agak kurang sreg / masih ragu soal...",
+        "textbookAlt": "I am uncertain whether I will like...",
+        "tip": "Cara halus nolak atau nunjukin keraguan tanpa langsung bilang 'ew, gross'."
+      },
+      {
+        "phrase": "you sold me",
+        "meaningId": "aku yakin / langsung tertarik nih",
+        "textbookAlt": "you convinced me",
+        "tip": "Balasan asik kalau teman lagi semangat merekomendasikan makanan, film, atau tempat."
+      }
+    ],
+    "culturalNote": "Di dunia kebugaran dan hidup sehat modern, istilah 'meal prep' bukan cuma buat atlet, tapi juga trik hemat waktu dan uang buat pekerja sibuk. Konsep 'one-pan/sheet-pan meal' dan 'overnight oats' populer banget karena mengutamakan kepraktisan ('zero cleanup', 'grab-and-go') daripada masakan rumit."
+  }
+]

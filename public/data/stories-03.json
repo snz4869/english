@@ -1,0 +1,782 @@
+[
+  {
+    "id": "stories-03-1",
+    "title": "Missed the Last Ferry by Ninety Seconds",
+    "subtitle": "Why getting stranded in a sleepy port town wasn't the disaster I expected",
+    "genre": "Travel & Places",
+    "level": "Everyday",
+    "readTimeMin": 4,
+    "summary": "Gara-gara telat sembilan puluh detik, aku ketinggalan kapal feri terakhir dan terpaksa menginap di kota pelabuhan kecil yang ternyata menyimpan kejutan hangat.",
+    "segments": [
+      {
+        "en": "You know that sinking feeling when you sprint down a wooden pier and watch your ride pull away without you? That was me last Friday night, wheezing over my backpack while the last ferry back to the mainland drifted into the dark.",
+        "id": "Kamu tahu kan perasaan nyesek pas kamu lari terbirit-birit di dermaga kayu lalu lihat kendaraanmu pergi ninggalin kamu? Nah, itu aku Jumat malam kemarin, ngos-ngosan sambil gendong ransel sementara feri terakhir menuju daratan utama pelan-pelan menjauh ke arah gelap.",
+        "highlight": ["sinking feeling", "pull away"]
+      },
+      {
+        "en": "I'd missed it by literally ninety seconds because I stopped to grab one last iced coffee near the square. At the time, it felt like a completely harmless detour, until the clock at the ticket booth proved me wrong.",
+        "id": "Aku telat beneran cuma sembilan puluh detik gara-gara sempat mampir beli es kopi terakhir di dekat alun-alun. Waktu itu rasanya mampir sebentar nggak bakal masalah, sampai jam di loket tiket membuktikan aku salah besar.",
+        "highlight": ["harmless detour", "proved me wrong"]
+      },
+      {
+        "en": "The ticket attendant just gave me a sympathetic shrug and pointed toward a faded schedule taped to the glass. Next boat wasn't until six in the morning, and my phone was already dropping down to twelve percent.",
+        "id": "Petugas loketnya cuma angkat bahu penuh simpati sambil nunjuk jadwal lusuh yang ditempel di kaca. Kapal berikutnya baru ada jam enam pagi, dan baterai HP-ku udah merosot ke dua belas persen.",
+        "highlight": ["sympathetic shrug", "dropping down to"]
+      },
+      {
+        "en": "For the first five minutes, I stood by the water beating myself up over that stupid coffee. My hotel back in the city was already paid for, and I had zero clean clothes left in my bag.",
+        "id": "Lima menit pertama, aku cuma berdiri di pinggir air sambil nyalahin diri sendiri gara-gara kopi sialan itu. Hotelku di kota udah lunas dibayar, dan aku sama sekali nggak punya baju bersih lagi di tas.",
+        "highlight": ["beating myself up", "zero clean clothes"]
+      },
+      {
+        "en": "Eventually, a cool sea breeze snapped me out of my mini meltdown, and I figured panicking wouldn't magically summon another boat. I slung my backpack over one shoulder and wandered back up the cobblestones toward town.",
+        "id": "Akhirnya, angin laut yang sejuk bikin aku sadar dari panik sesaat itu, dan aku mikir panik juga nggak bakal tiba-tiba manggil kapal lain. Aku sampirin ranselku di satu bahu dan jalan santai menyusuri jalanan batu kembali ke kota.",
+        "highlight": ["snapped me out of", "slung my backpack"]
+      },
+      {
+        "en": "The whole place had maybe three streets and a harbor lined with crooked streetlamps. Most of the shops had already rolled down their shutters, except for a tiny noodle spot glowing warm amber at the corner.",
+        "id": "Seluruh kota itu paling cuma punya tiga jalan utama dan pelabuhan dengan deretan lampu jalan yang agak miring. Kebanyakan toko udah nutup rolling door mereka, kecuali satu warung mi mungil yang lampunya nyala hangat keemasan di pojokan.",
+        "highlight": ["rolled down their shutters", "tiny noodle spot"]
+      },
+      {
+        "en": "I pushed the door open and was hit by the richest smell of garlic, broth, and toasted sesame. An older woman behind the counter looked up, sized up my giant backpack, and didn't even need to ask what happened.",
+        "id": "Begitu aku dorong pintunya, aku langsung disambut aroma bawang putih, kaldu, dan wijen sangrai yang mantap banget. Ibu-ibu di balik meja kasir mendongak, ngelihat ransel besarku sekilas, dan bahkan nggak perlu nanya apa yang baru terjadi.",
+        "highlight": ["sized up", "didn't even need to ask"]
+      },
+      {
+        "en": "\"Missed the nine-fifteen?\" she asked with a knowing smile, sliding a steaming bowl toward me before I could even sit down. I nodded, too tired to be embarrassed, and dug into the best soup I'd tasted all month.",
+        "id": "\"Ketinggalan kapal jam sembilan lima belas ya?\" tanyanya sambil senyum penuh arti, lalu nyodorin semangkuk mi ngebul bahkan sebelum aku sempat duduk. Aku ngangguk, udah terlalu capek buat malu, dan langsung melahap kuah paling enak yang pernah kucicipi sebulan ini.",
+        "highlight": ["knowing smile", "dug into"]
+      },
+      {
+        "en": "Halfway through dinner, she mentioned her cousin ran a quiet guesthouse two doors down with a spare attic room. Ten minutes later, I was checking into a cedar-scented loft with a crooked window overlooking the lighthouse.",
+        "id": "Di tengah makan malam, dia bilang sepupunya punya penginapan tenang dua pintu dari situ yang masih punya kamar loteng kosong. Sepuluh menit kemudian, aku udah check-in di kamar loteng beraroma kayu cedar dengan jendela miring yang ngadep ke mercusuar.",
+        "highlight": ["two doors down", "checking into"]
+      },
+      {
+        "en": "I set my alarm for five-thirty, cracked the window open, and fell asleep listening to fishing boats tapping gently against the dock. No traffic noise, no glowing notifications, just salt air and total stillness.",
+        "id": "Aku pasang alarm jam setengah enam, buka jendelanya sedikit, lalu ketiduran sambil dengerin perahu nelayan yang beradu pelan di dermaga. Nggak ada suara macet, nggak ada notifikasi yang nyala-nyala, cuma udara asin dan ketenangan total.",
+        "highlight": ["cracked the window open", "total stillness"]
+      },
+      {
+        "en": "At dawn, the harbor looked like someone had painted the water in pale pink and silver. I walked back down to the pier with a fresh paper cup of coffee, feeling weirdly grateful for my terrible timing.",
+        "id": "Pas subuh, pelabuhannya kelihatan kayak ada yang ngecat airnya pakai warna pink pucat dan perak. Aku jalan balik ke dermaga sambil bawa segelas kopi panas, dan anehnya malah ngerasa bersyukur sama waktu yang meleset kemarin.",
+        "highlight": ["weirdly grateful", "terrible timing"]
+      },
+      {
+        "en": "Sometimes travel plans fall apart just to force you to slow down and notice where you actually are. Honestly, missing that ferry ended up being the highlight of my entire trip.",
+        "id": "Kadang rencana jalan-jalan memang sengaja berantakan supaya kita terpaksa melambat dan benar-benar sadar kita lagi ada di mana. Jujur aja, ketinggalan feri itu malah jadi momen terbaik dari seluruh perjalananku.",
+        "highlight": ["fall apart", "ended up being"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "sinking feeling",
+        "meaningId": "perasaan cemas atau nyesek saat sadar sesuatu yang buruk baru saja terjadi",
+        "exampleEn": "I got a sinking feeling the moment I realized my keys were still inside the car.",
+        "type": "idiom"
+      },
+      {
+        "term": "pull away",
+        "meaningId": "mulai bergerak meninggalkan tempat (untuk kendaraan atau kapal)",
+        "exampleEn": "The train pulled away just as we reached the platform.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "beat yourself up",
+        "meaningId": "menyalahkan atau memarahi diri sendiri terus-terusan",
+        "exampleEn": "Don't beat yourself up over a small mistake—everyone slips up sometimes.",
+        "type": "idiom"
+      },
+      {
+        "term": "snap someone out of [something]",
+        "meaningId": "menyadarkan seseorang dari lamunan, panik, atau suasana hati buruk",
+        "exampleEn": "A splash of cold water quickly snapped me out of my sleepiness.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "size up",
+        "meaningId": "mengamati dan menilai situasi atau seseorang dengan cepat",
+        "exampleEn": "He sized up the room before choosing a seat in the corner.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "dig into",
+        "meaningId": "mulai makan dengan lahap dan penuh semangat",
+        "exampleEn": "The food is getting cold—let's dig into those tacos!",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "two doors down",
+        "meaningId": "jaraknya hanya dua bangunan atau dua rumah dari lokasi sekarang",
+        "exampleEn": "There's a great bakery just two doors down from my office.",
+        "type": "chunk"
+      },
+      {
+        "term": "crack [a window/door] open",
+        "meaningId": "membuka jendela atau pintu sedikit saja untuk udara masuk",
+        "exampleEn": "Could you crack the window open? It's getting a bit stuffy in here.",
+        "type": "chunk"
+      },
+      {
+        "term": "fall apart",
+        "meaningId": "berantakan atau gagal total (untuk rencana atau situasi)",
+        "exampleEn": "Our weekend camping plan fell apart when the storm hit.",
+        "type": "phrasal-verb"
+      }
+    ],
+    "retellPrompts": [
+      "Have you ever missed a bus, train, or flight? What happened right after?",
+      "Retell how the narrator turned a bad evening into a great memory in 3 sentences.",
+      "Do you usually panic when travel plans go wrong, or do you go with the flow?"
+    ]
+  },
+  {
+    "id": "stories-03-2",
+    "title": "Lost in Kyoto With Two Percent Battery",
+    "subtitle": "Navigating rain-slick alleys without GPS, Wi-Fi, or a clue",
+    "genre": "Travel & Places",
+    "level": "Casual",
+    "readTimeMin": 4,
+    "summary": "Di tengah hujan gerimis di Kyoto dan baterai HP tinggal dua persen, aku terpaksa ninggalin peta digital dan ngandelin insting plus kebaikan warga lokal.",
+    "segments": [
+      {
+        "en": "I always swore I'd never be that tourist staring helplessly at a dead phone in the middle of a foreign city. Yet there I was in Kyoto, watching my battery icon flash a dramatic red two percent.",
+        "id": "Aku dulu selalu bersumpah nggak bakal jadi turis yang melongo pasrah mandangin HP mati di tengah kota asing. Eh, kejadian juga dong di Kyoto, pas aku lihat ikon bateraiku kedip-kedip merah dramatis di angka dua persen.",
+        "highlight": ["staring helplessly", "dramatic red"]
+      },
+      {
+        "en": "Of course, I'd left my power bank back at the guesthouse because I wanted to pack light for an evening stroll. Now a light drizzle was starting up, and every wooden alley looked identical in the dusk.",
+        "id": "Tentu saja power bank-ku ketinggalan di penginapan gara-gara tadi pengin bawa tas enteng pas jalan sore. Sekarang gerimis mulai turun, dan setiap gang kayu kelihatan sama persis di waktu senja.",
+        "highlight": ["pack light", "starting up"]
+      },
+      {
+        "en": "I had roughly ten seconds to memorize the route before my screen went pitch black. I zoomed out, spotted a river and a big intersection, and then—boom—my phone gave up the ghost.",
+        "id": "Aku cuma punya sekitar sepuluh detik buat ngapalin rute sebelum layarku mati total. Aku zoom out, lihat ada sungai dan perempatan besar, terus—jedar—HP-ku langsung tewas seketika.",
+        "highlight": ["pitch black", "gave up the ghost"]
+      },
+      {
+        "en": "Without Google Maps telling me which way to turn, my brain suddenly felt weirdly quiet. I tucked the useless phone into my jacket pocket and decided to just follow the sound of traffic.",
+        "id": "Tanpa Google Maps yang nyuruh harus belok ke mana, otakku tiba-tiba terasa tenang dengan cara yang aneh. Aku masukin HP nggak berguna itu ke saku jaket dan mutusin buat ngikutin suara kendaraan aja.",
+        "highlight": ["tucked the useless phone", "follow the sound"]
+      },
+      {
+        "en": "Instead of taking the obvious main road, I accidentally wandered down a narrow lane lit by paper lanterns. Rain tapped softly on the stone tiles, and the air smelled like wet cedar and roasted green tea.",
+        "id": "Alih-alih lewat jalan utama yang jelas, aku malah nggak sengaja nyasar ke lorong sempit yang diterangi lampion kertas. Hujan mengetuk pelan di ubin batu, dan udaranya wangi kayu cedar basah campur teh hijau sangrai.",
+        "highlight": ["wandered down", "paper lanterns"]
+      },
+      {
+        "en": "For a solid twenty minutes, I had zero idea if I was walking north, south, or straight in a circle. Surprisingly, I wasn't even stressed anymore—it felt like stepping inside a movie set after everyone else went home.",
+        "id": "Selama dua puluh menit penuh, aku sama sekali nggak tahu lagi jalan ke utara, selatan, atau muter-muter aja. Anehnya, aku udah nggak stres lagi—rasanya kayak masuk ke lokasi syuting film pas semua orang udah pulang.",
+        "highlight": ["a solid twenty minutes", "stepping inside"]
+      },
+      {
+        "en": "Eventually, I popped out near a tiny corner bakery where a guy in a flour-dusted apron was sweeping the step. I pulled out my folded paper receipt from the guesthouse, which still had the address printed in Japanese.",
+        "id": "Akhirnya, aku muncul di dekat toko roti kecil di pojokan, di mana ada cowok pakai celemek berlumur tepung lagi nyapu tangga. Aku keluarin struk kertas terlipat dari penginapan, yang masih ada alamatnya tercetak dalam huruf Jepang.",
+        "highlight": ["popped out", "flour-dusted"]
+      },
+      {
+        "en": "I pointed at the characters and gave him my best polite bow, hoping he wouldn't mind a soaking wet stranger interrupting his cleanup. He squinted at the paper, grinned, and immediately waved for me to follow him to the corner.",
+        "id": "Aku tunjuk huruf-hurufnya sambil membungkuk sesopan mungkin, berharap dia nggak keberatan sama orang asing basah kuyup yang gangguin beres-beresnya. Dia menyipitkan mata baca kertas itu, nyengir, lalu langsung melambai ngajak aku ngikutin dia ke tikungan.",
+        "highlight": ["soaking wet", "waved for me"]
+      },
+      {
+        "en": "Using big hand gestures and three shared English words, he walked me through a shortcut beside a shrine gate. When we hit the river bridge I recognized, I let out a massive sigh of relief.",
+        "id": "Pakai gerakan tangan yang ekspresif dan tiga kata bahasa Inggris yang sama-sama kami ngerti, dia nganter aku lewat jalan pintas di sebelah gerbang kuil. Begitu kami sampai di jembatan sungai yang kukenali, aku langsung menghela napas lega banget.",
+        "highlight": ["hit the river bridge", "sigh of relief"]
+      },
+      {
+        "en": "Before heading back to his shop, he reached into his apron pocket and pressed a warm, foil-wrapped sweet bun into my hand. I thanked him three times over while he jogged back into the rain.",
+        "id": "Sebelum balik ke tokonya, dia merogoh saku celemeknya dan naruh roti manis hangat berbungkus aluminium foil ke tanganku. Aku bilang makasih berkali-kali sementara dia lari kecil balik menerobos hujan.",
+        "highlight": ["reached into", "three times over"]
+      },
+      {
+        "en": "I ate that bun leaning against the bridge railing, watching streetlamps shimmer across the dark water. Even if my phone had been at a hundred percent, no app could've routed me to a moment like that.",
+        "id": "Aku makan roti itu sambil bersandar di pagar jembatan, ngelihat cahaya lampu jalan berkilauan di air yang gelap. Kalaupun bateraiku tadi seratus persen, nggak ada aplikasi yang bisa ngarahin aku ke momen kayak gitu.",
+        "highlight": ["leaning against", "routed me to"]
+      },
+      {
+        "en": "Now whenever I travel, I still pack my charger—I'm not crazy—but I leave my screen in my pocket a lot more often. Getting slightly lost is usually where the actual trip begins.",
+        "id": "Sekarang tiap kali traveling, aku tetap bawa charger sih—aku belum gila—tapi aku jauh lebih sering nyimpan HP di saku. Tersesat sedikit tuh biasanya justru awal mula perjalanan yang sesungguhnya.",
+        "highlight": ["a lot more often", "Getting slightly lost"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "pack light",
+        "meaningId": "membawa barang bawaan sesedikit dan seringan mungkin saat bepergian",
+        "exampleEn": "Since it's just a weekend trip, I'm trying to pack light this time.",
+        "type": "chunk"
+      },
+      {
+        "term": "give up the ghost",
+        "meaningId": "mati total atau berhenti berfungsi (biasanya untuk mesin atau elektronik)",
+        "exampleEn": "My old laptop finally gave up the ghost right before my deadline.",
+        "type": "idiom"
+      },
+      {
+        "term": "wander down",
+        "meaningId": "berjalan santai tanpa tujuan pasti menyusuri suatu jalan atau lorong",
+        "exampleEn": "We wandered down the beach looking for a quiet spot to watch the sunset.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "a solid [amount of time]",
+        "meaningId": "selama waktu tertentu secara penuh dan tanpa jeda",
+        "exampleEn": "We waited in line for a solid forty minutes just to get ramen.",
+        "type": "chunk"
+      },
+      {
+        "term": "pop out",
+        "meaningId": "keluar atau muncul tiba-tiba dari suatu tempat",
+        "exampleEn": "Take that alleyway and you'll pop out right across from the station.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "soaking wet",
+        "meaningId": "basah kuyup sampai tembus ke dalam",
+        "exampleEn": "I forgot my umbrella and got home soaking wet.",
+        "type": "chunk"
+      },
+      {
+        "term": "sigh of relief",
+        "meaningId": "hela napas lega setelah ketegangan atau kekhawatiran berlalu",
+        "exampleEn": "She let out a huge sigh of relief when she found her passport.",
+        "type": "idiom"
+      },
+      {
+        "term": "three times over",
+        "meaningId": "berkali-kali atau berulang kali dengan penuh penekanan",
+        "exampleEn": "I checked the lock three times over before leaving for the airport.",
+        "type": "chunk"
+      }
+    ],
+    "retellPrompts": [
+      "How dependent are you on your phone map when visiting a new place?",
+      "Describe a time a stranger helped you find your way or gave you something kind.",
+      "What are the pros and cons of getting a little lost while traveling?"
+    ]
+  },
+  {
+    "id": "stories-03-3",
+    "title": "The Hostel Kitchen That Turned Into a Feast",
+    "subtitle": "Six strangers, four leftover ingredients, and zero shared language fluency",
+    "genre": "Travel & Places",
+    "level": "Expressive",
+    "readTimeMin": 4,
+    "summary": "Berawal dari bahan makanan sisa yang hampir kedaluwarsa di kulkas hostel Lisbon, enam orang asing dari berbagai negara malah bikin pesta makan malam paling berkesan.",
+    "segments": [
+      {
+        "en": "Hostel kitchens usually look like crime scenes where exhausted backpackers microwave sad noodles in dead silence. That Tuesday night in Lisbon, though, the tiny kitchen was buzzing like an improv show nobody had rehearsed.",
+        "id": "Dapur hostel biasanya kelihatan kayak TKP di mana para backpacker kelelahan manasin mi instan menyedihkan dalam keheningan total. Tapi Selasa malam itu di Lisbon, dapur mungilnya mendadak hidup kayak pertunjukan improvisasi tanpa latihan.",
+        "highlight": ["dead silence", "buzzing like"]
+      },
+      {
+        "en": "It kicked off when a German guy named Lukas opened the shared fridge and sighed at a giant bag of tomatoes he had to finish before his early flight. Across the counter, I was staring down half a loaf of stale bread and three eggs.",
+        "id": "Semuanya mulai pas cowok Jerman bernama Lukas buka kulkas bersama dan menghela napas ngelihat sekantong besar tomat yang harus dihabisin sebelum pesawat paginya. Di seberang meja dapur, aku lagi natap setengah roti tawar agak keras dan tiga butir telur.",
+        "highlight": ["kicked off", "staring down"]
+      },
+      {
+        "en": "\"Want to team up?\" he asked, holding the tomatoes up like a peace offering. Before I could even grab a cutting board, a Peruvian traveler piped up from the stove with a half-empty jar of garlic paste.",
+        "id": "\"Mau gabung bikin sesuatu?\" tanyanya sambil ngangkat tomat-tomat itu kayak tanda damai. Bahkan sebelum aku sempat ambil talenan, seorang traveler asal Peru nyeletuk dari dekat kompor sambil bawa setengah toples pasta bawang putih.",
+        "highlight": ["team up", "piped up"]
+      },
+      {
+        "en": "Within ten minutes, the whole kitchen snowballed into a full-blown potluck operation. A French couple tossed in leftover olive oil and rosemary, while a Korean student contributed a bottle of spicy chili oil she swore fixed everything.",
+        "id": "Dalam sepuluh menit, seluruh dapur langsung berkembang jadi operasi masak bareng yang meriah. Pasangan asal Prancis nyumbang sisa minyak zaitun dan rosemary, sementara mahasiswi Korea ngeluarin sebotol chili oil pedas yang katanya bisa nyelamatin masakan apa aja.",
+        "highlight": ["snowballed into", "tossed in"]
+      },
+      {
+        "en": "Nobody really knew what dish we were making, and honestly, the lack of a recipe made it twice as fun. We had three people chopping at once, bumping elbows over two rusty pans and laughing at our terrible charades.",
+        "id": "Nggak ada yang benar-benar tahu kami lagi masak hidangan apa, dan jujur, nggak adanya resep malah bikin prosesnya dua kali lebih seru. Tiga orang motong bahan barengan, sikut-sikutan di atas dua wajan berkarat, dan ketawa ngakak gara-gara bahasa isyarat kami yang payah.",
+        "highlight": ["twice as fun", "bumping elbows"]
+      },
+      {
+        "en": "Our English was a chaotic mix of accents, broken grammar, and enthusiastic pointing whenever someone needed salt. Somehow, food has this sneaky way of flattening language barriers faster than any phrasebook.",
+        "id": "Bahasa Inggris kami saat itu campur aduk antara berbagai aksen, tata bahasa berantakan, dan tunjuk-tunjukan penuh semangat tiap ada yang butuh garam. Entah gimana, makanan punya cara jitu buat ngeruntuhin batas bahasa lebih cepat daripada buku kamus mana pun.",
+        "highlight": ["sneaky way", "language barriers"]
+      },
+      {
+        "en": "By eight-thirty, we'd pulled together blistered tomato bruschetta, garlic fried rice, and a ridiculously rich omelet that looked messy but smelled unreal. We dragged two mismatched wooden tables onto the narrow balcony overlooking the tiled rooftops.",
+        "id": "Jam setengah sembilan, kami berhasil nyajiin bruschetta tomat panggang, nasi goreng bawang putih, dan omelet super gurih yang tampilannya berantakan tapi wanginya nggak masuk akal. Kami seret dua meja kayu yang nggak serasi ke balkon sempit yang ngadep ke atap-atap genteng kota.",
+        "highlight": ["pulled together", "smelled unreal"]
+      },
+      {
+        "en": "Somebody fished a cheap Bluetooth speaker out of their daypack and put on mellow acoustic guitar. Down below, trams clanged along the steep hills while we passed chipped plates around like old friends.",
+        "id": "Seseorang ngeluarin speaker Bluetooth murah dari tasnya dan muter musik gitar akustik yang santai. Di bawah sana, trem berdentang menyusuri bukit curam sementara kami oper-operan piring gompal layaknya teman lama.",
+        "highlight": ["fished a cheap Bluetooth speaker out", "passed chipped plates around"]
+      },
+      {
+        "en": "Halfway through dinner, the hostel receptionist wandered up just to check the noise—and immediately got handed a warm slice of bread. Ten minutes later, he was pouring everyone tiny glasses of cherry liqueur from under his desk.",
+        "id": "Di tengah makan malam, resepsionis hostel naik buat ngecek keributan—dan langsung disodorin sepotong roti hangat. Sepuluh menit kemudian, dia malah nuangin semua orang seloki kecil minuman ceri khas sana dari bawah mejanya.",
+        "highlight": ["wandered up", "tiny glasses"]
+      },
+      {
+        "en": "We stayed out there trading awful travel stories until midnight—missed trains, sunburns, weird street food, and questionable haircuts abroad. Every single person at that table had started the day feeling at least a little bit lonely.",
+        "id": "Kami nongkrong di situ sampai tengah malam sambil tukar cerita perjalanan yang kacau—kereta ketinggalan, kulit kebakar matahari, jajanan aneh, sampai potong rambut gagal di luar negeri. Tiap orang di meja itu tadinya mengawali hari dengan rasa kesepian, minimal sedikit.",
+        "highlight": ["trading awful travel stories", "started the day"]
+      },
+      {
+        "en": "None of those fancy rooftop restaurants in the guidebook could have touched the vibe on that cramped balcony. Good meals aren't really about Michelin stars; they're about who you happen to scrape the pan with.",
+        "id": "Nggak ada restoran rooftop mewah di buku panduan wisata yang bisa nyaingin suasana di balkon sempit itu. Makanan enak itu bukan soal bintang Michelin; tapi soal sama siapa kamu kebetulan ngerok sisa wajan bareng.",
+        "highlight": ["touched the vibe", "scrape the pan"]
+      },
+      {
+        "en": "The next morning, Lukas left his leftover basil on my shelf with a sticky note saying, \"Keep the feast going.\" I swear, solo travel only stays solo until you open the fridge.",
+        "id": "Besok paginya, Lukas ninggalin sisa daun kemangi di rak kulkasku pakai catatan kecil bertuliskan, \"Lanjutin pestanya.\" Sumpah deh, solo traveling itu cuma kerasa sendirian sampai kamu berani buka kulkas bersama.",
+        "highlight": ["sticky note", "Keep the feast going"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "dead silence",
+        "meaningId": "keheningan total tanpa suara sama sekali",
+        "exampleEn": "The room fell into dead silence right after the announcement.",
+        "type": "chunk"
+      },
+      {
+        "term": "kick off",
+        "meaningId": "memulai suatu acara, obrolan, atau kegiatan",
+        "exampleEn": "Let's kick off the weekend with a proper brunch.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "team up",
+        "meaningId": "bekerja sama atau bergabung untuk menyelesaikan sesuatu",
+        "exampleEn": "The two designers teamed up to launch a new coffee brand.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "pipe up",
+        "meaningId": "tiba-tiba ikut berbicara atau menyela dengan komentar",
+        "exampleEn": "Just when we ran out of ideas, Maya piped up from the back row.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "snowball into",
+        "meaningId": "berkembang cepat menjadi sesuatu yang jauh lebih besar (seperti bola salju)",
+        "exampleEn": "A casual coffee meetup snowballed into a three-hour dinner party.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "bump elbows",
+        "meaningId": "berdesakan di ruang sempit saat mengerjakan sesuatu bersama",
+        "exampleEn": "Four of us were bumping elbows in that tiny camper van kitchen.",
+        "type": "idiom"
+      },
+      {
+        "term": "pull together",
+        "meaningId": "menyiapkan atau merangkai sesuatu dengan cepat dari bahan seadanya",
+        "exampleEn": "She somehow pulled together a delicious pasta in fifteen minutes.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "unreal",
+        "meaningId": "luar biasa enak, keren, atau menakjubkan sampai terasa tak nyata",
+        "exampleEn": "The view from the mountain hut at sunrise was unreal.",
+        "type": "slang"
+      },
+      {
+        "term": "fish [something] out",
+        "meaningId": "mengambil atau mencari sesuatu dari dalam tas, saku, atau tumpukan",
+        "exampleEn": "He fished his boarding pass out of his jacket pocket.",
+        "type": "phrasal-verb"
+      }
+    ],
+    "retellPrompts": [
+      "What's the best meal you've ever had with strangers or new friends?",
+      "Retell how the hostel kitchen feast came together using 3 phrasal verbs from the story.",
+      "Do you enjoy staying in hostels and meeting people, or do you prefer private spaces?"
+    ]
+  },
+  {
+    "id": "stories-03-4",
+    "title": "A Six-Hour Layover That Became the Best Part",
+    "subtitle": "Trading sterile airport gates for a spontaneous city sprint",
+    "genre": "Travel & Places",
+    "level": "Everyday",
+    "readTimeMin": 4,
+    "summary": "Daripada mati gaya enam jam di ruang tunggu bandara Seoul, aku nekat nitipin koper dan naik kereta ekspres ke tengah kota yang ternyata jadi bagian paling seru.",
+    "segments": [
+      {
+        "en": "Nothing kills your travel buzz faster than seeing \"DELAYED\" blink across a departure board. My quick connection in Seoul had just stretched into a brutal six-hour layover, and Gate 42 didn't exactly scream excitement.",
+        "id": "Nggak ada yang lebih cepat ngebunuh semangat liburan selain ngelihat tulisan \"DELAYED\" kedip-kedip di papan keberangkatan. Transit singkatku di Seoul baru aja molor jadi enam jam penuh, dan Gate 42 jelas bukan tempat yang seru buat nongkrong.",
+        "highlight": ["travel buzz", "scream excitement"]
+      },
+      {
+        "en": "For twenty minutes, I slumped in a stiff metal chair scrolling aimlessly and eyeing overpriced airport sandwiches. Then a sign for the express train caught my eye: thirty-eight minutes straight into downtown.",
+        "id": "Selama dua puluh menit, aku cuma melorot di kursi logam kaku sambil scroll tanpa tujuan dan ngelirik sandwich bandara yang harganya nggak masuk akal. Terus papan petunjuk kereta ekspres narik perhatianku: tiga puluh delapan menit langsung ke pusat kota.",
+        "highlight": ["scrolling aimlessly", "caught my eye"]
+      },
+      {
+        "en": "I did the quick mental math—an hour there and back, security buffer, plus three solid hours on the ground. My cautious side told me to stay put, while my bored side was already walking toward baggage storage.",
+        "id": "Aku ngitung cepat di kepala—sejam pulang pergi, cadangan waktu buat keamanan, plus tiga jam penuh buat muter di kota. Sisi hatiku yang hati-hati nyuruh tetap di sini aja, tapi sisi yang bosan udah duluan jalan ke tempat penitipan tas.",
+        "highlight": ["mental math", "stay put"]
+      },
+      {
+        "en": "Dropping off my carry-on took three minutes flat, and stepping out of the terminal felt like breaking out of jail. Cold, crisp autumn air hit my face, instantly wiping away my jet lag fog.",
+        "id": "Nitipin koper kabin cuma butuh tiga menit pas, dan melangkah keluar terminal rasanya kayak kabur dari penjara. Udara musim gugur yang dingin dan segar langsung nampar mukaku, seketika ngilangin kepala pening akibat jet lag.",
+        "highlight": ["three minutes flat", "wiping away"]
+      },
+      {
+        "en": "By the time I hopped off the train near a traditional market, my stomach was practically growling out loud. Every stall was sizzling with pancakes, steamed dumplings, and spicy skewers I couldn't even pronounce.",
+        "id": "Pas aku turun dari kereta dekat pasar tradisional, perutku udah keroncongan kedengeran jelas. Setiap lapak lagi rame suara desisan panekuk, pangsit kukus, sama tusuk sate pedas yang bahkan nggak bisa kuucapin namanya.",
+        "highlight": ["hopped off", "growling out loud"]
+      },
+      {
+        "en": "I squeezed onto a heated wooden bench next to an elderly couple and pointed at whatever they were eating. Two minutes later, a steaming bowl of rice cake soup landed in front of me, spicy enough to wake up my soul.",
+        "id": "Aku nyelip duduk di bangku kayu hangat sebelah pasangan lansia dan nunjuk apa pun yang lagi mereka makan. Dua menit kemudian, semangkuk sup kue beras ngebul mendarat di depanku, cukup pedas buat ngebangunin jiwaku.",
+        "highlight": ["squeezed onto", "wake up my soul"]
+      },
+      {
+        "en": "With an hour left to burn, I wandered up a quiet hill lined with tiled roofs and tiny independent coffee shops. I picked a window seat on a second-floor cafe and watched commuters hurry past below.",
+        "id": "Dengan sisa waktu sejam buat dihabisin, aku jalan santai naik ke bukit tenang yang dipenuhi atap genteng klasik dan kedai kopi independen mungil. Aku pilih kursi dekat jendela di kafe lantai dua dan merhatiin para pekerja lalu-lalang di bawah.",
+        "highlight": ["to burn", "hurry past"]
+      },
+      {
+        "en": "There's something weirdly thrilling about sneaking a whole mini-trip into the middle of a boring Tuesday commute. Nobody back home even knew I'd left the airport, which made it feel like my own little secret.",
+        "id": "Ada sesuatu yang bikin nagih pas bisa nyelipin liburan mini di tengah hari Selasa yang harusnya membosankan. Nggak ada orang di rumah yang tahu aku keluar bandara, dan itu bikin momen ini berasa kayak rahasia kecilku sendiri.",
+        "highlight": ["weirdly thrilling", "sneaking a whole mini-trip"]
+      },
+      {
+        "en": "Of course, I kept one eye glued to the clock so I wouldn't push my luck too far. When my timer buzzed, I chugged the last sip of iced americano and jogged back toward the subway stairs.",
+        "id": "Tentu aja, satu mataku tetap mantengin jam biar nggak kelewatan batas. Pas alarmku bunyi, aku langsung nenggak tegukan terakhir es americano dan lari kecil balik ke tangga stasiun.",
+        "highlight": ["push my luck", "last sip"]
+      },
+      {
+        "en": "Getting back through security was surprisingly smooth, and I strolled up to Gate 42 with twenty-five minutes to spare. My legs were slightly sore, my coat smelled like market smoke, and I couldn't stop grinning.",
+        "id": "Proses masuk lewat pemeriksaan keamanan ternyata mulus banget, dan aku jalan santai ke Gate 42 masih sisa waktu dua puluh lima menit. Kakiku agak pegal, mantelku bau asap jajanan pasar, tapi aku nggak bisa berhenti senyum.",
+        "highlight": ["with twenty-five minutes to spare", "couldn't stop grinning"]
+      },
+      {
+        "en": "People around me looked half-asleep from staring at the same carpet for five hours straight. Meanwhile, I felt like I'd lived a whole extra chapter before my second flight had even boarded.",
+        "id": "Orang-orang di sekitarku kelihatan setengah tidur gara-gara mandangin karpet yang sama lima jam berturut-turut. Sementara aku ngerasa kayak baru aja ngejalanin satu bab tambahan yang seru bahkan sebelum pesawat keduaku boarding.",
+        "highlight": ["five hours straight", "extra chapter"]
+      },
+      {
+        "en": "If you ever get stuck with a long layover and a fast train into town, take the gamble. Worst case you get some fresh air; best case you steal a memory you weren't supposed to have.",
+        "id": "Kalau suatu hari kamu kejebak transit panjang dan ada kereta cepat ke tengah kota, ambil aja risikonya. Paling jelek kamu dapat udara segar; paling bagus kamu nyolong satu kenangan yang tadinya nggak ada di jadwalmu.",
+        "highlight": ["get stuck with", "take the gamble"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "catch someone's eye",
+        "meaningId": "menarik perhatian seseorang secara langsung",
+        "exampleEn": "A bright yellow bookstore across the street immediately caught my eye.",
+        "type": "idiom"
+      },
+      {
+        "term": "stay put",
+        "meaningId": "tetap tinggal di tempat yang sama tanpa bergerak pergi",
+        "exampleEn": "Stay put right here while I go check where the bus stop is.",
+        "type": "idiom"
+      },
+      {
+        "term": "[time] flat",
+        "meaningId": "tepat dalam waktu singkat tersebut (menekankan betapa cepatnya)",
+        "exampleEn": "He packed his entire suitcase in ten minutes flat.",
+        "type": "chunk"
+      },
+      {
+        "term": "hop off",
+        "meaningId": "turun dengan cepat dari bus, kereta, atau kendaraan",
+        "exampleEn": "Let's hop off at the next stop and walk along the river.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "time to burn",
+        "meaningId": "waktu luang yang masih cukup banyak untuk dihabiskan",
+        "exampleEn": "We got to the cinema early, so we had an hour to burn.",
+        "type": "idiom"
+      },
+      {
+        "term": "push your luck",
+        "meaningId": "mengambil risiko terlalu jauh padahal situasi sudah cukup aman atau beruntung",
+        "exampleEn": "You already made one flight—don't push your luck by arriving late again.",
+        "type": "idiom"
+      },
+      {
+        "term": "with [time] to spare",
+        "meaningId": "masih memiliki sisa waktu tertentu sebelum batas akhir",
+        "exampleEn": "We reached the summit with half an hour to spare before sunset.",
+        "type": "chunk"
+      },
+      {
+        "term": "take the gamble",
+        "meaningId": "berani mengambil risiko dengan harapan hasilnya sepadan",
+        "exampleEn": "The weather looked risky, but we decided to take the gamble and hike anyway.",
+        "type": "chunk"
+      }
+    ],
+    "retellPrompts": [
+      "Would you dare leave the airport during a 6-hour layover, or would you play it safe?",
+      "What 3 things would you do if you had 3 free hours in a brand-new city?",
+      "Retell how the narrator spent their layover in Seoul in your own words."
+    ]
+  },
+  {
+    "id": "stories-03-5",
+    "title": "Renting a Scooter on a Windy Island",
+    "subtitle": "Learning that coastal roads don't care about your confident smile",
+    "genre": "Travel & Places",
+    "level": "Casual",
+    "readTimeMin": 4,
+    "summary": "Niat awal cuma pengin keliling pulau pakai skuter biar kerasa bebas kayak di film, tapi angin pesisir dan jalan berbatu langsung ngasih pelajaran berharga.",
+    "segments": [
+      {
+        "en": "Every travel reel makes renting a scooter look effortless: wind in your hair, turquoise cliffs, zero worries. So naturally, I handed over my deposit at a beach shack without asking a single question about the brakes.",
+        "id": "Setiap video liburan selalu bikin sewa skuter kelihatan gampang banget: rambut ketiup angin, tebing biru kehijauan, hidup tanpa beban. Jadi wajar dong kalau aku langsung bayar deposit di warung pinggir pantai tanpa nanya satu hal pun soal remnya.",
+        "highlight": ["look effortless", "handed over"]
+      },
+      {
+        "en": "The rental guy slapped a scratched helmet onto my head, tapped the fuel gauge, and gave me a cheerful thumbs-up. Five minutes later, I was wobbling down the coast road like a newborn giraffe.",
+        "id": "Mas-mas penyewanya masangin helm penuh baret ke kepalaku, ngetuk indikator bensin, lalu ngasih jempol ceria. Lima menit kemudian, aku udah oleng-oleng di jalanan pesisir kayak anak jerapah baru lahir.",
+        "highlight": ["slapped a scratched helmet", "wobbling down"]
+      },
+      {
+        "en": "For the first twenty minutes, everything actually felt pretty magical. Palm trees leaned over the asphalt, waves crashed below, and I kept grinning behind my visor like I owned the island.",
+        "id": "Dua puluh menit pertama, semuanya beneran kerasa magis sih. Pohon-pohon kelapa condong ke atas aspal, ombak pecah di bawah tebing, dan aku senyum-senyum terus di balik kaca helm berasa paling punya pulau.",
+        "highlight": ["pretty magical", "owned the island"]
+      },
+      {
+        "en": "Then I rounded a blind cliff corner and slammed straight into a wall of crosswind. The little scooter shuddered sideways, and my heart briefly relocated somewhere up near my throat.",
+        "id": "Eh pas aku belok di tikungan tebing yang ketutup, aku langsung ditabrak angin samping yang kenceng banget. Skuter kecilku bergetar keseret ke samping, dan jantungku sempat pindah sebentar ke tenggorokan.",
+        "highlight": ["rounded a blind cliff corner", "wall of crosswind"]
+      },
+      {
+        "en": "I eased off the throttle, gripped the handlebars with white knuckles, and realized my map's \"scenic shortcut\" had turned into loose gravel. Every tiny pebble felt like riding over marbles.",
+        "id": "Aku kurangin gas pelan-pelan, genggam setang sampai buku jari memutih, dan baru sadar \"jalan pintas estetik\" di petaku udah berubah jadi kerikil lepas. Setiap kerikil kecil rasanya kayak naik motor di atas kelereng.",
+        "highlight": ["eased off", "white knuckles"]
+      },
+      {
+        "en": "Right as I started debating whether to turn back, a stray goat strolled onto the dirt path and stared me down. I braked gently, killed the engine, and just sat there laughing at how absurd I looked.",
+        "id": "Tepat pas aku mulai mikir mau putar balik atau lanjut, seekor kambing nyasar jalan santai ke tengah jalur tanah lalu melototin aku. Aku ngerem pelan, matiin mesin, dan cuma duduk di situ ketawa ngelihat betapa konyolnya situasiku.",
+        "highlight": ["stared me down", "killed the engine"]
+      },
+      {
+        "en": "An older fisherman mending nets beside a blue wooden boat watched the whole standoff from his porch. He called out, pointed past the bushes, and waved me over to park in the shade.",
+        "id": "Seorang nelayan tua yang lagi benerin jaring di samping perahu kayu biru nontonin seluruh drama itu dari terasnya. Dia manggil, nunjuk ke balik semak-semak, dan ngajak aku parkir di tempat teduh.",
+        "highlight": ["whole standoff", "waved me over"]
+      },
+      {
+        "en": "Turns out, the cliff trail ended fifty meters ahead anyway, and the actual paved road looped nicely around the bay. He handed me a cold bottle of water and waited while I caught my breath.",
+        "id": "Ternyata jalur tebing itu memang buntu lima puluh meter di depan, sedangkan jalan aspal aslinya muter mulus ngikutin teluk. Dia ngasih aku sebotol air dingin dan nemenin sementara aku ngatur napas.",
+        "highlight": ["Turns out", "caught my breath"]
+      },
+      {
+        "en": "Before I hopped back on, he checked my tire pressure with his thumb and showed me how to lean slightly into the gusts. It wasn't a fancy lesson, just practical island wisdom passed over in two minutes.",
+        "id": "Sebelum aku naik lagi, dia ngecek tekanan ban pakai jempolnya dan ngajarin cara sedikit miringin badan ngelawan tiupan angin. Bukan kursus mahal, cuma ilmu praktis warga pulau yang dibagiin dalam dua menit.",
+        "highlight": ["hopped back on", "island wisdom"]
+      },
+      {
+        "en": "The ride back along the bay felt completely different—no rushing, no trying to look cool for imaginary cameras. I stopped at every viewpoint, let locals pass me, and actually took in the coastline.",
+        "id": "Perjalanan pulang lewat teluk rasanya beda banget—nggak buru-buru, nggak sok keren buat kamera khayalan. Aku berhenti di setiap titik pandang, ngasih jalan warga lokal lewat duluan, dan beneran menikmati garis pantainya.",
+        "highlight": ["imaginary cameras", "took in"]
+      },
+      {
+        "en": "By the time I returned the scooter before sunset, my hair was a windblown mess and my face was crusted with sea salt. Still, I felt ten times prouder than I would've on a tour bus.",
+        "id": "Pas aku balikin skuternya sebelum matahari terbenam, rambutku udah kusut kena angin dan mukaku agak lengket kena garam laut. Tetap aja, aku ngerasa sepuluh kali lebih bangga daripada kalau cuma duduk di bus wisata.",
+        "highlight": ["windblown mess", "ten times prouder"]
+      },
+      {
+        "en": "Freedom on the road isn't about going fast; it's about knowing when to pull over and laugh at yourself. Just make sure you check the brakes first next time.",
+        "id": "Kebebasan di jalan itu bukan soal ngebut; tapi soal tahu kapan harus menepi dan ngetawain diri sendiri. Cuma lain kali pastiin aja cek remnya dulu sebelum berangkat.",
+        "highlight": ["pull over", "laugh at yourself"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "hand over",
+        "meaningId": "menyerahkan sesuatu (seperti uang, kunci, atau dokumen) kepada orang lain",
+        "exampleEn": "I handed over my passport at the check-in counter.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "wobble down",
+        "meaningId": "melaju atau berjalan dengan goyang dan kurang seimbang",
+        "exampleEn": "The kid wobbled down the sidewalk on his first bike without training wheels.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "ease off",
+        "meaningId": "mengurangi tekanan, kecepatan, atau intensitas secara perlahan",
+        "exampleEn": "Ease off the gas pedal before we hit that sharp curve.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "white knuckles",
+        "meaningId": "menggenggam sangat erat karena tegang, takut, atau cemas",
+        "exampleEn": "I gripped the armrest with white knuckles during the turbulent landing.",
+        "type": "idiom"
+      },
+      {
+        "term": "stare [someone] down",
+        "meaningId": "menatap tajam tanpa berkedip untuk menantang atau mengintimidasi",
+        "exampleEn": "The cat stared me down until I finally gave it a treat.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "kill the engine",
+        "meaningId": "mematikan mesin kendaraan",
+        "exampleEn": "Kill the engine while we wait for the ferry ramp to drop.",
+        "type": "chunk"
+      },
+      {
+        "term": "catch your breath",
+        "meaningId": "berhenti sebentar untuk menenangkan diri dan mengatur napas",
+        "exampleEn": "Let's pause at the bench for a minute so I can catch my breath.",
+        "type": "idiom"
+      },
+      {
+        "term": "take in",
+        "meaningId": "menikmati dan meresapi pemandangan, suara, atau suasana di sekitar",
+        "exampleEn": "We sat on the balcony just taking in the city lights.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "pull over",
+        "meaningId": "menepi dan berhenti di pinggir jalan saat berkendara",
+        "exampleEn": "Let's pull over at that viewpoint to snap a quick photo.",
+        "type": "phrasal-verb"
+      }
+    ],
+    "retellPrompts": [
+      "Have you ever rented a vehicle (scooter, bike, car) in an unfamiliar place? How did it go?",
+      "What made the narrator stop halfway through the ride, and who helped them?",
+      "Retell the turning point of the scooter trip in 3 casual sentences."
+    ]
+  },
+  {
+    "id": "stories-03-6",
+    "title": "Coffee With a Stranger on a Night Bus",
+    "subtitle": "How two plastic cups of instant coffee made an eight-hour ride fly by",
+    "genre": "Travel & Places",
+    "level": "Expressive",
+    "readTimeMin": 4,
+    "summary": "Perjalanan bus malam delapan jam yang awalnya bikin males banget mendadak terasa singkat gara-gara obrolan hangat dan kopi instan bareng penumpang di sebelahku.",
+    "segments": [
+      {
+        "en": "Overnight buses are nobody's first choice—they're cramped, cold, and guaranteed to ruin your neck. When I climbed onto the midnight coach in northern Thailand, I was already bracing myself for eight miserable hours.",
+        "id": "Bus malam bukan pilihan utama siapa pun—sempit, dingin, dan dijamin bikin leher pegal. Pas aku naik bus tengah malam di Thailand utara, aku udah siap mental buat ngejalanin delapan jam yang menyiksa.",
+        "highlight": ["first choice", "bracing myself for"]
+      },
+      {
+        "en": "I squeezed into Seat 14B and immediately pulled my hoodie over my ears like a human turtle. Next to me sat an older man with a battered leather satchel and the calmest posture I'd ever seen on public transit.",
+        "id": "Aku nyelip ke Kursi 14B dan langsung narik tudung hoodie nutupin kuping kayak kura-kura manusia. Di sebelahku duduk seorang bapak dengan tas selempang kulit lusuh dan postur paling tenang yang pernah kulihat di transportasi umum.",
+        "highlight": ["human turtle", "battered leather satchel"]
+      },
+      {
+        "en": "An hour down the highway, the driver blasted the air conditioning so hard my teeth started chattering. I was rummaging noisily through my bag for socks when my seatmate quietly reached over with a spare wool scarf.",
+        "id": "Sejam melaju di jalan tol, sopirnya nyetel AC kenceng banget sampai gigiku gemeretak. Aku lagi ngobrak-abrik tas berisik nyari kaus kaki pas teman sebangkuku diam-diam nyodorin syal wol cadangan.",
+        "highlight": ["teeth started chattering", "rummaging noisily"]
+      },
+      {
+        "en": "Halfway through the night, the bus pulled into a neon-lit roadside rest stop where half the passengers stumbled out like zombies. We both ended up at the same plastic table outside a sleepy convenience store.",
+        "id": "Di tengah malam, bus berhenti di rest area pinggir jalan penuh lampu neon, tempat setengah penumpang turun sempoyongan kayak zombi. Kami berdua akhirnya duduk di meja plastik yang sama di luar minimarket yang sepi.",
+        "highlight": ["stumbled out", "ended up at"]
+      },
+      {
+        "en": "He returned from the counter holding two tiny paper cups of sweet three-in-one coffee and slid one across to me. \"Long road tastes better warm,\" he said in slow, gentle English.",
+        "id": "Dia balik dari kasir bawa dua gelas kertas kecil berisi kopi susu manis instan dan nyodorin satu ke arahku. \"Jalan jauh rasanya lebih enak kalau hangat,\" katanya pakai bahasa Inggris yang pelan dan lembut.",
+        "highlight": ["slid one across", "tastes better warm"]
+      },
+      {
+        "en": "It turned out he was a retired railway mechanic heading south to visit his brand-new granddaughter for the first time. Within ten minutes, he was showing me blurry phone photos with the proudest grin on earth.",
+        "id": "Ternyata dia pensiunan mekanik kereta api yang lagi menuju selatan buat ketemu cucu perempuannya yang baru lahir untuk pertama kalinya. Dalam sepuluh menit, dia udah nunjukin foto-foto HP yang agak buram dengan senyum paling bangga sedunia.",
+        "highlight": ["It turned out", "proudest grin on earth"]
+      },
+      {
+        "en": "In return, I told him about my messy job switch, why I'd booked a one-way ticket, and how terrified I was of wasting my twenties. He listened without interrupting once, nodding slowly while moths danced around the streetlamp.",
+        "id": "Sebagai gantinya, aku cerita soal pindah kerjaku yang berantakan, kenapa aku pesan tiket sekali jalan, dan betapa takutnya aku nyia-nyiain usia dua puluhan. Dia dengerin tanpa nyela sekali pun, ngangguk pelan sementara ngengat menari di sekitar lampu jalan.",
+        "highlight": ["one-way ticket", "without interrupting once"]
+      },
+      {
+        "en": "When I finished venting, he tapped his paper cup and said, \"Trains only look fast when you're standing on the platform. Inside, it's just one quiet mile at a time.\"",
+        "id": "Pas aku selesai curhat, dia ngetuk gelas kertasnya lalu bilang, \"Kereta cuma kelihatan cepat kalau kamu berdiri di peron. Di dalamnya, semuanya cuma satu mil tenang demi satu mil.\"",
+        "highlight": ["finished venting", "one quiet mile at a time"]
+      },
+      {
+        "en": "That line hit me harder than the extra shot of sugar in the coffee. I sat there letting his words sink in while trucks rumbled past on the wet highway.",
+        "id": "Kalimat itu ngena banget di aku, lebih nampol daripada gula tambahan di kopinya. Aku duduk di situ ngeresapin kata-katanya sementara truk-truk menderu lewat di jalan raya yang basah.",
+        "highlight": ["hit me harder", "sink in"]
+      },
+      {
+        "en": "When the driver honked twice to round everyone up, we climbed back onto the bus feeling less like strangers and more like co-pilots. He took the window, I curled up against my jacket, and for once I actually slept.",
+        "id": "Pas sopir klakson dua kali buat ngumpulin semua orang, kami naik lagi ke bus dengan perasaan bukan lagi orang asing, melainkan rekan perjalanan. Dia duduk di dekat jendela, aku meringkuk di jaketku, dan untuk pertama kalinya aku beneran bisa tidur.",
+        "highlight": ["round everyone up", "curled up"]
+      },
+      {
+        "en": "Morning broke in soft gold over misty rice fields as the coach rolled into the terminal. We stood by the luggage bay shaking hands, knowing we'd probably never cross paths again.",
+        "id": "Pagi menyingsing dengan warna keemasan lembut di atas sawah berkabut pas bus masuk ke terminal. Kami berdiri di dekat bagasi sambil bersalaman, sama-sama tahu kemungkinan besar nggak bakal berpapasan lagi.",
+        "highlight": ["Morning broke", "cross paths"]
+      },
+      {
+        "en": "I still think about that mechanic whenever life starts feeling like a race I'm losing. Sometimes the person sitting next to you at three in the morning has the exact perspective you didn't know you needed.",
+        "id": "Aku masih sering kepikiran bapak mekanik itu tiap hidup mulai terasa kayak perlombaan yang kalah kujalani. Kadang orang yang kebetulan duduk di sebelahmu jam tiga pagi justru punya sudut pandang yang nggak pernah kamu sadar sedang kamu butuhkan.",
+        "highlight": ["feeling like a race", "exact perspective"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "brace yourself for",
+        "meaningId": "mempersiapkan mental atau diri untuk menghadapi situasi yang tidak nyaman atau sulit",
+        "exampleEn": "Brace yourself for long airport lines during the holiday weekend.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "rummage through",
+        "meaningId": "mengobrak-abrik atau mencari sesuatu dengan tergesa-gesa di dalam tas atau laci",
+        "exampleEn": "I had to rummage through my whole backpack just to find my earbuds.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "stumble out",
+        "meaningId": "keluar dengan langkah sempoyongan atau masih setengah mengantuk",
+        "exampleEn": "Passengers stumbled out of the overnight train looking for breakfast.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "vent",
+        "meaningId": "curhat atau meluapkan unek-unek, stres, maupun rasa kesal",
+        "exampleEn": "Thanks for letting me vent about my week—I feel much lighter now.",
+        "type": "vocab"
+      },
+      {
+        "term": "hit [someone] hard",
+        "meaningId": "terasa sangat mengena secara emosional atau mendalam",
+        "exampleEn": "Leaving my hometown for the first time really hit me hard.",
+        "type": "idiom"
+      },
+      {
+        "term": "sink in",
+        "meaningId": "mulai benar-benar dipahami, dirasakan, atau meresap ke dalam pikiran",
+        "exampleEn": "It took a few days for the good news to finally sink in.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "round [people] up",
+        "meaningId": "mengumpulkan sekelompok orang untuk pergi atau berkumpul bersama",
+        "exampleEn": "Let's round everyone up before the tour boat leaves.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "curl up",
+        "meaningId": "meringkuk nyaman untuk tidur atau bersantai",
+        "exampleEn": "I curled up in the window seat with a blanket and slept until landing.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "cross paths",
+        "meaningId": "bertemu atau berpapasan secara kebetulan dalam perjalanan hidup",
+        "exampleEn": "Funny how two travelers can cross paths halfway around the world.",
+        "type": "idiom"
+      }
+    ],
+    "retellPrompts": [
+      "Have you ever had a memorable deep conversation with a total stranger while traveling?",
+      "What did the retired mechanic mean by 'It's just one quiet mile at a time'?",
+      "Retell the story from the rest stop coffee to saying goodbye at the terminal."
+    ]
+  }
+]

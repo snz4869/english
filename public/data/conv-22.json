@@ -1,0 +1,1041 @@
+[
+  {
+    "id": "conv-22-1",
+    "title": "Is It Just a Cold, or Did the Flu Hit Me?",
+    "subtitle": "Jelasin gejala pilek atau flu ke dokter klinik tanpa kaku",
+    "category": "Health, Doctors & Pharmacies",
+    "level": "Everyday",
+    "setting": "An urgent care clinic exam room on a chilly afternoon",
+    "durationMin": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Dr. Maya",
+        "role": "Urgent Care Doctor",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Jordan",
+        "role": "Patient",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey Jordan, I'm Dr. Maya. Looks like you're having a pretty rough week—what's been going on?",
+        "id": "Halo Jordan, saya dr. Maya. Kelihatannya minggu ini cukup berat ya—keluhannya apa nih?",
+        "note": "'What's been going on?' jauh lebih natural dan ramah daripada 'What are your symptoms?' yang terdengar kaku.",
+        "chunks": ["pretty rough week", "what's been going on"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, I feel like I got hit by a truck. It started with a scratchy throat on Monday, and now I'm just wiped out.",
+        "id": "Jujur, rasanya badan kayak habis ketabrak truk. Mulai dari tenggorokan gatal pas Senin, sekarang rasanya lemas banget.",
+        "note": "'Hit by a truck' dan 'wiped out' adalah ungkapan sehari-hari buat bilang badan remuk dan kelelahan total.",
+        "chunks": ["hit by a truck", "scratchy throat", "wiped out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, yeah, that's going around big time right now. Have you been running a fever or getting chills?",
+        "id": "Aduh, iya, lagi musim banget sih sekarang. Sempat demam atau menggigil nggak?",
+        "note": "'That's going around' artinya penyakit itu lagi banyak menular di sekitar. 'Running a fever' lebih natural daripada 'having a fever'.",
+        "chunks": ["going around", "running a fever"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, last night I was shivering under two blankets, and my thermometer said 101.5.",
+        "id": "Iya, semalam aku sampai menggigil di bawah dua selimut, terus pas dicek termometer suhunya 101,5 Fahrenheit.",
+        "note": "Di AS, suhu tubuh diukur pakai Fahrenheit: 101.5°F itu sekitar 38.6°C (demam lumayan tinggi).",
+        "chunks": ["shivering", "under two blankets"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, that's definitely a real fever. Any body aches, or is it mostly stuffiness and coughing?",
+        "id": "Oke, itu jelas demam beneran. Ada pegal-pegal badan juga, atau lebih ke hidung mampet sama batuk?",
+        "note": "'Stuffiness' merujuk pada hidung tersumbat (stuffy nose).",
+        "chunks": ["body aches", "stuffiness"]
+      },
+      {
+        "speaker": "B",
+        "en": "Both, actually. My lower back's been throbbing, and I can barely breathe through my nose. Plus this dry cough won't quit.",
+        "id": "Dua-duanya sih, Dok. Punggung bawahku nyut-nyutan, terus hidung hampir nggak bisa buat napas. Ditambah batuk kering yang nggak berhenti-berhenti.",
+        "note": "'Won't quit' di sini berarti terus-terusan terjadi dan bandel banget.",
+        "chunks": ["barely breathe", "won't quit"]
+      },
+      {
+        "speaker": "A",
+        "en": "Gotcha. Have you taken anything for it yet, like ibuprofen or a decongestant?",
+        "id": "Oke, paham. Udah sempat minum obat apa pun belum, kayak ibuprofen atau obat pereda hidung mampet?",
+        "note": "'Gotcha' (kependekan dari 'got you') sangat sering dipakai dokter muda atau orang Amerika buat bilang 'oke, saya tangkap'.",
+        "chunks": ["Gotcha", "taken anything for it"]
+      },
+      {
+        "speaker": "B",
+        "en": "I popped some Tylenol before coming in just so I could function, and I've been chugging tea with honey.",
+        "id": "Aku sempat minum Tylenol sebelum ke sini biar masih bisa beraktivitas, sama terus minum teh madu.",
+        "note": "'Popped' (minum obat secara cepat/santai) dan 'chugging' (minum banyak/lahap) bikin ceritanya terdengar hidup.",
+        "chunks": ["popped some Tylenol", "could function", "chugging tea"]
+      },
+      {
+        "speaker": "A",
+        "en": "Smart move with the fluids. Let's take a quick look in your throat and listen to your lungs, okay?",
+        "id": "Bagus tuh banyak minum. Saya cek sebentar tenggorokan sama dengerin paru-parunya ya, oke?",
+        "note": "'Take a quick look' bikin pemeriksaan terasa santai dan nggak menakutkan.",
+        "chunks": ["Smart move", "take a quick look"]
+      },
+      {
+        "speaker": "B",
+        "en": "Sure thing. Wait—is it gonna be one of those awful nasal swabs? Because my eyes are already watering just thinking about it.",
+        "id": "Boleh, Dok. Eh bentar—bakal dicolok hidung yang nggak enak itu nggak sih? Soalnya baru ngebayangin aja mataku udah berair.",
+        "note": "Humor ringan pasien soal tes swab ('nasal swab') yang bikin mata berair.",
+        "chunks": ["Sure thing", "nasal swabs", "eyes are already watering"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, I'll be super gentle, I promise! With that sudden fever and the body aches, we should rule out the flu and COVID.",
+        "id": "Haha, saya pelan-pelan banget kok, janji! Soalnya dengan demam mendadak sama pegal-pegal gitu, kita perlu pastiin bukan flu berat atau COVID.",
+        "note": "'Rule out' artinya memastikan suatu kemungkinan tidak terjadi lewat tes.",
+        "chunks": ["super gentle", "rule out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fair enough. Better to know what I'm dealing with than keep guessing.",
+        "id": "Masuk akal sih. Mending tahu pasti aku lagi kena apa daripada nebak-nebak terus.",
+        "note": "'Fair enough' dipakai buat menyetujui sesuatu dengan santai meskipun agak berat dijalani.",
+        "chunks": ["Fair enough", "what I'm dealing with"]
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. If it comes back positive for flu, we caught it early enough that antivirals can actually shave a day or two off your recovery.",
+        "id": "Betul. Kalau hasilnya positif flu, ini masih cukup awal jadi obat antivirus bisa bantu mempercepat sembuhnya sekitar satu dua hari.",
+        "note": "'Shave a day or two off' secara harfiah berarti memangkas waktu pemulihan.",
+        "chunks": ["comes back positive", "caught it early enough", "shave a day or two off"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, awesome. Because I really don't wanna be stuck on the couch all weekend.",
+        "id": "Wah, mantap kalau gitu. Soalnya aku beneran nggak mau tepar di sofa seharian pas akhir pekan.",
+        "note": "'Stuck on the couch' menggambarkan kondisi sakit sampai nggak bisa ke mana-mana.",
+        "chunks": ["don't wanna", "stuck on the couch"]
+      },
+      {
+        "speaker": "A",
+        "en": "Total sense. Hang tight for five minutes while we run the swab, and then we'll get you a solid game plan.",
+        "id": "Paham banget. Tunggu sebentar ya sekitar lima menit pas kita tes swabnya, habis itu kita susun rencana pengobatan yang pas.",
+        "note": "'Hang tight' artinya tunggu sebentar di tempat, sedangkan 'game plan' adalah rencana tindakan.",
+        "chunks": ["Total sense", "Hang tight", "game plan"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "hit by a truck",
+        "meaningId": "rasanya badan remuk / sakit parah banget mendadak",
+        "textbookAlt": "I have severe fatigue and body pain.",
+        "tip": "Dipakai waktu gejala flu datang serentak dan bikin lemas total, misalnya 'I feel like I got hit by a truck.'"
+      },
+      {
+        "phrase": "going around",
+        "meaningId": "lagi musim / banyak menular di sekitar",
+        "textbookAlt": "Many people are catching this illness lately.",
+        "tip": "Contoh lain: 'There's a nasty stomach bug going around the office.'"
+      },
+      {
+        "phrase": "running a fever",
+        "meaningId": "lagi demam / suhu badan naik",
+        "textbookAlt": "I have an elevated body temperature.",
+        "tip": "Lebih umum di percakapan dibanding 'experiencing a fever'. Bisa juga pakai 'running a temperature'."
+      },
+      {
+        "phrase": "rule out",
+        "meaningId": "memastikan bukan / menyingkirkan kemungkinan",
+        "textbookAlt": "We need to test to eliminate this possibility.",
+        "tip": "Sering muncul di klinik atau diskusi pemecahan masalah: 'Let's rule out strep throat first.'"
+      },
+      {
+        "phrase": "shave a day or two off",
+        "meaningId": "mempercepat / memangkas satu-dua hari",
+        "textbookAlt": "reduce the duration by one or two days",
+        "tip": "Bisa dipakai untuk waktu pemulihan sakit, antrean, atau perjalanan."
+      },
+      {
+        "phrase": "Hang tight",
+        "meaningId": "tunggu sebentar ya",
+        "textbookAlt": "Please wait patiently here.",
+        "tip": "Sangat ramah dan umum dipakai staf medis, kasir, atau teman."
+      }
+    ],
+    "culturalNote": "Di klinik AS (seperti urgent care), dokter biasanya memakai bahasa yang santai dan empatik agar pasien nggak tegang, termasuk pakai kata 'gotcha' atau 'hang tight'. Selain itu, ingat bahwa suhu tubuh selalu diukur dalam Fahrenheit—demam biasanya dianggap mulai dari 100.4°F (sekitar 38°C)."
+  },
+  {
+    "id": "conv-22-2",
+    "title": "Give Me Something That Won't Knock Me Out",
+    "subtitle": "Minta obat non-drowsy ke apoteker biar nggak ngantuk pas kerja",
+    "category": "Health, Doctors & Pharmacies",
+    "level": "Everyday",
+    "setting": "A neighborhood pharmacy counter on a busy Tuesday morning",
+    "durationMin": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Chloe",
+        "role": "Customer",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Ben",
+        "role": "Pharmacist",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, sorry to bother you—I'm totally lost in this cold medicine aisle. Everything looks the same.",
+        "id": "Permisi, maaf ganggu—aku bingung banget di lorong obat flu ini. Kelihatannya semua kotaknya mirip.",
+        "note": "'Totally lost' dipakai secara santai saat kewalahan memilih sesuatu di toko.",
+        "chunks": ["sorry to bother you", "totally lost"]
+      },
+      {
+        "speaker": "B",
+        "en": "No bother at all, that's literally what I'm here for! What symptoms are you trying to knock out?",
+        "id": "Nggak ganggu sama sekali kok, memang itu tugasku! Gejala apa nih yang lagi mau diatasi?",
+        "note": "'Knock out' bisa berarti meredakan/menghilangkan gejala, tapi di konteks lain juga bisa berarti bikin ngantuk berat.",
+        "chunks": ["No bother at all", "knock out"]
+      },
+      {
+        "speaker": "A",
+        "en": "My allergies are going crazy today—runny nose, sneezing, itchy eyes—but I've got back-to-back meetings till five.",
+        "id": "Alergiku lagi kumat parah hari ini—ingusan, bersin-bersin, mata gatal—tapi aku ada rapat beruntun sampai jam lima sore.",
+        "note": "'Going crazy' atau 'acting up' umum buat bilang alergi lagi parah. 'Back-to-back' artinya jadwal rapat nyambung tanpa jeda.",
+        "chunks": ["going crazy", "back-to-back meetings"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, got it. So definitely nothing that's gonna put you to sleep at your desk.",
+        "id": "Oh, paham. Jadi jelas jangan yang bikin kamu ketiduran di meja kerja ya.",
+        "note": "'Put you to sleep' terdengar lebih natural daripada 'cause drowsiness'.",
+        "chunks": ["gonna", "put you to sleep"]
+      },
+      {
+        "speaker": "A",
+        "en": "Please, no! Last time I grabbed the wrong box and was basically a zombie by noon.",
+        "id": "Tolong jangan sampai! Terakhir kali aku salah ambil kotak dan pas jam makan siang udah kayak zombi saking ngantuknya.",
+        "note": "'Basically a zombie' adalah hiperbola yang sering dipakai saat lemas/ngantuk berat akibat obat.",
+        "chunks": ["grabbed the wrong box", "basically a zombie"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, classic Benadryl mistake. You'll want a second-generation antihistamine—something labeled non-drowsy, like Claritin or Zyrtec.",
+        "id": "Haha, kesalahan klasik minum Benadryl tuh. Kamu butuh antihistamin generasi kedua—yang ada label non-drowsy, kayak Claritin atau Zyrtec.",
+        "note": "Di apotek luar negeri, Benadryl terkenal banget bikin ngantuk parah ('classic Benadryl mistake').",
+        "chunks": ["classic mistake", "non-drowsy"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, doesn't Zyrtec still make some people kinda sleepy, or am I making that up?",
+        "id": "Bentar, Zyrtec bukannya masih agak bikin beberapa orang ngantuk ya, atau aku ngarang doang?",
+        "note": "'Am I making that up?' cara santai buat memastikan apakah ingatan kita benar atau cuma salah ingat.",
+        "chunks": ["kinda sleepy", "making that up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Good catch, actually! For about ten percent of people, Zyrtec can still feel a little heavy. If you're super sensitive, Allegra's usually your safest bet.",
+        "id": "Wah, jeli juga kamu! Buat sekitar sepuluh persen orang, Zyrtec memang masih berasa agak berat. Kalau kamu sensitif banget, Allegra biasanya pilihan paling aman.",
+        "note": "'Good catch' memuji kejelian lawan bicara; 'safest bet' artinya pilihan yang paling kecil risikonya.",
+        "chunks": ["Good catch", "safest bet"]
+      },
+      {
+        "speaker": "A",
+        "en": "Allegra it is, then. Should I go for the name brand, or is the store brand literally the exact same thing?",
+        "id": "Oke, Allegra aja kalau gitu. Mending beli yang merek asli, atau merek toko ini isinya beneran sama persis?",
+        "note": "'Name brand' (merek terkenal) vs 'store brand/generic' (merek generik apotek).",
+        "chunks": ["it is, then", "store brand", "exact same thing"]
+      },
+      {
+        "speaker": "B",
+        "en": "Same active ingredient—fexofenadine—and way easier on your wallet. Just check the back so you don't accidentally grab the 'D' version.",
+        "id": "Bahan aktifnya sama persis—fexofenadine—dan jauh lebih ramah di dompet. Cuma cek bagian belakangnya biar nggak sengaja ambil versi 'D'.",
+        "note": "'Easier on your wallet' adalah idiom santai untuk bilang lebih murah/hemat.",
+        "chunks": ["easier on your wallet", "accidentally grab"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, what's the 'D' version? Does that mean drowsy?",
+        "id": "Oh, versi 'D' itu apa? Maksudnya drowsy (bikin ngantuk) ya?",
+        "note": "Banyak orang salah mengira 'D' pada obat alergi berarti 'Drowsy', padahal artinya 'Decongestant'.",
+        "chunks": ["the 'D' version"]
+      },
+      {
+        "speaker": "B",
+        "en": "Actually the opposite—'D' stands for decongestant, which can make you jittery or keep you up at night. Plus it's kept behind the counter.",
+        "id": "Justru kebalikannya—'D' itu singkatan dari dekongestan, yang malah bisa bikin deg-degan atau susah tidur malam. Terus itu juga disimpannya di balik meja kasir.",
+        "note": "'Jittery' artinya gelisah/gemetar ringan seperti kebanyakan kafein.",
+        "chunks": ["the opposite", "make you jittery", "behind the counter"]
+      },
+      {
+        "speaker": "A",
+        "en": "Whoa, glad I asked! Okay, regular store-brand Allegra, no 'D'. How fast does it kick in?",
+        "id": "Wah, untung aku tanya! Oke, Allegra merek toko yang biasa aja, tanpa 'D'. Ini berapa lama mulai kerjanya?",
+        "note": "'Kick in' adalah phrasal verb wajib buat menanyakan kapan obat mulai berefek.",
+        "chunks": ["glad I asked", "kick in"]
+      },
+      {
+        "speaker": "B",
+        "en": "Usually within an hour, and it'll last you all day. You should be good to survive those meetings!",
+        "id": "Biasanya dalam sejam udah kerasa, dan tahannya seharian penuh. Harusnya aman banget buat lewatin rapat-rapatmu itu!",
+        "note": "'You should be good to...' cara positif dan santai buat bilang 'kamu bakal aman/siap untuk...'.",
+        "chunks": ["within an hour", "good to survive"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "back-to-back",
+        "meaningId": "beruntun / nyambung tanpa jeda",
+        "textbookAlt": "consecutive without a break",
+        "tip": "Sering dipakai untuk rapat, kelas, atau shift kerja: 'I have back-to-back calls all morning.'"
+      },
+      {
+        "phrase": "classic mistake",
+        "meaningId": "kesalahan umum yang sering kejadian",
+        "textbookAlt": "a very common error",
+        "tip": "Bisa dipakai bercanda saat seseorang melakukan kesalahan yang sudah sering terjadi."
+      },
+      {
+        "phrase": "safest bet",
+        "meaningId": "pilihan paling aman / paling bisa diandalkan",
+        "textbookAlt": "the most reliable option",
+        "tip": "Asalnya dari istilah taruhan, tapi di percakapan sehari-hari murni berarti opsi teraman."
+      },
+      {
+        "phrase": "easier on your wallet",
+        "meaningId": "lebih hemat / lebih murah",
+        "textbookAlt": "more affordable / less expensive",
+        "tip": "Alternatif ramah dan halus selain langsung bilang 'cheaper'."
+      },
+      {
+        "phrase": "make you jittery",
+        "meaningId": "bikin gelisah / deg-degan kayak kebanyakan kopi",
+        "textbookAlt": "cause restlessness or nervousness",
+        "tip": "Umum dipakai untuk efek samping dekongestan, obat asma, atau terlalu banyak minum kopi."
+      },
+      {
+        "phrase": "kick in",
+        "meaningId": "mulai berefek / mulai kerja (obat, kafein)",
+        "textbookAlt": "begin to take effect",
+        "tip": "Contoh: 'Wait twenty minutes for the painkiller to kick in.'"
+      }
+    ],
+    "culturalNote": "Di apotek negara berbahasa Inggris (terutama AS), obat alergi atau flu dengan akhiran '-D' (seperti Claritin-D atau Allegra-D) mengandung pseudoephedrine (dekongestan kuat) yang disimpan 'behind the counter'. Untuk membelinya, kamu biasanya harus menunjukkan kartu identitas (ID) karena ada batasan pembelian."
+  },
+  {
+    "id": "conv-22-3",
+    "title": "I Think I Tweaked My Hamstring on That Last Set",
+    "subtitle": "Ngobrol sama teman nge-gym soal otot ketarik karena maksain beban",
+    "category": "Health, Doctors & Pharmacies",
+    "level": "Casual",
+    "setting": "A smoothie bar right next to the gym after a morning workout",
+    "durationMin": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Marcus",
+        "role": "Gym Buddy",
+        "voiceGender": "male"
+      },
+      {
+        "id": "B",
+        "name": "Devon",
+        "role": "Sore Lifter",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Dude, why are you walking like a penguin? Did leg day really wreck you that bad?",
+        "id": "Bro, kenapa jalanmu kayak pinguin gitu sih? Latihan kaki tadi beneran bikin kamu tepar segitunya?",
+        "note": "'Walking like a penguin' adalah ledekan akrab teman gym saat seseorang kaku atau pincang setelah latihan kaki.",
+        "chunks": ["walking like a penguin", "wreck you"]
+      },
+      {
+        "speaker": "B",
+        "en": "Don't even joke—I'm pretty sure I pulled something on my last set of deadlifts.",
+        "id": "Jangan bercanda dulu deh—kayaknya ada ototku yang ketarik pas set deadlift terakhir.",
+        "note": "'Pulled something' atau 'pulled a muscle' adalah istilah paling umum untuk otot ketarik/terkilir ringan.",
+        "chunks": ["Don't even joke", "pulled something"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, seriously? Was it your lower back or your hamstring?",
+        "id": "Eh, seriusan? Yang kena punggung bawah atau paha belakangmu?",
+        "note": "'Hamstring' = otot paha bagian belakang, sering ketarik saat deadlift atau sprint.",
+        "chunks": ["Wait, seriously?", "lower back"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right up high in my left hamstring. I felt this weird little pop, and then it tightened up instantly.",
+        "id": "Tepat di bagian atas paha belakang kiri. Tadi kerasa kayak bunyi 'klek' aneh gitu, terus langsung tegang seketika.",
+        "note": "'Tightened up' menggambarkan otot yang langsung mengeras/kaku sebagai reaksi cedera.",
+        "chunks": ["weird little pop", "tightened up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oof, yeah, that does not sound like normal soreness. Did you warm up at all before throwing on two plates?",
+        "id": "Waduh, iya sih, itu kedengarannya bukan pegal biasa. Emang tadi sempat pemanasan nggak sebelum langsung pasang beban dua piringan?",
+        "note": "'Normal soreness' (DOMS/pegal latihan biasa) dibedakan dari cedera. 'Two plates' dalam bahasa gym berarti dua pelat 45 lb di tiap sisi barbel.",
+        "chunks": ["normal soreness", "throwing on"]
+      },
+      {
+        "speaker": "B",
+        "en": "I mean... I walked on the treadmill for three minutes and did a couple leg swings. Does that count?",
+        "id": "Ya... aku jalan di treadmill tiga menit sama ayun-ayun kaki dikit. Itu kehitung pemanasan nggak?",
+        "note": "Pengakuan jujur dengan nada bersalah—'Does that count?' sering dipakai buat nanya secara bercanda.",
+        "chunks": ["I mean...", "Does that count?"]
+      },
+      {
+        "speaker": "A",
+        "en": "Bro, no! You rushed in cold because you were trying to hit a new PR while your gym crush was watching.",
+        "id": "Bro, ya nggaklah! Kamu buru-buru angkat beban pas otot masih dingin cuma gara-gara mau pecahin rekor pribadi pas gebetanmu lagi lihat.",
+        "note": "'Rushed in cold' = latihan tanpa pemanasan cukup; 'PR' = Personal Record (rekor beban terberat pribadi).",
+        "chunks": ["rushed in cold", "hit a new PR"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, first of all, rude. Second of all... yeah, maybe a tiny bit. Now what do I do? Try to stretch it out?",
+        "id": "Oke, pertama-tama, jahat banget sih. Kedua... ya, mungkin dikit sih. Sekarang aku harus gimana? Coba di-stretching biar lemes?",
+        "note": "'First of all, rude' adalah balasan bercanda ala pop-culture saat teman membongkar kebenaran yang memalukan.",
+        "chunks": ["first of all, rude", "stretch it out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Definitely don't aggressively stretch a fresh pull—you can actually tear it worse. Just ice it tonight and take it easy.",
+        "id": "Jangan paksa stretching pas baru ketarik gitu—malah bisa tambah sobek. Kompres es aja nanti malam sama istirahatin dulu.",
+        "note": "'Fresh pull' berarti cedera otot yang baru saja terjadi. 'Take it easy' = santai/kurangi aktivitas.",
+        "chunks": ["fresh pull", "ice it", "take it easy"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, I hate resting. How long do you think I'm gonna be sidelined?",
+        "id": "Aduh, males banget disuruh istirahat. Kira-kira aku bakal absen latihan berapa lama ya?",
+        "note": "'Sidelined' berasal dari istilah olahraga (duduk di pinggir lapangan) yang berarti terpaksa absen dulu.",
+        "chunks": ["hate resting", "be sidelined"]
+      },
+      {
+        "speaker": "A",
+        "en": "If it's just a mild strain, probably a week or two before you can load it again. Just don't try to 'walk it off' tomorrow.",
+        "id": "Kalau cuma ketarik ringan, paling seminggu dua minggu baru boleh dikasih beban lagi. Pokoknya jangan sok-sokan dipaksain jalan terus besok.",
+        "note": "'Walk it off' artinya memaksakan tetap bergerak seolah nggak cedera.",
+        "chunks": ["mild strain", "load it again", "walk it off"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fair. Looks like it's upper body only for a while—time to become one of those guys who skips leg day.",
+        "id": "Oke deh. Kayaknya bakal latihan badan atas doang nih sementara—saatnya jadi tipe orang yang selalu skip latihan kaki.",
+        "note": "'Skip leg day' adalah meme/lelucon abadi di dunia gym.",
+        "chunks": ["upper body only", "skips leg day"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, finally you have a legit excuse! And hey, if it swells up or turns bruised tomorrow, get a physical therapist to check it out.",
+        "id": "Haha, akhirnya kamu punya alasan sah! Eh tapi serius, kalau besok bengkak atau memar, periksa ke fisioterapis ya.",
+        "note": "'Legit excuse' = alasan yang masuk akal/sah; 'swells up' = membengkak.",
+        "chunks": ["legit excuse", "swells up", "check it out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Will do. Right now I just need this protein shake and a hot shower.",
+        "id": "Siap, laksanakan. Sekarang sih aku cuma butuh protein shake ini sama mandi air hangat.",
+        "note": "'Will do' adalah jawaban singkat yang sangat natural buat bilang 'oke, nanti kulakukan'.",
+        "chunks": ["Will do", "Right now"]
+      },
+      {
+        "speaker": "A",
+        "en": "Skip the super hot water on the leg, man—stick to ice for the first forty-eight hours, trust me.",
+        "id": "Jangan siram air terlalu panas ke kakinya, bro—pakai kompres es dulu buat 48 jam pertama, percaya deh sama aku.",
+        "note": "'Stick to' artinya tetap pakai/ikuti satu cara dulu.",
+        "chunks": ["stick to", "trust me"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "pulled something",
+        "meaningId": "otot ketarik / cedera ringan",
+        "textbookAlt": "strained a muscle",
+        "tip": "Orang hampir selalu bilang 'I pulled a muscle' atau 'I pulled something' daripada 'I strained my muscle'."
+      },
+      {
+        "phrase": "tightened up",
+        "meaningId": "langsung mengeras / kaku tegang",
+        "textbookAlt": "became stiff or contracted",
+        "tip": "Bisa untuk otot ('my shoulders tightened up') atau suasana canggung."
+      },
+      {
+        "phrase": "rushed in cold",
+        "meaningId": "langsung tancap gas tanpa pemanasan",
+        "textbookAlt": "started without warming up properly",
+        "tip": "'Cold' di olahraga berarti otot belum panas/siap menerima beban berat."
+      },
+      {
+        "phrase": "be sidelined",
+        "meaningId": "terpaksa absen / minggir dulu karena cedera",
+        "textbookAlt": "unable to participate due to injury",
+        "tip": "Sering dipakai untuk atlet, orang sakit, atau proyek yang tertunda."
+      },
+      {
+        "phrase": "walk it off",
+        "meaningId": "memaksakan bergerak / menganggap sepele rasa sakit",
+        "textbookAlt": "ignore the pain and keep moving",
+        "tip": "Contoh: 'Coach told me to just walk it off, which was terrible advice.'"
+      },
+      {
+        "phrase": "legit excuse",
+        "meaningId": "alasan yang beneran masuk akal / sah",
+        "textbookAlt": "a valid reason",
+        "tip": "'Legit' (dari legitimate) sering dipakai di obrolan santai sebagai pengganti 'valid' atau 'real'."
+      },
+      {
+        "phrase": "Will do",
+        "meaningId": "siap, nanti kulakukan",
+        "textbookAlt": "I will certainly do that.",
+        "tip": "Respons singkat, ramah, dan natural saat menerima saran atau permintaan."
+      }
+    ],
+    "culturalNote": "Di budaya gym berbahasa Inggris, istilah seperti 'PR' (Personal Record), 'leg day', dan 'skipping leg day' adalah bagian dari bahasa gaul sehari-hari. Saat membahas cedera otot ringan, fisioterapis di sana dikenal dengan sebutan 'PT' (Physical Therapist)—jangan sampai tertukar dengan 'Personal Trainer'!"
+  },
+  {
+    "id": "conv-22-4",
+    "title": "I Brought Soup and Zero Judgment",
+    "subtitle": "Nengok teman yang lagi masa pemulihan habis sakit berat",
+    "category": "Health, Doctors & Pharmacies",
+    "level": "Casual",
+    "setting": "Tessa's cozy living room couch on a quiet Sunday afternoon",
+    "durationMin": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Hannah",
+        "role": "Visiting Friend",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Tessa",
+        "role": "Recovering Friend",
+        "voiceGender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Knock knock! Stay right where you are, I've got Thai soup, ginger tea, and zero expectations for you to look presentable.",
+        "id": "Permisi! Udah di situ aja nggak usah bangun, aku bawain sup Thailand, teh jahe, dan nggak berharap kamu tampil rapi kok.",
+        "note": "'Look presentable' artinya tampil rapi/pantas dilihat tamu; bilang 'zero expectations' langsung bikin teman yang lagi sakit merasa nyaman.",
+        "chunks": ["Stay right where you are", "look presentable"]
+      },
+      {
+        "speaker": "B",
+        "en": "Thank goodness, because I've been wearing these exact sweatpants since Thursday. Come in!",
+        "id": "Syukurlah, soalnya aku pakai celana training yang ini-ini aja sejak Kamis. Masuk!",
+        "note": "'Thank goodness' ungkapan lega yang santai dan hangat.",
+        "chunks": ["Thank goodness", "these exact sweatpants"]
+      },
+      {
+        "speaker": "A",
+        "en": "Aww, look at you wrapped up like a burrito. How are you actually holding up today?",
+        "id": "Ih, gemes banget sih dibungkus selimut kayak burrito. Gimana kondisi aslinya hari ini, udah mendingan?",
+        "note": "'Wrapped up like a burrito' candaan akrab buat orang yang selimutan penuh. 'How are you holding up?' menanyakan kondisi setelah melewati masa sulit/sakit.",
+        "chunks": ["wrapped up like a burrito", "holding up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Way better than Friday, honestly. The fever finally broke last night, so I actually slept more than two hours straight.",
+        "id": "Jauh lebih enakan dibanding Jumat sih, jujur. Demamnya akhirnya turun semalam, jadi aku beneran bisa tidur lebih dari dua jam tanpa kebangun.",
+        "note": "'The fever broke' adalah ungkapan idiom standar untuk bilang demamnya akhirnya turun/mereda.",
+        "chunks": ["The fever finally broke", "two hours straight"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, huge win! When your fever breaks, you finally feel human again.",
+        "id": "Wah, kemajuan gede tuh! Kalau demam udah turun, rasanya baru balik jadi manusia lagi.",
+        "note": "'Feel human again' sering banget dipakai setelah sembuh dari sakit berat atau kurang tidur parah.",
+        "chunks": ["huge win", "feel human again"]
+      },
+      {
+        "speaker": "B",
+        "en": "Seriously. Though my energy's still at like twenty percent—making toast earlier felt like climbing Everest.",
+        "id": "Beneran deh. Walaupun tenagaku masih sekitar dua puluh persen sih—tadi bikin roti panggang aja rasanya kayak mendaki Gunung Everest.",
+        "note": "Perbandingan lebay yang lucu dan sangat khas percakapan santai.",
+        "chunks": ["at like twenty percent", "felt like climbing Everest"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, don't push it! Your body just fought off a nasty bug. Have you been able to keep food down okay?",
+        "id": "Eh, jangan dipaksa dong! Badanmu barusan perang lawan virus nyebelin. Makanannya udah bisa masuk dengan aman belum?",
+        "note": "'Don't push it' = jangan dipaksakan; 'keep food down' artinya makan tanpa muntah/mual.",
+        "chunks": ["don't push it", "fought off", "keep food down"]
+      },
+      {
+        "speaker": "B",
+        "en": "Mostly liquids and crackers so far, which is why I could cry looking at that soup. Did you seriously make it from scratch?",
+        "id": "Sejauh ini baru cairan sama biskuit tawar aja, makanya aku hampir nangis lihat sup itu. Kamu beneran masak dari awal?",
+        "note": "'Make it from scratch' = masak dari bahan mentah/awal, bukan instan.",
+        "chunks": ["so far", "make it from scratch"]
+      },
+      {
+        "speaker": "A",
+        "en": "Pfft, no way—I grabbed it from that spot down the street you're obsessed with. I'm a good friend, not a chef!",
+        "id": "Idih, nggak lah—aku beli di tempat langganan ujung jalan yang kamu suka banget itu. Aku teman yang baik, bukan koki!",
+        "note": "Candaan jujur yang bikin obrolan makin akrab; 'spot' sering dipakai buat menyebut restoran/kafe favorit.",
+        "chunks": ["no way", "obsessed with"]
+      },
+      {
+        "speaker": "B",
+        "en": "Even better, honestly. Wait, are you sure you shouldn't be standing six feet back? I'd feel terrible if I got you sick.",
+        "id": "Malah lebih bagus, jujur. Eh bentar, yakin nggak mau duduk agak jauhan? Aku bakal merasa bersalah banget kalau sampai nularin kamu.",
+        "note": "'Got you sick' lebih natural daripada 'infected you'.",
+        "chunks": ["Even better", "got you sick"]
+      },
+      {
+        "speaker": "A",
+        "en": "You're totally fine—you've been fever-free for almost twenty-four hours, and I took some vitamin C like a paranoid mom anyway.",
+        "id": "Aman banget kok—kamu kan udah bebas demam hampir 24 jam, lagi pula aku udah minum vitamin C kayak ibu-ibu parno.",
+        "note": "'Fever-free' = sudah tidak demam; candaan 'like a paranoid mom' terasa hangat dan natural.",
+        "chunks": ["totally fine", "fever-free"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, okay, thank you for actually showing up. I was starting to lose my mind talking to my houseplant.",
+        "id": "Haha, oke deh, makasih banget udah beneran datang. Aku udah mulai gila nih ngajak ngobrol tanaman hias sendiri.",
+        "note": "'Lose my mind' artinya mulai stres/bosan parah karena sendirian terus di rumah.",
+        "chunks": ["showing up", "lose my mind"]
+      },
+      {
+        "speaker": "A",
+        "en": "Anytime! Now eat up while it's hot, and then we can put on some mindless reality TV and do literally nothing.",
+        "id": "Kapan aja! Sekarang makan selagi hangat, habis itu kita nyalain acara reality TV yang nggak usah mikir dan beneran santai-santai aja.",
+        "note": "'Mindless reality TV' artinya tontonan ringan buat hiburan tanpa perlu mikir berat.",
+        "chunks": ["Anytime!", "eat up", "mindless reality TV"]
+      },
+      {
+        "speaker": "B",
+        "en": "That sounds like heaven. Just tell me if you need me to take a break—I still get winded just talking too fast.",
+        "id": "Kedengarannya kayak surga tuh. Bilang aja ya kalau aku kebanyakan ngomong—aku masih gampang ngos-ngosan kalau ngomong kecepetan.",
+        "note": "'Get winded' artinya kehabisan napas/ngos-ngosan karena kondisi badan belum pulih penuh.",
+        "chunks": ["sounds like heaven", "get winded"]
+      },
+      {
+        "speaker": "A",
+        "en": "Deal. Zero pressure to talk—just slurp your soup and let your body bounce back.",
+        "id": "Sip. Nggak usah dipaksa ngobrol—seruput aja supnya dan biarin badanmu pulih pelan-pelan.",
+        "note": "'Bounce back' artinya pulih kembali ke kondisi prima setelah sakit atau jatuh.",
+        "chunks": ["Zero pressure", "bounce back"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "holding up",
+        "meaningId": "bertahan / kondisi terkini setelah hal berat",
+        "textbookAlt": "How are you coping with your illness?",
+        "tip": "Pakai 'How are you holding up?' saat menanyakan kabar orang yang baru sakit, berduka, atau lagi sibuk berat."
+      },
+      {
+        "phrase": "The fever broke",
+        "meaningId": "demamnya akhirnya turun",
+        "textbookAlt": "My fever subsided.",
+        "tip": "Ini kolokasi paling alami dalam bahasa Inggris untuk menandakan puncak demam sudah lewat."
+      },
+      {
+        "phrase": "feel human again",
+        "meaningId": "rasanya balik segar / normal lagi",
+        "textbookAlt": "I finally feel normal and recovered.",
+        "tip": "Sering dipakai setelah mandi air hangat pas lagi sakit, selesai minum kopi pagi, atau demam turun."
+      },
+      {
+        "phrase": "keep food down",
+        "meaningId": "makan tanpa muntah lagi",
+        "textbookAlt": "digest food without vomiting",
+        "tip": "Frasa sopan dan alami untuk menanyakan kondisi mual/muntah orang sakit."
+      },
+      {
+        "phrase": "get winded",
+        "meaningId": "ngos-ngosan / gampang kehabisan napas",
+        "textbookAlt": "become short of breath easily",
+        "tip": "Contoh: 'I got winded just walking up one flight of stairs.'"
+      },
+      {
+        "phrase": "bounce back",
+        "meaningId": "pulih cepat / bangkit lagi seperti semula",
+        "textbookAlt": "recover quickly",
+        "tip": "Bisa dipakai untuk kesehatan fisik maupun kondisi bisnis/emosi."
+      }
+    ],
+    "culturalNote": "Menjenguk teman yang sakit ringan dengan membawakan sup ('chicken noodle soup' atau sup hangat favorit) dan tidak memaksa mereka berdandan rapi ('look presentable') adalah gestur kepedulian yang sangat dihargai. Orang juga cukup sadar soal etika penularan, jadi menyebut 'fever-free for 24 hours' adalah tanda umum bahwa seseorang sudah aman dikunjungi."
+  },
+  {
+    "id": "conv-22-5",
+    "title": "Turns Out Trees Actually Have Individual Leaves",
+    "subtitle": "Periksa mata dan pilih bingkai kacamata baru di optik",
+    "category": "Health, Doctors & Pharmacies",
+    "level": "Expressive",
+    "setting": "A bright boutique optical shop, moving from the exam chair to the frame wall",
+    "durationMin": 4,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Claire",
+        "role": "Optometrist",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Noah",
+        "role": "Customer",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, Noah, all done with the puff-of-air torture test! Good news and slightly squinty news.",
+        "id": "Oke, Noah, beres ya tes tiup udara yang nyebelin itu! Ada kabar baik dan kabar yang bikin agak nyipit dikit.",
+        "note": "'Puff-of-air test' adalah tes tekanan bola mata (glaukoma) yang sering bikin orang kaget.",
+        "chunks": ["all done with", "puff-of-air"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, hit me. My eyes have been feeling fried after staring at spreadsheets all day.",
+        "id": "Waduh, kasih tahu aja langsung. Mataku memang berasa capek banget habis mantengin spreadsheet seharian.",
+        "note": "'Hit me' di sini berarti 'ayo kasih tahu beritanya'; 'fried' artinya kelelahan banget.",
+        "chunks": ["hit me", "feeling fried"]
+      },
+      {
+        "speaker": "A",
+        "en": "Well, your eyes themselves are super healthy—zero issues there. But your prescription did creep up a notch, plus you've got a tiny bit of astigmatism.",
+        "id": "Nah, kondisi matanya sendiri sehat banget kok—nggak ada masalah. Cuma minusnya memang naik dikit, ditambah ada silinder tipis.",
+        "note": "'Creep up a notch' artinya naik sedikit demi sedikit tanpa disadari. 'Astigmatism' = mata silinder.",
+        "chunks": ["creep up a notch", "astigmatism"]
+      },
+      {
+        "speaker": "B",
+        "en": "That explains why street signs at night look like modern art! Wait, look at this trial lens—whoa, HD mode just kicked in.",
+        "id": "Pantesan papan jalan pas malam kelihatan kayak lukisan abstrak! Eh bentar, pas pakai lensa uji ini—buset, langsung mode HD dong.",
+        "note": "Reaksi super ekspresif dan lucu saat pertama kali pakai lensa yang pas: 'HD mode'!",
+        "chunks": ["modern art", "kicked in"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right?! People always forget trees actually have individual leaves until they update their glasses.",
+        "id": "Kan?! Orang selalu lupa kalau pohon itu beneran punya daun satu-satu sampai mereka ganti kacamata baru.",
+        "note": "Lelucon klasik pemakai kacamata yang super relatable.",
+        "chunks": ["Right?!", "individual leaves"]
+      },
+      {
+        "speaker": "B",
+        "en": "I'm literally seeing in 4K right now. Okay, lead the way to the frames—I need something that doesn't scream 'stressed accountant.'",
+        "id": "Aku beneran lagi lihat dunia dalam resolusi 4K sekarang. Oke, tunjukin rak bingkainya—aku butuh yang nggak kelihatan kayak 'akuntan lagi stres'.",
+        "note": "'Doesn't scream...' dipakai untuk gaya/penampilan yang nggak ingin memancarkan kesan tertentu.",
+        "chunks": ["lead the way", "doesn't scream"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, fair! Since you've got a rounder face, let's balance it out with something slightly angular—maybe tortoiseshell or matte black.",
+        "id": "Haha, siap! Karena bentuk wajahmu agak bulat, kita seimbangin pakai bingkai yang agak bersudut ya—mungkin motif tortoiseshell atau hitam doff.",
+        "note": "'Tortoiseshell' adalah motif bercak cokelat-karamel klasik pada kacamata.",
+        "chunks": ["balance it out", "slightly angular"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, I kinda dig these dark tortoise ones. Hold on, be brutally honest—do they make me look smart, or like a cartoon owl?",
+        "id": "Eh, aku agak suka yang motif tortoise gelap ini. Bentar, jujur sejujur-jujurnya ya—ini bikin aku kelihatan pintar, atau kayak burung hantu kartun?",
+        "note": "'I dig...' (slang santai: aku suka/cocok) dan 'be brutally honest' (minta pendapat jujur tanpa basa-basi).",
+        "chunks": ["kinda dig", "brutally honest"]
+      },
+      {
+        "speaker": "A",
+        "en": "Definitely smart! They sit right on your bridge without sliding down, and the proportions actually fit your eyebrows.",
+        "id": "Jelas kelihatan pintar! Posisinya pas banget di batang hidung tanpa melorot, terus proporsinya juga pas sama alismu.",
+        "note": "'Bridge' adalah bagian tengah kacamata yang bertumpu di batang hidung.",
+        "chunks": ["on your bridge", "sliding down"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nice! What about those thin gold wire ones? My girlfriend swears they're super trendy right now.",
+        "id": "Mantap! Kalau yang bingkai kawat emas tipis itu gimana? Pacarku bilang banget itu lagi tren.",
+        "note": "'Swears (something is)...' artinya meyakinkan dengan penuh percaya diri.",
+        "chunks": ["What about", "swears they're"]
+      },
+      {
+        "speaker": "A",
+        "en": "Try 'em on! They're cool, though fair warning: metal nose pads can leave little red dents if you wear them twelve hours a day.",
+        "id": "Cobain aja! Keren sih, tapi sekadar info ya: bantalan hidung logam kadang ninggalin bekas merah kalau dipakai dua belas jam sehari.",
+        "note": "'Fair warning' adalah peringatan ramah sebelum orang memilih sesuatu.",
+        "chunks": ["Try 'em on", "fair warning", "red dents"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oof, good point—I definitely get those annoying red marks. Alright, sticking with the tortoise frames! Do I need that blue-light coating?",
+        "id": "Wah, bener juga—aku emang gampang kena bekas merah nyebelin itu. Oke deh, fix ambil bingkai tortoise! Aku perlu lapisan anti-sinar biru itu nggak sih?",
+        "note": "'Sticking with' = memutuskan tetap memilih opsi tadi.",
+        "chunks": ["good point", "sticking with"]
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, anti-glare is the real MVP—it cuts out that harsh reflection from your monitor and headlights at night. Blue-light's nice, too, if you like a warmer tint.",
+        "id": "Jujur ya, lapisan anti-silau justru yang paling juara—itu ngurangin pantulan tajam dari layar monitor sama lampu mobil pas malam. Anti-sinar biru juga oke kalau suka warna lensa agak hangat.",
+        "note": "'The real MVP' (Most Valuable Player) adalah ungkapan gaul untuk hal yang paling berguna/berjasa.",
+        "chunks": ["the real MVP", "cuts out", "warmer tint"]
+      },
+      {
+        "speaker": "B",
+        "en": "Let's load up on the anti-glare, then. How long till I can ditch my old scratched-up pair?",
+        "id": "Ambil anti-silaunya aja kalau gitu. Berapa lama nih sampai aku bisa buang kacamata lamaku yang udah baret-baret?",
+        "note": "'Ditch' artinya membuang/meninggalkan sesuatu yang sudah nggak dipakai lagi.",
+        "chunks": ["load up on", "ditch", "scratched-up pair"]
+      },
+      {
+        "speaker": "A",
+        "en": "Should be ready in about a week. We'll shoot you a text the second they come in so you can stop by for a quick fit adjustment.",
+        "id": "Harusnya semingguan udah jadi. Nanti kita kabari lewat chat begitu barangnya datang biar kamu bisa mampir buat disetel pas di wajah.",
+        "note": "'Shoot you a text' = kirim SMS/chat singkat; 'the second they come in' = begitu barangnya sampai.",
+        "chunks": ["shoot you a text", "the second they come in"]
+      },
+      {
+        "speaker": "B",
+        "en": "You're a lifesaver, Claire. Can't wait to actually read menu boards from across the room again!",
+        "id": "Penyelamat hidup banget sih kamu, Claire. Nggak sabar bisa baca papan menu dari seberang ruangan lagi!",
+        "note": "'You're a lifesaver' ekspresi terima kasih yang hangat dan ekspresif.",
+        "chunks": ["You're a lifesaver", "from across the room"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "creep up a notch",
+        "meaningId": "naik sedikit demi sedikit tanpa terasa",
+        "textbookAlt": "gradually increased slightly",
+        "tip": "Sering dipakai untuk minus mata, tagihan bulanan, atau harga barang yang naik pelan-pelan."
+      },
+      {
+        "phrase": "doesn't scream",
+        "meaningId": "nggak terlalu mencolok memberi kesan...",
+        "textbookAlt": "does not strongly suggest",
+        "tip": "Contoh: 'I want an outfit that doesn't scream tourist.'"
+      },
+      {
+        "phrase": "brutally honest",
+        "meaningId": "jujur sejujur-jujurnya tanpa basa-basi",
+        "textbookAlt": "completely frank and direct",
+        "tip": "Dipakai saat kita butuh opini apa adanya, misalnya pas coba baju atau potong rambut."
+      },
+      {
+        "phrase": "fair warning",
+        "meaningId": "sekadar info / peringatan awal ya",
+        "textbookAlt": "just so you know in advance",
+        "tip": "Halus banget dipakai sebelum memberi tahu kekurangan kecil dari sebuah pilihan."
+      },
+      {
+        "phrase": "the real MVP",
+        "meaningId": "yang paling berjasa / paling mantap",
+        "textbookAlt": "the most valuable feature",
+        "tip": "Dari istilah olahraga, sekarang dipakai di percakapan santai untuk memuji hal yang paling membantu."
+      },
+      {
+        "phrase": "ditch",
+        "meaningId": "buang / tinggalin aja",
+        "textbookAlt": "discard or stop using",
+        "tip": "Bisa untuk barang lama ('ditch my old phone') atau rencana ('ditch the meeting')."
+      },
+      {
+        "phrase": "shoot you a text",
+        "meaningId": "ngirimin kamu pesan/chat",
+        "textbookAlt": "send you a text message",
+        "tip": "Jauh lebih santai dan natural daripada 'I will send you a message'."
+      }
+    ],
+    "culturalNote": "Di optik luar negeri, staf biasanya aktif memberi saran gaya bingkai berdasarkan bentuk wajah dan kenyamanan sehari-hari, bukan cuma soal ukuran lensa. Selain itu, lelucon 'melihat daun pohon satu per satu' atau 'melihat dunia dalam 4K' adalah pengalaman budaya universal setiap orang yang baru ganti resep kacamata!"
+  },
+  {
+    "id": "conv-22-6",
+    "title": "WebMD Said I Have Twelve Hours Left",
+    "subtitle": "Ngaku ke sahabat soal nekat Googling gejala sakit jam 2 pagi",
+    "category": "Health, Doctors & Pharmacies",
+    "level": "Expressive",
+    "setting": "A sunny neighborhood coffee shop booth over morning iced lattes",
+    "durationMin": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Priya",
+        "role": "Best Friend",
+        "voiceGender": "female"
+      },
+      {
+        "id": "B",
+        "name": "Liam",
+        "role": "2 AM Symptom Googler",
+        "voiceGender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, spill—why did you text me at 2:14 AM asking if I'd take care of your cat?",
+        "id": "Oke, cerita sekarang—kenapa kamu nge-chat aku jam 2.14 pagi nanya aku mau nggak rawat kucingmu?",
+        "note": "'Spill' (dari 'spill the tea/beans') adalah cara asyik bilang 'ayo ceritain semuanya sekarang'.",
+        "chunks": ["spill", "take care of"]
+      },
+      {
+        "speaker": "B",
+        "en": "Look, don't judge me, okay? My left eyelid started twitching, and I couldn't sleep, so I made the fatal mistake.",
+        "id": "Dengar ya, jangan hakimi aku dulu, oke? Kelopak mata kiriku kedutan, terus aku nggak bisa tidur, jadi aku ngelakuin kesalahan fatal.",
+        "note": "'Don't judge me' selalu jadi pembuka klasik sebelum ngaku hal memalukan.",
+        "chunks": ["don't judge me", "fatal mistake"]
+      },
+      {
+        "speaker": "A",
+        "en": "No way. You didn't. Tell me you did NOT open Google at two in the morning.",
+        "id": "Nggak mungkin. Jangan bilang. Bilang ke aku kalau kamu NGGAK buka Google jam dua pagi.",
+        "note": "Pengulangan dan penekanan 'did NOT' menunjukkan reaksi dramatis khas sahabat dekat.",
+        "chunks": ["No way", "Tell me you did NOT"]
+      },
+      {
+        "speaker": "B",
+        "en": "I fell straight down the WebMD rabbit hole, Priya! Twenty minutes later I was convinced I had some rare tropical nerve disorder.",
+        "id": "Aku langsung terjerumus ke jurang WebMD, Priya! Dua puluh menit kemudian aku yakin banget kena kelainan saraf tropis langka.",
+        "note": "'Rabbit hole' berarti terseret menelusuri satu link ke link lain tanpa henti. WebMD terkenal sering bikin orang panik.",
+        "chunks": ["rabbit hole", "convinced I had"]
+      },
+      {
+        "speaker": "A",
+        "en": "Liam! An eye twitch?! Everybody knows Google skips 'you drank three cold brews' and goes straight to 'plan your funeral.'",
+        "id": "Liam! Cuma mata kedutan?! Semua orang tahu Google selalu ngelewatin 'kamu minum tiga es kopi' dan langsung loncat ke 'siapin pemakamanmu.'",
+        "note": "Sarkasme lucu yang sangat akurat soal algoritma hasil pencarian gejala kesehatan di internet.",
+        "chunks": ["goes straight to", "plan your funeral"]
+      },
+      {
+        "speaker": "B",
+        "en": "In my defense, the article sounded super official! It listed like seven symptoms, and suddenly I felt like I had all of them.",
+        "id": "Sebagai pembelaanku, artikelnya kedengaran resmi banget! Ada sekitar tujuh gejala disebutin, dan tiba-tiba aku ngerasa ngalamin semuanya.",
+        "note": "'In my defense' dipakai saat membela diri dengan setengah bercanda.",
+        "chunks": ["In my defense", "super official"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh my gosh, you basically hypnotized yourself into feeling sick! Did you even check how much sleep you got this week?",
+        "id": "Ya ampun, kamu tuh cuma menghipnotis diri sendiri biar berasa sakit! Emang udah ngecek minggu ini kamu tidur berapa jam?",
+        "note": "'Hypnotized yourself into...' menunjukkan efek sugesti psikologis setelah baca artikel medis.",
+        "chunks": ["Oh my gosh", "hypnotized yourself"]
+      },
+      {
+        "speaker": "B",
+        "en": "Uh... maybe five hours a night? Plus I've been staring at my laptop till midnight finishing that presentation.",
+        "id": "Ehm... paling lima jam semalam? Ditambah aku mantengin laptop sampai tengah malam buat kelarin presentasi itu.",
+        "note": "Nada ragu-ragu ('Uh... maybe') pas ketahuan penyebab aslinya sepele.",
+        "chunks": ["a night", "staring at my laptop"]
+      },
+      {
+        "speaker": "A",
+        "en": "Mystery solved, Sherlock! Stress, zero sleep, and way too much caffeine. Your eyelid's literally begging for a nap.",
+        "id": "Misteri terpecahkan, Sherlock! Stres, kurang tidur, sama kebanyakan kafein. Kelopak matamu tuh lagi ngemis minta tidur siang.",
+        "note": "Memanggil teman 'Sherlock' secara sarkastik adalah cara bercanda saat jawabannya sebenarnya sudah jelas.",
+        "chunks": ["Mystery solved", "begging for a nap"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, so I shouldn't call the ER and tell them to prep a bed?",
+        "id": "Bentar, jadi aku nggak perlu telepon UGD buat nyiapin ranjang nih?",
+        "note": "'ER' (Emergency Room) = UGD/IGD. Lelucon merendahkan diri (self-deprecating humor) atas kepanikannya semalam.",
+        "chunks": ["call the ER", "prep a bed"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, put the phone down! Honestly, we've all been there—last month I googled a weird bruise and nearly wrote my will.",
+        "id": "Haha, taruh HP-nya! Jujur, kita semua pernah di posisi itu kok—bulan lalu aku Googling memar aneh dan hampir bikin surat wasiat.",
+        "note": "'We've all been there' sangat ampuh untuk bikin teman nggak merasa sendirian atau bodoh.",
+        "chunks": ["put the phone down", "we've all been there"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, that actually makes me feel way less ridiculous. What's the cure, Doctor Priya?",
+        "id": "Oke, itu beneran bikin aku nggak ngerasa sekonyol tadi. Obatnya apa nih, Dokter Priya?",
+        "note": "Panggilan bercanda 'Doctor Priya' menutup rasa malu dengan hangat.",
+        "chunks": ["way less ridiculous", "What's the cure"]
+      },
+      {
+        "speaker": "A",
+        "en": "Step one: swap that double espresso you're eyeing for a decaf or herbal tea. Step two: ban yourself from medical websites after ten PM.",
+        "id": "Langkah satu: tukar double espresso yang lagi kamu lirik itu sama kopi decaf atau teh herbal. Langkah dua: larang diri sendiri buka situs medis lewat jam sepuluh malam.",
+        "note": "'Eyeing' artinya melirik dengan nafsu pengen beli/ambil.",
+        "chunks": ["you're eyeing", "ban yourself from"]
+      },
+      {
+        "speaker": "B",
+        "en": "Deal—though if my right eye starts twitching too, I'm blaming you.",
+        "id": "Sip—tapi kalau mata kananku ikut kedutan juga, aku salahin kamu ya.",
+        "note": "Penutup bercanda yang ringan.",
+        "chunks": ["Deal", "I'm blaming you"]
+      },
+      {
+        "speaker": "A",
+        "en": "Fair enough! And hey, if it's still bugging you in a week or two, just go see an actual doctor instead of Dr. Google.",
+        "id": "Boleh! Eh tapi serius, kalau seminggu dua minggu masih ganggu, periksa langsung ke dokter beneran ya, bukan ke Dokter Google.",
+        "note": "'Bugging you' = mengganggumu. 'Dr. Google' adalah julukan universal buat kebiasaan mendiagnosis diri sendiri lewat mesin pencari.",
+        "chunks": ["bugging you", "Dr. Google"]
+      },
+      {
+        "speaker": "B",
+        "en": "Copy that. No more midnight self-diagnosing—and you're off the hook for cat-sitting!",
+        "id": "Siap laksanakan. Nggak ada lagi diagnosis mandiri tengah malam—dan kamu bebas tugas jaga kucing!",
+        "note": "'Off the hook' berarti terbebas dari kewajiban atau masalah.",
+        "chunks": ["Copy that", "off the hook"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "spill",
+        "meaningId": "ayo ceritain semuanya sekarang",
+        "textbookAlt": "Please tell me what happened.",
+        "tip": "Sangat populer di obrolan teman dekat saat penasaran sama suatu cerita atau gosip."
+      },
+      {
+        "phrase": "rabbit hole",
+        "meaningId": "jurang penelusuran tanpa ujung (kelamaan scrolling/baca)",
+        "textbookAlt": "a distracting path of endless research",
+        "tip": "Terinspirasi dari Alice in Wonderland: 'I went down a YouTube rabbit hole at 3 AM.'"
+      },
+      {
+        "phrase": "In my defense",
+        "meaningId": "sebagai pembelaanku / tapi jujur aja ya...",
+        "textbookAlt": "To justify my actions",
+        "tip": "Dipakai buat membela diri dengan nada santai atau setengah bercanda saat melakukan hal konyol."
+      },
+      {
+        "phrase": "we've all been there",
+        "meaningId": "kita semua pernah ngalamin hal itu kok",
+        "textbookAlt": "Everyone experiences this at some point.",
+        "tip": "Frasa empati terbaik biar teman yang lagi malu merasa dimaklumi."
+      },
+      {
+        "phrase": "bugging you",
+        "meaningId": "mengganggumu / bikin nggak nyaman",
+        "textbookAlt": "bothering or troubling you",
+        "tip": "Bisa untuk gejala fisik ('my knee is bugging me') maupun masalah pikiran."
+      },
+      {
+        "phrase": "Dr. Google",
+        "meaningId": "kebiasaan nyari diagnosis penyakit sendiri di Google",
+        "textbookAlt": "searching medical symptoms online",
+        "tip": "Istilah bercanda yang dipakai baik oleh pasien maupun dokter betulan."
+      },
+      {
+        "phrase": "off the hook",
+        "meaningId": "bebas tugas / lolos dari masalah atau kewajiban",
+        "textbookAlt": "relieved of a responsibility or obligation",
+        "tip": "Contoh: 'Meeting got canceled, so you're off the hook!'"
+      }
+    ],
+    "culturalNote": "Istilah 'WebMD' dan 'Dr. Google' sudah menjadi lelucon budaya populer di negara berbahasa Inggris untuk menggambarkan kecemasan akibat mencari gejala ringan di internet tengah malam yang hampir selalu berujung pada diagnosis penyakit langka dan mengerikan. Dokter di klinik pun sering bercanda mengingatkan pasien agar tidak berkonsultasi dengan 'Dr. Google' sebelum datang."
+  }
+]

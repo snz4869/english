@@ -1,0 +1,974 @@
+[
+  {
+    "id": "conv-19-1",
+    "title": "Calling Internet Support Because the Wi-Fi Died Again",
+    "subtitle": "A remote worker tries to get their home internet back online before their next meeting",
+    "category": "Customer Service & Fixes",
+    "level": "Everyday",
+    "setting": "At a kitchen table on a weekday morning, calling ISP support while tethered to a phone hotspot",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Jordan", "role": "Remote product manager", "voiceGender": "male" },
+      { "id": "B", "name": "Nina", "role": "Tech support specialist", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, thanks for picking up. So my Wi-Fi just completely tanked in the middle of a Zoom call, and this is the third time this week.",
+        "id": "Hai, makasih udah angkat. Jadi Wi-Fi aku baru aja mati total di tengah-tengah meeting Zoom, dan ini udah ketiga kalinya minggu ini.",
+        "note": "'Completely tanked' adalah cara santai bilang sesuatu tiba-tiba drop atau mati total.",
+        "chunks": ["thanks for picking up", "completely tanked"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, mid-Zoom is literally the worst timing. I'm so sorry about that. Let me pull up your account real quick — can I get your zip code?",
+        "id": "Duh, pas lagi Zoom itu beneran timing paling parah sih. Maaf banget ya soal itu. Bentar aku buka akun kamu dulu — boleh minta kode posnya?",
+        "note": "'Pull up your account real quick' jauh lebih natural daripada 'retrieve your account information immediately'.",
+        "chunks": ["literally the worst timing", "pull up your account", "real quick"]
+      },
+      {
+        "speaker": "A",
+        "en": "Sure, it's 94107. And just to save us both a few minutes, yes, I already unplugged the router, waited thirty seconds, and plugged it back in.",
+        "id": "Boleh, 94107. Terus biar kita sama-sama hemat waktu ya, iya, aku udah cabut routernya, tunggu tiga puluh detik, terus colok lagi.",
+        "note": "Menyebut langkah troubleshooting duluan dengan nada ramah nunjukin kamu proaktif tanpa terdengar nyolot.",
+        "chunks": ["save us both a few minutes", "plugged it back in"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, fair enough — appreciate you beating me to the script! What color is the light on the front of the modem right now?",
+        "id": "Haha, oke masuk akal — makasih udah ngeduluin skrip standar aku! Sekarang lampu di depan modemnya warna apa?",
+        "note": "'Beating me to the script' artinya bercanda kalau pelanggan udah nebak pertanyaan wajib CS.",
+        "chunks": ["fair enough", "beating me to the script"]
+      },
+      {
+        "speaker": "A",
+        "en": "It's just blinking orange. Like, it's been stuck doing that for twenty minutes straight.",
+        "id": "Cuma kedip-kedip oranye aja. Kayak, udah nyangkut gitu selama dua puluh menit nonstop.",
+        "note": "'For twenty minutes straight' artinya terus-terusan selama 20 menit tanpa berhenti.",
+        "chunks": ["blinking orange", "twenty minutes straight"]
+      },
+      {
+        "speaker": "B",
+        "en": "Gotcha. Let me run a quick line test from my end... Oh, okay, I see what's happening. Your signal keeps dropping because of maintenance on your street.",
+        "id": "Oke ngerti. Bentar aku tes jalurnya dari sini ya... Oh, oke, aku lihat masalahnya. Sinyal kamu putus-nyambung gara-gara ada perbaikan di jalan rumah kamu.",
+        "note": "'From my end' berarti 'dari sisi/sistem aku', sering dipakai CS atau rekan kerja.",
+        "chunks": ["Gotcha", "from my end", "keeps dropping"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, maintenance? Nobody sent a heads-up email or anything! I've got a huge client presentation at two.",
+        "id": "Bentar, perbaikan? Nggak ada yang ngirim email pemberitahuan sama sekali lho! Aku ada presentasi klien gede banget jam dua.",
+        "note": "'Heads-up' artinya pemberitahuan atau info awal sebelum sesuatu terjadi.",
+        "chunks": ["sent a heads-up", "client presentation"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, that's totally on us — looks like it was an emergency crew dispatch, so notifications didn't go out. Let me check the ETA for you.",
+        "id": "Iya, itu murni salah kami sih — kayaknya tim darurat yang turun mendadak, jadi notifnya nggak kekirim. Bentar aku cek estimasi selesainya buat kamu.",
+        "note": "'That's totally on us' adalah cara jujur dan hangat mengakui kesalahan pihak perusahaan.",
+        "chunks": ["totally on us", "didn't go out", "check the ETA"]
+      },
+      {
+        "speaker": "A",
+        "en": "Please tell me it's gonna be back up before two. My phone hotspot is barely hanging on.",
+        "id": "Tolong bilang ini bakal nyala lagi sebelum jam dua. Hotspot HP aku udah ngos-ngosan banget nih.",
+        "note": "'Barely hanging on' artinya hampir nggak kuat / nyaris tumbang, dipakai santai buat baterai, sinyal, atau orang yang capek.",
+        "chunks": ["back up", "barely hanging on"]
+      },
+      {
+        "speaker": "B",
+        "en": "Good news — the ticket says they're wrapping up right now, and I can push a fresh signal to your modem in about five minutes.",
+        "id": "Kabar baik — di tiketnya bilang mereka lagi beres-beres sekarang, dan aku bisa kirim ulang sinyal baru ke modem kamu sekitar lima menit lagi.",
+        "note": "'Wrapping up' berarti lagi menyelesaikan tahap akhir suatu pekerjaan.",
+        "chunks": ["wrapping up", "push a fresh signal"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, thank goodness. Honestly, you're a lifesaver. Will I need to restart it again once you do that?",
+        "id": "Oh, syukurlah. Jujur, kamu penyelamat banget. Aku perlu restart lagi nggak habis kamu lakuin itu?",
+        "note": "'You're a lifesaver' ungkapan terima kasih hiperbolis yang super akrab dan umum.",
+        "chunks": ["thank goodness", "you're a lifesaver"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nope, it'll reboot itself automatically. Also, since this is the third outage you've dealt with this week, I'm knocking twenty bucks off your next bill.",
+        "id": "Nggak usah, nanti dia reboot sendiri otomatis. Terus, karena ini udah gangguan ketiga yang kamu alamin minggu ini, aku potongin dua puluh dolar di tagihan kamu berikutnya ya.",
+        "note": "'Knocking [amount] off your bill' jauh lebih kasual daripada 'applying a credit deduction'.",
+        "chunks": ["dealt with", "knocking twenty bucks off"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, really? I didn't even have to ask — I appreciate that so much.",
+        "id": "Eh, beneran? Aku bahkan belum sempet minta — makasih banyak lho.",
+        "note": "Respon kaget yang sopan dan bikin interaksi CS tetap positif.",
+        "chunks": ["didn't even have to ask", "appreciate that so much"]
+      },
+      {
+        "speaker": "B",
+        "en": "Of course! Give it about five minutes to turn solid white, and if it's still acting up, call right back with this ticket number.",
+        "id": "Sama-sama! Kasih waktu sekitar lima menit sampai lampunya putih nyala terus, dan kalau masih rewel, langsung telepon balik aja pakai nomor tiket ini.",
+        "note": "'Acting up' sering dipakai untuk barang elektronik (atau anak kecil) yang lagi rewel/error.",
+        "chunks": ["solid white", "still acting up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Awesome, fingers crossed it behaves for my two o'clock. Have a great rest of your day, Nina!",
+        "id": "Mantap, semoga aja nggak rewel pas jam dua nanti. Semoga harimu menyenangkan ya, Nina!",
+        "note": "'Fingers crossed' artinya 'semoga aja' sambil berharap keberuntungan.",
+        "chunks": ["fingers crossed", "rest of your day"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "pull up your account",
+        "meaningId": "buka data akun kamu di sistem",
+        "textbookAlt": "access your customer profile",
+        "tip": "Hampir semua CS di negara berbahasa Inggris pakai 'pull up' saat buka data di layar."
+      },
+      {
+        "phrase": "save us both a few minutes",
+        "meaningId": "biar kita sama-sama hemat waktu",
+        "textbookAlt": "to make this process more efficient",
+        "tip": "Halus banget buat bilang kalau kamu udah nyoba langkah dasar sebelumnya."
+      },
+      {
+        "phrase": "from my end",
+        "meaningId": "dari sisi / sistem aku",
+        "textbookAlt": "from our system perspective",
+        "tip": "Bisa juga dibalik jadi 'on my end' pas ngejelasin kondisi di rumah atau kantormu."
+      },
+      {
+        "phrase": "sent a heads-up",
+        "meaningId": "ngasih info / pemberitahuan duluan",
+        "textbookAlt": "provided advance notification",
+        "tip": "'Heads-up' bisa dipakai untuk kerjaan, rencana hangout, sampai gangguan layanan."
+      },
+      {
+        "phrase": "barely hanging on",
+        "meaningId": "hampir tumbang / ngos-ngosan",
+        "textbookAlt": "functioning at minimal capacity",
+        "tip": "Cocok buat sinyal lemah, baterai sekarat, atau kamu sendiri pas kurang tidur."
+      },
+      {
+        "phrase": "knocking twenty bucks off",
+        "meaningId": "motongin harga / tagihan sebesar 20 dolar",
+        "textbookAlt": "applying a twenty-dollar discount",
+        "tip": "'Bucks' itu slang super umum buat dolar; 'knock off' artinya ngurangin harga."
+      },
+      {
+        "phrase": "still acting up",
+        "meaningId": "masih error / rewel",
+        "textbookAlt": "continuing to malfunction",
+        "tip": "Dipakai buat mesin, Wi-Fi, HP, bahkan lutut yang pegel."
+      }
+    ],
+    "culturalNote": "Waktu nelpon customer service di AS atau negara berbahasa Inggris lain, bersikap ramah dan sedikit bercanda (misalnya ngaku udah cabut-colok router duluan) sering bikin CS jauh lebih semangat bantuin dan nggak jarang langsung nawarin kompensasi atau potongan tagihan tanpa diminta."
+  },
+  {
+    "id": "conv-19-2",
+    "title": "Disputing a Weird Charge on a Credit Card Statement",
+    "subtitle": "A cardholder spots a bizarre charge from out of state and calls the fraud desk",
+    "category": "Customer Service & Fixes",
+    "level": "Expressive",
+    "setting": "Calling the bank's billing line after checking a credit card app over lunch",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Chloe", "role": "Cardholder", "voiceGender": "female" },
+      { "id": "B", "name": "Marcus", "role": "Billing & fraud specialist", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi, yeah — I'm looking at my statement right now and there's a super sketchy charge I definitely didn't make.",
+        "id": "Halo, iya — aku lagi lihat tagihanku sekarang dan ada transaksi mencurigakan banget yang jelas-jelas bukan aku yang lakuin.",
+        "note": "'Sketchy' artinya mencurigakan atau meragukan, sangat umum di percakapan sehari-hari.",
+        "chunks": ["super sketchy", "definitely didn't make"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, let's get that sorted out right away. Once we verify your date of birth, which charge are we looking at?",
+        "id": "Oke, langsung kita beresin ya. Begitu kita verifikasi tanggal lahir kamu, transaksi yang mana nih yang kita cek?",
+        "note": "'Get that sorted out' artinya ngeberesin suatu masalah dengan cepat.",
+        "chunks": ["sorted out", "right away"]
+      },
+      {
+        "speaker": "A",
+        "en": "It's October fourteenth, '96. The charge is for eighty-four fifty from something called 'Sunset Alpaca Yoga' in Arizona.",
+        "id": "Empat belas Oktober, '96. Transaksinya delapan puluh empat lima puluh dari tempat bernama 'Sunset Alpaca Yoga' di Arizona.",
+        "note": "Menyebut harga seperti '$84.50' secara lisan biasanya cukup 'eighty-four fifty' tanpa kata 'dollars and cents'.",
+        "chunks": ["eighty-four fifty", "something called"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait — Sunset Alpaca Yoga? I mean, that does sound kinda fun, not gonna lie, but I take it you weren't in Arizona last Tuesday?",
+        "id": "Bentar — Sunset Alpaca Yoga? Maksudku, kedengerannya seru juga sih jujur aja, tapi kayaknya kamu nggak lagi di Arizona Selasa kemarin ya?",
+        "note": "'I take it...' dipakai untuk menebak sesuatu yang kelihatannya sudah jelas.",
+        "chunks": ["not gonna lie", "I take it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, I wish! No, I haven't left Chicago since July, and the closest I've gotten to yoga is stretching on my living room rug.",
+        "id": "Haha, pengennya sih! Nggak, aku belum keluar dari Chicago sejak Juli, dan hal paling mirip yoga yang aku lakuin cuma stretching di karpet ruang tamu.",
+        "note": "'I wish!' jawaban santai dan lucu pas orang nyebut hal keren yang nggak kejadian.",
+        "chunks": ["I wish", "the closest I've gotten to"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fair enough! Okay, yeah, I see it posted on the tenth as a card-not-present transaction. Did you happen to use your card anywhere unusual before that?",
+        "id": "Masuk akal! Oke, iya, kelihatan di sini masuk tanggal sepuluh sebagai transaksi tanpa kartu fisik. Kebetulan sempet pakai kartu di tempat yang agak aneh sebelum itu nggak?",
+        "note": "'Did you happen to...' cara sopan dan nggak menuduh buat nanya apakah seseorang ingat melakukan sesuatu.",
+        "chunks": ["posted on", "Did you happen to"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hmm, wait — I bought concert tickets off a random resale site last weekend, and the checkout page looked kinda janky.",
+        "id": "Hmm, bentar — minggu lalu aku beli tiket konser dari situs jual-beli random, dan halaman checkout-nya kelihatan agak abal-abal sih.",
+        "note": "'Janky' adalah slang ekspresif buat website, barang, atau sistem yang kelihatan murahan, error, atau nggak terpercaya.",
+        "chunks": ["off a random", "kinda janky"]
+      },
+      {
+        "speaker": "B",
+        "en": "Bingo. That's usually how your card details get lifted. Good news is you caught it fast, so you're zero-percent liable for it.",
+        "id": "Nah ketemu. Biasanya dari situ data kartu kamu kecolong. Kabar baiknya kamu cepet nyadarnya, jadi kamu nol persen nanggung biaya itu.",
+        "note": "'Get lifted' di konteks keamanan artinya dicuri atau disadap datanya.",
+        "chunks": ["Bingo", "get lifted", "caught it fast"]
+      },
+      {
+        "speaker": "A",
+        "en": "Phew, thank God. Do I have to fill out a bunch of paperwork or wait weeks to get that money back?",
+        "id": "Huh, untunglah. Aku harus isi banyak formulir atau nunggu berminggu-minggu buat balikin duitnya nggak?",
+        "note": "'A bunch of paperwork' menggambarkan tumpukan dokumen yang bikin males.",
+        "chunks": ["a bunch of paperwork", "get that money back"]
+      },
+      {
+        "speaker": "B",
+        "en": "No paperwork needed. I'm reversing the charge right now — you'll see a temporary credit on your balance within twenty-four hours while our team wraps up the dispute.",
+        "id": "Nggak perlu isi formulir. Aku langsung batalin tagihannya sekarang — nanti bakal muncul saldo sementara di akun kamu dalam dua puluh empat jam sambil tim kami nyelesain sengketanya.",
+        "note": "'Temporary credit' atau 'provisional credit' adalah saldo pengganti sementara dari bank saat investigasi berjalan.",
+        "chunks": ["reversing the charge", "within twenty-four hours"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, does this mean I have to freeze my current card? Because all my subscriptions are tied to it.",
+        "id": "Eh bentar, berarti aku harus blokir kartuku yang sekarang dong? Soalnya semua langgananku nyambung ke kartu itu.",
+        "note": "'Tied to it' artinya terhubung atau terikat ke kartu/akun tersebut.",
+        "chunks": ["freeze my current card", "tied to it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, unfortunately we gotta shut this card down so they can't hit it again. Better safe than sorry, right?",
+        "id": "Iya, sayangnya kartu ini harus kami tutup biar mereka nggak bisa narik lagi. Lebih baik jaga-jaga daripada nyesel, kan?",
+        "note": "'Hit it again' dalam konteks kartu kredit artinya menagih atau mendebit kartu lagi.",
+        "chunks": ["shut this card down", "Better safe than sorry"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, updating my autopay everywhere is gonna be a pain, but yeah, definitely worth it. How soon can I get the new one?",
+        "id": "Duh, update autopay di mana-mana bakal ribet banget sih, tapi ya pasti sepadan lah. Kartu barunya paling cepet nyampe kapan?",
+        "note": "'Gonna be a pain' kependekan sopan dari 'pain in the neck', artinya bakal nyusahin/ribet.",
+        "chunks": ["gonna be a pain", "definitely worth it"]
+      },
+      {
+        "speaker": "B",
+        "en": "I'll expedite shipping for free, so it should land in your mailbox by Thursday. Plus, your digital card in the app updates automatically today.",
+        "id": "Aku cepetin pengirimannya gratis ya, jadi harusnya nyampe di kotak surat kamu hari Kamis. Plus, kartu digital di aplikasi kamu otomatis ke-update hari ini.",
+        "note": "'Land in your mailbox' gaya bahasa hidup buat bilang paket/surat bakal sampai di rumah.",
+        "chunks": ["expedite shipping", "land in your mailbox"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, clutch! At least I can still grab coffee tomorrow without holding up the line. Thanks a ton, Marcus.",
+        "id": "Oh, mantap banget! Setidaknya besok aku masih bisa beli kopi tanpa bikin antrean macet. Makasih banyak ya, Marcus.",
+        "note": "'Clutch' adalah slang buat sesuatu yang dateng tepat waktu dan nyelametin situasi.",
+        "chunks": ["Oh, clutch", "holding up the line", "Thanks a ton"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "super sketchy",
+        "meaningId": "mencurigakan banget / nggak beres",
+        "textbookAlt": "highly suspicious",
+        "tip": "Cocok buat transaksi aneh, situs abal-abal, atau situasi yang bikin insting nggak enak."
+      },
+      {
+        "phrase": "get that sorted out",
+        "meaningId": "beresin masalah itu",
+        "textbookAlt": "resolve this issue",
+        "tip": "Ungkapan andalan customer service dan kantor biar terdengar sigap dan menenangkan."
+      },
+      {
+        "phrase": "I take it",
+        "meaningId": "aku tebak / kayaknya ya",
+        "textbookAlt": "I assume",
+        "tip": "Dipakai buat ngecek dugaan yang hampir pasti bener tanpa terdengar kaku."
+      },
+      {
+        "phrase": "kinda janky",
+        "meaningId": "agak abal-abal / nggak meyakinkan",
+        "textbookAlt": "unreliable or poorly made",
+        "tip": "Slang kasual banget untuk aplikasi, website, atau barang yang berantakan."
+      },
+      {
+        "phrase": "reversing the charge",
+        "meaningId": "membatalkan / mengembalikan tagihan",
+        "textbookAlt": "issuing a chargeback refund",
+        "tip": "Istilah standar perbankan saat membatalkan transaksi yang disengketakan."
+      },
+      {
+        "phrase": "gonna be a pain",
+        "meaningId": "bakal ribet / nyusahin banget",
+        "textbookAlt": "will be inconvenient",
+        "tip": "Lebih ringan dan sopan daripada umpatan kasar, tapi tetep ekspresif."
+      },
+      {
+        "phrase": "expedite shipping",
+        "meaningId": "mempercepat pengiriman (ekspres)",
+        "textbookAlt": "arrange priority delivery",
+        "tip": "Istilah penting buat diminta pas kamu butuh penggantian kartu atau barang cepet."
+      }
+    ],
+    "culturalNote": "Di bank-bank Barat, begitu kamu ngelaporin transaksi nggak dikenal, kamu hampir selalu dilindungi kebijakan 'zero liability' (nggak nanggung kerugian). CS juga sering mau kasih pengiriman kartu ekspres gratis kalau kamu nanya dengan sopan."
+  },
+  {
+    "id": "conv-19-3",
+    "title": "Asking for a Refund on a Broken Online Order",
+    "subtitle": "A customer opens a delivery box only to find their ceramic pour-over set in pieces",
+    "category": "Customer Service & Fixes",
+    "level": "Casual",
+    "setting": "Standing at a kitchen counter next to a cardboard box, talking to online store support",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Devon", "role": "Online shopper", "voiceGender": "male" },
+      { "id": "B", "name": "Priya", "role": "Customer care rep", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey there! So I just unboxed my order, and... let's just say my coffee pour-over set arrived looking more like a jigsaw puzzle.",
+        "id": "Halo! Jadi aku baru aja unboxing pesananku, dan... anggap aja set seduh kopiku nyampenya lebih mirip puzzle daripada cangkir.",
+        "note": "Humor ringan seperti 'looking like a jigsaw puzzle' bikin keluhan langsung tersampaikan tapi suasananya tetep santai.",
+        "chunks": ["let's just say", "jigsaw puzzle"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh no! A jigsaw puzzle is definitely not what we were going for. I'm so sorry about that — what's your order number?",
+        "id": "Ya ampun! Puzzle jelas bukan yang kami maksud sih. Maaf banget soal itu — nomor pesanannya berapa ya?",
+        "note": "'Not what we were going for' artinya bukan hasil/tujuan yang kami inginkan.",
+        "chunks": ["not what we were going for", "order number"]
+      },
+      {
+        "speaker": "A",
+        "en": "It's HG-4492. Honestly, the outer box looked totally fine, so I didn't suspect anything until I picked it up and it sounded like maracas.",
+        "id": "HG-4492. Jujur, kardus luarnya kelihatan aman-aman aja, jadi aku nggak curiga apa-apa sampai pas aku angkat bunyinya kayak marakas.",
+        "note": "'Sounded like maracas' deskripsi lucu dan jelas buat paket isi beling pecah.",
+        "chunks": ["looked totally fine", "sounded like maracas"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oof, the dreaded maraca sound. Yeah, I see your order right here — the ceramic carafe and two matching mugs, right?",
+        "id": "Aduh, bunyi marakas yang ditakutin banget tuh. Iya, pesanannya kelihatan di sini — teko keramik sama dua mug pasangannya, kan?",
+        "note": "'The dreaded...' dipakai buat hal menyebalkan yang sering ditakuti semua orang.",
+        "chunks": ["dreaded", "matching mugs"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yep, that's the one. One mug survived, weirdly enough, but the carafe is basically ceramic confetti now.",
+        "id": "Iya, bener itu. Anehnya satu mug selamat sih, tapi tekonya sekarang udah jadi konfeti keramik.",
+        "note": "'Weirdly enough' cara natural menyelipkan fakta yang agak aneh di tengah kalimat.",
+        "chunks": ["that's the one", "weirdly enough"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, I hate when the warehouse skimps on bubble wrap. Do you mind snapping a quick photo and emailing it to our support inbox just for our records?",
+        "id": "Duh, sebel banget kalau gudang pelit ngasih bubble wrap. Kamu keberatan fotoin bentar terus kirim ke email support kami buat arsip aja nggak?",
+        "note": "'Skimps on' berarti ngirit atau ngasih terlalu sedikit (waktu, bahan, porsi).",
+        "chunks": ["skimps on", "snapping a quick photo", "just for our records"]
+      },
+      {
+        "speaker": "A",
+        "en": "Not at all, I actually already took a few pics before I touched anything. Sending those over right now... okay, should be in your inbox.",
+        "id": "Nggak masalah sama sekali, aku malah udah foto beberapa kali sebelum nyentuh apa-apa. Aku kirim sekarang ya... oke, harusnya udah masuk tuh.",
+        "note": "'Sending those over' terdengar lebih mengalir daripada 'I am transmitting the images'.",
+        "chunks": ["Not at all", "Sending those over"]
+      },
+      {
+        "speaker": "B",
+        "en": "Got 'em! Yikes, yeah, that thing didn't stand a chance. Do you want us to ship out a replacement, or would you rather just get a full refund?",
+        "id": "Udah masuk! Waduh, iya, barang itu beneran nggak ada harapan selamat. Kamu mau kami kirim penggantinya, atau lebih milih refund penuh aja?",
+        "note": "'Didn't stand a chance' artinya dari awal nggak punya peluang selamat/berhasil.",
+        "chunks": ["didn't stand a chance", "would you rather"]
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, I kinda lost faith in it surviving the mail a second time, so a refund's probably safer. Can I keep the one surviving mug, or do I gotta ship the box back?",
+        "id": "Jujur, aku agak ragu sih ini bakal selamat dikirim pos kedua kalinya, jadi refund kayaknya lebih aman. Satu mug yang selamat boleh aku simpen, atau aku harus kirim balik kardusnya?",
+        "note": "'Lost faith in...' cara santai bilang udah nggak percaya lagi sama suatu proses.",
+        "chunks": ["lost faith in", "ship the box back"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, please don't bother boxing up broken glass! Toss the shattered pieces safely, keep the mug on the house, and I'll process your full refund right now.",
+        "id": "Oh, nggak usah repot-repot ngepak ulang beling pecah! Buang aja pecahannya hati-hati, mug-nya simpen aja gratis, dan aku proses refund penuhnya sekarang.",
+        "note": "'On the house' berarti gratis ditanggung toko.",
+        "chunks": ["don't bother", "on the house"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, seriously? That's awesome — at least I get a cool mug out of the ordeal!",
+        "id": "Eh, seriusan? Keren banget — minimal aku dapet satu mug bagus dari drama ini!",
+        "note": "'Out of the ordeal' artinya dari pengalaman ribet/menyebalkan yang baru dialami.",
+        "chunks": ["seriously", "out of the ordeal"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, silver lining, right? Your seventy-two bucks should hit your card in three to five business days, depending on your bank.",
+        "id": "Haha, ada hikmahnya kan? Tujuh puluh dua dolarnya harusnya masuk ke kartu kamu dalam tiga sampai lima hari kerja, tergantung banknya.",
+        "note": "'Silver lining' artinya sisi positif atau hikmah dari kejadian buruk.",
+        "chunks": ["silver lining", "hit your card"]
+      },
+      {
+        "speaker": "A",
+        "en": "Totally works for me. Hey, thanks for making this painless — I was braced for a whole battle.",
+        "id": "Aman banget buat aku. Eh, makasih udah bikin prosesnya nggak ribet — tadi aku udah siap-siap perang argumen lho.",
+        "note": "'Braced for a whole battle' menggambarkan persiapan mental menghadapi proses yang biasanya alot.",
+        "chunks": ["makes this painless", "braced for"]
+      },
+      {
+        "speaker": "B",
+        "en": "No battles on my watch! Enjoy your lone survivor mug, Devon.",
+        "id": "Nggak ada perang-perang selama aku yang pegang! Nikmatin mug tunggal yang selamat itu ya, Devon.",
+        "note": "'On my watch' artinya selama aku yang bertugas/mengawasi.",
+        "chunks": ["on my watch", "lone survivor"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, I will! Have a good one, Priya.",
+        "id": "Oh, pasti dong! Semoga harimu seru, Priya.",
+        "note": "'Have a good one' penutup percakapan paling santai dan ramah di situasi sehari-hari.",
+        "chunks": ["Have a good one"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "let's just say",
+        "meaningId": "anggap aja / singkatnya gini deh",
+        "textbookAlt": "to put it simply",
+        "tip": "Enak banget dipakai pas mau nyampain kabar buruk dengan nada agak bercanda."
+      },
+      {
+        "phrase": "skimps on",
+        "meaningId": "pelit ngasih / ngiritin sesuatu",
+        "textbookAlt": "uses an insufficient amount of",
+        "tip": "Bisa buat 'skimps on sleep' (kurang tidur) atau 'skimps on cheese' (pelit keju)."
+      },
+      {
+        "phrase": "just for our records",
+        "meaningId": "cuma buat arsip / data kami aja",
+        "textbookAlt": "for documentation purposes",
+        "tip": "Sering dipakai CS atau admin biar permintaannya nggak terdengar ribet."
+      },
+      {
+        "phrase": "didn't stand a chance",
+        "meaningId": "sama sekali nggak ada peluang selamat",
+        "textbookAlt": "had no possibility of surviving",
+        "tip": "Ekspresif banget buat barang rusak, tim olahraga yang kalah telak, atau es krim di cuaca panas."
+      },
+      {
+        "phrase": "on the house",
+        "meaningId": "gratis / ditanggung pihak toko",
+        "textbookAlt": "complimentary / free of charge",
+        "tip": "Sering muncul di kafe, restoran, dan layanan pelanggan pas ada kesalahan."
+      },
+      {
+        "phrase": "silver lining",
+        "meaningId": "hikmah / sisi positif dari kejadian buruk",
+        "textbookAlt": "a positive aspect of a bad situation",
+        "tip": "Asalnya dari peribahasa 'every cloud has a silver lining', sering disingkat jadi dua kata aja."
+      }
+    ],
+    "culturalNote": "Saat komplain barang pecah atau rusak dari toko online, ambil foto sebelum kamu mindahin barangnya dari kardus. Kebanyakan CS di toko modern nggak bakal nyuruh kamu ngirim balik pecahan kaca demi keamanan dan ongkos kirim, apalagi kalau kamu sopan."
+  },
+  {
+    "id": "conv-19-4",
+    "title": "Canceling a Gym Membership Without Getting Guilt-Tripped",
+    "subtitle": "A member stays polite but firm as the gym rep runs through the whole retention playbook",
+    "category": "Customer Service & Fixes",
+    "level": "Expressive",
+    "setting": "At the front desk of a busy neighborhood gym on a Wednesday afternoon",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Hannah", "role": "Gym member", "voiceGender": "female" },
+      { "id": "B", "name": "Tyler", "role": "Membership coordinator", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, how's it going? I actually need to cancel my membership today before the next billing cycle kicks in.",
+        "id": "Hai, apa kabar? Aku sebenernya perlu berhentiin keanggotaanku hari ini sebelum siklus tagihan berikutnya jalan.",
+        "note": "'Kicks in' berarti mulai aktif atau mulai berlaku (tagihan, aturan, obat, dsb.).",
+        "chunks": ["how's it going", "kicks in"]
+      },
+      {
+        "speaker": "B",
+        "en": "Aw, man, hate to see you go! Everything okay with the club, or did something happen?",
+        "id": "Yah, sayang banget lihat kamu pergi! Semua aman sama gym-nya, atau ada kejadian apa?",
+        "note": "'Hate to see you go' kalimat pembuka khas staf retensi biar terasa personal.",
+        "chunks": ["hate to see you go"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, nothing bad at all — love the place! I just moved across town, so getting here in rush-hour traffic has been brutal.",
+        "id": "Oh, nggak ada yang jelek sama sekali — suka banget sama tempat ini! Aku baru pindah ke seberang kota, jadi ke sini pas jam macet rasanya nyiksa banget.",
+        "note": "'Has been brutal' cara dramatis tapi umum buat bilang sesuatu berat atau melelahkan banget.",
+        "chunks": ["nothing bad at all", "has been brutal"]
+      },
+      {
+        "speaker": "B",
+        "en": "Gotcha. Hey, before we pull the plug completely, what if we freeze your account for three months? Only five bucks a month so you don't lose your locked-in rate!",
+        "id": "Ngerti. Eh, sebelum kita putus total, gimana kalau kita bekuin akunnya tiga bulan dulu? Cuma lima dolar per bulan biar tarif lama kamu nggak hangus!",
+        "note": "'Pull the plug' aslinya mencabut steker, sering dipakai jadi kiasan buat menghentikan sesuatu secara permanen.",
+        "chunks": ["pull the plug", "locked-in rate"]
+      },
+      {
+        "speaker": "A",
+        "en": "That's super sweet of you, honestly, but I already signed up for a gym two blocks from my new apartment, so I'm definitely not coming back over here.",
+        "id": "Baik banget sih tawarannya, jujur, tapi aku udah daftar gym yang cuma dua blok dari apartemen baruku, jadi aku pasti nggak bakal balik ke sini.",
+        "note": "Memuji niat baiknya dulu ('That's super sweet') sebelum menolak bikin penolakan terdengar ramah tapi tetap menutup celah negosiasi.",
+        "chunks": ["super sweet of you", "two blocks from"]
+      },
+      {
+        "speaker": "B",
+        "en": "Totally fair, location is everything. Though real quick — we just added Saturday spin classes and a sauna! Surely that's worth a weekend drive?",
+        "id": "Masuk akal banget, lokasi emang segalanya. Tapi bentar deh — kita baru nambah kelas spin hari Sabtu sama sauna lho! Masa nggak sepadan buat nyetir pas weekend?",
+        "note": "'Surely...' dipakai buat membujuk dengan nada bercanda tapi mendesak.",
+        "chunks": ["location is everything", "worth a weekend drive"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, nice try! Look, I barely drag myself to the gym down the street on Saturdays, let alone forty minutes across town.",
+        "id": "Haha, usaha yang bagus! Gini deh, ke gym ujung jalan pas hari Sabtu aja aku udah susah payah nyeret diri, apalagi nyetir empat puluh menit nyebrang kota.",
+        "note": "'Let alone' dipakai buat membandingkan hal yang udah susah dengan hal yang jauh lebih mustahil.",
+        "chunks": ["nice try", "drag myself", "let alone"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, okay, I hear you. What if I drop your monthly price by twenty percent? Just in case you ever want a backup spot near work.",
+        "id": "Oke, oke, aku paham. Gimana kalau aku turunin biaya bulanan kamu dua puluh persen? Kali aja kapan-kapan butuh tempat cadangan deket kantor.",
+        "note": "'I hear you' artinya 'aku ngerti poin kamu', bukan sekadar 'aku denger suaramu'.",
+        "chunks": ["I hear you", "backup spot"]
+      },
+      {
+        "speaker": "A",
+        "en": "I really appreciate you working with me, Tyler, I truly do, but my mind's made up. I just need to go ahead and cancel it today.",
+        "id": "Aku beneran hargain usaha kamu nyariin solusi, Tyler, serius deh, tapi keputusanku udah bulat. Aku cuma perlu langsung batalin aja hari ini.",
+        "note": "'My mind's made up' kalimat tegas tapi sopan buat ngasih sinyal supaya nggak ditawar lagi.",
+        "chunks": ["appreciate you working with me", "my mind's made up", "go ahead and cancel"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, no guilt trip, I promise! Let me process that for you right now. Since you're giving notice today, your final day of access is the thirtieth.",
+        "id": "Oke deh, nggak maksa bikin nggak enakan lagi, janji! Aku proses sekarang ya. Karena kamu ngasih tahu hari ini, hari terakhir akses kamu tanggal tiga puluh.",
+        "note": "'No guilt trip' artinya nggak bakal bikin lawan bicara merasa bersalah.",
+        "chunks": ["no guilt trip", "giving notice"]
+      },
+      {
+        "speaker": "A",
+        "en": "Perfect. Just to be totally sure — there's no sneaky cancellation fee or thirty-day extra charge after that, right?",
+        "id": "Pas. Biar yakin banget nih — nggak ada biaya pembatalan tersembunyi atau tagihan tambahan tiga puluh hari setelah itu, kan?",
+        "note": "'Sneaky' di sini merujuk ke biaya atau syarat tersembunyi yang bikin kaget.",
+        "chunks": ["Just to be totally sure", "sneaky cancellation fee"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nope, you're month-to-month, so you're totally off the hook after the thirtieth. Nothing else will draft from your card.",
+        "id": "Nggak ada, paket kamu bulanan, jadi kamu bener-bener bebas tanggungan setelah tanggal tiga puluh. Nggak bakal ada yang ketarik lagi dari kartu kamu.",
+        "note": "'Off the hook' artinya lepas dari kewajiban atau masalah.",
+        "chunks": ["month-to-month", "off the hook"]
+      },
+      {
+        "speaker": "A",
+        "en": "Music to my ears. Hey, can I also get a confirmation email before I head out? Just so I have it in writing.",
+        "id": "Enak banget dengernya. Eh, aku boleh minta email konfirmasi sebelum pulang nggak? Biar ada bukti tertulisnya aja.",
+        "note": "'Have it in writing' sangat penting secara praktis supaya ada bukti resmi pembatalan.",
+        "chunks": ["Music to my ears", "have it in writing"]
+      },
+      {
+        "speaker": "B",
+        "en": "Smart move. Just hit send — check your inbox and make sure it came through.",
+        "id": "Langkah pinter. Barusan aku klik kirim — coba cek inbox kamu pastiin udah masuk ya.",
+        "note": "'Came through' di konteks pesan atau email berarti berhasil terkirim/masuk.",
+        "chunks": ["Smart move", "came through"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yep, got it right here! Thanks for making that easy, Tyler — and tell the spin instructor I'll miss their playlist!",
+        "id": "Yap, udah masuk nih! Makasih udah bikin prosesnya gampang, Tyler — terus salam buat instruktur spin-nya, bilang aku bakal kangen playlist-nya!",
+        "note": "Menutup dengan pujian spesifik bikin perpisahan tetap hangat.",
+        "chunks": ["making that easy", "miss their playlist"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, will do! Good luck with the new place, Hannah!",
+        "id": "Haha, siap! Sukses sama tempat barunya ya, Hannah!",
+        "note": "'Will do' adalah jawaban singkat yang natural buat 'oke, nanti aku sampaikan/lakukan'.",
+        "chunks": ["will do"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "kicks in",
+        "meaningId": "mulai berlaku / jalan (tagihan, aturan, efek)",
+        "textbookAlt": "takes effect / begins",
+        "tip": "Sering banget dipakai buat siklus tagihan, kafein kopi, atau aturan baru."
+      },
+      {
+        "phrase": "pull the plug",
+        "meaningId": "nyetop / batalin total",
+        "textbookAlt": "terminate / discontinue",
+        "tip": "Aslinya mencabut colokan, dipakai buat proyek, langganan, atau acara."
+      },
+      {
+        "phrase": "let alone",
+        "meaningId": "apalagi (perbandingan hal yang lebih susah)",
+        "textbookAlt": "and certainly not",
+        "tip": "Polanya selalu dari hal yang masih mungkin ke hal yang jauh lebih berat."
+      },
+      {
+        "phrase": "my mind's made up",
+        "meaningId": "keputusanku udah bulat",
+        "textbookAlt": "I have made my final decision",
+        "tip": "Sopan tapi tegas banget buat nolak bujukan berulang dari staf penjualan."
+      },
+      {
+        "phrase": "off the hook",
+        "meaningId": "bebas dari kewajiban / tanggungan",
+        "textbookAlt": "no longer responsible",
+        "tip": "Bisa buat terbebas dari tagihan, jadwal piket, atau hukuman."
+      },
+      {
+        "phrase": "have it in writing",
+        "meaningId": "punya bukti tertulisnya",
+        "textbookAlt": "obtain written confirmation",
+        "tip": "Frasa wajib saat membatalkan kontrak, gym, atau sewa apartemen."
+      },
+      {
+        "phrase": "Music to my ears",
+        "meaningId": "kabar yang enak banget didenger",
+        "textbookAlt": "that is wonderful news",
+        "tip": "Ekspresi ceria pas denger sesuatu yang udah ditunggu-tunggu."
+      }
+    ],
+    "culturalNote": "Di banyak negara, staf gym memang dikasih target buat nahan anggota yang mau berhenti ('retention script'), jadi jangan heran kalau mereka nawarin diskon atau freeze akun berkali-kali. Tetap senyum, bilang 'my mind's made up', dan jangan keluar pintu sebelum dapat email atau struk konfirmasi pembatalan ('have it in writing')."
+  },
+  {
+    "id": "conv-19-5",
+    "title": "Asking a Barber or Stylist for an Exact Haircut",
+    "subtitle": "A client explains the exact fade and top length they want without risking a bad trim",
+    "category": "Customer Service & Fixes",
+    "level": "Casual",
+    "setting": "Sitting in a barber chair on a Friday afternoon with a reference photo ready",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Leo", "role": "Client", "voiceGender": "male" },
+      { "id": "B", "name": "Mateo", "role": "Barber", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Alright man, grab a seat! What are we working with today — usual cleanup, or switching it up?",
+        "id": "Oke bro, silakan duduk! Hari ini mau diapain nih — rapihin biasa aja, atau ganti gaya?",
+        "note": "'Switching it up' artinya mengubah gaya dari kebiasaan biasanya.",
+        "chunks": ["What are we working with", "switching it up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey Mateo. Honestly, I'm trying to clean it up without going too short. Last time I asked for a 'trim' somewhere else, I walked out looking like a fuzzy pineapple.",
+        "id": "Hai Mateo. Jujur, aku pengen dirapihin tapi jangan kependekan. Terakhir kali aku minta 'potong dikit' di tempat lain, keluar-keluar malah mirip nanas berbulu.",
+        "note": "Bercanda soal potongan gagal sebelumnya membantu barber paham apa yang kamu takutin.",
+        "chunks": ["clean it up", "walked out looking like"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, say no more — I've heard that horror story before! You got a reference pic, or should we just talk it through?",
+        "id": "Haha, udah paham banget — sering denger cerita horor gitu! Kamu bawa foto referensi, atau kita obrolin langsung aja?",
+        "note": "'Say no more' artinya 'aku langsung ngerti maksudmu, nggak usah dijelasin panjang lagi'.",
+        "chunks": ["say no more", "talk it through"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, I actually saved a screenshot. Basically I want something like this — a mid-fade on the sides, maybe down to a one-and-a-half, but keep the top long enough to push back.",
+        "id": "Iya, aku sempet simpen screenshot sih. Intinya pengen kayak gini — mid-fade di samping, mungkin sampe ukuran satu setengah, tapi atasnya tetep cukup panjang buat disisir ke belakang.",
+        "note": "Menyebut nomor ukuran clipper (seperti 'one-and-a-half' atau 'a two') jauh lebih aman daripada bilang 'short'.",
+        "chunks": ["saved a screenshot", "down to a", "push back"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, nice, that's a clean look. Your hair's got a bit of natural wave to it, so if we take just an inch off the top and add some texture, it'll sit way better.",
+        "id": "Wah, cakep, itu kelihatan rapi. Rambut kamu kan ada gelombang alaminya tuh, jadi kalau kita potong atasnya satu inci aja terus kasih tekstur, jatuhnya bakal jauh lebih bagus.",
+        "note": "'It'll sit way better' berarti rambutnya bakal jatuh/terbentuk lebih rapi secara alami.",
+        "chunks": ["clean look", "sit way better"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yes! That's exactly what I'm going for. Lately it's been puffing out at the sides whenever it gets humid.",
+        "id": "Nah! Itu persis yang aku cari. Belakangan ini bagian sampingnya suka ngembang gitu tiap udaranya lembap.",
+        "note": "'Puffing out' menggambarkan rambut yang mekar atau mengembang ke samping.",
+        "chunks": ["what I'm going for", "puffing out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, taking down the bulk on the sides will fix that right away. How do you like the back — tapered naturally, or squared off?",
+        "id": "Iya, ngurangin ketebalan di samping bakal langsung beresin masalah itu. Bagian belakangnya mau gimana — nirus alami, atau dibikin kotak rapi?",
+        "note": "'Tapered' (meruncing/memudar alami) dan 'squared off' (garis leher kotak tegas) adalah dua istilah penting di barbershop.",
+        "chunks": ["taking down the bulk", "tapered naturally", "squared off"]
+      },
+      {
+        "speaker": "A",
+        "en": "Let's go tapered so it doesn't look weird as it grows out. Oh, and don't touch the beard too much — just line up the cheek line.",
+        "id": "Tirus alami aja deh biar nggak kelihatan aneh pas nanti tumbuh. Oh, sama jenggotnya jangan disentuh banyak-banyak — cukup rapihin garis pipinya aja.",
+        "note": "'As it grows out' maksudnya seiring rambutnya memanjang lagi dalam beberapa minggu.",
+        "chunks": ["grows out", "line up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Got it, tapered neckline and a light beard lineup. Want me to leave the sideburns around mid-ear?",
+        "id": "Siap, bagian leher tirus sama rapihin jenggot tipis. Jambangnya mau aku sisain sekitaran tengah telinga?",
+        "note": "Barber yang teliti biasanya konfirmasi posisi jambang ('sideburns') sebelum motong.",
+        "chunks": ["tapered neckline", "mid-ear"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, mid-ear is perfect. Also, I've got a cowlick right on my crown, so heads up on that — if it goes too short, it sticks straight up.",
+        "id": "Iya, tengah telinga pas banget. Terus, aku ada pusaran rambut pas di ubun-ubun, jadi info aja nih — kalau kependekan, dia bakal berdiri tegak lurus.",
+        "note": "'Cowlick' adalah pusaran/unyeng-unyeng rambut yang susah diatur kalau dipotong terlalu pendek.",
+        "chunks": ["cowlick", "heads up on that", "sticks straight up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, good catch — I see it right there! I'll leave enough weight on the crown so it lays flat instead of turning into an antenna.",
+        "id": "Oh, jeli banget — kelihatan nih di sini! Aku sisain beban yang cukup di ubun-ubun biar dia tidur rapi bukan malah jadi antena.",
+        "note": "'Lays flat' artinya rambutnya rebah/rapi nggak berdiri.",
+        "chunks": ["good catch", "lays flat"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, yes, no antenna today, please. How are you thinking of styling it at the end?",
+        "id": "Haha, bener, hari ini nggak pakai antena dulu ya. Rencananya nanti akhirnya mau di-styling kayak gimana?",
+        "note": "Nanya cara styling di akhir membantu kamu tahu produk apa yang bikin potongan itu kelihatan bagus.",
+        "chunks": ["styling it at the end"]
+      },
+      {
+        "speaker": "B",
+        "en": "Just a tiny bit of matte clay so it looks effortless, not all crunchy with gel. Sound good?",
+        "id": "Cuma sedikit banget matte clay biar kelihatan natural santai, nggak kaku berkerak pakai gel. Oke nggak?",
+        "note": "'Looks effortless' artinya kelihatan keren tanpa terkesan terlalu dandan atau kaku.",
+        "chunks": ["matte clay", "looks effortless", "Sound good?"]
+      },
+      {
+        "speaker": "A",
+        "en": "Sounds awesome. Alright, I'm in your hands — work your magic!",
+        "id": "Kedengerannya mantap. Oke deh, aku pasrahin ke kamu — keluarin jurusnya!",
+        "note": "'Work your magic' pujian santai penuh percaya buat barber, koki, atau desainer.",
+        "chunks": ["I'm in your hands", "work your magic"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, you got it. Sit back and relax, man.",
+        "id": "Haha, siap bos. Duduk santai aja, bro.",
+        "note": "'Sit back and relax' tanda tukang cukur udah siap mulai bekerja.",
+        "chunks": ["Sit back and relax"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "say no more",
+        "meaningId": "udah paham banget / nggak usah dijelasin lagi",
+        "textbookAlt": "I completely understand",
+        "tip": "Bisa dipakai kalau kamu langsung nyambung sama cerita atau maksud teman."
+      },
+      {
+        "phrase": "what I'm going for",
+        "meaningId": "hasil/gaya yang lagi aku incar",
+        "textbookAlt": "the style I am aiming to achieve",
+        "tip": "Berguna banget pas milih baju, potong rambut, atau ngerjain proyek desain."
+      },
+      {
+        "phrase": "taking down the bulk",
+        "meaningId": "ngurangin ketebalan / volume rambut",
+        "textbookAlt": "reducing the hair density",
+        "tip": "Istilah salon/barbershop paling pas kalau rambutmu terasa terlalu tebal tapi nggak mau dipotong pendek."
+      },
+      {
+        "phrase": "as it grows out",
+        "meaningId": "pas nanti rambutnya mulai panjang lagi",
+        "textbookAlt": "during the hair growth phase",
+        "tip": "Barber bakal ngerti kalau kamu pengen potongan yang tetep rapi setelah 2-3 minggu."
+      },
+      {
+        "phrase": "good catch",
+        "meaningId": "jeli banget / untung diingetin",
+        "textbookAlt": "that was a helpful observation",
+        "tip": "Dipakai di kantor atau obrolan sehari-hari pas ada orang nyadar detail penting."
+      },
+      {
+        "phrase": "work your magic",
+        "meaningId": "keluarin jurus / keahlianmu",
+        "textbookAlt": "please do your best work",
+        "tip": "Cara ceria dan percaya nyerahin tugas ke orang yang ahli."
+      }
+    ],
+    "culturalNote": "Di barbershop berbahasa Inggris, istilah kayak 'a little off the top' sering bikin salah paham karena ukuran 'sedikit' tiap orang beda. Membawa foto referensi dan nyebut ukuran sisir clipper (misal 'a number two on the sides') plus milih garis leher ('tapered' vs 'squared off') bikin hasilnya jauh lebih akurat. Jangan lupa kasih tip sekitar 15-20% di AS!"
+  },
+  {
+    "id": "conv-19-6",
+    "title": "Getting a Wrong Coffee Order Fixed Nicely",
+    "subtitle": "A customer politely flags a drink mix-up at the pickup counter during the morning rush",
+    "category": "Customer Service & Fixes",
+    "level": "Everyday",
+    "setting": "At the pickup counter of a bustling coffee shop on a Tuesday morning",
+    "durationMin": 2,
+    "speakers": [
+      { "id": "A", "name": "Maya", "role": "Regular customer", "voiceGender": "female" },
+      { "id": "B", "name": "Sam", "role": "Barista", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, sorry to bug you while it's crazy busy! I think I might've grabbed the wrong cup, or maybe there was a little mix-up?",
+        "id": "Hai, maaf banget ganggu pas lagi rame gila gini! Kayaknya aku salah ambil gelas deh, atau mungkin agak ketuker ya?",
+        "note": "'Sorry to bug you' cara super ramah buat minta perhatian orang yang lagi sibuk.",
+        "chunks": ["sorry to bug you", "little mix-up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, no worries at all! What's going on with it?",
+        "id": "Oh, nggak masalah sama sekali! Kenapa tuh kopinya?",
+        "note": "'What's going on with it?' pertanyaan santai dan nggak defensif dari staf kafe.",
+        "chunks": ["no worries at all", "What's going on with it"]
+      },
+      {
+        "speaker": "A",
+        "en": "So I ordered an iced oat vanilla latte, and this one's hot — plus I'm pretty sure it's got chocolate in it.",
+        "id": "Jadi aku pesen iced oat vanilla latte, nah yang ini panas — terus aku cukup yakin ada cokelatnya juga.",
+        "note": "Menjelaskan fakta perbedaan pesanan tanpa nada marah bikin staf langsung pengen bantu.",
+        "chunks": ["I'm pretty sure"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, really? Let me check the sticker on the side... oh, yep, that says 'hot mocha' for a 'Mia'! Looks like we got a classic Maya-Mia swap.",
+        "id": "Eh, masa sih? Bentar aku cek stiker di sampingnya... oh, iya bener, tulisannya 'hot mocha' atas nama 'Mia'! Kayaknya kejadian klasik ketuker Maya sama Mia nih.",
+        "note": "'Classic ... swap' cara ringan menertawakan kesalahan kecil yang sering kejadian.",
+        "chunks": ["check the sticker", "classic ... swap"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, happens to me way more than you'd think! Poor Mia's probably wandering around somewhere wondering why her mocha's cold and oat-milky.",
+        "id": "Haha, kejadian kayak gini ke aku lebih sering dari yang kamu kira! Kasihan Mia mungkin lagi jalan ke mana sambil bingung kenapa mocha-nya dingin dan rasa susu oat.",
+        "note": "'Way more than you'd think' artinya jauh lebih sering daripada yang orang bayangin.",
+        "chunks": ["way more than you'd think", "wandering around"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right? Well, good thing you caught it before heading out! Hang tight for two seconds, I'll whip up your iced oat vanilla latte right now.",
+        "id": "Iya kan? Untung kamu nyadar sebelum pergi keluar! Tunggu bentar dua detik ya, aku bikinin iced oat vanilla latte kamu sekarang.",
+        "note": "'Whip up' adalah frasa santai buat bikin makanan atau minuman dengan cepat.",
+        "chunks": ["Hang tight", "whip up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, take your time, seriously — I'm not rushing out the door or anything. Oh, and if it's not too late, could you go light on the ice?",
+        "id": "Oh, santai aja, serius — aku nggak lagi buru-buru keluar kok. Oh, sama kalau belum telat, boleh esnya dikit aja nggak?",
+        "note": "'Go light on...' artinya minta porsi sesuatu (es, gula, saus) dikurangi.",
+        "chunks": ["take your time", "go light on the ice"]
+      },
+      {
+        "speaker": "B",
+        "en": "You got it, light ice coming up! Hey, quick check — did you want the regular two pumps of vanilla, or less sweet?",
+        "id": "Siap, es dikit segera meluncur! Eh, cek bentar — mau dua pump vanila standar, atau agak kurang manis?",
+        "note": "'Coming up' sering diucapin barista atau koki buat bilang pesanan lagi segera dibuat.",
+        "chunks": ["coming up", "quick check"]
+      },
+      {
+        "speaker": "A",
+        "en": "Just one pump's plenty, actually. Gotta wake up, not get a sugar crash!",
+        "id": "Satu pump aja cukup banget, sih. Butuh melek, bukan lemes kebanyakan gula!",
+        "note": "'Sugar crash' itu rasa ngantuk/lemes setelah makan atau minum yang terlalu manis.",
+        "chunks": ["plenty", "sugar crash"]
+      },
+      {
+        "speaker": "B",
+        "en": "Smart! Alright, one pump, oat milk, light ice... boom, there you go! Give it a quick sip and make sure it hits the spot.",
+        "id": "Pinter! Oke, satu pump, oat milk, es dikit... jadi deh! Coba seruput bentar pastiin udah pas rasanya.",
+        "note": "'Hits the spot' artinya rasanya pas banget dan memuaskan sesuai yang diinginkan.",
+        "chunks": ["there you go", "hits the spot"]
+      },
+      {
+        "speaker": "A",
+        "en": "Mmm, okay, yep — THAT is perfection. Thanks so much for fixing that so fast!",
+        "id": "Mmm, oke, yap — INI baru sempurna. Makasih banget udah benerin secepet itu!",
+        "note": "Kasih feedback langsung begitu nyicipin bikin barista seneng.",
+        "chunks": ["THAT is perfection"]
+      },
+      {
+        "speaker": "B",
+        "en": "Anytime! Wait — what should I do with this orphan hot mocha? Want a free bonus drink for a coworker, or should I toss it?",
+        "id": "Kapan aja! Eh — hot mocha yatim piatu ini diapain nih? Mau buat bonus gratisan buat rekan kerja kamu, atau aku buang aja?",
+        "note": "'Orphan [drink]' panggilan lucu buat minuman yang nggak ada pemiliknya karena ketuker.",
+        "chunks": ["Anytime", "free bonus drink"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, really? My office mate will literally worship me if I walk in with a surprise mocha. You're the best!",
+        "id": "Eh, beneran? Temen sekantorku bakal nyembah-nyembah aku sih kalau aku dateng bawa mocha kejutan. Kamu terbaik banget!",
+        "note": "Hiperbola bercanda kayak 'literally worship me' bikin obrolan pagi jadi ceria.",
+        "chunks": ["You're the best"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, go be the office hero! Have an awesome Tuesday, Maya!",
+        "id": "Haha, sana jadi pahlawan kantor! Selamat hari Selasa yang seru ya, Maya!",
+        "note": "Penutup hangat yang nunjukin hubungan baik antara pelanggan dan staf kafe.",
+        "chunks": ["office hero"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "sorry to bug you",
+        "meaningId": "maaf nih ganggu bentar",
+        "textbookAlt": "excuse me for interrupting",
+        "tip": "Pembuka paling sopan tapi santai pas kamu nyamperin staf yang lagi kelihatan sibuk."
+      },
+      {
+        "phrase": "Hang tight",
+        "meaningId": "tunggu bentar ya",
+        "textbookAlt": "please wait a moment",
+        "tip": "Dipakai juga di telepon atau antrean biar terdengar lebih akrab daripada 'please hold'."
+      },
+      {
+        "phrase": "whip up",
+        "meaningId": "bikinin cepet",
+        "textbookAlt": "prepare quickly",
+        "tip": "Sangat umum buat kopi, sarapan simpel, atau presentasi dadakan."
+      },
+      {
+        "phrase": "go light on",
+        "meaningId": "kurangin porsinya (es, saus, gula)",
+        "textbookAlt": "use a smaller amount of",
+        "tip": "Misalnya: 'go light on the mayo' atau 'light ice' pas pesen minuman."
+      },
+      {
+        "phrase": "hits the spot",
+        "meaningId": "pas banget rasanya / ngena banget",
+        "textbookAlt": "is completely satisfying",
+        "tip": "Dipakai buat makanan, minuman dingin pas panas, atau tidur siang."
+      },
+      {
+        "phrase": "You're the best",
+        "meaningId": "kamu baik/keren banget deh",
+        "textbookAlt": "thank you very much for your help",
+        "tip": "Pujian hangat yang bikin suasana langsung cair waktu seseorang ngebantu kamu."
+      }
+    ],
+    "culturalNote": "Di kafe-kafe Amerika atau Inggris, salah minum atau ketuker nama di gelas itu hal yang lumrah banget pas jam sibuk pagi. Barista nggak bakal tersinggung kalau kamu bilang baik-baik sambil senyum — malah sering kali mereka ngasih minuman yang salah tadi buat kamu atau temanmu karena minuman itu nggak boleh dijual ulang ke orang lain."
+  }
+]

@@ -1,0 +1,659 @@
+[
+  {
+    "id": "quick-19-01",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Mishearing a friend at a loud coffee shop",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, what did you just say? It's so loud in here.", "id": "Eh, barusan kamu bilang apa? Berisik banget di sini." },
+      { "speaker": "B", "en": "I said I'm moving to Austin next month!", "id": "Aku bilang bulan depan aku mau pindah ke Austin!" },
+      { "speaker": "A", "en": "Oh, Austin! I thought you said Boston for a second.", "id": "Oh, Austin! Kirain tadi kamu bilang Boston." }
+    ],
+    "keyPhrase": "I thought you said [X] for a second",
+    "keyMeaningId": "tadi kirain kamu bilang [X]"
+  },
+  {
+    "id": "quick-19-02",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing for replying late to a text",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry I'm just now seeing this. My phone's been on Do Not Disturb all day.", "id": "Eh, maaf ya baru kebaca sekarang. HP-ku mode Jangan Ganggu seharian tadi." },
+      { "speaker": "B", "en": "Oh, you're totally fine! Nothing urgent anyway.", "id": "Oh, santai aja! Nggak ada yang buru-buru juga kok." },
+      { "speaker": "A", "en": "Okay good, I felt bad leaving you hanging.", "id": "Syukurlah, nggak enak aja tadi bikin kamu nunggu." }
+    ],
+    "keyPhrase": "leave someone hanging",
+    "keyMeaningId": "bikin orang nunggu tanpa kepastian / menggantung"
+  },
+  {
+    "id": "quick-19-03",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying a passive-sounding text message in person",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, were you mad at me earlier? Your 'sure.' text felt kinda cold.", "id": "Eh, tadi kamu kesel ya sama aku? Chat 'iya.' kamu kerasa agak dingin gitu." },
+      { "speaker": "B", "en": "Wait, what? No! I was literally driving and used voice-to-text.", "id": "Hah, apaan? Nggak lah! Aku beneran lagi nyetir terus pakai dikte suara." },
+      { "speaker": "A", "en": "Haha, okay, that makes so much more sense.", "id": "Haha, oke deh, itu baru masuk akal." },
+      { "speaker": "B", "en": "Yeah, sorry if that came off weird!", "id": "Iya, maaf ya kalau kesannya jadi aneh!" }
+    ],
+    "keyPhrase": "come off [weird/cold]",
+    "keyMeaningId": "terkesan [aneh/dingin] (padahal nggak bermaksud begitu)"
+  },
+  {
+    "id": "quick-19-04",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Realizing you mixed up 'next Friday' and 'this Friday'",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hold on, when you said 'next Friday,' did you mean tomorrow or a week from tomorrow?", "id": "Bentar, pas kamu bilang 'Jumat depan', maksudmu besok atau seminggu lagi?" },
+      { "speaker": "B", "en": "Uh, a week from tomorrow. Why, did you think it was tomorrow?", "id": "Eh, seminggu lagi sih. Kenapa, kirain besok ya?" },
+      { "speaker": "A", "en": "Yeah, I literally cleared my whole afternoon for it. Glad I asked!", "id": "Iya, aku udah ngosongin jadwal sore buat itu. Untung nanya!" }
+    ],
+    "keyPhrase": "glad I asked",
+    "keyMeaningId": "untung tadi aku tanya"
+  },
+  {
+    "id": "quick-19-05",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing after accidentally interrupting someone on a call",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh, sorry—go ahead, I didn't mean to cut you off.", "id": "Eh, maaf—lanjut aja, nggak bermaksud motong." },
+      { "speaker": "B", "en": "No worries, it's the lag on this call. I was just gonna say we should push the launch.", "id": "Nggak apa-apa, emang sinyal di call-nya agak telat. Aku cuma mau bilang sebaiknya peluncurannya diundur." },
+      { "speaker": "A", "en": "Gotcha. Yeah, please keep going.", "id": "Oke, paham. Silakan dilanjut ya." }
+    ],
+    "keyPhrase": "didn't mean to cut you off",
+    "keyMeaningId": "nggak bermaksud motong pembicaraanmu"
+  },
+  {
+    "id": "quick-19-06",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Discovering a friend took a sarcastic joke seriously",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, you actually threw out the leftovers? I was totally kidding!", "id": "Bentar, beneran kamu buang sisa makanannya? Tadi aku bercanda doang lho!" },
+      { "speaker": "B", "en": "Wait, what?! You kept such a straight face, I thought you were serious!", "id": "Hah, seriusan?! Mukamu datar banget sih tadi, kirain beneran!" },
+      { "speaker": "A", "en": "Oh man, my bad. That's on me for being deadpan before coffee.", "id": "Aduh, salahku sih. Maaf banget bercanda datar pagi-pagi sebelum ngopi." }
+    ],
+    "keyPhrase": "that's on me",
+    "keyMeaningId": "itu salahku / tanggung jawabku"
+  },
+  {
+    "id": "quick-19-07",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying who is paying for a group dinner",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, just to be clear—are we splitting the bill evenly or paying for what we got?", "id": "Bentar, biar jelas aja—ini kita patungan rata atau bayar sesuai pesanan masing-masing?" },
+      { "speaker": "B", "en": "Oh, definitely what we got. Sam ordered three cocktails and I only had water!", "id": "Oh, sesuai pesanan masing-masing lah. Sam pesan tiga koktail, aku cuma minum air putih!" },
+      { "speaker": "A", "en": "Haha, fair enough. Just didn't wanna assume.", "id": "Haha, masuk akal. Takut salah nebak aja tadi." }
+    ],
+    "keyPhrase": "didn't wanna assume",
+    "keyMeaningId": "nggak mau asal mengira-ngira"
+  },
+  {
+    "id": "quick-19-08",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing for bumping into someone with a shopping cart",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, excuse me—I didn't even see you there! Are you okay?", "id": "Waduh, permisi—nggak lihat tadi! Kamu nggak apa-apa?" },
+      { "speaker": "B", "en": "Yeah, I'm good! Just caught my heel a little, no big deal.", "id": "Iya, aman kok! Cuma kesenggol tumit dikit, santai aja." },
+      { "speaker": "A", "en": "Still, so sorry about that. These aisles are way too narrow.", "id": "Tetep aja, maaf banget ya. Lorongnya emang sempit banget." }
+    ],
+    "keyPhrase": "no big deal",
+    "keyMeaningId": "nggak masalah / santai aja"
+  },
+  {
+    "id": "quick-19-09",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Realizing you sent a message to the wrong group chat",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, ignore that last meme—wrong chat. Please pretend you didn't see that.", "id": "Aduh, abaikan meme barusan ya—salah kirim grup. Anggap aja nggak lihat." },
+      { "speaker": "B", "en": "Haha too late, already screenshotted. Kidding, you're safe.", "id": "Haha telat, udah ku-screenshot. Bercanda kok, aman." },
+      { "speaker": "A", "en": "Don't even joke like that, my heart just dropped!", "id": "Jangan bercanda gitu dong, jantungku langsung mau copot!" }
+    ],
+    "keyPhrase": "my heart just dropped",
+    "keyMeaningId": "jantungku langsung deg-degan / lemes kaget"
+  },
+  {
+    "id": "quick-19-10",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying a vague compliment that sounded like an insult",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, what did you mean by 'you actually look rested today'?", "id": "Bentar, maksudmu bilang 'hari ini kamu kelihatan segar banget' tuh apa?" },
+      { "speaker": "B", "en": "Whoa, I didn't mean you usually look awful! I just meant you're glowing.", "id": "Eh, maksudku bukan biasanya kamu jelek ya! Cuma kelihatan cerah aja hari ini." },
+      { "speaker": "A", "en": "Okay, good, because that sounded a little shady at first!", "id": "Oke deh, soalnya awalnya kedengeran agak nyindir!" },
+      { "speaker": "B", "en": "I promise it wasn't! Total compliment.", "id": "Sumpah nggak nyindir! Beneran muji kok." }
+    ],
+    "keyPhrase": "sound a little shady",
+    "keyMeaningId": "kedengeran agak nyindir / nyelekit"
+  },
+  {
+    "id": "quick-19-11",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing for forgetting a friend's birthday",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh gosh, I just realized yesterday was your birthday. I am the worst—happy belated!", "id": "Ya ampun, aku baru sadar kemarin ulang tahunmu. Parah banget sih aku—selamat ulang tahun ya, maaf telat!" },
+      { "speaker": "B", "en": "Aww, don't beat yourself up! Yesterday was chaotic anyway.", "id": "Ih, nggak usah ngerasa bersalah gitu! Kemarin juga lagi riweuh banget kok." },
+      { "speaker": "A", "en": "Let me grab you lunch this week to make up for it.", "id": "Minggu ini aku traktir makan siang deh buat nebus kesalahanku." }
+    ],
+    "keyPhrase": "make up for it",
+    "keyMeaningId": "nebus kesalahan / mengganti dengan hal baik"
+  },
+  {
+    "id": "quick-19-12",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Catching a misunderstanding about meeting locations",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I'm outside the Main Street café—where are you?", "id": "Aku udah di depan kafe Jalan Utama nih—kamu di mana?" },
+      { "speaker": "B", "en": "Wait, what? I'm at the one on 5th Ave! They have two locations?", "id": "Hah, gimana? Aku di cabang 5th Ave! Emang ada dua cabang ya?" },
+      { "speaker": "A", "en": "Yeah, my bad, I should've dropped a pin. Stay put, I'll walk over.", "id": "Iya, salahku nggak kirim shareloc tadi. Tunggu situ aja, aku jalan ke sana." }
+    ],
+    "keyPhrase": "stay put",
+    "keyMeaningId": "tetap di situ dulu / jangan ke mana-mana"
+  },
+  {
+    "id": "quick-19-13",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing after snapping at a partner when hangry",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm really sorry I snapped at you earlier. I was super stressed and hadn't eaten.", "id": "Sayang, maaf banget tadi aku ngegas ke kamu. Lagi stres banget terus belum makan." },
+      { "speaker": "B", "en": "I appreciate you saying that. It kinda caught me off guard, honestly.", "id": "Makasih udah mau bilang gitu. Jujur tadi aku agak kaget sih." },
+      { "speaker": "A", "en": "I know, you didn't deserve that at all. I'll watch my tone next time.", "id": "Iya, kamu nggak salah apa-apa kok. Lain kali aku jaga nada bicaraku." }
+    ],
+    "keyPhrase": "catch someone off guard",
+    "keyMeaningId": "bikin kaget / nggak nyangka"
+  },
+  {
+    "id": "quick-19-14",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Double-checking an astonishing piece of office gossip",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, hold up—did you just say Mark is quitting?!", "id": "Eh, bentar dulu—barusan kamu bilang Mark mau resign?!" },
+      { "speaker": "B", "en": "No, no! I said he's *switching* teams, not quitting the company!", "id": "Bukan, bukan! Aku bilang dia *pindah* tim, bukan keluar dari kantor!" },
+      { "speaker": "A", "en": "Ohhh, thank goodness. You almost gave me a heart attack.", "id": "Ohhh, syukurlah. Hampir jantungan aku dengernya." }
+    ],
+    "keyPhrase": "wait, hold up",
+    "keyMeaningId": "eh, tunggu dulu / bentar deh"
+  },
+  {
+    "id": "quick-19-15",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing to a roommate for eating their leftovers",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, did you eat the pad thai in the fridge? I was saving that for dinner.", "id": "Eh, kamu makan pad thai di kulkas ya? Padahal mau kusimpen buat makan malam." },
+      { "speaker": "B", "en": "Oh shoot, was that yours?! I thought it was from Tuesday's order—I'm so sorry!", "id": "Waduh, itu punyamu ya?! Kirain sisa pesanan hari Selasa—maaf banget!" },
+      { "speaker": "A", "en": "It's okay, just text me next time before grabbing unmarked stuff.", "id": "Ya udah nggak apa-apa, lain kali chat dulu aja kalau mau ambil yang nggak ada namanya." },
+      { "speaker": "B", "en": "Deal. I'm ordering dinner right now—want me to get you a fresh one?", "id": "Siap. Ini aku lagi mau pesan makan—sekalian kupesenin yang baru ya?" }
+    ],
+    "keyPhrase": "oh shoot",
+    "keyMeaningId": "waduh / aduh gawat"
+  },
+  {
+    "id": "quick-19-16",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying what a coworker meant by 'ASAP'",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "When you say you need the slides ASAP, are we talking end of day or right this second?", "id": "Pas kamu bilang butuh slide-nya secepatnya, ini maksudnya sore ini atau detik ini juga?" },
+      { "speaker": "B", "en": "Oh, end of day is totally fine! Sorry, didn't mean to sound frantic.", "id": "Oh, sore ini masih aman banget kok! Maaf ya, nggak bermaksud bikin panik." },
+      { "speaker": "A", "en": "Phew, cool. I'll have it in your inbox by four.", "id": "Fyuh, sip deh. Jam empat udah masuk ke emailmu ya." }
+    ],
+    "keyPhrase": "are we talking [X] or [Y]?",
+    "keyMeaningId": "maksudnya [X] atau [Y] nih?"
+  },
+  {
+    "id": "quick-19-17",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Realizing you waved at a complete stranger",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Oh, I'm so sorry—I totally thought you were my friend from behind!", "id": "Eh, maaf banget—tadi dari belakang kirain kamu temenku!" },
+      { "speaker": "B", "en": "Haha, no worries! Happens to me all the time.", "id": "Haha, santai aja! Aku juga sering gitu." },
+      { "speaker": "A", "en": "Well, nice jacket anyway! Have a good one.", "id": "Jaketmu bagus kok tapi! Hati-hati di jalan ya." }
+    ],
+    "keyPhrase": "happens to me all the time",
+    "keyMeaningId": "aku juga sering ngalamin kok"
+  },
+  {
+    "id": "quick-19-18",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying instructions after completely misunderstanding a recipe step",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, why is your batter green? Did you put spinach in it?!", "id": "Bentar, kok adonanmu warnanya ijo? Kamu masukin bayam?!" },
+      { "speaker": "B", "en": "You texted 'a pinch of match'—I thought it was a typo for spinach!", "id": "Kamu chat 'sejumput match'—kirain typo dari bayam!" },
+      { "speaker": "A", "en": "Matcha! I meant matcha powder! Haha, oh no.", "id": "Matcha! Maksudku bubuk matcha! Haha, ya ampun." }
+    ],
+    "keyPhrase": "a typo for [X]",
+    "keyMeaningId": "salah ketik dari kata [X]"
+  },
+  {
+    "id": "quick-19-19",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing for flaking on gym plans at the last minute",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I hate to do this, but I gotta bail on the gym tonight. Work just blew up.", "id": "Eh, nggak enak banget nih, tapi kayaknya aku batal nge-gym malam ini. Kerjaan tiba-tiba numpuk." },
+      { "speaker": "B", "en": "Honestly, I'm kinda relieved—my legs are still dead from Monday. We're good!", "id": "Jujur aku agak lega sih—kakiku masih pegel banget dari hari Senin. Aman kok!" },
+      { "speaker": "A", "en": "Haha, okay awesome. Definitely Thursday though, I promise.", "id": "Haha, sip deh kalau gitu. Hari Kamis pasti jadi kok, janji." }
+    ],
+    "keyPhrase": "bail on [plans]",
+    "keyMeaningId": "membatalkan janji [secara mendadak]"
+  },
+  {
+    "id": "quick-19-20",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Sorting out a misunderstanding about a shared calendar invite",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, did you decline the dentist appointment or did I put it on the wrong day?", "id": "Eh, kamu nolak jadwal dokter gigi atau aku yang salah pasang tanggal ya?" },
+      { "speaker": "B", "en": "Oh, I clicked decline by accident when I was trying to check the address. I'm still going!", "id": "Oh, kepencet tolak tadi pas mau cek alamatnya. Aku tetep dateng kok!" },
+      { "speaker": "A", "en": "Got it, I'll resend the invite so it stays on your calendar.", "id": "Oke, kukirim ulang undangannya ya biar tetep muncul di kalendermu." }
+    ],
+    "keyPhrase": "by accident",
+    "keyMeaningId": "nggak sengaja / kepencet"
+  },
+  {
+    "id": "quick-19-21",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clearing the air after an awkward silence in a meeting",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, about my comment in the meeting—I hope it didn't sound like I was shutting down your idea.", "id": "Eh, soal komentarku di rapat tadi—semoga nggak kesannya kayak aku matiin idemu ya." },
+      { "speaker": "B", "en": "Honestly, it stung a tiny bit at first, so thanks for checking in.", "id": "Jujur awalnya agak nyelekit dikit sih, jadi makasih udah nyamperin dan jelasin." },
+      { "speaker": "A", "en": "My bad for phrasing it so bluntly. I actually think the concept is solid.", "id": "Salahku sih ngomongnya terlalu ceplas-ceplos. Padahal konsepnya bagus banget menurutku." }
+    ],
+    "keyPhrase": "phrase it so bluntly",
+    "keyMeaningId": "nyampeinnya terlalu ceplas-ceplos / blak-blakan"
+  },
+  {
+    "id": "quick-19-22",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Asking someone to repeat an unfamiliar name",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, say that name again? I wanna make sure I don't butcher it.", "id": "Bentar, boleh ulang namanya? Takut salah nyebut nanti." },
+      { "speaker": "B", "en": "It's Siobhan—like 'Sha-vawn.' Don't worry, everybody trips over it.", "id": "Namanya Siobhan—dibaca 'Sya-von'. Santai aja, semua orang juga sering salah." },
+      { "speaker": "A", "en": "Sha-vawn, got it! Thanks for saving me the embarrassment.", "id": "Sya-von, oke dapet! Makasih udah nyelametin dari rasa malu." }
+    ],
+    "keyPhrase": "make sure I don't butcher it",
+    "keyMeaningId": "biar nggak salah banget nyebutnya"
+  },
+  {
+    "id": "quick-19-23",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Realizing you gave a friend the wrong time for a movie",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, what do you mean the movie started ten minutes ago?!", "id": "Hah, maksudnya filmnya udah mulai sepuluh menit lalu?!" },
+      { "speaker": "B", "en": "Look at the ticket—it says 7:15, not 7:45!", "id": "Liat tiketnya nih—tulisannya 19.15, bukan 19.45!" },
+      { "speaker": "A", "en": "Oh nooo, I misread the four for a one! Okay, we're running, grab the popcorn!", "id": "Ya ampuun, aku salah baca angka satu jadi empat! Oke ayo lari, ambil popcorn-nya!" }
+    ],
+    "keyPhrase": "misread [X] for [Y]",
+    "keyMeaningId": "salah baca [X] dikira [Y]"
+  },
+  {
+    "id": "quick-19-24",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying that you weren't ignoring someone on the street",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey! I walked right past you yesterday and you totally ghosted me!", "id": "Hei! Kemarin aku lewat persis di sebelahmu dan kamu nyuekin aku parah!" },
+      { "speaker": "B", "en": "Wait, seriously?! I swear I wasn't ignoring you—I didn't have my glasses on!", "id": "Seriusan?! Sumpah bukan nyuekin—aku lagi nggak pakai kacamata!" },
+      { "speaker": "A", "en": "Haha okay, that explains why you squinted right through me.", "id": "Haha oke deh, pantesan tadi kamu cuma nyipit terus lewat gitu aja." }
+    ],
+    "keyPhrase": "I swear I wasn't [doing X]",
+    "keyMeaningId": "sumpah aku nggak bermaksud [melakukan X]"
+  },
+  {
+    "id": "quick-19-25",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing to a barista after realizing you ordered the wrong drink",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me, I think I got an iced latte, and I meant to order hot—totally my fault, though.", "id": "Permisi, kayaknya ini es latte deh, padahal tadi niatnya pesan yang panas—tapi murni salahku sih." },
+      { "speaker": "B", "en": "Oh, no problem at all! Let me steam a hot one for you real quick.", "id": "Oh, nggak masalah sama sekali! Sebentar ya saya bikinin yang panas." },
+      { "speaker": "A", "en": "Are you sure? Thank you so much, I appreciate it!", "id": "Serius nggak apa-apa? Makasih banyak ya, kebantu banget!" }
+    ],
+    "keyPhrase": "totally my fault",
+    "keyMeaningId": "murni salahku / sepenuhnya kesalahanku"
+  },
+  {
+    "id": "quick-19-26",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying a confusing 'yes' to a negative question",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait—so you're NOT coming tonight, right? You said 'yeah' when I asked if you weren't.", "id": "Bentar—jadi kamu NGGAK ikut malam ini kan? Tadi kamu jawab 'iya' pas aku tanya jadi nggak ikut." },
+      { "speaker": "B", "en": "Oh! Sorry, I meant yeah, I'm NOT coming. My cousin's in town.", "id": "Oh! Maaf, maksudku iya, aku NGGAK ikut. Sepupuku lagi ke sini." },
+      { "speaker": "A", "en": "Gotcha, just wanted to make sure before I booked the table.", "id": "Oke paham, mastiin aja sebelum aku booking mejanya." }
+    ],
+    "keyPhrase": "just wanted to make sure",
+    "keyMeaningId": "cuma mau mastiin aja"
+  },
+  {
+    "id": "quick-19-27",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Forgiving a friend who accidentally spilled water on your notebook",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh crap, I'm so sorry! Did I ruin your notes?!", "id": "Waduh, maaf banget! Catatanmu jadi rusak nggak?!" },
+      { "speaker": "B", "en": "Don't even stress—it's just the corner, and I have photos of it anyway.", "id": "Nggak usah dipikirin—cuma kena ujungnya doang kok, lagian udah kupoto juga." },
+      { "speaker": "A", "en": "Still, I'm so clumsy. Let me grab some paper towels.", "id": "Tetep aja, ceroboh banget aku. Bentar kuambilin tisu dulu." }
+    ],
+    "keyPhrase": "don't even stress",
+    "keyMeaningId": "nggak usah dipikirin / jangan stres"
+  },
+  {
+    "id": "quick-19-28",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Misunderstanding someone's dry humor on a first hangout",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, you actually hate dogs? Or are you messing with me?", "id": "Bentar, kamu beneran benci anjing? Atau lagi ngerjain aku nih?" },
+      { "speaker": "B", "en": "Haha, I'm totally messing with you! I literally have two golden retrievers.", "id": "Haha, bercanda doang lah! Aku aja punya dua golden retriever di rumah." },
+      { "speaker": "A", "en": "Oh thank God. I was about to reconsider this whole friendship!", "id": "Ya ampun untunglah. Hampir aja aku mikir ulang soal pertemanan ini!" }
+    ],
+    "keyPhrase": "messing with someone",
+    "keyMeaningId": "ngerjain / bercandain seseorang"
+  },
+  {
+    "id": "quick-19-29",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing for accidentally spoiling a TV show episode",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Dude, stop! I haven't watched the finale yet!", "id": "Bro, stop! Aku belum nonton episode terakhirnya!" },
+      { "speaker": "B", "en": "Wait, what?! You said you were caught up! Oh man, I'm so sorry!", "id": "Hah, serius?! Katanya udah ngikutin sampai habis! Aduh, maaf banget!" },
+      { "speaker": "A", "en": "You're lucky I didn't hear the ending part. Zip it!", "id": "Untung aku nggak kedengeran bagian akhirnya. Diem dulu!" },
+      { "speaker": "B", "en": "My lips are sealed. Watch it tonight!", "id": "Oke, mingkem deh. Nonton malam ini ya!" }
+    ],
+    "keyPhrase": "my lips are sealed",
+    "keyMeaningId": "mulutku terkunci / janji nggak bakal bocorin lagi"
+  },
+  {
+    "id": "quick-19-30",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying an email attachment you forgot to attach",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, just a heads-up—your email didn't have the PDF attached.", "id": "Eh, ngasih tahu aja—emailmu tadi belum ada lampiran PDF-nya." },
+      { "speaker": "B", "en": "Ugh, classic me. Sending it right now—thanks for catching that!", "id": "Aduh, kebiasaan banget deh. Ini langsung kukirim—makasih udah ngingetin!" },
+      { "speaker": "A", "en": "Happens to everyone! Got it now, thanks.", "id": "Semua orang juga pernah kok! Udah masuk nih, makasih ya." }
+    ],
+    "keyPhrase": "thanks for catching that",
+    "keyMeaningId": "makasih udah sadar / ngingetin itu"
+  },
+  {
+    "id": "quick-19-31",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying whether 'we should hang out sometime' is a real plan",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, when you said 'we should hang out,' did you mean like actually pick a day, or just being polite?", "id": "Bentar, pas kamu bilang 'kapan-kapan kita nongkrong yuk', itu beneran mau atur hari atau basa-basi doang?" },
+      { "speaker": "B", "en": "No, I actually meant it! How's Sunday afternoon looking for you?", "id": "Nggak lah, seriusan ngajak! Minggu sore kamu kosong nggak?" },
+      { "speaker": "A", "en": "Ooh, Sunday works! Sorry for asking, I'm terrible at reading people.", "id": "Wah, Minggu bisa! Maaf ya nanya gitu, aku emang payah baca maksud orang." }
+    ],
+    "keyPhrase": "terrible at reading people",
+    "keyMeaningId": "payah dalam membaca maksud/isyarat orang"
+  },
+  {
+    "id": "quick-19-32",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing for keeping someone waiting outside in the rain",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh man, I'm so sorry! My phone died and I didn't hear you buzzing.", "id": "Aduh, maaf banget! HP-ku mati terus belnya nggak kedengeran." },
+      { "speaker": "B", "en": "It's okay, I found an awning to stand under. Freezing out there though!", "id": "Nggak apa-apa, tadi sempat neduh di bawah kanopi. Tapi dingin banget di luar!" },
+      { "speaker": "A", "en": "Come on in, let me make you some tea. Feel so bad about that.", "id": "Ayo masuk, kubikinin teh hangat ya. Nggak enak banget rasanya." }
+    ],
+    "keyPhrase": "feel so bad about that",
+    "keyMeaningId": "ngerasa nggak enak banget soal itu"
+  },
+  {
+    "id": "quick-19-33",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Misunderstanding a friend's 'I'm down' vs 'I'm out'",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, I thought you said you were down for karaoke? Why are you in pajamas?", "id": "Eh, kirain kamu bilang mau ikut karaokean? Kok malah udah pakai piyama?" },
+      { "speaker": "B", "en": "No, I said I'm *down for the count*—like, exhausted! Not down to go out!", "id": "Bukan, aku bilang udah *tepar*—maksudnya capek banget! Bukan mau ikut pergi!" },
+      { "speaker": "A", "en": "Ohhh, okay, totally misheard that. Go get some sleep!", "id": "Ohhh, oke, salah denger banget berarti. Ya udah tidur sana!" }
+    ],
+    "keyPhrase": "totally misheard that",
+    "keyMeaningId": "beneran salah denger tadi"
+  },
+  {
+    "id": "quick-19-34",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing for returning a borrowed item late",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Here's your charger back—so sorry I hung onto it for two weeks!", "id": "Nih kubalikin chargermu—maaf banget nyangkut di aku sampai dua minggu!" },
+      { "speaker": "B", "en": "Honestly, I forgot I even lent it to you. All good!", "id": "Jujur aku aja lupa pernah minjemin ke kamu. Aman banget kok!" },
+      { "speaker": "A", "en": "Haha, well thanks anyway, you saved my life that day.", "id": "Haha, makasih banyak pokoknya, beneran nyelametin banget waktu itu." }
+    ],
+    "keyPhrase": "all good",
+    "keyMeaningId": "aman kok / nggak masalah sama sekali"
+  },
+  {
+    "id": "quick-19-35",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying a sudden change of tone in a work Slack message",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, did something go wrong with the client deck? Your 'we need to talk' message scared me.", "id": "Eh, ada masalah sama presentasi klien ya? Chat 'kita perlu ngobrol' kamu bikin aku deg-degan." },
+      { "speaker": "B", "en": "Oh, shoot! No, nothing's wrong—they loved it and want to expand the scope!", "id": "Eh, waduh! Nggak ada masalah kok—mereka suka banget malah mau nambah proyek!" },
+      { "speaker": "A", "en": "Oh thank goodness! Never lead with 'we need to talk' like that again!", "id": "Ya ampun syukurlah! Jangan pernah mulai chat pakai 'kita perlu ngobrol' lagi ya!" },
+      { "speaker": "B", "en": "Haha, noted! I'll add a smiley face next time.", "id": "Haha, siap dicatat! Lain kali kutambahin emoji senyum deh." }
+    ],
+    "keyPhrase": "never lead with [X]",
+    "keyMeaningId": "jangan pernah buka pembicaraan dengan [X]"
+  },
+  {
+    "id": "quick-19-36",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Realizing you accidentally stepped on someone's dog's paw at the park",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Oh no, buddy, I'm so sorry! Did I step on his paw?", "id": "Ya ampun, maaf banget ya! Kakinya keinjek ya tadi?" },
+      { "speaker": "B", "en": "He's fine, he's just dramatic! Look, he's already wagging his tail again.", "id": "Dia aman kok, emang lebay aja! Tuh lihat, ekornya udah goyang-goyang lagi." },
+      { "speaker": "A", "en": "Phew, I felt terrible for a second. What a sweet little guy.", "id": "Fyuh, sempat ngerasa bersalah banget tadi. Lucu banget sih dia." }
+    ],
+    "keyPhrase": "he's just dramatic",
+    "keyMeaningId": "dia emang lebay / drama aja"
+  },
+  {
+    "id": "quick-19-37",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying what someone meant by 'around seven'",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Quick question—when you say 'around seven,' do you mean 7:00 sharp or more like 7:20?", "id": "Nanya bentar—kalau kamu bilang 'sekitar jam tujuh', maksudnya jam 7 teng atau lebih ke 7.20?" },
+      { "speaker": "B", "en": "Haha, knowing me, probably 7:15 to 7:20. Don't rush!", "id": "Haha, tahu aku kan, palingan 7.15 sampai 7.20 lah. Nggak usah buru-buru!" },
+      { "speaker": "A", "en": "Perfect, that buys me time to actually iron a shirt.", "id": "Pas banget, jadi sempat nyetrika baju dulu deh." }
+    ],
+    "keyPhrase": "knowing me",
+    "keyMeaningId": "tahu sendiri aku kayak gimana"
+  },
+  {
+    "id": "quick-19-38",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing for losing your temper during a board game",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry I got way too competitive over Monopoly earlier. That was embarrassing.", "id": "Eh, maaf ya tadi aku terlalu ngotot pas main Monopoli. Malu-maluin banget." },
+      { "speaker": "B", "en": "Haha, it's Monopoly—it brings out the worst in everybody. Water under the bridge.", "id": "Haha, namanya juga Monopoli—emang bikin semua orang keluar sifat aslinya. Lupain aja." },
+      { "speaker": "A", "en": "True, maybe stick to Uno next game night.", "id": "Bener juga, lain kali main Uno aja kali ya." }
+    ],
+    "keyPhrase": "water under the bridge",
+    "keyMeaningId": "udah berlalu / lupain aja nggak usah diinget-inget"
+  },
+  {
+    "id": "quick-19-39",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Wait-what reaction to an unexpected price at checkout",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Your total comes to forty-eight dollars.", "id": "Totalnya empat puluh delapan dolar ya." },
+      { "speaker": "B", "en": "Wait, what? Forty-eight?! For two sandwiches and a soda?", "id": "Hah, gimana? Empat puluh delapan?! Buat dua roti lapis sama satu soda?" },
+      { "speaker": "A", "en": "Oh, hold on—I accidentally rang up four sandwiches instead of two! Let me fix that.", "id": "Eh, bentar—kepencet empat roti lapis harusnya dua! Bentar saya betulin dulu." },
+      { "speaker": "B", "en": "Oh haha, okay, I was like, inflation is getting out of hand!", "id": "Oh haha, oke deh, kirain inflasi udah segila itu!" }
+    ],
+    "keyPhrase": "ring up [X] by accident",
+    "keyMeaningId": "nggak sengaja keinput/kebayar [X] di kasir"
+  },
+  {
+    "id": "quick-19-40",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying a misunderstanding about who was supposed to bring ice",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, didn't you say you were grabbing ice on the way over?", "id": "Bentar, bukannya tadi kamu bilang mau sekalian beli es batu di jalan?" },
+      { "speaker": "B", "en": "Oh no, I said *nice*—like 'nice, I'm on my way!' Not 'ice'!", "id": "Ya ampun, aku bilang *sip*—maksudnya 'sip, aku otw!' Bukan 'es'!" },
+      { "speaker": "A", "en": "Haha, voice messages strikes again! There's a gas station two minutes away, can you swing by?", "id": "Haha, korban voice note lagi! Ada pom bensin dua menit dari sini, bisa mampir bentar?" }
+    ],
+    "keyPhrase": "swing by [a place]",
+    "keyMeaningId": "mampir sebentar ke [suatu tempat]"
+  },
+  {
+    "id": "quick-19-41",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing for accidentally taking someone else's umbrella",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I think I grabbed your black umbrella by mistake—ours look identical!", "id": "Eh, kayaknya tadi aku kebawa payung hitammu deh—punya kita persis banget soalnya!" },
+      { "speaker": "B", "en": "Oh, I was wondering why mine felt heavier! No worries, we can swap tomorrow.", "id": "Oh, pantesan kok punyaku rasanya lebih berat! Santai aja, besok kita tuker lagi." },
+      { "speaker": "A", "en": "Sounds good, sorry about that! Glad it's not raining today.", "id": "Siap, maaf ya! Untung hari ini nggak hujan." }
+    ],
+    "keyPhrase": "by mistake",
+    "keyMeaningId": "karena keliru / nggak sengaja"
+  },
+  {
+    "id": "quick-19-42",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Making sure a friend didn't take constructive feedback the wrong way",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, hope you didn't take my edits the wrong way—I really liked your draft overall.", "id": "Eh, semoga revisiku tadi nggak bikin kamu salah paham ya—secara keseluruhan aku suka banget drafmu." },
+      { "speaker": "B", "en": "Not at all! Actually, your notes made the intro way punchier.", "id": "Nggak sama sekali! Malah catatanmu bikin bagian pembukanya jauh lebih nendang." },
+      { "speaker": "A", "en": "Okay good, just wanted to check in since text can sound harsh.", "id": "Syukurlah, cuma mau mastiin aja soalnya lewat chat kadang kesannya galak." }
+    ],
+    "keyPhrase": "take it the wrong way",
+    "keyMeaningId": "salah paham / tersinggung dengan maksudnya"
+  },
+  {
+    "id": "quick-19-43",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Realizing you double-booked yourself for Saturday afternoon",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Oh no, I completely spaced and double-booked myself this Saturday!", "id": "Aduh, aku beneran lupa dan ternyata jadwalnya bentrok hari Sabtu ini!" },
+      { "speaker": "B", "en": "Wait, really? So can you still make it to my art show?", "id": "Hah, seriusan? Jadi kamu tetep bisa dateng ke pameran seniku nggak?" },
+      { "speaker": "A", "en": "Yes, I'm moving the other thing—I wouldn't miss your show. Just so sorry for the scheduling mess!", "id": "Bisa dong, yang satunya lagi kugeser—nggak mungkin aku lewatin pameranmu. Maaf banget jadwalnya berantakan!" }
+    ],
+    "keyPhrase": "completely spaced",
+    "keyMeaningId": "bener-bener lupa / nge-blank"
+  },
+  {
+    "id": "quick-19-44",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying directions when your friend keeps missing the turn",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, you said left *at* the light or *after* the light?", "id": "Bentar, tadi kamu bilang belok kiri *pas* lampu merah atau *setelah* lampu merah?" },
+      { "speaker": "B", "en": "Right *at* the light! Sorry, my left-and-right timing is terrible.", "id": "Pas banget *di* lampu merahnya! Maaf, aku emang payah kalau ngasih aba-aba belok." },
+      { "speaker": "A", "en": "Haha, okay, making a U-turn up here. No stress.", "id": "Haha, oke, aku puter balik di depan sini. Santai." }
+    ],
+    "keyPhrase": "no stress",
+    "keyMeaningId": "santai aja / nggak masalah"
+  },
+  {
+    "id": "quick-19-45",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing for accidentally waking someone up with a phone call",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey... wait, were you asleep? You sound super groggy.", "id": "Eh... bentar, kamu lagi tidur ya? Suaramu ngantuk banget." },
+      { "speaker": "B", "en": "Yeah, took a quick power nap. What's up?", "id": "Iya, tadi ketiduran bentar. Kenapa?" },
+      { "speaker": "A", "en": "Oh gosh, I'm so sorry! It can totally wait—go back to sleep, I'll text you.", "id": "Ya ampun, maaf banget! Nggak penting-penting amat kok—tidur lagi aja, nanti ku-chat." }
+    ],
+    "keyPhrase": "it can totally wait",
+    "keyMeaningId": "bisa banget nunggu nanti / nggak buru-buru kok"
+  },
+  {
+    "id": "quick-19-46",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Wait-what moment when a friend casually drops huge news",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Yeah, so after I got back from skydiving yesterday, I just watched Netflix.", "id": "Iya, jadi abis pulang skydiving kemarin aku cuma nonton Netflix aja." },
+      { "speaker": "B", "en": "Wait, what?! Back up—you went skydiving?! Since when?!", "id": "Hah, apaan?! Ulang dulu—kamu barusan bilang skydiving?! Sejak kapan?!" },
+      { "speaker": "A", "en": "Haha, it was a last-minute Groupon thing! Wait, did I not tell you?", "id": "Haha, itu dadakan aja nemu promo! Eh, aku belum cerita ke kamu ya?" }
+    ],
+    "keyPhrase": "back up",
+    "keyMeaningId": "bentar, ulang lagi / mundur dulu ceritanya"
+  },
+  {
+    "id": "quick-19-47",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Forgiving a coworker who accidentally deleted part of a shared doc",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I am panicking—I think I just wiped your entire section of the shared doc!", "id": "Aku panik banget—kayaknya bagianmu di dokumen bersama barusan kehapus semua sama aku!" },
+      { "speaker": "B", "en": "Whoa, breathe! Google Docs saves version history, we can restore it in two clicks.", "id": "Eh, tarik napas dulu! Google Docs nyimpen riwayat versi kok, dua klik juga balik lagi." },
+      { "speaker": "A", "en": "Oh thank God. Seriously, sorry for giving you a mini heart attack.", "id": "Ya ampun untunglah. Seriusan maaf udah bikin kamu kaget." },
+      { "speaker": "B", "en": "All good, I've done way worse!", "id": "Aman kok, aku pernah bikin yang lebih parah!" }
+    ],
+    "keyPhrase": "give someone a mini heart attack",
+    "keyMeaningId": "bikin kaget setengah mati / jantung mau copot"
+  },
+  {
+    "id": "quick-19-48",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clarifying what someone meant by 'I'm fine' after a disagreement",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Be honest—are you actually fine, or is that the 'I'm annoyed' fine?", "id": "Jujur deh—kamu beneran nggak apa-apa, atau itu 'nggak apa-apa' versi lagi kesel?" },
+      { "speaker": "B", "en": "Okay, fair—I'm a little annoyed, I just didn't wanna argue in the car.", "id": "Oke, ketebak ya—agak kesel dikit sih, cuma males berantem di mobil aja." },
+      { "speaker": "A", "en": "Gotcha. I'm sorry I brushed off what you said earlier. Let's talk about it when we park.", "id": "Paham. Maaf ya tadi aku ngeremehin omonganmu. Nanti kita obrolin pas udah parkir." }
+    ],
+    "keyPhrase": "brush off what someone said",
+    "keyMeaningId": "mengabaikan / menganggap enteng omongan orang"
+  },
+  {
+    "id": "quick-19-49",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Apologizing to a neighbor for playing music too loud",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry to bother you, could you turn the bass down just a notch? Our walls are paper-thin.", "id": "Permisi, maaf ganggu, boleh kecilin bass-nya dikit nggak? Temboknya tipis banget soalnya." },
+      { "speaker": "B", "en": "Oh man, I'm so sorry! Had no idea it carried like that. Turning it right down.", "id": "Waduh, maaf banget! Nggak nyangka tembus sampai sebelah. Langsung saya kecilin." },
+      { "speaker": "A", "en": "Thanks so much, really appreciate it!", "id": "Makasih banyak ya, kebantu banget!" }
+    ],
+    "keyPhrase": "turn [it] down a notch",
+    "keyMeaningId": "kecilin sedikit [suara/volumenya]"
+  },
+  {
+    "id": "quick-19-50",
+    "category": "Clarifying, Misunderstandings & Apologies",
+    "situation": "Clearing up confusion over whether a party is casual or dressed-up",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, you're wearing a blazer? I thought you said the vibe was casual!", "id": "Bentar, kok kamu pakai blazer? Katanya tadi acaranya santai!" },
+      { "speaker": "B", "en": "Oh, I meant 'smart casual'—like jeans and a nice top, not sweatpants!", "id": "Oh, maksudku 'smart casual'—kayak celana jins sama atasan rapi, bukan celana training!" },
+      { "speaker": "A", "en": "Haha, good thing I asked before leaving the house. Give me five minutes to change!", "id": "Haha, untung nanya sebelum keluar rumah. Tunggu lima menit aku ganti baju dulu!" }
+    ],
+    "keyPhrase": "good thing I [did X]",
+    "keyMeaningId": "untung banget aku tadi [melakukan X]"
+  }
+]

@@ -1,0 +1,947 @@
+[
+  {
+    "id": "conv-18-1",
+    "title": "Asking a Neighbor to Turn Down Late-Night Music",
+    "subtitle": "Keeping things friendly and low-drama when knocking on a neighbor's door near midnight",
+    "category": "Neighbors, Roommates & Home",
+    "level": "Everyday",
+    "setting": "The hallway outside an apartment door at 11:45 PM on a Tuesday night",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Maya", "role": "Downstairs neighbor", "voiceGender": "female" },
+      { "id": "B", "name": "Leo", "role": "Upstairs neighbor", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, sorry to bother you so late! I'm Maya, from right downstairs in 3B.",
+        "id": "Hai, maaf banget ganggu malem-malem! Aku Maya, tetangga persis di bawah, unit 3B.",
+        "note": "'Sorry to bother you so late' pembuka sopan biar tetangga nggak langsung defensif pas pintu dibuka.",
+        "chunks": ["sorry to bother you", "right downstairs"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh hey, Maya! Come on—well, I mean, good to finally meet you. Everything okay?",
+        "id": "Eh hai, Maya! Masuk—eh maksudku, seneng akhirnya ketemu. Ada apa ya, aman nggak?",
+        "note": "'Good to finally meet you' bikin suasana cair meski lagi komplain soal suara.",
+        "chunks": ["good to finally meet you", "Everything okay"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, totally! It's actually just the music—the bass is kinda rattling my ceiling right now.",
+        "id": "Aman kok! Sebenernya cuma soal musik aja sih—suara bass-nya agak bikin langit-langit kamarku geter nih.",
+        "note": "Pakai 'kinda' dan 'just' untuk melembutkan keluhan supaya nggak terdengar galak.",
+        "chunks": ["the bass is kinda", "rattling my ceiling"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh man, seriously? I didn't even realize it was carrying that much. My bad!",
+        "id": "Waduh, seriusan? Aku nggak nyadar sama sekali suaranya tembus segitunya. Maaf banget ya!",
+        "note": "'Carrying' di sini berarti suara yang merambat jauh ke ruangan lain; 'My bad!' pengakuan salah yang santai.",
+        "chunks": ["didn't even realize", "carrying that much", "My bad"]
+      },
+      {
+        "speaker": "A",
+        "en": "No worries at all, the walls here are pretty paper-thin anyway.",
+        "id": "Santai aja kok, dinding apartemen sini emang tipis banget kayak kertas.",
+        "note": "'Paper-thin' istilah umum buat dinding apartemen yang nggak kedap suara.",
+        "chunks": ["No worries at all", "paper-thin"]
+      },
+      {
+        "speaker": "B",
+        "en": "Tell me about it. I just hooked up these new speakers and got carried away testing a playlist.",
+        "id": "Bener banget lagi. Aku baru aja nyambungin speaker baru terus keasyikan ngetes playlist.",
+        "note": "'Got carried away' artinya keasyikan sampai lupa waktu atau kelewatan batas.",
+        "chunks": ["hooked up", "got carried away"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, fair enough! Honestly, it sounds like a great playlist, I just have an early 7 AM call tomorrow.",
+        "id": "Haha, wajar sih! Jujur kedengerannya playlist-nya enak kok, cuma aku besok ada call pagi jam 7.",
+        "note": "'Fair enough' tanda kita ngerti alasan orang lain tanpa nyalahin dia.",
+        "chunks": ["fair enough", "an early 7 AM call"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oof, 7 AM is brutal. Hang on one sec—let me go kill the subwoofer right now.",
+        "id": "Aduh, jam 7 pagi berat sih. Tunggu bentar ya—aku matiin subwoofer-nya sekarang juga.",
+        "note": "'Kill' di percakapan santai sering dipakai untuk 'matiin' alat elektronik, lampu, atau musik.",
+        "chunks": ["is brutal", "Hang on one sec", "kill the subwoofer"]
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you so much, you're a lifesaver. Even just turning the bass down a notch helps a ton.",
+        "id": "Makasih banyak ya, kamu penyelamat banget. Ngecilin bass-nya dikit aja udah ngebantu banget kok.",
+        "note": "'Turn it down a notch' artinya kecilin sedikit aja, nggak harus mati total.",
+        "chunks": ["you're a lifesaver", "down a notch", "helps a ton"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nah, it's way past ten anyway—I'll switch over to headphones on weeknights from now on.",
+        "id": "Nggak kok, ini juga udah lewat jam sepuluh—mulai sekarang aku pindah ke headphone aja tiap malam kerja.",
+        "note": "'Switch over to' artinya beralih pakai cara/alat lain.",
+        "chunks": ["way past ten", "switch over to"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, really? You don't have to go completely silent on my account!",
+        "id": "Eh, serius? Nggak perlu sampai hening total gara-gara aku juga kali!",
+        "note": "'On my account' artinya demi aku atau gara-gara aku.",
+        "chunks": ["completely silent", "on my account"]
+      },
+      {
+        "speaker": "B",
+        "en": "No, I totally should! That's just basic neighbor etiquette, plus I lose track of time way too easily.",
+        "id": "Nggak, emang harus gitu kok! Itu udah etika dasar bertetangga, lagian aku emang gampang banget lupa waktu.",
+        "note": "'Lose track of time' artinya saking fokus atau asyiknya sampai nggak sadar jam berapa.",
+        "chunks": ["neighbor etiquette", "lose track of time"]
+      },
+      {
+        "speaker": "A",
+        "en": "Well, I seriously appreciate it. And feel free to knock if I'm ever blending smoothies at six in the morning.",
+        "id": "Wah, aku beneran makasih banget ya. Dan jangan sungkan ketok pintu kalau kapan-kapan aku ngeblender smoothie jam enam pagi.",
+        "note": "Bercanda balik soal kebisingan sendiri bikin hubungan tetangga tetap seimbang dan hangat.",
+        "chunks": ["seriously appreciate it", "feel free to knock"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, deal! Have a good night, Maya—and good luck on that early call.",
+        "id": "Haha, sip deal! Selamat istirahat, Maya—semoga lancar ya call paginya.",
+        "note": "'Deal!' cara singkat dan ramah buat menyepakati candaan atau janji ringan.",
+        "chunks": ["deal", "Have a good night"]
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks, Leo! Good night, catch you around the building.",
+        "id": "Makasih, Leo! Malam, sampai ketemu lagi di sekitar gedung ya.",
+        "note": "'Catch you around' salam perpisahan santai buat orang yang tinggal di gedung atau area yang sama.",
+        "chunks": ["catch you around"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "sorry to bother you",
+        "meaningId": "maaf mengganggu (pembuka sopan)",
+        "textbookAlt": "excuse me for interrupting",
+        "tip": "Pembuka wajib sebelum nyampein komplain atau minta tolong mendadak ke tetangga."
+      },
+      {
+        "phrase": "got carried away",
+        "meaningId": "keasyikan / keterusan sampai lupa batas",
+        "textbookAlt": "lost control / became overly enthusiastic",
+        "tip": "Enak banget dipakai buat ngakuin kesalahan kecil tanpa terdengar kaku."
+      },
+      {
+        "phrase": "fair enough",
+        "meaningId": "masuk akal sih / wajar juga",
+        "textbookAlt": "that is understandable",
+        "tip": "Filler super natural untuk nunjukin kamu nggak marah dan paham situasi lawan bicara."
+      },
+      {
+        "phrase": "down a notch",
+        "meaningId": "turunin atau kecikin sedikit aja",
+        "textbookAlt": "slightly lower",
+        "tip": "Bisa dipakai untuk volume suara, suhu AC, atau bahkan nada bicara orang."
+      },
+      {
+        "phrase": "on my account",
+        "meaningId": "demi aku / gara-gara aku",
+        "textbookAlt": "because of me",
+        "tip": "Sering muncul saat kamu nggak mau ngerepotin orang lain terlalu jauh."
+      },
+      {
+        "phrase": "lose track of time",
+        "meaningId": "lupa waktu",
+        "textbookAlt": "forget what time it is",
+        "tip": "Lebih idiomatis daripada bilang 'I forgot the time'."
+      }
+    ],
+    "culturalNote": "Di negara berbahasa Inggris, negur tetangga langsung secara ramah (atau lewat chat ringan) biasanya jauh lebih dihargai daripada langsung lapor ke pengelola gedung. Mulai dengan nada bersahabat, sebutin alasan spesifik seperti jadwal pagi, dan kasih ruang buat tetanggamu minta maaf tanpa merasa diserang."
+  },
+  {
+    "id": "conv-18-2",
+    "title": "Dividing Up Apartment Chores Without Drama",
+    "subtitle": "Trading tasks you hate for ones you don't mind over Sunday morning coffee",
+    "category": "Neighbors, Roommates & Home",
+    "level": "Casual",
+    "setting": "A shared apartment kitchen on Sunday morning while making coffee",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Hannah", "role": "Roommate", "voiceGender": "female" },
+      { "id": "B", "name": "Devon", "role": "Roommate", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, got a sec? Before the week gets crazy, can we figure out a loose game plan for chores?",
+        "id": "Eh, ada waktu bentar nggak? Sebelum minggu ini makin ribet, bisa nggak kita bikin pembagian santai buat beres-beres?",
+        "note": "'Loose game plan' artinya rencana fleksibel yang nggak kaku atau bikin stres.",
+        "chunks": ["got a sec", "loose game plan"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, is this about the leaning tower of pizza boxes by the door? Because that's totally on me.",
+        "id": "Waduh, ini soal menara kardus pizza di dekat pintu ya? Soalnya itu beneran salahku sih.",
+        "note": "'That's totally on me' ungkapan santai untuk ngakuin tanggung jawab penuh.",
+        "chunks": ["leaning tower", "totally on me"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, partly! Honestly, I'm not trying to be the chore police—I just feel like we're both guessing who's doing what.",
+        "id": "Haha, sebagian sih! Jujur aku nggak mau jadi polisi kebersihan—cuma rasanya kita berdua sama-sama nebak siapa ngerjain apa.",
+        "note": "'The chore police' julukan bercanda buat roommate yang tukang ngatur urusan bersih-bersih.",
+        "chunks": ["chore police", "guessing who's doing what"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, no, you're right. Right now it's just whoever snaps first ends up cleaning the kitchen.",
+        "id": "Iya juga sih, bener kamu. Sekarang sistemnya cuma siapa yang paling nggak tahan duluan, dia yang bersihin dapur.",
+        "note": "'Yeah, no' filler khas spoken English yang artinya sebenernya setuju; 'snaps first' habis kesabaran duluan.",
+        "chunks": ["Yeah, no", "whoever snaps first"]
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly! So what chores do you genuinely hate doing? Let's start there.",
+        "id": "Nah itu! Jadi kerjaan rumah apa yang paling kamu benci? Kita mulai dari situ aja dulu.",
+        "note": "'Let's start there' cara efektif cari jalan tengah sebelum bahas pembagian.",
+        "chunks": ["genuinely hate", "Let's start there"]
+      },
+      {
+        "speaker": "B",
+        "en": "I cannot stand scrubbing the shower. Something about wet hair in the drain just grosses me out.",
+        "id": "Aku paling nggak tahan nyikat kamar mandi. Entah kenapa lihat rambut basah di saluran air bikin merinding jijik.",
+        "note": "'Grosses me out' artinya bikin jijik banget.",
+        "chunks": ["cannot stand", "grosses me out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, really? I actually don't mind the bathroom at all—I just throw on a podcast and knock it out.",
+        "id": "Eh, serius? Aku malah nggak masalah sama sekali bersihin kamar mandi—tinggal pasang podcast terus kelar deh.",
+        "note": "'Knock it out' menyelesaikan tugas dengan cepat dan tuntas.",
+        "chunks": ["don't mind", "knock it out"]
+      },
+      {
+        "speaker": "B",
+        "en": "No way! Okay, what's your personal nightmare chore then?",
+        "id": "Masa sih! Oke, kalau gitu kerjaan mimpi buruk versimu apa dong?",
+        "note": "'Personal nightmare' cara hiperbola yang lucu buat nyebut hal yang paling nggak disukai.",
+        "chunks": ["No way", "personal nightmare"]
+      },
+      {
+        "speaker": "A",
+        "en": "Touching soggy leftover food in the sink strainer. Literally makes me gag every time.",
+        "id": "Megang sisa makanan lembek di saringan wastafel. Tiap kali pasti bikin aku pengen muntah.",
+        "note": "'Makes me gag' reaksi refleks mual atau jijik banget.",
+        "chunks": ["soggy leftover food", "makes me gag"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ha! Done deal—I'll happily take sink duty and trash runs if you've got the bathroom covered.",
+        "id": "Ha! Sip deal—aku ikhlas banget megang bagian wastafel sama buang sampah asal kamu udah handle kamar mandi.",
+        "note": "'You've got ... covered' artinya bagian itu udah aman di tangan kamu.",
+        "chunks": ["Done deal", "trash runs", "got the bathroom covered"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, that actually works out so well! What about vacuuming the living room and wiping down the counters?",
+        "id": "Eh, itu pas banget lagi pembagiannya! Terus soal nge-vacuum ruang tamu sama ngelap meja dapur gimana?",
+        "note": "'Wiping down' ngelap permukaan (meja, kompor, counter) supaya bersih.",
+        "chunks": ["works out so well", "wiping down"]
+      },
+      {
+        "speaker": "B",
+        "en": "We could just swap those every other week, or honestly, split them during a quick Sunday reset.",
+        "id": "Itu bisa gantian aja tiap dua minggu sekali, atau jujur sih kita bagi berdua pas beres-beres singkat hari Minggu.",
+        "note": "'Every other week' artinya selang-seling minggu (dua minggu sekali); 'Sunday reset' tren rapi-rapi di hari Minggu.",
+        "chunks": ["every other week", "Sunday reset"]
+      },
+      {
+        "speaker": "A",
+        "en": "I love a Sunday reset—thirty minutes, music blasting, and then we're off the hook all week.",
+        "id": "Aku suka banget konsep Sunday reset—cukup tiga puluh menit sambil nyetel musik kenceng, habis itu bebas seminggu penuh.",
+        "note": "'Off the hook' artinya bebas dari kewajiban atau beban.",
+        "chunks": ["music blasting", "off the hook"]
+      },
+      {
+        "speaker": "B",
+        "en": "And zero awkward sticky notes on the fridge!",
+        "id": "Dan nggak ada lagi drama tempelan sticky note nyindir di kulkas!",
+        "note": "Sindiran lucu soal kebiasaan pasif-agresif antar roommate lewat catatan di kulkas.",
+        "chunks": ["awkward sticky notes"]
+      },
+      {
+        "speaker": "A",
+        "en": "Amen to that. Now go tackle that pizza tower before it gains sentience.",
+        "id": "Amin banget buat itu. Udah gih beresin menara pizza itu sebelum dia punya nyawa sendiri.",
+        "note": "'Amen to that' setuju banget; 'gains sentience' candaan nerd kalau benda mati udah kelamaan dibiarkan.",
+        "chunks": ["Amen to that", "tackle that"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "that's totally on me",
+        "meaningId": "itu beneran salahku / tanggung jawabku",
+        "textbookAlt": "that is completely my fault",
+        "tip": "Cara dewasa tapi santai buat ngaku salah tanpa bikin suasana tegang."
+      },
+      {
+        "phrase": "whoever snaps first",
+        "meaningId": "siapa yang paling nggak tahan duluan",
+        "textbookAlt": "whoever loses patience first",
+        "tip": "Lucu banget buat ngegambarin kondisi kalau nggak ada jadwal yang jelas."
+      },
+      {
+        "phrase": "grosses me out",
+        "meaningId": "bikin aku jijik banget",
+        "textbookAlt": "disgusts me",
+        "tip": "Jauh lebih umum di obrolan sehari-hari daripada kata 'disgusts me'."
+      },
+      {
+        "phrase": "knock it out",
+        "meaningId": "beresin / selesaiin dengan cepat",
+        "textbookAlt": "finish it quickly",
+        "tip": "Cocok buat tugas-tugas kecil yang tinggal dikerjain aja biar cepet kelar."
+      },
+      {
+        "phrase": "every other week",
+        "meaningId": "selang seminggu sekali (tiap dua minggu)",
+        "textbookAlt": "biweekly / alternating weeks",
+        "tip": "Hati-hati jangan ketuker dengan 'every week'—'every other X' artinya selang-seling."
+      },
+      {
+        "phrase": "off the hook",
+        "meaningId": "bebas dari kewajiban / aman nggak kena tugas",
+        "textbookAlt": "free from responsibility",
+        "tip": "Bisa juga dipakai kalau kamu selamat dari masalah atau jadwal piket."
+      },
+      {
+        "phrase": "Amen to that",
+        "meaningId": "setuju banget / amin deh buat itu",
+        "textbookAlt": "I completely agree",
+        "tip": "Dipakai secara kasual sebagai tanda setuju penuh, bukan cuma dalam konteks agama."
+      }
+    ],
+    "culturalNote": "Di budaya tinggal bareng (roommate culture) di Amerika dan negara Barat lain, 'passive-aggressive sticky notes' di kulkas sering dianggap tanda hubungan roommate lagi nggak sehat. Ngobrol santai sambil ngopi dan tukar tugas sesuai apa yang paling nggak dibenci jauh lebih efektif daripada bikin jadwal ketat kayak asrama."
+  },
+  {
+    "id": "conv-18-3",
+    "title": "Dealing With a Leaky Sink and Calling Maintenance",
+    "subtitle": "Describing a plumbing issue clearly on the phone without knowing technical jargon",
+    "category": "Neighbors, Roommates & Home",
+    "level": "Everyday",
+    "setting": "A tenant calling the apartment building maintenance desk from her kitchen",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Priya", "role": "Apartment tenant", "voiceGender": "female" },
+      { "id": "B", "name": "Marcus", "role": "Building maintenance tech", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Building maintenance, this is Marcus speaking. What can I help you out with today?",
+        "id": "Bagian maintenance gedung, ini dengan Marcus. Ada yang bisa saya bantu hari ini?",
+        "note": "'What can I help you out with?' sapaan ramah dari teknisi atau staf layanan gedung.",
+        "chunks": ["this is Marcus speaking", "help you out with"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey Marcus! This is Priya in 5C. My kitchen sink has a pretty steady drip going on underneath.",
+        "id": "Halo Marcus! Ini Priya di unit 5C. Wastafel dapurku lagi bocor netes lumayan deres di bagian bawahnya.",
+        "note": "'Steady drip' artinya bocornya netes terus-terusan, bukan cuma sesekali.",
+        "chunks": ["steady drip", "going on underneath"]
+      },
+      {
+        "speaker": "B",
+        "en": "Gotcha, 5C. Is it dripping from the faucet itself, or somewhere down in the cabinet?",
+        "id": "Oke, 5C. Netesnya dari kerannya langsung, atau dari bagian dalam lemari bawah wastafel?",
+        "note": "'Gotcha' kependekan kasual dari 'I got you' artinya 'oke, paham'.",
+        "chunks": ["Gotcha", "faucet itself"]
+      },
+      {
+        "speaker": "A",
+        "en": "Down in the cabinet—right around that curved white pipe. I've got a mixing bowl catching it right now.",
+        "id": "Di dalem lemari bawah—persis di sekitar pipa putih yang melengkung itu. Sekarang lagi aku tadahin mangkuk adonan sih.",
+        "note": "Nggak perlu hafal istilah tukang seperti 'P-trap'; jelasin aja bentuknya ('curved white pipe').",
+        "chunks": ["curved white pipe", "catching it right now"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ah, sounds like the P-trap washer might've come loose. Does it leak all the time or only when you run the water?",
+        "id": "Oh, kayaknya karet seal pipa leher angsanya agak longgar tuh. Bocornya terus-terusan atau cuma pas airnya dinyalain?",
+        "note": "'Come loose' artinya jadi kendor atau terlepas sedikit dari posisinya.",
+        "chunks": ["come loose", "run the water"]
+      },
+      {
+        "speaker": "A",
+        "en": "Mostly when the water's running, though there's still a slow drip for a few minutes after I shut it off.",
+        "id": "Kebanyakan pas airnya nyala sih, tapi tetep masih netes pelan beberapa menit setelah kerannya aku matiin.",
+        "note": "'Shut it off' matiin aliran air atau keran.",
+        "chunks": ["slow drip", "shut it off"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, that's actually good news—means it's not a pressurized supply line about to burst on us.",
+        "id": "Oke, itu malah kabar bagus—berarti bukan pipa pasokan air bertekanan tinggi yang mau jebol.",
+        "note": "'Burst on us' pecah atau meledak mendadak pas lagi nggak siap.",
+        "chunks": ["good news", "about to burst"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh thank goodness, I was low-key panicking about flooding my downstairs neighbor.",
+        "id": "Duh syukurlah, aku sempet agak panik takut kebanjiran terus bocor ke tetangga bawah.",
+        "note": "'Low-key panicking' agak panik dalam hati, tapi masih nyoba kalem.",
+        "chunks": ["thank goodness", "low-key panicking"]
+      },
+      {
+        "speaker": "B",
+        "en": "Totally understandable! For now, just try not to dump huge pots of water down there till I take a look.",
+        "id": "Wajar banget kok! Untuk sementara, jangan buang air se-panci penuh dulu ke situ sampai aku cek ya.",
+        "note": "'Till I take a look' sampai aku periksa langsung.",
+        "chunks": ["dump huge pots", "take a look"]
+      },
+      {
+        "speaker": "A",
+        "en": "Copy that, I'll stick to paper plates for lunch. Any idea when you might be able to swing by?",
+        "id": "Siap laksana, aku pakai piring kertas aja buat makan siang. Kira-kira kapan kamu bisa mampir?",
+        "note": "'Copy that' siap/paham; 'swing by' mampir sebentar ke suatu tempat.",
+        "chunks": ["Copy that", "stick to", "swing by"]
+      },
+      {
+        "speaker": "B",
+        "en": "I'm wrapping up a boiler check on the second floor—could I pop up around 1:30?",
+        "id": "Aku lagi beresin cek pemanas air di lantai dua—boleh aku naik ke atas sekitar jam setengah dua?",
+        "note": "'Wrapping up' lagi nyelesein tahap akhir kerjaan; 'pop up' naik sebentar.",
+        "chunks": ["wrapping up", "pop up"]
+      },
+      {
+        "speaker": "A",
+        "en": "1:30 works great! I'll be working from my desk, so just ring the bell or knock if I have headphones on.",
+        "id": "Jam setengah dua pas banget! Aku lagi kerja di meja sih, jadi pencet bel aja atau ketok pintu kalau aku lagi pakai headphone.",
+        "note": "'Works great' cara singkat dan antusias bilang jadwalnya cocok.",
+        "chunks": ["works great", "ring the bell"]
+      },
+      {
+        "speaker": "B",
+        "en": "Sounds like a plan. And hey, keep that bowl under there just in case—better safe than sorry.",
+        "id": "Sip, beres. Eh, mangkuknya tetep taruh di bawah situ aja buat jaga-jaga—mending aman daripada nyesel.",
+        "note": "'Better safe than sorry' peribahasa sehari-hari yang artinya lebih baik waspada daripada kebobolan.",
+        "chunks": ["Sounds like a plan", "just in case", "better safe than sorry"]
+      },
+      {
+        "speaker": "A",
+        "en": "Already on it! Thanks so much, Marcus, see you in a bit.",
+        "id": "Udah aman kok! Makasih banyak ya, Marcus, sampai ketemu sebentar lagi.",
+        "note": "'Already on it!' artinya udah langsung dikerjain atau beres sebelum disuruh.",
+        "chunks": ["Already on it", "see you in a bit"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "come loose",
+        "meaningId": "jadi longgar / agak lepas",
+        "textbookAlt": "become detached or unfastened",
+        "tip": "Pas dipakai buat sekrup, gagang pintu, sambungan pipa, atau tali."
+      },
+      {
+        "phrase": "run the water",
+        "meaningId": "nyalain atau ngalirin air keran",
+        "textbookAlt": "turn on the tap",
+        "tip": "Frasa alami saat ngejelasin kondisi wastafel, shower, atau mesin cuci."
+      },
+      {
+        "phrase": "low-key panicking",
+        "meaningId": "agak panik diam-diam",
+        "textbookAlt": "feeling slightly anxious",
+        "tip": "'Low-key' adalah slang populer buat ngehalusin perasaan tanpa terkesan lebay."
+      },
+      {
+        "phrase": "swing by",
+        "meaningId": "mampir sebentar",
+        "textbookAlt": "visit briefly",
+        "tip": "Lebih santai daripada 'come over' atau 'stop by to inspect'."
+      },
+      {
+        "phrase": "wrapping up",
+        "meaningId": "lagi beresin bagian akhir",
+        "textbookAlt": "almost finished with",
+        "tip": "Berguna banget pas ngabarin orang kalau kamu bentar lagi kelar."
+      },
+      {
+        "phrase": "better safe than sorry",
+        "meaningId": "lebih baik waspada daripada nyesel belakangan",
+        "textbookAlt": "it is wiser to be cautious",
+        "tip": "Idiom klasik yang tetap sering dipakai di percakapan modern."
+      }
+    ],
+    "culturalNote": "Saat nelepon teknisi atau pengelola apartemen di luar negeri, kamu nggak perlu tahu istilah teknis perpipaan. Jelasin aja posisi bocornya di mana, seberapa deras airnya, dan apakah bocor terus atau cuma pas keran dibuka—itu udah cukup banget buat teknisi nentuin darurat atau nggaknya."
+  },
+  {
+    "id": "conv-18-4",
+    "title": "Meeting a New Neighbor in the Elevator",
+    "subtitle": "Turning an awkward elevator ride into a warm welcome for someone moving in",
+    "category": "Neighbors, Roommates & Home",
+    "level": "Casual",
+    "setting": "An apartment elevator going up to the fourth floor while someone is hauling moving boxes",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Chloe", "role": "Long-time 4th-floor tenant", "voiceGender": "female" },
+      { "id": "B", "name": "Ben", "role": "New neighbor moving into 4B", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hold up, I've got the door! Let me hit four for you—looks like your hands are kinda full.",
+        "id": "Tunggu bentar, aku tahanin pintunya! Sini aku pencetin lantai empat—kelihatannya tanganmu penuh banget nih.",
+        "note": "'Hands are full' artinya lagi sibuk banget bawa barang di kedua tangan.",
+        "chunks": ["Hold up", "I've got the door", "hands are kinda full"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, you're a legend—thank you! Yeah, moving day is definitely kicking my butt.",
+        "id": "Wah, kamu penolong banget—makasih ya! Iya nih, hari pindahan bener-bener bikin remuk badan.",
+        "note": "'Kicking my butt' ungkapan kasual buat kerjaan atau aktivitas yang capeknya luar biasa.",
+        "chunks": ["you're a legend", "kicking my butt"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, are you moving into 4B? That place has been empty since last month!",
+        "id": "Eh, kamu pindah ke unit 4B ya? Unit itu udah kosong dari bulan lalu lho!",
+        "note": "Opening tanya unit bikin obrolan lift langsung punya titik temu yang akrab.",
+        "chunks": ["moving into", "since last month"]
+      },
+      {
+        "speaker": "B",
+        "en": "Guilty as charged! I'm Ben, by the way. Just hauled up what feels like fifty pounds of random cables.",
+        "id": "Ketahuan deh! Aku Ben, ngomong-ngomong. Baru aja ngangkut kotak yang rasanya beratnya dua puluh kilo kabel doang.",
+        "note": "'Guilty as charged!' jawaban bercanda yang artinya 'iya bener banget nih'.",
+        "chunks": ["Guilty as charged", "hauled up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Nice to meet you, Ben! I'm Chloe—I'm literally right across the hall in 4A.",
+        "id": "Salam kenal, Ben! Aku Chloe—apartemenku persis di seberang lorongmu, 4A.",
+        "note": "'Across the hall' persis di seberang pintu lorong yang sama.",
+        "chunks": ["across the hall"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh awesome! How's the floor been? Everyone pretty chill around here?",
+        "id": "Wah mantap! Lantai empat gimana suasananya? Tetangga di sini santai-santai semua kan?",
+        "note": "'Pretty chill' ramah, santai, nggak banyak drama.",
+        "chunks": ["pretty chill", "around here"]
+      },
+      {
+        "speaker": "A",
+        "en": "Super chill! Mostly quiet folks, plus Mrs. Alvarez in 4D bakes way too many cookies and shares them.",
+        "id": "Santai banget! Kebanyakan orangnya tenang, terus Ibu Alvarez di 4D suka bikin kue kebanyakan dan bagi-bagi ke tetangga.",
+        "note": "'Folks' sebutan hangat dan kasual untuk orang-orang atau tetangga.",
+        "chunks": ["quiet folks", "way too many"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, free cookies? Suddenly carrying a sofa up two flights earlier feels totally worth it.",
+        "id": "Bentar, kue gratis? Tiba-tiba capeknya gotong sofa naik dua lantai tadi langsung kerasa impas nih.",
+        "note": "'Feels totally worth it' rasanya capeknya terbayar lunas.",
+        "chunks": ["two flights", "totally worth it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right? Oh, quick heads-up though—the hot water takes like forty seconds to kick in around 8 AM.",
+        "id": "Kan? Eh, info cepet aja nih—air panasnya butuh sekitar empat puluh detik baru keluar kalau jam delapan pagi.",
+        "note": "'Quick heads-up' ngasih peringatan atau info awal yang berguna; 'kick in' mulai berfungsi/jalan.",
+        "chunks": ["quick heads-up", "kick in"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, good to know! I would've stood there shivering for a minute thinking it was broken.",
+        "id": "Wah, makasih infonya! Kalau nggak dikasih tahu, aku pasti udah berdiri menggigil mikir pemanasnya rusak.",
+        "note": "'Good to know' respon standar kalau dapet tips lokal yang berguna.",
+        "chunks": ["good to know", "stood there shivering"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, we've all been there. Anyway, here's our floor—need a hand with the rest of your stuff?",
+        "id": "Haha, semua penghuni baru pasti ngalamin itu. Ngomong-ngomong udah nyampe nih—perlu bantuan angkut sisa barangmu nggak?",
+        "note": "'We've all been there' kita semua pernah ngalamin hal yang sama; 'need a hand' butuh bantuan.",
+        "chunks": ["we've all been there", "need a hand"]
+      },
+      {
+        "speaker": "B",
+        "en": "I think I'm down to the last couple bags, actually! Just gotta find where I packed my kettle.",
+        "id": "Kayaknya tinggal dua tas terakhir aja kok! Tinggal nyari di mana aku naruh teko listriknya aja nih.",
+        "note": "'Down to the last...' tinggal sisa sedikit lagi.",
+        "chunks": ["down to the last", "Just gotta find"]
+      },
+      {
+        "speaker": "A",
+        "en": "Well, if it's buried at the bottom of a box, just knock on 4A anytime—I've always got coffee on.",
+        "id": "Ya udah, kalau masih ketimbun di dasar kardus, ketok aja pintu 4A kapan aja—di tempatku selalu ada kopi kok.",
+        "note": "Tawaran kopi yang hangat bikin tetangga baru langsung merasa diterima.",
+        "chunks": ["buried at the bottom", "always got coffee on"]
+      },
+      {
+        "speaker": "B",
+        "en": "Careful, I might actually take you up on that once I finish unpacking! Good meeting you, Chloe.",
+        "id": "Awas lho, nanti aku beneran nagih begitu beres bongkar kardus! Seneng ketemu kamu, Chloe.",
+        "note": "'Take you up on that' menerima tawaran ramah seseorang dengan serius.",
+        "chunks": ["take you up on that", "Good meeting you"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "kicking my butt",
+        "meaningId": "bikin capek banget / bikin kewalahan",
+        "textbookAlt": "exhausting me",
+        "tip": "Slang ramah buat kerjaan fisik, olahraga berat, atau deadline yang bikin tumbang."
+      },
+      {
+        "phrase": "Guilty as charged",
+        "meaningId": "iya, ketahuan deh / bener banget itu aku",
+        "textbookAlt": "yes, that is true",
+        "tip": "Dipakai sambil senyum pas orang lain nebak sesuatu tentang kamu dengan tepat."
+      },
+      {
+        "phrase": "quick heads-up",
+        "meaningId": "info cepet / peringatan awal",
+        "textbookAlt": "a brief warning or tip",
+        "tip": "Sangat berguna sebelum ngasih tahu kebiasaan unik rumah, aturan gedung, atau jadwal."
+      },
+      {
+        "phrase": "kick in",
+        "meaningId": "mulai jalan / bereaksi (alat, obat, kafein)",
+        "textbookAlt": "start working / take effect",
+        "tip": "Bisa dipakai untuk water heater, AC, kopi pagi, sampai obat sakit kepala."
+      },
+      {
+        "phrase": "we've all been there",
+        "meaningId": "kita semua pernah ngalamin hal itu kok",
+        "textbookAlt": "everyone has experienced that",
+        "tip": "Kalimat empati singkat supaya orang lain nggak merasa kikuk atau bodoh."
+      },
+      {
+        "phrase": "take you up on that",
+        "meaningId": "beneran nerima tawaranmu itu",
+        "textbookAlt": "accept your offer",
+        "tip": "Respon paling natural dan antusias saat ditawari kopi, bantuan, atau traktiran."
+      }
+    ],
+    "culturalNote": "Di gedung apartemen kota besar, orang sering kelihatan cuek di lift, tapi momen pindahan justru saat paling pas buat kenalan. Menahan pintu lift, kasih info kecil soal gedung ('quick heads-up'), dan nawarin bantuan ringan bikin suasana bertetangga langsung hangat tanpa terkesan kepo."
+  },
+  {
+    "id": "conv-18-5",
+    "title": "Hosting Friends Over for a Casual Game Night",
+    "subtitle": "Setting a fun, chaotic vibe as friends arrive with snacks and competitive energy",
+    "category": "Neighbors, Roommates & Home",
+    "level": "Expressive",
+    "setting": "A cozy living room on a Friday evening as guests arrive for board games",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Tessa", "role": "Game night host", "voiceGender": "female" },
+      { "id": "B", "name": "Jordan", "role": "Close friend and guest", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Jordan! Get in here—did you actually bring those spicy queso chips from the market?",
+        "id": "Jordan! Masuk gih—beneran nih kamu bawa keripik queso pedas dari pasar itu?",
+        "note": "'Get in here' sapaan heboh yang akrab banget buat sahabat pas baru sampai pintu.",
+        "chunks": ["Get in here", "spicy queso chips"]
+      },
+      {
+        "speaker": "B",
+        "en": "You know I wouldn't show up empty-handed! Wait, where should I drop these? Don't wanna wreck your coffee table.",
+        "id": "Tahu sendirilah aku nggak mungkin dateng tangan kosong! Eh, taruh mana nih? Nggak mau ngerusak meja ruang tamumu.",
+        "note": "'Show up empty-handed' datang bertamu tanpa bawa apa-apa (makanan/minuman).",
+        "chunks": ["show up empty-handed", "coffee table"]
+      },
+      {
+        "speaker": "A",
+        "en": "Just toss 'em on the kitchen island for now! And kick off your shoes wherever—make yourself at home.",
+        "id": "Taruh aja dulu di meja dapur situ! Terus lepas sepatu di mana aja bebas—anggap aja rumah sendiri.",
+        "note": "'Toss 'em' naruh barang dengan santai; 'make yourself at home' frasa klasik tuan rumah yang hangat.",
+        "chunks": ["toss 'em", "kick off your shoes", "make yourself at home"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, look at this setup! Wait—are we really playing Catan again after what went down last month?",
+        "id": "Wih, lihat nih persiapannya! Bentar—kita beneran main Catan lagi nih setelah kejadian heboh bulan lalu?",
+        "note": "'What went down' maksudnya drama atau kejadian seru yang terjadi sebelumnya.",
+        "chunks": ["look at this setup", "what went down"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, I apologized for that wheat monopoly! Besides, I picked up a super chaotic party game as a backup.",
+        "id": "Eh, aku kan udah minta maaf soal monopoli gandum waktu itu! Lagian aku juga beli game pesta yang super rusuh buat cadangan.",
+        "note": "'Picked up' di sini artinya mampir beli sesuatu; 'as a backup' sebagai cadangan.",
+        "chunks": ["picked up", "as a backup"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh thank God, friendships might actually survive tonight. Need help clearing off those pillows or grabbing coasters?",
+        "id": "Duh syukurlah, pertemanan kita mungkin selamat malem ini. Perlu dibantuin geser bantal atau ngambil tatakan gelas nggak?",
+        "note": "'Clearing off' mindahin barang biar area jadi lapang; 'coasters' tatakan gelas biar meja kayu nggak berbekas.",
+        "chunks": ["friendships might actually survive", "clearing off", "grabbing coasters"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yes please! Coasters are in the top drawer—otherwise Sam's gonna leave rings everywhere like last time.",
+        "id": "Mau banget! Tatakan gelasnya ada di laci paling atas—kalau nggak, si Sam pasti ninggalin bekas lingkaran air di mana-mana kayak kemarin.",
+        "note": "'Leave rings' ninggalin bekas noda bundar dari gelas dingin di atas meja.",
+        "chunks": ["top drawer", "leave rings everywhere"]
+      },
+      {
+        "speaker": "B",
+        "en": "Classic Sam. Speaking of, when are the others rolling in? I'm low-key starving.",
+        "id": "Sam banget tuh. Ngomong-ngomong, yang lain kapan nyusulnya? Aku udah mulai laper nih.",
+        "note": "'Classic [nama]' candaan buat kebiasaan khas seorang teman; 'rolling in' dateng satu per satu dengan santai.",
+        "chunks": ["Classic Sam", "rolling in", "low-key starving"]
+      },
+      {
+        "speaker": "A",
+        "en": "Nadia texted that they're five minutes out—they got held up grabbing bubble tea on Main Street.",
+        "id": "Nadia nge-chat katanya lima menit lagi nyampe—mereka agak ketahan bentar pas mampir beli boba di Main Street.",
+        "note": "'Five minutes out' tinggal lima menit lagi sampai; 'got held up' ketahan atau telat sebentar.",
+        "chunks": ["five minutes out", "got held up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fair, you can't rush a boba run. Should we go ahead and crack open the chips now?",
+        "id": "Wajar sih, beli boba nggak bisa diburu-buru. Kita buka aja nih keripiknya sekarang?",
+        "note": "'Crack open' ngebuka bungkus camilan atau kaleng minuman dengan antusias.",
+        "chunks": ["you can't rush", "crack open"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, hundred percent! Host privilege—we get first dibs on the good dip before everyone descends on it.",
+        "id": "Oh, seratus persen boleh! Hak istimewa tuan rumah—kita ambil jatah pertama saus celupnya sebelum diserbu semua orang.",
+        "note": "'First dibs' hak duluan milih atau nyicipin sebelum orang lain kebagian.",
+        "chunks": ["hundred percent", "first dibs", "descends on it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Now you're talking! Wait, are we doing any weird house rules tonight or sticking strictly to the manual?",
+        "id": "Nah itu baru bener! Eh, malem ini kita pakai aturan bikinan sendiri yang aneh-aneh atau ikut buku panduan banget?",
+        "note": "'Now you're talking!' ekspresi semangat saat ide lawan bicara cocok banget sama maumu.",
+        "chunks": ["Now you're talking", "house rules"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, house rules for sure—whoever loses round one is officially on snack refill duty.",
+        "id": "Oh, jelas pakai aturan rumah dong—siapa pun yang kalah di ronde pertama resmi kebagian tugas ngisi ulang camilan.",
+        "note": "'On ... duty' kena giliran atau tanggung jawab tugas tertentu.",
+        "chunks": ["for sure", "refill duty"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, high stakes! Hold on, I think that's the buzzer—let the chaos begin.",
+        "id": "Wih, taruhannya tinggi nih! Bentar, kayaknya itu bel pintu bunyi—mari kita mulai kekacauannya.",
+        "note": "'High stakes' taruhan atau konsekuensinya gede; 'let the chaos begin' kalimat seru pembuka acara rame-rame.",
+        "chunks": ["high stakes", "let the chaos begin"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "show up empty-handed",
+        "meaningId": "datang bertamu tanpa bawa apa-apa",
+        "textbookAlt": "arrive without bringing a gift or food",
+        "tip": "Biasanya dipakai buat bilang 'aku nggak mau dateng tangan kosong'."
+      },
+      {
+        "phrase": "what went down",
+        "meaningId": "kejadian seru atau drama yang terjadi",
+        "textbookAlt": "what happened",
+        "tip": "Kedengeran jauh lebih hidup saat nginget momen heboh bareng teman."
+      },
+      {
+        "phrase": "rolling in",
+        "meaningId": "berdatangan santai (satu per satu)",
+        "textbookAlt": "arriving gradually",
+        "tip": "Cocok untuk pesta rumah, nongkrong, atau orang masuk kantor pagi-pagi."
+      },
+      {
+        "phrase": "got held up",
+        "meaningId": "ketahan / ke-delay sebentar",
+        "textbookAlt": "was delayed",
+        "tip": "Bisa gara-gara macet, antre kopi, atau urusan kecil sebelum jalan."
+      },
+      {
+        "phrase": "crack open",
+        "meaningId": "ngebuka (minuman dingin / bungkus snack)",
+        "textbookAlt": "open up",
+        "tip": "Ngajak nyemil atau minum bareng terasa jauh lebih asyik pakai frasa ini."
+      },
+      {
+        "phrase": "first dibs",
+        "meaningId": "hak duluan ngambil atau milih",
+        "textbookAlt": "first choice / priority",
+        "tip": "Bisa bilang 'I call dibs on the couch!' buat nge-tag tempat duduk duluan."
+      },
+      {
+        "phrase": "Now you're talking",
+        "meaningId": "Nah, itu baru mantap / setuju banget!",
+        "textbookAlt": "that sounds like a great idea",
+        "tip": "Respon ekspresif pas seseorang nawarin makanan atau ide yang kamu suka banget."
+      }
+    ],
+    "culturalNote": "Di acara 'game night' bareng teman di negara Barat, tamu hampir selalu bawa snack atau minuman ringan ('never show up empty-handed'), walaupun tuan rumah bilang nggak perlu bawa apa-apa. Di sisi lain, aturan tidak tertulis soal lepas sepatu dan pakai 'coasters' (tatakan gelas) penting banget buat ditanyain atau diperhatiin biar nggak dianggap jorok."
+  },
+  {
+    "id": "conv-18-6",
+    "title": "Complaining About Package Delivery Going Missing",
+    "subtitle": "Venting to a neighbor after a delivery app claims a package was handed right to you",
+    "category": "Neighbors, Roommates & Home",
+    "level": "Expressive",
+    "setting": "The apartment building lobby next to the mailboxes at 6 PM",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Rachel", "role": "Resident in 3A", "voiceGender": "female" },
+      { "id": "B", "name": "Omar", "role": "Next-door neighbor in 3B", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Ugh, you have got to be kidding me. The tracking literally says 'handed directly to resident'!",
+        "id": "Duh, nggak masuk akal banget sih ini. Di pelacakan resinya tulisannya jelas 'diserahkan langsung ke penghuni'!",
+        "note": "'You have got to be kidding me' ekspresi kesal atau nggak percaya saat ada kejadian konyol.",
+        "chunks": ["you have got to be kidding me", "handed directly to resident"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh no, don't tell me another package vanished? What'd they say this time?",
+        "id": "Waduh, jangan bilang ada paket hilang lagi? Kali ini keterangannya gimana emang?",
+        "note": "'Vanished' lenyap begitu aja tanpa jejak.",
+        "chunks": ["don't tell me", "package vanished"]
+      },
+      {
+        "speaker": "A",
+        "en": "Look at this delivery photo—that's not even our hallway! Like, whose welcome mat is that?!",
+        "id": "Lihat nih foto bukti kirimnya—itu bahkan bukan lorong gedung kita! Keset pintu punya siapa coba itu?!",
+        "note": "Pakai 'Like,' di awal pertanyaan retoris bikin nada bicara makin ekspresif dan natural.",
+        "chunks": ["not even our hallway", "welcome mat"]
+      },
+      {
+        "speaker": "B",
+        "en": "Whoa, yeah, we definitely don't have checkered tile like that. Maybe they dropped it at building two next door?",
+        "id": "Wah iya, lantai kita jelas nggak pakai keramik kotak-kotak gitu. Jangan-jangan ditaruh di gedung dua sebelah?",
+        "note": "'Dropped it' naruh atau nganterin paket secara kilat.",
+        "chunks": ["checkered tile", "dropped it"]
+      },
+      {
+        "speaker": "A",
+        "en": "I swear this is the third time this month! And the worst part is I was home all afternoon waiting for it.",
+        "id": "Serius ini udah kejadian ketiga kalinya bulan ini! Dan yang paling ngeselin, aku di rumah seharian nungguin paket itu.",
+        "note": "'I swear' penguat emosi kalau sesuatu udah kelewatan atau sering banget kejadian.",
+        "chunks": ["I swear", "the worst part is"]
+      },
+      {
+        "speaker": "B",
+        "en": "Tell me about it—last Tuesday my coffee beans ended up sitting outside the laundry room for six hours.",
+        "id": "Jangan ditanya deh—Selasa kemarin biji kopiku malah nyasar nangkring di depan ruang cuci selama enam jam.",
+        "note": "'Ended up' berakhir di tempat atau kondisi yang nggak diduga.",
+        "chunks": ["ended up", "sitting outside"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, how did you even find them? Did someone bring them up?",
+        "id": "Bentar, kok kamu bisa nemu sih? Ada yang bawain ke atas gitu?",
+        "note": "Kalimat tanya singkat penuh rasa penasaran yang sering dipakai pas saling curhat.",
+        "chunks": ["how did you even", "bring them up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nope! I only spotted them because I tripped over the box going down to switch my laundry.",
+        "id": "Nggak! Aku baru lihat juga gara-gara kesandung kardusnya pas turun mau mindahin cucian.",
+        "note": "'Spotted them' nggak sengaja ngelihat; 'tripped over' kesandung sesuatu.",
+        "chunks": ["spotted them", "tripped over"]
+      },
+      {
+        "speaker": "A",
+        "en": "Unbelievable. Honestly, why do we even have an intercom if drivers just buzz once and bolt?",
+        "id": "Nggak habis pikir deh. Jujur, buat apa juga kita punya interkom kalau kurirnya cuma pencet sekali terus langsung kabur?",
+        "note": "'Bolt' kabur atau lari cepet-cepet sebelum ada yang nyaut.",
+        "chunks": ["Unbelievable", "buzz once and bolt"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right? They're out the door before you can even hit the unlock button. What was in the box, anything fragile?",
+        "id": "Kan? Mereka udah ngacir keluar sebelum kita sempet pencet tombol buka pintu. Emang isinya apa, barang pecah belah?",
+        "note": "'Out the door' udah keburu keluar duluan.",
+        "chunks": ["out the door", "anything fragile"]
+      },
+      {
+        "speaker": "A",
+        "en": "Birthday gift for my mom, actually—and it's supposed to be a surprise tomorrow!",
+        "id": "Kado ulang tahun buat ibuku sebenernya—dan harusnya jadi kejutan besok!",
+        "note": "'Supposed to be' seharusnya atau rencananya begitu.",
+        "chunks": ["supposed to be"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oof, okay, we gotta track this down. Tell you what—let's check the lobby of building two together real quick.",
+        "id": "Aduh, oke, harus kita lacak nih. Gini aja deh—yuk kita cek lobi gedung dua bareng sebentar aja.",
+        "note": "'Track this down' nyari sampai ketemu; 'Tell you what' ngasih usul spontan yang solutif.",
+        "chunks": ["track this down", "Tell you what", "real quick"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, you'd come with me? That's seriously so nice of you, Omar!",
+        "id": "Eh, kamu mau nemenin aku? Baik banget sih kamu, Omar!",
+        "note": "Respon kaget sekaligus terharu saat tetangga nawarin bantuan ekstra.",
+        "chunks": ["so nice of you"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, gotta look out for each other against rogue delivery drivers! Plus I want an excuse to walk off this giant burrito.",
+        "id": "Eh, kita emang harus saling jaga dari kurir nyasar lah! Lagian aku juga butuh alasan jalan kaki buat nurunin burrito gede tadi.",
+        "note": "'Look out for each other' saling jaga dan bantu; 'walk off' jalan kaki biar nggak begah habis makan.",
+        "chunks": ["look out for each other", "walk off"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, fair! Fingers crossed it's just chilling by their mailboxes before I have to fight customer service.",
+        "id": "Haha, bener juga! Semoga aja paketnya cuma lagi santai nunggu di dekat kotak surat sana sebelum aku harus berantem sama CS.",
+        "note": "'Chilling' di sini dipakai bercanda buat benda mati yang nongkrong di tempat salah.",
+        "chunks": ["Fingers crossed", "fight customer service"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "you have got to be kidding me",
+        "meaningId": "beneran nih? / bercanda kali ya (kesal/kaget)",
+        "textbookAlt": "this is unbelievable / I am frustrated",
+        "tip": "Ekspresi super umum saat ada hal menyebalkan atau nggak masuk akal."
+      },
+      {
+        "phrase": "ended up",
+        "meaningId": "ujung-ujungnya malah / berakhir di",
+        "textbookAlt": "ultimately arrived at",
+        "tip": "Sering banget dipakai buat cerita hal tak terduga atau paket nyasar."
+      },
+      {
+        "phrase": "buzz once and bolt",
+        "meaningId": "pencet bel sekali terus langsung ngacir",
+        "textbookAlt": "ring the bell and leave immediately",
+        "tip": "'Bolt' artinya pergi atau kabur dengan sangat cepat."
+      },
+      {
+        "phrase": "track this down",
+        "meaningId": "nyari / melacak sampai ketemu",
+        "textbookAlt": "locate / search for",
+        "tip": "Cocok buat paket hilang, dokumen nyasar, atau nyari lagu yang lupa judulnya."
+      },
+      {
+        "phrase": "Tell you what",
+        "meaningId": "gini aja deh / gimana kalau begini",
+        "textbookAlt": "I have a suggestion",
+        "tip": "Pembuka alami sebelum nawarin solusi atau ide spontan."
+      },
+      {
+        "phrase": "look out for each other",
+        "meaningId": "saling jaga dan bantu satu sama lain",
+        "textbookAlt": "support and protect each other",
+        "tip": "Kalimat hangat buat solidaritas sesama tetangga, teman, atau rekan kerja."
+      }
+    ],
+    "culturalNote": "Di apartemen perkotaan di AS atau Inggris, masalah paket nyasar atau 'porch piracy' (pencurian paket) sering jadi topik curhat paling gampang antar tetangga. Tetangga yang akrab biasanya saling nitip paket atau ngecek gedung sebelah barengan sebelum mengajukan komplain 'missing item' ke kurir atau toko online."
+  }
+]

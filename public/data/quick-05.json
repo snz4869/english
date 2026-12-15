@@ -1,0 +1,655 @@
+[
+  {
+    "id": "quick-05-01",
+    "category": "Work & Office Small Talk",
+    "situation": "Bumping into a coworker near the elevator on Monday morning",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Surviving Monday so far?", "id": "Hei! Masih kuat menghadapi hari Senin sejauh ini?" },
+      { "speaker": "B", "en": "Barely, honestly. I'm running purely on iced coffee right now.", "id": "Nyaris nggak kuat jujur. Ini jalan cuma modal es kopi doang." },
+      { "speaker": "A", "en": "Haha, same here. Hang in there!", "id": "Haha, sama banget. Semangat ya!" }
+    ],
+    "keyPhrase": "running purely on [X]",
+    "keyMeaningId": "bertahan/beraktivitas cuma bermodalkan [X]"
+  },
+  {
+    "id": "quick-05-02",
+    "category": "Work & Office Small Talk",
+    "situation": "Waiting for others to join a Zoom call",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey Sarah! Looks like it's just us two for a sec.", "id": "Hei Sarah! Kayaknya baru kita berdua nih sebentar." },
+      { "speaker": "B", "en": "Yeah, people are probably still grabbing coffee. How was your weekend?", "id": "Iya, orang-orang mungkin masih pada bikin kopi. Gimana akhir pekanmu?" },
+      { "speaker": "A", "en": "Super chill—mostly just caught up on sleep, honestly.", "id": "Santai banget—kebanyakan cuma bayar utang tidur aja sih jujur." },
+      { "speaker": "B", "en": "Oh, that sounds amazing. Totally jealous.", "id": "Wah, kedengarannya mantap banget. Bikin iri deh." }
+    ],
+    "keyPhrase": "catch up on sleep",
+    "keyMeaningId": "bayar utang tidur / tidur lebih banyak buat ganti waktu kurang tidur"
+  },
+  {
+    "id": "quick-05-03",
+    "category": "Work & Office Small Talk",
+    "situation": "Audio check at the start of an online meeting",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, can you guys hear me okay? My mic's been acting up.", "id": "Hei, suara gue kedengaran jelas nggak? Mik gue lagi agak error nih." },
+      { "speaker": "B", "en": "Yep, you're coming through loud and clear!", "id": "Iya, suaramu masuk jelas dan kencang kok!" },
+      { "speaker": "A", "en": "Awesome, thanks. Didn't wanna talk to myself for five minutes again.", "id": "Mantap, makasih ya. Nggak mau lagi deh ngomong sendiri lima menit kayak kemarin." }
+    ],
+    "keyPhrase": "coming through loud and clear",
+    "keyMeaningId": "suaranya terdengar sangat jelas (di telepon/meeting online)"
+  },
+  {
+    "id": "quick-05-04",
+    "category": "Work & Office Small Talk",
+    "situation": "Checking if someone saw a Slack message before a meeting",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Quick thing—did you get a chance to peek at that deck I dropped in Slack?", "id": "Bentar—udah sempat ngintip deck yang aku kirim di Slack belum?" },
+      { "speaker": "B", "en": "Oh shoot, I skimmed it earlier, yeah! Looked super clean.", "id": "Oh iya, tadi udah kubaca sekilas! Kelihatan rapi banget kok." },
+      { "speaker": "A", "en": "Cool, just wanted to make sure the numbers on slide four made sense.", "id": "Oke deh, cuma mau mastiin angka di slide empat masuk akal aja." }
+    ],
+    "keyPhrase": "get a chance to peek at [X]",
+    "keyMeaningId": "sempat lihat sekilas / ngecek [X]"
+  },
+  {
+    "id": "quick-05-05",
+    "category": "Work & Office Small Talk",
+    "situation": "Friday afternoon energy in the office kitchen",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Tell me I'm not the only one already mentally checked out for the weekend.", "id": "Bilang dong bukan cuma gue yang pikirannya udah kabur ke weekend." },
+      { "speaker": "B", "en": "Oh, my brain logged off around noon, to be honest.", "id": "Wah, otak gue udah log off dari jam dua belas siang tadi sih jujur." },
+      { "speaker": "A", "en": "Haha, fair. Just gotta push through this last report and we're free.", "id": "Haha, wajar lah. Tinggal beresin satu laporan terakhir ini terus kita bebas." }
+    ],
+    "keyPhrase": "mentally checked out",
+    "keyMeaningId": "pikiran udah nggak fokus kerja / udah pengen libur"
+  },
+  {
+    "id": "quick-05-06",
+    "category": "Work & Office Small Talk",
+    "situation": "Giving a quick status update at someone's desk",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, got a sec? Just wanted to loop you in on the client feedback.", "id": "Hei, ada waktu bentar? Cuma mau ngabarin soal feedback klien nih." },
+      { "speaker": "B", "en": "Sure, hit me. Good news or bad news?", "id": "Boleh, cerita aja. Kabar baik apa kabar buruk nih?" },
+      { "speaker": "A", "en": "Mostly good! They loved the layout, just want two tiny tweaks by Thursday.", "id": "Kebanyakan baik sih! Mereka suka layout-nya, cuma minta dua revisi kecil sebelum Kamis." }
+    ],
+    "keyPhrase": "loop [someone] in on [X]",
+    "keyMeaningId": "ngabarin / ngelibatin [seseorang] soal perkembangan [X]"
+  },
+  {
+    "id": "quick-05-07",
+    "category": "Work & Office Small Talk",
+    "situation": "Realizing someone is talking on mute during a call",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Uh, Mike? Hate to cut you off, but you're on mute.", "id": "Eh, Mike? Sorry motong nih, tapi mik kamu masih ke-mute." },
+      { "speaker": "B", "en": "Oh! Classic. Can you hear me now? I swear I clicked it.", "id": "Eh! Klasik banget. Sekarang kedengaran nggak? Perasaan tadi udah kupencet deh." },
+      { "speaker": "A", "en": "Yep, gotcha now! Go ahead.", "id": "Sip, sekarang udah masuk! Lanjut aja." }
+    ],
+    "keyPhrase": "hate to cut you off",
+    "keyMeaningId": "maaf menyela / motong omongan"
+  },
+  {
+    "id": "quick-05-08",
+    "category": "Work & Office Small Talk",
+    "situation": "Talking about back-to-back meetings",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "You look wiped. Rough morning?", "id": "Kelihatan capek banget. Pagi yang berat ya?" },
+      { "speaker": "B", "en": "Ugh, don't even get me started. I've been in back-to-back calls since nine.", "id": "Duh, jangan ditanya deh. Dari jam sembilan meeting nyambung terus nggak putus-putus." },
+      { "speaker": "A", "en": "Oof, brutal. Make sure you actually step away for lunch!", "id": "Waduh, parah banget. Pastikan nanti beneran istirahat makan siang ya!" },
+      { "speaker": "B", "en": "Definitely. Nobody's getting me on Zoom between one and two.", "id": "Pasti. Nggak bakal ada yang bisa narik gue ke Zoom antara jam satu sampai jam dua." }
+    ],
+    "keyPhrase": "back-to-back calls",
+    "keyMeaningId": "meeting/telepon berturut-turut tanpa jeda"
+  },
+  {
+    "id": "quick-05-09",
+    "category": "Work & Office Small Talk",
+    "situation": "Sending a quick Slack check-in after a busy morning",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey! Just checking in—how's the bug fix coming along?", "id": "Hei! Cuma mau ngecek aja—perbaikan bug-nya udah sampai mana nih?" },
+      { "speaker": "B", "en": "Almost there! Tracked down the weird edge case, just testing it now.", "id": "Dikit lagi beres! Udah nemu masalah anehnya, tinggal dites sekarang." },
+      { "speaker": "A", "en": "Nice, no rush! Ping me whenever it's ready for review.", "id": "Mantap, santai aja! Kabarin kapan pun udah siap buat direview ya." }
+    ],
+    "keyPhrase": "how's [X] coming along?",
+    "keyMeaningId": "gimana progresnya [X] sejauh ini?"
+  },
+  {
+    "id": "quick-05-10",
+    "category": "Work & Office Small Talk",
+    "situation": "Walking into the conference room right before a meeting starts",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, did we start yet or are we still waiting on Dan?", "id": "Hei, udah mulai belum atau masih nungguin Dan nih?" },
+      { "speaker": "B", "en": "Still waiting on Dan. He texted saying he's stuck in traffic.", "id": "Masih nunggu Dan. Dia chat katanya lagi kejebak macet." },
+      { "speaker": "A", "en": "Gotcha. Plenty of time to grab some water then.", "id": "Oh oke. Masih sempat ambil minum dulu kalau gitu." }
+    ],
+    "keyPhrase": "waiting on [someone]",
+    "keyMeaningId": "masih nungguin [seseorang]"
+  },
+  {
+    "id": "quick-05-11",
+    "category": "Work & Office Small Talk",
+    "situation": "Sharing screens on a video call",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Alright, lemme share my screen real quick... Can you see the spreadsheet?", "id": "Oke, bentar aku share screen dulu... Spreadsheet-nya udah kelihatan belum?" },
+      { "speaker": "B", "en": "It's loading—oh yep, there it is. Could you zoom in a tiny bit?", "id": "Masih loading—oh sip, udah muncul. Bisa di-zoom dikit nggak?" },
+      { "speaker": "A", "en": "Oh yeah, totally. How's that?", "id": "Oh iya, siap. Segitu gimana?" },
+      { "speaker": "B", "en": "Perfect, much easier to read.", "id": "Pas banget, jauh lebih enak dibaca." }
+    ],
+    "keyPhrase": "real quick",
+    "keyMeaningId": "sebentar aja / cepat-cepat"
+  },
+  {
+    "id": "quick-05-12",
+    "category": "Work & Office Small Talk",
+    "situation": "Friday morning weekend plans chat",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Happy Friday! Got anything fun lined up for the weekend?", "id": "Selamat hari Jumat! Ada rencana seru nggak buat akhir pekan?" },
+      { "speaker": "B", "en": "Nothing crazy—just trying out that new ramen spot downtown with some friends.", "id": "Nggak yang heboh sih—cuma mau nyobain tempat ramen baru di pusat kota bareng teman-teman." },
+      { "speaker": "A", "en": "Ooh, I heard the broth there is unreal. Let me know if it's worth the hype!", "id": "Wah, katanya kuah ramen di sana enak banget. Kabarin ya beneran seenak itu apa nggak!" }
+    ],
+    "keyPhrase": "lined up",
+    "keyMeaningId": "udah direncanain / dijadwalin"
+  },
+  {
+    "id": "quick-05-13",
+    "category": "Work & Office Small Talk",
+    "situation": "Running a couple minutes late to a meeting",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Sorry I'm jumping in a couple minutes late—my last call ran over.", "id": "Maaf baru masuk telat beberapa menit—teleponku sebelumnya molor." },
+      { "speaker": "B", "en": "No worries at all! We were literally just doing quick intros.", "id": "Nggak masalah sama sekali! Kita juga beneran baru perkenalan singkat doang kok." },
+      { "speaker": "A", "en": "Phew, glad I didn't miss the good stuff.", "id": "Syukurlah, untung nggak ketinggalan bagian pentingnya." }
+    ],
+    "keyPhrase": "ran over",
+    "keyMeaningId": "molor / lewat dari jadwal yang ditentukan"
+  },
+  {
+    "id": "quick-05-14",
+    "category": "Work & Office Small Talk",
+    "situation": "Reacting to a surprise rainstorm while looking out the office window",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, did you see how hard it just started pouring out there?", "id": "Wih, lihat nggak di luar tiba-tiba hujan deras banget?" },
+      { "speaker": "B", "en": "Wait, seriously? I didn't even bring an umbrella today.", "id": "Eh, serius? Aku bahkan nggak bawa payung hari ini." },
+      { "speaker": "A", "en": "Yeah, same. Looks like we're ordering lunch in instead of walking.", "id": "Iya, sama nih. Kayaknya kita pesan makan siang online aja daripada jalan keluar." }
+    ],
+    "keyPhrase": "start pouring",
+    "keyMeaningId": "mulai turun hujan deras banget"
+  },
+  {
+    "id": "quick-05-15",
+    "category": "Work & Office Small Talk",
+    "situation": "Giving a quick standup update when nothing much changed",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Alright, Maya, how's things on your end today?", "id": "Oke, Maya, gimana progres di sisi kamu hari ini?" },
+      { "speaker": "B", "en": "Pretty steady—still wrapping up the QA notes from yesterday, no blockers.", "id": "Lumayan lancar—masih nyelesain catatan QA dari kemarin, nggak ada kendala sih." },
+      { "speaker": "A", "en": "Awesome. Shout if anything comes up before the release.", "id": "Mantap. Kabarin aja kalau ada apa-apa sebelum rilis." }
+    ],
+    "keyPhrase": "on your end",
+    "keyMeaningId": "di bagian/pihak kamu"
+  },
+  {
+    "id": "quick-05-16",
+    "category": "Work & Office Small Talk",
+    "situation": "Noticing a pet or background noise on a work-from-home call",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait—was that a cat tail I just saw walk across your keyboard?", "id": "Bentar—tadi itu ekor kucing yang barusan lewat di depan keyboard kamu ya?" },
+      { "speaker": "B", "en": "Haha, busted. He thinks every Zoom call is personally for him.", "id": "Haha, ketahuan deh. Dia kira setiap Zoom call itu khusus buat dia." },
+      { "speaker": "A", "en": "Honestly, best coworker you could ask for.", "id": "Jujur, itu rekan kerja terbaik yang bisa diharapkan sih." }
+    ],
+    "keyPhrase": "busted",
+    "keyMeaningId": "ketahuan / kepergok"
+  },
+  {
+    "id": "quick-05-17",
+    "category": "Work & Office Small Talk",
+    "situation": "Checking in on Slack about a delayed email reply",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, super sorry to bug you—did finance ever get back to you about the invoice?", "id": "Hei, maaf banget ganggu—orang finance udah bales soal invoice belum ya?" },
+      { "speaker": "B", "en": "Not yet, radio silence so far. I'll nudge them again right after lunch.", "id": "Belum tuh, masih sepi aja sejauh ini. Nanti habis makan siang aku colek lagi deh." },
+      { "speaker": "A", "en": "Appreciate it! Let me know if you need me to cc the manager.", "id": "Makasih banyak ya! Kabarin aja kalau perlu aku cc manajernya." }
+    ],
+    "keyPhrase": "radio silence",
+    "keyMeaningId": "nggak ada kabar sama sekali / sepi balasan"
+  },
+  {
+    "id": "quick-05-18",
+    "category": "Work & Office Small Talk",
+    "situation": "Monday banter about how fast the weekend went by",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I swear weekends are getting shorter. Did we even have a Sunday?", "id": "Sumpah deh weekend tuh makin cepet aja. Kemarin emang ada hari Minggu ya?" },
+      { "speaker": "B", "en": "Right?! I blinked on Friday night and boom, Monday morning alarm.", "id": "Bener kan?! Rasanya baru kedip Jumat malam, eh tau-tau alarm Senin pagi udah bunyi." },
+      { "speaker": "A", "en": "We seriously need three-day weekends to be a thing.", "id": "Kita beneran butuh aturan libur tiga hari seminggu nih." }
+    ],
+    "keyPhrase": "to be a thing",
+    "keyMeaningId": "jadi hal yang beneran ada/berlaku secara umum"
+  },
+  {
+    "id": "quick-05-19",
+    "category": "Work & Office Small Talk",
+    "situation": "Wrapping up a meeting slightly early",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Looks like we actually covered everything on the agenda!", "id": "Kayaknya kita beneran udah bahas semua yang ada di agenda nih!" },
+      { "speaker": "B", "en": "Wait, really? Giving people fifteen minutes back is the best feeling.", "id": "Eh, seriusan? Ngasih sisa waktu lima belas menit balik ke orang tuh rasanya paling enak." },
+      { "speaker": "A", "en": "Go grab a coffee or stretch your legs. Talk soon, everyone!", "id": "Silakan bikin kopi atau renggangin badan dulu. Sampai ketemu lagi semuanya!" }
+    ],
+    "keyPhrase": "give [time] back",
+    "keyMeaningId": "selesai meeting lebih cepat biar sisa waktunya bisa dipakai peserta"
+  },
+  {
+    "id": "quick-05-20",
+    "category": "Work & Office Small Talk",
+    "situation": "Asking a teammate for a quick sanity check on an email",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, can I borrow your eyes for two seconds? Does this email sound too blunt?", "id": "Hei, boleh minta tolong lihat bentar nggak? Email ini kedengaran terlalu ketus nggak sih?" },
+      { "speaker": "B", "en": "Hmm... maybe soften that first line a little, otherwise it's totally fine.", "id": "Hmm... mungkin kalimat pertamanya agak dihalusin dikit aja, sisanya aman banget kok." },
+      { "speaker": "A", "en": "Good call, I'll tweak that before hitting send. Thanks!", "id": "Saran bagus, aku ubah dikit dulu sebelum kirim. Makasih ya!" }
+    ],
+    "keyPhrase": "borrow your eyes",
+    "keyMeaningId": "minta tolong lihat/baca bentar buat ngecek"
+  },
+  {
+    "id": "quick-05-21",
+    "category": "Work & Office Small Talk",
+    "situation": "Complaining playfully about office air conditioning",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Is it just me, or is it literally freezing in here today?", "id": "Perasaan aku aja atau di sini beneran dingin banget sih hari ini?" },
+      { "speaker": "B", "en": "No, it's an icebox! I'm wearing two sweaters and still shivering.", "id": "Nggak, emang kayak kulkas! Aku udah pakai dua sweater masih aja menggigil." },
+      { "speaker": "A", "en": "Okay, glad I'm not losing my mind. Let's see if facilities can bump it up.", "id": "Oke, syukur bukan aku doang yang ngerasa. Coba tanya bagian fasilitas bisa dinaikin suhunya nggak." }
+    ],
+    "keyPhrase": "is it just me, or...",
+    "keyMeaningId": "perasaan aku aja, atau emang..."
+  },
+  {
+    "id": "quick-05-22",
+    "category": "Work & Office Small Talk",
+    "situation": "Checking someone's bandwidth before assigning a small task",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, how's your plate looking today? Got room for one quick edit?", "id": "Hei, kerjaan kamu hari ini lagi penuh nggak? Masih sempat ngerjain satu revisi cepat?" },
+      { "speaker": "B", "en": "Pretty packed until three, honestly, but I can knock it out right after.", "id": "Lumayan padat sampai jam tiga sih jujur, tapi habis itu bisa langsung aku beresin." },
+      { "speaker": "A", "en": "Works for me! I'll drop the details in your DMs.", "id": "Aman banget! Aku kirim detailnya ke chat kamu ya." }
+    ],
+    "keyPhrase": "how's your plate looking?",
+    "keyMeaningId": "gimana beban kerjaanmu / lagi sibuk banget nggak?"
+  },
+  {
+    "id": "quick-05-23",
+    "category": "Work & Office Small Talk",
+    "situation": "Wednesday afternoon slump conversation",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Why does three o'clock on a Wednesday feel like the longest hour of the week?", "id": "Kenapa jam tiga sore di hari Rabu tuh berasa kayak satu jam paling lama dalam seminggu ya?" },
+      { "speaker": "B", "en": "Right? Too late for coffee, too early to pack up.", "id": "Kan? Mau ngopi udah kesorean, mau beres-beres pulang masih kepagian." },
+      { "speaker": "A", "en": "Ugh, tell me about it. Might just grab some green tea and power through.", "id": "Duh, bener banget. Kayaknya bikin teh hijau aja deh biar kuat lanjut kerja." }
+    ],
+    "keyPhrase": "power through",
+    "keyMeaningId": "tetap gas / memaksakan diri lanjut sampai beres walau capek"
+  },
+  {
+    "id": "quick-05-24",
+    "category": "Work & Office Small Talk",
+    "situation": "Confirming a deadline on Slack without sounding pushy",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Heya! Just circling back on the Q3 copy—still aiming for end of day?", "id": "Halo! Cuma follow up soal teks Q3—masih target selesai sore ini kan?" },
+      { "speaker": "B", "en": "Yep, on track! Doing one last proofread right now, should be in your inbox by five.", "id": "Iya, sesuai jadwal kok! Lagi baca ulang terakhir sekarang, jam lima harusnya udah masuk emailmu." },
+      { "speaker": "A", "en": "Sweet, thank you so much!", "id": "Sip, makasih banyak ya!" }
+    ],
+    "keyPhrase": "circling back on [X]",
+    "keyMeaningId": "follow up / nanyain lagi soal [X]"
+  },
+  {
+    "id": "quick-05-25",
+    "category": "Work & Office Small Talk",
+    "situation": "Noticing someone got a new haircut on video call",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait a sec, did you cut your hair? It looks awesome!", "id": "Eh bentar, kamu potong rambut ya? Keren banget hasilnya!" },
+      { "speaker": "B", "en": "Oh, thanks! Yeah, finally chopped it off over the weekend.", "id": "Oh, makasih! Iya, akhirnya kupotong juga pas weekend kemarin." },
+      { "speaker": "A", "en": "Super fresh! Great look for the big pitch today.", "id": "Kelihatan seger banget! Pas banget buat presentasi besar hari ini." }
+    ],
+    "keyPhrase": "chop it off",
+    "keyMeaningId": "potong rambut lumayan pendek"
+  },
+  {
+    "id": "quick-05-26",
+    "category": "Work & Office Small Talk",
+    "situation": "Quick heads-up about stepping away from Slack",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey team, I'm stepping away for a quick dentist appointment—back around two.", "id": "Hei tim, aku izin keluar bentar ke dokter gigi—balik sekitar jam dua ya." },
+      { "speaker": "B", "en": "Sounds good, thanks for the heads-up! We've got the inbox covered.", "id": "Siap, makasih infonya! Urusan email masuk kita yang pegang dulu." },
+      { "speaker": "A", "en": "You guys are the best, appreciate it!", "id": "Kalian emang paling top, makasih banyak!" }
+    ],
+    "keyPhrase": "thanks for the heads-up",
+    "keyMeaningId": "makasih udah ngasih tahu sebelumnya"
+  },
+  {
+    "id": "quick-05-27",
+    "category": "Work & Office Small Talk",
+    "situation": "Technical hiccup with Wi-Fi during a hybrid meeting",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry, you froze for like ten seconds there—mind repeating that last part?", "id": "Hei, maaf, tadi kamu nge-freeze sekitar sepuluh detik—boleh ulang bagian terakhir nggak?" },
+      { "speaker": "B", "en": "Ugh, my Wi-Fi's been so flaky all morning. I just said we're pushing launch to Tuesday.", "id": "Duh, Wi-Fi-ku lagi nggak stabil banget dari pagi. Tadi cuma bilang peluncurannya digeser ke Selasa." },
+      { "speaker": "A", "en": "Got it, Tuesday works. Fingers crossed your connection behaves!", "id": "Oke, Selasa aman kok. Semoga koneksinya nggak rewel lagi ya!" }
+    ],
+    "keyPhrase": "flaky",
+    "keyMeaningId": "nggak stabil / putus-putus / nggak bisa diandalkan"
+  },
+  {
+    "id": "quick-05-28",
+    "category": "Work & Office Small Talk",
+    "situation": "Offering coffee to a colleague while walking to the breakroom",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Doing a coffee run to the kitchen—want me to grab you anything?", "id": "Mau ke dapur bikin kopi nih—mau nitip sekalian nggak?" },
+      { "speaker": "B", "en": "Oh, you're a lifesaver. Just a black coffee if there's any left in the pot.", "id": "Wah, penyelamat banget. Kopi hitam aja kalau masih ada sisa di tekonya." },
+      { "speaker": "A", "en": "You got it. Be right back with the fuel!", "id": "Siap. Tunggu bentar ya, aku bawain amunisinya!" }
+    ],
+    "keyPhrase": "you're a lifesaver",
+    "keyMeaningId": "kamu penyelamat banget"
+  },
+  {
+    "id": "quick-05-29",
+    "category": "Work & Office Small Talk",
+    "situation": "Realizing a meeting could have been an email",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, was that seriously the whole meeting? Ten minutes?", "id": "Bentar, seriusan tadi meeting-nya segitu doang? Sepuluh menit?" },
+      { "speaker": "B", "en": "Yep. Pretty sure that whole thing could've been a three-line Slack message.", "id": "Iya. Kayaknya semua itu cukup pakai tiga baris chat Slack aja deh." },
+      { "speaker": "A", "en": "Haha, I'm not complaining—more time to actually get work done.", "id": "Haha, tapi nggak komplain sih—jadi punya waktu lebih buat beneran kerja." }
+    ],
+    "keyPhrase": "could've been [an email/Slack]",
+    "keyMeaningId": "harusnya cukup lewat [email/Slack] aja nggak perlu meeting"
+  },
+  {
+    "id": "quick-05-30",
+    "category": "Work & Office Small Talk",
+    "situation": "Catching up with a coworker returning from vacation",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Welcome back! How was Bali? Don't tell me you missed spreadsheets.", "id": "Selamat datang kembali! Gimana Bali? Jangan bilang kamu kangen sama spreadsheet." },
+      { "speaker": "B", "en": "Haha, zero chance. It was amazing, though my inbox looks terrifying right now.", "id": "Haha, mustahil lah. Seru banget sih, walaupun inbox emailku sekarang kelihatan serem." },
+      { "speaker": "A", "en": "Take it slow today! Nothing broke while you were gone, promise.", "id": "Santai aja hari ini! Nggak ada yang berantakan kok selama kamu cuti, janji." }
+    ],
+    "keyPhrase": "zero chance",
+    "keyMeaningId": "nggak mungkin sama sekali"
+  },
+  {
+    "id": "quick-05-31",
+    "category": "Work & Office Small Talk",
+    "situation": "Asking if someone wants to jump on a quick huddle instead of typing",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "This is getting way too long to type out—wanna hop on a quick huddle?", "id": "Ini kepanjangan banget kalau diketik—mau call singkat bentar nggak?" },
+      { "speaker": "B", "en": "Yeah, totally easier. Give me one sec to plug my headphones in.", "id": "Iya, jauh lebih gampang tuh. Tunggu bentar ya, aku colok headset dulu." },
+      { "speaker": "A", "en": "Cool, I'll ring you in a minute.", "id": "Sip, semenit lagi aku telepon." }
+    ],
+    "keyPhrase": "hop on a quick huddle",
+    "keyMeaningId": "gabung telepon/call singkat bentar (misalnya di Slack)"
+  },
+  {
+    "id": "quick-05-32",
+    "category": "Work & Office Small Talk",
+    "situation": "Friday evening sign-off on team chat",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Alright folks, I'm calling it a week! Have an awesome weekend.", "id": "Oke teman-teman, aku udahan dulu buat minggu ini! Selamat menikmati akhir pekan ya." },
+      { "speaker": "B", "en": "Have a good one, Leo! Get some rest.", "id": "Selamat berakhir pekan juga, Leo! Istirahat yang cukup ya." },
+      { "speaker": "A", "en": "Will do! Catch you all on Monday.", "id": "Siap! Ketemu lagi hari Senin semuanya." }
+    ],
+    "keyPhrase": "calling it a week",
+    "keyMeaningId": "mengakhiri kerjaan untuk minggu ini / pulang weekend"
+  },
+  {
+    "id": "quick-05-33",
+    "category": "Work & Office Small Talk",
+    "situation": "Pre-meeting small talk about how busy the week has been",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, how's your week treating you so far?", "id": "Hei, gimana minggu ini sejauh ini, aman?" },
+      { "speaker": "B", "en": "Honestly, it's been nonstop since Tuesday, but finally seeing the light at the end of the tunnel.", "id": "Jujur dari Selasa nggak berhenti-berhenti kerjaan, tapi akhirnya mulai kelihatan titik terangnya nih." },
+      { "speaker": "A", "en": "Good to hear! Almost at the finish line.", "id": "Syukurlah kalau gitu! Dikit lagi sampai garis finis." }
+    ],
+    "keyPhrase": "light at the end of the tunnel",
+    "keyMeaningId": "titik terang / tanda kerjaan berat udah mau selesai"
+  },
+  {
+    "id": "quick-05-34",
+    "category": "Work & Office Small Talk",
+    "situation": "Double-checking which meeting link everyone is using",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, are we using the regular standup link or the one Tom sent earlier?", "id": "Bentar, kita pakai link standup biasa atau yang dikirim Tom tadi ya?" },
+      { "speaker": "B", "en": "Use Tom's—everyone's already piling in over there.", "id": "Pakai yang dari Tom aja—anak-anak udah pada ngumpul di sana." },
+      { "speaker": "A", "en": "Oh good thing I asked! Switching over now.", "id": "Wah untung nanya! Aku pindah ke sana sekarang deh." }
+    ],
+    "keyPhrase": "piling in",
+    "keyMeaningId": "berdatangan / ngumpul bareng-bareng ke satu tempat/room"
+  },
+  {
+    "id": "quick-05-35",
+    "category": "Work & Office Small Talk",
+    "situation": "Quick update on waiting for client approval",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Any movement on the vendor contract yet?", "id": "Udah ada perkembangan soal kontrak vendor belum?" },
+      { "speaker": "B", "en": "Ball's in their court now—we sent the final draft over this morning.", "id": "Sekarang giliran mereka sih—draf finalnya udah kita kirim pagi tadi." },
+      { "speaker": "A", "en": "Nice, fingers crossed they sign off before Friday.", "id": "Mantap, semoga aja mereka ACC sebelum Jumat." }
+    ],
+    "keyPhrase": "the ball's in their court",
+    "keyMeaningId": "sekarang giliran mereka yang bertindak/mutusin"
+  },
+  {
+    "id": "quick-05-36",
+    "category": "Work & Office Small Talk",
+    "situation": "Apologizing for an accidental message in the wrong Slack channel",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Whoops, wrong channel! Please ignore that lunch order, haha.", "id": "Ups, salah channel! Tolong abaikan pesanan makan siang barusan ya, haha." },
+      { "speaker": "B", "en": "Too late, now we all want Thai iced tea too.", "id": "Telat, sekarang kita semua jadi pengen Thai tea juga nih." },
+      { "speaker": "A", "en": "Haha, my bad! Putting a group order link in #random right now.", "id": "Haha, salahku deh! Aku taruh link pesan barengnya di #random sekarang ya." }
+    ],
+    "keyPhrase": "my bad",
+    "keyMeaningId": "maaf salahku / keliru nih"
+  },
+  {
+    "id": "quick-05-37",
+    "category": "Work & Office Small Talk",
+    "situation": "Checking in on a new hire during their first week",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! How's week one going? Feeling less overwhelmed yet?", "id": "Hei! Gimana minggu pertamanya? Udah agak nggak terlalu pusing belum?" },
+      { "speaker": "B", "en": "Way better today! Still learning everyone's names, though.", "id": "Hari ini udah jauh lebih mending! Cuma masih ngapalin nama-nama orang aja sih." },
+      { "speaker": "A", "en": "Totally normal—took me a solid month. Ping me anytime if you get stuck!", "id": "Wajar banget—aku dulu butuh sebulan penuh. Chat aja kapan pun kalau ada yang bingung!" }
+    ],
+    "keyPhrase": "get stuck",
+    "keyMeaningId": "mentok / bingung nggak tahu harus lanjut gimana"
+  },
+  {
+    "id": "quick-05-38",
+    "category": "Work & Office Small Talk",
+    "situation": "Monday morning small talk about the weather ruining weekend plans",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Did you manage to get out at all this weekend with all that rain?", "id": "Kemarin sempat keluar-keluar nggak pas weekend hujan terus gitu?" },
+      { "speaker": "B", "en": "Barely! Ended up binge-watching two whole seasons on the couch instead.", "id": "Nggak sama sekali! Ujung-ujungnya malah maraton nonton dua season di sofa." },
+      { "speaker": "A", "en": "Honestly, doesn't sound like a bad backup plan at all.", "id": "Jujur, itu bukan rencana cadangan yang buruk sama sekali sih." }
+    ],
+    "keyPhrase": "ended up [doing X]",
+    "keyMeaningId": "ujung-ujungnya malah [melakukan X]"
+  },
+  {
+    "id": "quick-05-39",
+    "category": "Work & Office Small Talk",
+    "situation": "Asking someone to stay on a Zoom call for a minute after everyone leaves",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Thanks everyone! Oh, Nina, can you hang back for just one sec?", "id": "Makasih semuanya! Eh, Nina, bisa tunggu sebentar aja nggak?" },
+      { "speaker": "B", "en": "Sure thing, what's up?", "id": "Boleh banget, ada apa nih?" },
+      { "speaker": "A", "en": "Just wanted to quickly sync on who's presenting the budget slide tomorrow.", "id": "Cuma mau nyamain sebentar siapa yang bawain slide anggaran besok." }
+    ],
+    "keyPhrase": "hang back",
+    "keyMeaningId": "tetap tinggal sebentar (setelah orang lain keluar)"
+  },
+  {
+    "id": "quick-05-40",
+    "category": "Work & Office Small Talk",
+    "situation": "Reacting to a huge Friday afternoon email right before leaving",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait—did you just see that massive request that landed at 4:45 on a Friday?", "id": "Bentar—baru lihat nggak ada permintaan segede gaban masuk jam 4:45 sore di hari Jumat?" },
+      { "speaker": "B", "en": "Oh, I saw it... and I'm pretending it doesn't exist until Monday at nine.", "id": "Oh, aku lihat... dan aku pura-pura nggak lihat sampai Senin jam sembilan pagi." },
+      { "speaker": "A", "en": "Smart move. Definitely a Monday problem.", "id": "Langkah cerdas. Itu jelas masalah buat hari Senin." }
+    ],
+    "keyPhrase": "a Monday problem",
+    "keyMeaningId": "urusan yang ditunda buat dikerjain hari Senin aja"
+  },
+  {
+    "id": "quick-05-41",
+    "category": "Work & Office Small Talk",
+    "situation": "Quick status check on a shared document",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, are you still editing the Q4 doc, or is it safe for me to jump in?", "id": "Hei, kamu masih ngedit dokumen Q4 nggak, atau udah aman nih buat aku masuk?" },
+      { "speaker": "B", "en": "All yours! I just finished my section and closed the tab.", "id": "Silakan banget! Bagianku barusan beres dan tab-nya udah kututup." },
+      { "speaker": "A", "en": "Awesome, thanks! Didn't wanna overwrite your changes.", "id": "Sip, makasih! Nggak mau ketimpa aja tadi editan kamu." }
+    ],
+    "keyPhrase": "all yours",
+    "keyMeaningId": "silakan dipakai / sekarang giliran kamu"
+  },
+  {
+    "id": "quick-05-42",
+    "category": "Work & Office Small Talk",
+    "situation": "Small talk while waiting for a shared printer",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh hey, waiting on the printer too?", "id": "Eh hei, lagi nungguin printer juga?" },
+      { "speaker": "B", "en": "Yeah, feels like it takes forever whenever you're actually in a hurry.", "id": "Iya nih, rasanya lama banget tiap kali kita lagi buru-buru." },
+      { "speaker": "A", "en": "Every single time. I think it senses fear.", "id": "Selalu gitu tiap saat. Kayaknya mesinnya bisa nyium kepanikan kita deh." }
+    ],
+    "keyPhrase": "takes forever",
+    "keyMeaningId": "lama banget (sampai bikin nggak sabar)"
+  },
+  {
+    "id": "quick-05-43",
+    "category": "Work & Office Small Talk",
+    "situation": "Checking if a coworker is joining the team lunch",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, a bunch of us are heading to the taco place at noon—you in?", "id": "Hei, anak-anak mau ke tempat taco jam dua belas nanti—ikut nggak?" },
+      { "speaker": "B", "en": "Ugh, I wish, but I brought leftovers today. Next time for sure!", "id": "Duh, pengen banget, tapi hari ini aku bawa bekal. Lain kali pasti ikut!" },
+      { "speaker": "A", "en": "No worries! We'll bring back chips if there's any extra.", "id": "Santai aja! Nanti kita bawain keripiknya kalau ada lebih." }
+    ],
+    "keyPhrase": "you in?",
+    "keyMeaningId": "kamu ikut nggak?"
+  },
+  {
+    "id": "quick-05-44",
+    "category": "Work & Office Small Talk",
+    "situation": "Giving a quick warning before dropping a big update on Slack",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Heads up, I'm about to spam the project channel with a few updates.", "id": "Info dulu ya, bentar lagi aku bakal nge-spam channel proyek pakai beberapa update." },
+      { "speaker": "B", "en": "Haha, appreciate the warning. Everything good with the launch?", "id": "Haha, makasih udah ngasih tahu duluan. Soal peluncuran aman semua kan?" },
+      { "speaker": "A", "en": "Yep, all green! Just wrapping up the final checklist.", "id": "Iya, aman semua! Cuma tinggal beresin checklist terakhir aja." }
+    ],
+    "keyPhrase": "all green",
+    "keyMeaningId": "semuanya aman / lancar tanpa masalah"
+  },
+  {
+    "id": "quick-05-45",
+    "category": "Work & Office Small Talk",
+    "situation": "Noticing someone looks super focused with big headphones on",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey—sorry to interrupt, saw you were totally in the zone.", "id": "Hei—maaf ganggu, lihat tadi kamu lagi fokus banget." },
+      { "speaker": "B", "en": "Oh, no problem! Just trying to knock out these invoices before three.", "id": "Oh, santai aja! Cuma lagi ngejar beresin invoice ini sebelum jam tiga." },
+      { "speaker": "A", "en": "Gotcha, I'll just Slack you the note instead so you can keep rolling.", "id": "Oke deh, aku kirim lewat Slack aja catatannya biar kamu bisa lanjut terus." }
+    ],
+    "keyPhrase": "in the zone",
+    "keyMeaningId": "lagi fokus banget / masuk mode konsentrasi penuh"
+  },
+  {
+    "id": "quick-05-46",
+    "category": "Work & Office Small Talk",
+    "situation": "Asking how a big presentation went right after it ended",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "So, how'd the pitch go? Did they buy in?", "id": "Jadi, gimana presentasinya? Mereka setuju nggak?" },
+      { "speaker": "B", "en": "Went way smoother than I thought! They asked a bunch of great questions.", "id": "Berjalan jauh lebih mulus dari perkiraanku! Mereka juga nanya banyak hal bagus." },
+      { "speaker": "A", "en": "Knew you'd crush it. Now go take a breather!", "id": "Tuh kan, pasti sukses. Sekarang tarik napas lega dulu sana!" }
+    ],
+    "keyPhrase": "crush it",
+    "keyMeaningId": "sukses besar / tampil sangat bagus"
+  },
+  {
+    "id": "quick-05-47",
+    "category": "Work & Office Small Talk",
+    "situation": "Checking if someone has a charger before a long meeting",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, random question—do you happen to have a USB-C charger I could borrow?", "id": "Hei, nanya acak nih—kebetulan punya charger USB-C yang bisa dipinjam nggak?" },
+      { "speaker": "B", "en": "Yeah, right here in my bag. Laptop dying right before the workshop?", "id": "Ada, nih di tasku. Laptop udah mau mati pas banget sebelum workshop ya?" },
+      { "speaker": "A", "en": "Five percent and dropping fast. Seriously owe you one!", "id": "Tinggal lima persen dan turun cepet banget. Beneran utang budi nih!" }
+    ],
+    "keyPhrase": "owe you one",
+    "keyMeaningId": "utang budi / makasih banget udah dibantu"
+  },
+  {
+    "id": "quick-05-48",
+    "category": "Work & Office Small Talk",
+    "situation": "Light banter when two people reach for the last donut in the pantry",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, hold on—were we both eyeing that last glazed donut?", "id": "Eits, tunggu—kita berdua barusan sama-sama ngincer donat terakhir itu ya?" },
+      { "speaker": "B", "en": "Haha, guilty! Tell you what, let's split it down the middle.", "id": "Haha, ketahuan! Gini aja deh, kita potong dua aja pas tengah." },
+      { "speaker": "A", "en": "Deal. Half the sugar, zero guilt!", "id": "Setuju. Gulanya setengah, nggak merasa bersalah deh!" }
+    ],
+    "keyPhrase": "tell you what",
+    "keyMeaningId": "gini aja deh (menawarkan kesepakatan/solusi)"
+  },
+  {
+    "id": "quick-05-49",
+    "category": "Work & Office Small Talk",
+    "situation": "Doing a quick end-of-day handoff to a colleague in another time zone",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Morning! Logging off on my side—all the urgent tickets are tagged for you.", "id": "Pagi! Di sisiku udah mau log off ya—semua tiket mendesak udah ku-tag buat kamu." },
+      { "speaker": "B", "en": "Got 'em, thanks! Anything fire-drill level I should watch out for?", "id": "Udah masuk, makasih! Ada hal yang darurat banget yang perlu kuawasin nggak?" },
+      { "speaker": "A", "en": "Nah, pretty quiet day overall. Have a smooth shift!", "id": "Nggak ada sih, hari ini lumayan tenang. Semoga shift-nya lancar!" }
+    ],
+    "keyPhrase": "fire-drill level",
+    "keyMeaningId": "tingkat darurat banget / mendesak parah"
+  },
+  {
+    "id": "quick-05-50",
+    "category": "Work & Office Small Talk",
+    "situation": "Leaving the office at the end of a long day",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Headed out already? Look at you leaving on time!", "id": "Udah mau pulang aja? Keren nih pulang tepat waktu!" },
+      { "speaker": "B", "en": "Trying to get ahead of the rush hour traffic for once. See you tomorrow!", "id": "Lagi nyoba menghindari jam macet sekali-sekali. Sampai ketemu besok ya!" },
+      { "speaker": "A", "en": "Good luck out there—have a good evening!", "id": "Semangat di jalan—selamat beristirahat malam ini!" }
+    ],
+    "keyPhrase": "get ahead of [X]",
+    "keyMeaningId": "mendahului / menghindari [X] sebelum terjadi"
+  }
+]

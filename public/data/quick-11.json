@@ -1,0 +1,657 @@
+[
+  {
+    "id": "quick-11-01",
+    "category": "Shopping, Returns & Money",
+    "situation": "Asking a friend how a jacket looks outside the fitting room",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Be honest—is this jacket swallowing me whole?", "id": "Jujur ya—jaket ini kegedean banget nggak sih di aku?" },
+      { "speaker": "B", "en": "A tiny bit in the shoulders, yeah. Maybe try sizing down one.", "id": "Agak kebesaran dikit di bahu sih, iya. Coba turunin satu ukuran deh." },
+      { "speaker": "A", "en": "Ugh, that's what I thought. Let me grab a medium real quick.", "id": "Duh, bener kan dugaanku. Bentar aku ambil yang M dulu ya." }
+    ],
+    "keyPhrase": "sizing down [one]",
+    "keyMeaningId": "memilih satu ukuran lebih kecil"
+  },
+  {
+    "id": "quick-11-02",
+    "category": "Shopping, Returns & Money",
+    "situation": "Trying on jeans that are too tight in the waist",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "How're those jeans feeling?", "id": "Celana jeans-nya gimana rasanya?" },
+      { "speaker": "B", "en": "Cute in the mirror, zero room to breathe when I sit down.", "id": "Bagus sih pas berdiri di kaca, tapi nggak bisa napas pas duduk." },
+      { "speaker": "A", "en": "Hard pass, then. Never buy jeans you can't eat in.", "id": "Skip kalau gitu. Jangan pernah beli jeans yang bikin nggak bisa makan." }
+    ],
+    "keyPhrase": "hard pass",
+    "keyMeaningId": "langsung skip / jelas nggak mau"
+  },
+  {
+    "id": "quick-11-03",
+    "category": "Shopping, Returns & Money",
+    "situation": "Handing items to the fitting room attendant",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi! Just these three to try on.", "id": "Halo! Cuma tiga ini aja mau dicoba." },
+      { "speaker": "B", "en": "Sure thing, go right ahead—room four on your left is open.", "id": "Boleh, silakan masuk aja—kamar pas nomor empat di sebelah kiri kosong." },
+      { "speaker": "A", "en": "Awesome, thanks so much!", "id": "Oke, makasih banyak ya!" }
+    ],
+    "keyPhrase": "go right ahead",
+    "keyMeaningId": "silakan langsung saja"
+  },
+  {
+    "id": "quick-11-04",
+    "category": "Shopping, Returns & Money",
+    "situation": "Checking if sneakers are comfortable before buying",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Are they pinching your toes at all?", "id": "Ujung jarinya kerasa kejepit nggak?" },
+      { "speaker": "B", "en": "No, actually, they're crazy comfy right out of the box.", "id": "Nggak sih, malah nyaman banget langsung pas pertama dipakai." },
+      { "speaker": "A", "en": "Ooh, take a quick walk down the aisle just to be sure.", "id": "Wah, coba jalan dulu di lorong biar makin yakin." },
+      { "speaker": "B", "en": "Yep, zero heel slip. I'm getting 'em.", "id": "Sip, tumitnya juga nggak lepas-lepas. Aku ambil ini deh." }
+    ],
+    "keyPhrase": "right out of the box",
+    "keyMeaningId": "langsung sejak pertama kali dipakai/dibuka"
+  },
+  {
+    "id": "quick-11-05",
+    "category": "Shopping, Returns & Money",
+    "situation": "Debating between two shirt colors in front of a mirror",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Olive green or the cream one? I'm totally torn.", "id": "Hijau zaitun apa yang krem ya? Bingung banget nih." },
+      { "speaker": "B", "en": "The olive makes your skin pop way more, honestly.", "id": "Jujur yang hijau zaitun bikin warna kulitmu lebih cerah sih." },
+      { "speaker": "A", "en": "Really? Alright, olive it is—plus I spill coffee way too much for cream.", "id": "Masa sih? Ya udah hijau zaitun aja—lagian aku sering ketumpahan kopi kalau pakai warna krem." }
+    ],
+    "keyPhrase": "I'm totally torn",
+    "keyMeaningId": "aku beneran bingung milih"
+  },
+  {
+    "id": "quick-11-06",
+    "category": "Shopping, Returns & Money",
+    "situation": "Realizing a dress is slightly see-through in fitting room lighting",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, hold on—can you see straight through this fabric?", "id": "Eh, bentar—bahannya nerawang nggak sih ini?" },
+      { "speaker": "B", "en": "Ooh, yeah, just a little under these bright lights.", "id": "Waduh, iya sih, kelihatan dikit pas kena lampu terang gini." },
+      { "speaker": "A", "en": "Good catch! Definitely putting this back on the rack.", "id": "Untung ngeuh! Fix ini aku balikin ke rak lagi." }
+    ],
+    "keyPhrase": "good catch",
+    "keyMeaningId": "untung sadar / jeli banget"
+  },
+  {
+    "id": "quick-11-07",
+    "category": "Shopping, Returns & Money",
+    "situation": "Checking the fabric care tag before buying a sweater",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, is that dry-clean only?", "id": "Eh, itu harus dry-clean doang ya?" },
+      { "speaker": "B", "en": "Let me check... ugh, 'hand wash cold, lay flat to dry.'", "id": "Coba cek dulu... yah, 'cuci tangan air dingin, jemur mendatar'." },
+      { "speaker": "A", "en": "Yeah, no way I'm keeping up with that. Back it goes.", "id": "Duh, nggak bakal telaten aku ngurusnya. Balikin aja deh." }
+    ],
+    "keyPhrase": "keeping up with [something]",
+    "keyMeaningId": "telaten / sanggup ngikutin perawatannya"
+  },
+  {
+    "id": "quick-11-08",
+    "category": "Shopping, Returns & Money",
+    "situation": "Asking an attendant for another size while inside the fitting room",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Excuse me! Could I possibly get this skirt in a small?", "id": "Permisi! Boleh minta rok ini yang ukuran S nggak ya?" },
+      { "speaker": "B", "en": "Let me go check the floor for you—give me two secs.", "id": "Bentar ya saya cek di rak depan—tunggu dua detik." },
+      { "speaker": "A", "en": "No rush at all, thank you!", "id": "Santai aja, makasih ya!" }
+    ],
+    "keyPhrase": "give me two secs",
+    "keyMeaningId": "tunggu sebentar banget"
+  },
+  {
+    "id": "quick-11-09",
+    "category": "Shopping, Returns & Money",
+    "situation": "Noticing a coat's sleeves are too short",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, stretch your arms out—those sleeves look kinda short.", "id": "Eh, coba rentangin tanganmu—lengannya agak kependekan deh kayaknya." },
+      { "speaker": "B", "en": "Yeah, they ride way up past my wrists. Annoying, 'cause I love the cut.", "id": "Iya nih, langsung naik jauh di atas pergelangan tangan. Sayang banget padahal potongannya suka." },
+      { "speaker": "A", "en": "Bummer. Tall-person problems, right?", "id": "Sayang banget. Derita orang tinggi emang gitu ya?" }
+    ],
+    "keyPhrase": "ride up",
+    "keyMeaningId": "ketarik naik (baju/lengan)"
+  },
+  {
+    "id": "quick-11-10",
+    "category": "Shopping, Returns & Money",
+    "situation": "Discovering a dress has pockets",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Okay, it fits nice, nothing crazy—wait. Does it have pockets?!", "id": "Oke, pas sih, biasa aja—bentar. Ini ada kantongnya?!" },
+      { "speaker": "B", "en": "Shut up, no way! Deep ones too?", "id": "Seriusan?! Kantongnya dalem juga?" },
+      { "speaker": "A", "en": "Fits my whole phone! Sold. I'm wearing it out.", "id": "Muat seluruh HP-ku! Fix beli. Langsung aku pakai keluar deh." }
+    ],
+    "keyPhrase": "sold",
+    "keyMeaningId": "fix beli / langsung sepakat"
+  },
+  {
+    "id": "quick-11-11",
+    "category": "Shopping, Returns & Money",
+    "situation": "Asking store staff to check stock in the back",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry to bother you—do you happen to have these in a 9?", "id": "Permisi, maaf ganggu—kira-kira sepatu ini ada ukuran 9 nggak ya?" },
+      { "speaker": "B", "en": "Let me scan the tag and check the stockroom for ya.", "id": "Bentar saya scan dulu labelnya buat cek di gudang." },
+      { "speaker": "A", "en": "Appreciate it! No worries if you're out.", "id": "Makasih banyak! Nggak apa-apa kok kalau lagi habis." },
+      { "speaker": "B", "en": "Looks like we've got one pair left! I'll grab it.", "id": "Kayaknya masih sisa satu pasang nih! Saya ambilin ya." }
+    ],
+    "keyPhrase": "do you happen to have...",
+    "keyMeaningId": "kebetulan ada nggak..."
+  },
+  {
+    "id": "quick-11-12",
+    "category": "Shopping, Returns & Money",
+    "situation": "Finding out an item is sold out everywhere nearby",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Any luck with the medium?", "id": "Ketemu nggak ukuran M-nya?" },
+      { "speaker": "B", "en": "Nope, wiped out in-store and online. Even checked the branch downtown.", "id": "Nihil, ludes di toko maupun online. Udah cek cabang pusat juga." },
+      { "speaker": "A", "en": "Ugh, stuff goes viral and vanishes overnight.", "id": "Duh, barang kalau udah viral langsung lenyap dalam semalam." }
+    ],
+    "keyPhrase": "wiped out",
+    "keyMeaningId": "habis ludes tak bersisa"
+  },
+  {
+    "id": "quick-11-13",
+    "category": "Shopping, Returns & Money",
+    "situation": "Asking how a brand's sizing runs",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Quick question—do these hoodies run big or pretty true to size?", "id": "Nanya bentar—hoodie ini ukurannya cenderung gede apa pas standar?" },
+      { "speaker": "B", "en": "They definitely run a little oversized. Most folks size down unless they want it baggy.", "id": "Cenderung agak oversized sih. Kebanyakan orang turun satu ukuran kecuali emang mau gombrong." },
+      { "speaker": "A", "en": "Gotcha, that helps a ton. I'll stick with the small then.", "id": "Oh gitu, kebantu banget infonya. Aku ambil yang S aja deh kalau gitu." }
+    ],
+    "keyPhrase": "true to size",
+    "keyMeaningId": "ukurannya sesuai standar (tidak kekecilan/kebesaran)"
+  },
+  {
+    "id": "quick-11-14",
+    "category": "Shopping, Returns & Money",
+    "situation": "Checking if a store can put an item on hold",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Could you hold this coat behind the counter till five?", "id": "Bisa titip tahan jaket ini di kasir sampai jam lima nggak?" },
+      { "speaker": "B", "en": "I can put it aside until closing tonight—just need a first name.", "id": "Bisa kami sisihkan sampai toko tutup malam ini—atas nama siapa ya?" },
+      { "speaker": "A", "en": "Oh sweet, it's Maya. I'll be back in like an hour.", "id": "Wah asyik, atas nama Maya. Sejaman lagi aku balik ke sini." }
+    ],
+    "keyPhrase": "put [it] aside",
+    "keyMeaningId": "menyisihkan / menahan barang dulu"
+  },
+  {
+    "id": "quick-11-15",
+    "category": "Shopping, Returns & Money",
+    "situation": "Asking a salesperson to just browse without help",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey there! Finding everything okay today?", "id": "Halo! Ada yang lagi dicari hari ini?" },
+      { "speaker": "B", "en": "Oh, I'm just browsing for now, thanks! I'll holler if I need a size.", "id": "Oh, lagi lihat-lihat aja dulu, makasih! Nanti aku panggil kalau butuh ukuran." },
+      { "speaker": "A", "en": "Sounds good, take your time!", "id": "Siap, santai aja lihat-lihatnya!" }
+    ],
+    "keyPhrase": "just browsing",
+    "keyMeaningId": "cuma lihat-lihat aja"
+  },
+  {
+    "id": "quick-11-16",
+    "category": "Shopping, Returns & Money",
+    "situation": "Asking when a popular sneaker restocks",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Do you guys know when these come back in stock?", "id": "Kalian tahu nggak kapan sepatu ini restock lagi?" },
+      { "speaker": "B", "en": "Usually shipments drop Thursday mornings, but honestly it's hit-or-miss.", "id": "Biasanya barang masuk Kamis pagi, tapi jujur untung-untungan juga sih." },
+      { "speaker": "A", "en": "Got it—I'll just turn on restock alerts on the app then.", "id": "Oke deh—aku nyalain notif restock di aplikasinya aja kalau gitu." }
+    ],
+    "keyPhrase": "hit-or-miss",
+    "keyMeaningId": "untung-untungan / nggak pasti"
+  },
+  {
+    "id": "quick-11-17",
+    "category": "Shopping, Returns & Money",
+    "situation": "Comparing European and US shoe sizes",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, I'm a 39 in EU sizes—what is that here, like an 8?", "id": "Eh, ukuranku 39 kalau standar EU—di sini berarti 8 gitu ya?" },
+      { "speaker": "B", "en": "Usually an 8 or 8.5 depending on the brand. Let's check the chart on the tongue.", "id": "Biasanya 8 atau 8,5 tergantung merek. Coba cek tabel di lidah sepatunya." },
+      { "speaker": "A", "en": "Oh smart—yep, says 8.5 right there.", "id": "Oh bener juga—iya tuh, tertulis 8,5 di situ." }
+    ],
+    "keyPhrase": "depending on [X]",
+    "keyMeaningId": "tergantung pada [X]"
+  },
+  {
+    "id": "quick-11-18",
+    "category": "Shopping, Returns & Money",
+    "situation": "Grabbing the last item on the shelf",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "No way—is that literally the last size M?", "id": "Seriusan—itu beneran ukuran M yang paling terakhir?" },
+      { "speaker": "B", "en": "Yep, hiding behind two extra-larges! Looked carefully just in case.", "id": "Iya, ngumpet di belakang dua ukuran XL! Tadi sengaja nyari teliti buat jaga-jaga." },
+      { "speaker": "A", "en": "Clutch! Put it in the basket before someone snags it.", "id": "Mantap! Langsung masukin keranjang sebelum disamber orang lain." }
+    ],
+    "keyPhrase": "clutch",
+    "keyMeaningId": "penyelamat di saat pas / jitu banget"
+  },
+  {
+    "id": "quick-11-19",
+    "category": "Shopping, Returns & Money",
+    "situation": "Ordering a missing color online while standing in the store",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "They've got my size in black, but I really wanted the navy.", "id": "Ukuran aku ada sih yang hitam, tapi pengen banget yang biru dongker." },
+      { "speaker": "B", "en": "Wait, since you already know your fit, just order the navy online right now.", "id": "Eh, mumpung udah tahu ukuran pasnya, pesan aja yang dongker secara online sekarang." },
+      { "speaker": "A", "en": "Oh duh, good call—and it's free shipping over fifty anyway.", "id": "Oh iya ya, bener juga—lagian gratis ongkir di atas lima puluh dolar." }
+    ],
+    "keyPhrase": "know your fit",
+    "keyMeaningId": "udah tahu ukuran yang pas di badan"
+  },
+  {
+    "id": "quick-11-20",
+    "category": "Shopping, Returns & Money",
+    "situation": "Noticing a small stain on the last shirt in your size",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Aw man, there's makeup on the collar of this one.", "id": "Yah, ada noda makeup di kerahnya nih." },
+      { "speaker": "B", "en": "Is it the last one? Sometimes they'll knock ten percent off if you ask.", "id": "Itu yang terakhir ya? Kadang mereka mau kasih diskon sepuluh persen kalau diminta." },
+      { "speaker": "A", "en": "Ooh, worth a shot—looks like it'll wash right out anyway.", "id": "Wah, boleh dicoba—lagian kayaknya bakal gampang hilang pas dicuci." }
+    ],
+    "keyPhrase": "worth a shot",
+    "keyMeaningId": "layak dicoba (nggak ada ruginya)"
+  },
+  {
+    "id": "quick-11-21",
+    "category": "Shopping, Returns & Money",
+    "situation": "Returning an unworn shirt at the customer service desk",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi, I'd like to return this shirt—tags are still on, got my receipt right here.", "id": "Halo, mau balikin baju ini ya—labelnya masih nempel, struknya juga ada nih." },
+      { "speaker": "B", "en": "No problem at all. Anything wrong with it, or just didn't work out?", "id": "Siap, nggak masalah. Ada cacat atau cuma kurang cocok aja?" },
+      { "speaker": "A", "en": "Just didn't fit right once I got home.", "id": "Cuma kurang pas aja potongannya pas dicoba di rumah." },
+      { "speaker": "B", "en": "Gotcha. Refund's going right back onto your card—should show up in two days.", "id": "Oke. Dananya langsung saya refund ke kartu ya—biasanya masuk dalam dua hari." }
+    ],
+    "keyPhrase": "didn't work out",
+    "keyMeaningId": "ternyata nggak cocok / nggak jadi kepakai"
+  },
+  {
+    "id": "quick-11-22",
+    "category": "Shopping, Returns & Money",
+    "situation": "Exchanging a gift without a paper receipt",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, my sister got me this for my birthday, any chance I can swap it for a large?", "id": "Permisi, ini kado ulang tahun dari kakakku, bisa tukar ke ukuran L nggak ya?" },
+      { "speaker": "B", "en": "Do you have a gift receipt? If not, we can still do store credit at the current price.", "id": "Ada struk kadonya nggak? Kalau nggak ada, tetep bisa ditukar saldo toko sesuai harga sekarang." },
+      { "speaker": "A", "en": "Oh, even just swapping the exact same item for a bigger size?", "id": "Oh, bahkan kalau cuma tukar barang yang sama persis ke ukuran lebih gede?" },
+      { "speaker": "B", "en": "Oh, even-exchange for size? Yeah, we can totally do that without a receipt.", "id": "Oh, tukar ukuran barang yang sama? Bisa banget kok tanpa struk." }
+    ],
+    "keyPhrase": "even exchange",
+    "keyMeaningId": "tukar barang yang sama tanpa selisih harga"
+  },
+  {
+    "id": "quick-11-23",
+    "category": "Shopping, Returns & Money",
+    "situation": "Realizing an item was final sale after getting home",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait... look at the bottom of the receipt. 'All clearance items final sale.'", "id": "Bentar... lihat bagian bawah struknya deh. 'Semua barang cuci gudang nggak bisa ditukar.'" },
+      { "speaker": "B", "en": "Nooo, are you serious? You can't return the boots?", "id": "Yah, seriusan? Sepatu botnya nggak bisa dibalikin dong?" },
+      { "speaker": "A", "en": "Nope, stuck with 'em. Guess I'm selling them on Marketplace.", "id": "Nggak bisa, nyangkut di aku deh. Kayaknya bakal aku jual lagi di Marketplace." }
+    ],
+    "keyPhrase": "stuck with [something]",
+    "keyMeaningId": "terpaksa nyimpen/nerima karena nggak bisa dibalikin"
+  },
+  {
+    "id": "quick-11-24",
+    "category": "Shopping, Returns & Money",
+    "situation": "Returning a faulty blender within warranty",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "So I bought this blender last week and it literally won't even turn on anymore.", "id": "Jadi aku beli blender ini minggu lalu dan sekarang beneran mati total." },
+      { "speaker": "B", "en": "Oh yikes, sorry about that! Do you want a full refund or a fresh replacement?", "id": "Waduh, maaf banget ya! Mau refund penuh atau ganti unit baru?" },
+      { "speaker": "A", "en": "Honestly, just a refund—I don't really trust this model now.", "id": "Jujur refund aja deh—udah agak ragu sama tipe yang ini." }
+    ],
+    "keyPhrase": "won't even [do X]",
+    "keyMeaningId": "bahkan nggak mau [melakukan X] sama sekali"
+  },
+  {
+    "id": "quick-11-25",
+    "category": "Shopping, Returns & Money",
+    "situation": "Finding out the 30-day return window passed by two days",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Ah, shoot—looks like this was bought thirty-two days ago, and our cutoff is thirty.", "id": "Waduh—kayaknya ini dibeli tiga puluh dua hari lalu ya, batas kami tiga puluh hari." },
+      { "speaker": "B", "en": "Ugh, I totally spaced on it! Any chance you can swing store credit?", "id": "Duh, beneran kelupaan! Kira-kira bisa jadi saldo toko aja nggak ya?" },
+      { "speaker": "A", "en": "Let me ask my manager—usually for two days over, they'll make an exception.", "id": "Bentar saya tanya manajer dulu—biasanya kalau lewat dua hari doang masih dikasih pengecualian." }
+    ],
+    "keyPhrase": "spaced on [it]",
+    "keyMeaningId": "kelupaan total"
+  },
+  {
+    "id": "quick-11-26",
+    "category": "Shopping, Returns & Money",
+    "situation": "Using a digital receipt from email for a return",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "I lost the paper slip, but I've got the email receipt—does that work?", "id": "Struk kertasnya hilang, tapi ada struk email—bisa nggak ya?" },
+      { "speaker": "B", "en": "Yeah, totally fine! Just pull up the barcode at the bottom for me.", "id": "Bisa banget kok! Tolong tunjukin aja barcode di bagian bawahnya." },
+      { "speaker": "A", "en": "Awesome, one sec—my signal's kinda spotty in here.", "id": "Sip, bentar ya—sinyalnya agak lemot di dalam sini." }
+    ],
+    "keyPhrase": "pull up [something]",
+    "keyMeaningId": "membuka/menampilkan (di layar HP)"
+  },
+  {
+    "id": "quick-11-27",
+    "category": "Shopping, Returns & Money",
+    "situation": "Dropping off an online return at a local pickup point",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi! Dropping off an online return—do I need to box it up or just hand it over?", "id": "Halo! Mau balikin paket belanja online—perlu dibungkus kardus atau langsung serahin aja?" },
+      { "speaker": "B", "en": "Nope, no box needed! Just show me your QR code and I'll scan it right in.", "id": "Nggak usah pakai kardus! Tunjukin aja QR code-nya biar langsung saya scan." },
+      { "speaker": "A", "en": "Oh nice, that's super painless. Here you go.", "id": "Wah enak, praktis banget. Ini ya kode-nya." }
+    ],
+    "keyPhrase": "super painless",
+    "keyMeaningId": "gampang banget / nggak ribet sama sekali"
+  },
+  {
+    "id": "quick-11-28",
+    "category": "Shopping, Returns & Money",
+    "situation": "Realizing an online return charges a restocking fee",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, why did my refund come back eight bucks short?", "id": "Eh, kok uang refund-ku kurang delapan dolar?" },
+      { "speaker": "B", "en": "Check the fine print—they probably took out return shipping.", "id": "Cek ketentuan kecilnya—palingan kepotong ongkir pengembalian." },
+      { "speaker": "A", "en": "Ugh, sneaky! I should've just dropped it off at the mall.", "id": "Ih, licik banget! Harusnya tadi aku balikin langsung ke toko di mal aja." }
+    ],
+    "keyPhrase": "come back [X] short",
+    "keyMeaningId": "baliknya kurang sebesar [X]"
+  },
+  {
+    "id": "quick-11-29",
+    "category": "Shopping, Returns & Money",
+    "situation": "Getting overcharged at the grocery checkout",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hold on—I think the strawberries rang up full price instead of the sale price.", "id": "Bentar—kayaknya stroberinya ke-scan harga normal deh, bukan harga promo." },
+      { "speaker": "B", "en": "Oh, let me check! Yeah, it came up $5.99—the sign said $3.49, right?", "id": "Oh, bentar saya cek! Iya nih munculnya $5.99—di papan tulisannya $3.49 ya?" },
+      { "speaker": "A", "en": "Yeah, right by the entrance. Thank you!", "id": "Iya, pas di dekat pintu masuk. Makasih ya!" },
+      { "speaker": "B", "en": "Fixed it for ya! Sorry, our system lags on weekly markdowns sometimes.", "id": "Udah saya benerin ya! Maaf, sistemnya kadang telat update harga diskon mingguan." }
+    ],
+    "keyPhrase": "ring up [as]",
+    "keyMeaningId": "tercatat di mesin kasir (dengan harga tertentu)"
+  },
+  {
+    "id": "quick-11-30",
+    "category": "Shopping, Returns & Money",
+    "situation": "Procrastinating on returning an online order",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Isn't that the package you've been meaning to return for two weeks?", "id": "Itu bukan paket yang udah dua minggu mau kamu balikin?" },
+      { "speaker": "B", "en": "Don't call me out like that! Printing the return label feels like a whole chore.", "id": "Jangan nyindir gitu dong! Nge-print label pengembalian rasanya kayak kerjaan berat aja." },
+      { "speaker": "A", "en": "Just do it today before you eat fifty bucks for no reason.", "id": "Kerjain hari ini aja daripada rugi lima puluh dolar percuma." }
+    ],
+    "keyPhrase": "eat [an amount]",
+    "keyMeaningId": "nanggung rugi (sebesar jumlah tertentu)"
+  },
+  {
+    "id": "quick-11-31",
+    "category": "Shopping, Returns & Money",
+    "situation": "Asking if a store does price matching",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Quick question—do you guys price-match Amazon if it's sold directly by them?", "id": "Nanya bentar—di sini bisa samain harga Amazon nggak kalau penjualnya resmi Amazon?" },
+      { "speaker": "B", "en": "Yep, as long as it's in stock and ships from Amazon, we'll match it.", "id": "Bisa, selama barangnya ready dan dikirim langsung sama Amazon, kami samain harganya." },
+      { "speaker": "A", "en": "Sweet, it's twenty bucks cheaper on there right now—let me pull it up.", "id": "Asyik, di sana lagi lebih murah dua puluh dolar—bentar aku buka halamannya." }
+    ],
+    "keyPhrase": "price-match",
+    "keyMeaningId": "menyamakan harga dengan toko lain yang lebih murah"
+  },
+  {
+    "id": "quick-11-32",
+    "category": "Shopping, Returns & Money",
+    "situation": "Hunting for a working promo code at checkout",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, don't hit 'pay' yet—let me test these three promo codes first.", "id": "Eh, jangan pencet 'bayar' dulu—coba tes tiga kode promo ini dulu." },
+      { "speaker": "B", "en": "Any of 'em working? Most of those coupon sites are total duds.", "id": "Ada yang tembus nggak? Kebanyakan situs kupon tuh zonk semua." },
+      { "speaker": "A", "en": "Ooh! 'SAVE15' just knocked twelve bucks off! Told you!", "id": "Wih! 'SAVE15' barusan motong dua belas dolar! Bener kan kataku!" }
+    ],
+    "keyPhrase": "knock [amount] off",
+    "keyMeaningId": "motong harga sebesar [jumlah]"
+  },
+  {
+    "id": "quick-11-33",
+    "category": "Shopping, Returns & Money",
+    "situation": "Asking a cashier about a student discount",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, do you guys happen to do a student discount?", "id": "Halo, di sini kebetulan ada diskon mahasiswa nggak ya?" },
+      { "speaker": "B", "en": "We sure do—ten percent off! Just flash me your student ID.", "id": "Ada dong—potongan sepuluh persen! Tunjukin aja kartu mahasiswanya." },
+      { "speaker": "A", "en": "Awesome, here it is. Every little bit helps!", "id": "Mantap, ini ya. Lumayan banget sekecil apa pun potongannya!" }
+    ],
+    "keyPhrase": "every little bit helps",
+    "keyMeaningId": "sedikit apa pun tetep ngebantu / lumayan banget"
+  },
+  {
+    "id": "quick-11-34",
+    "category": "Shopping, Returns & Money",
+    "situation": "Resisting a store credit card pitch at checkout",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Want to save twenty percent today by opening a store card?", "id": "Mau hemat dua puluh persen hari ini dengan buka kartu kredit toko kami?" },
+      { "speaker": "B", "en": "I'm good, thanks—just paying regular debit today.", "id": "Nggak usah, makasih—bayar pakai debit biasa aja hari ini." },
+      { "speaker": "A", "en": "Totally fair! Total's $48.20 whenever you're ready to tap.", "id": "Oke siap! Totalnya $48.20 ya, silakan langsung tap kartunya." }
+    ],
+    "keyPhrase": "I'm good, thanks",
+    "keyMeaningId": "nggak usah, makasih (menolak dengan sopan)"
+  },
+  {
+    "id": "quick-11-35",
+    "category": "Shopping, Returns & Money",
+    "situation": "Adding a small item just to qualify for free shipping",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Shipping's seven bucks, or I can spend six more bucks for free shipping...", "id": "Ongkirnya tujuh dolar, atau aku tambah belanja enam dolar lagi biar gratis ongkir..." },
+      { "speaker": "B", "en": "Classic girl math. Go throw a pair of socks in your cart.", "id": "Matematika belanja klasik banget. Sana masukin kaus kaki ke keranjang." },
+      { "speaker": "A", "en": "Hey, at least I'm getting socks instead of paying for air!", "id": "Eh, mending dapet kaus kaki daripada bayar ongkir doang!" }
+    ],
+    "keyPhrase": "throw [X] in your cart",
+    "keyMeaningId": "masukin [X] ke keranjang belanja"
+  },
+  {
+    "id": "quick-11-36",
+    "category": "Shopping, Returns & Money",
+    "situation": "Negotiating a bundle deal at a flea market",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "How much are these vintage mugs? They don't have stickers on 'em.", "id": "Cangkir vintage ini berapaan ya? Nggak ada tempelan harganya nih." },
+      { "speaker": "B", "en": "Normally ten bucks each, but if you take all three I'll do twenty-five.", "id": "Biasanya sepuluh dolar satuan, tapi kalau ambil tiga-tiganya saya kasih dua lima." },
+      { "speaker": "A", "en": "Deal! Let me grab some cash out of my bag.", "id": "Deal! Bentar aku ambil uang tunai dulu di tas." }
+    ],
+    "keyPhrase": "I'll do [price]",
+    "keyMeaningId": "saya kasih harga [sekian]"
+  },
+  {
+    "id": "quick-11-37",
+    "category": "Shopping, Returns & Money",
+    "situation": "Realizing an advertised discount excludes certain brands",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, why didn't the thirty-percent-off sign apply to these?", "id": "Lho, kok tulisan diskon tiga puluh persennya nggak berlaku buat ini?" },
+      { "speaker": "B", "en": "Ugh, look at the tiny asterisk—'select styles only, excludes new arrivals.'", "id": "Yah, lihat bintang kecilnya deh—'khusus model tertentu, tidak berlaku untuk barang baru.'" },
+      { "speaker": "A", "en": "Man, they always get you with the fine print!", "id": "Duh, selalu aja kejebak tulisan kecil kayak gini!" }
+    ],
+    "keyPhrase": "get you with the fine print",
+    "keyMeaningId": "ngejebak lewat syarat dan ketentuan kecil"
+  },
+  {
+    "id": "quick-11-38",
+    "category": "Shopping, Returns & Money",
+    "situation": "Checking loyalty points before paying",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Do you have a rewards number with us? Looks like you've got a five-dollar credit sitting there.", "id": "Punya nomor member di sini? Kayaknya ada saldo poin lima dolar nganggur nih." },
+      { "speaker": "B", "en": "Oh, seriously?! Yeah, definitely use that today!", "id": "Oh, seriusan?! Iya dong, pakai aja hari ini!" },
+      { "speaker": "A", "en": "Nice little surprise—brings you down to nineteen even.", "id": "Kejutan kecil yang lumayan kan—jadi pas sembilan belas dolar aja." }
+    ],
+    "keyPhrase": "sitting there",
+    "keyMeaningId": "nganggur / tersedia (belum dipakai)"
+  },
+  {
+    "id": "quick-11-39",
+    "category": "Shopping, Returns & Money",
+    "situation": "Deciding whether a 'Buy 2 Get 1 Free' deal is actually worth it",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "It's buy two, get one free! Should I grab a third candle?", "id": "Ini beli dua gratis satu lho! Ambil lilin ketiga nggak ya?" },
+      { "speaker": "B", "en": "Wait—do you actually want three candles, or do you just want one?", "id": "Bentar—kamu beneran butuh tiga lilin, apa sebenernya cuma pengen satu?" },
+      { "speaker": "A", "en": "...Okay, fair point. I literally came in for one.", "id": "...Oke, bener juga sih. Tadi niat awalnya emang cuma mau beli satu." }
+    ],
+    "keyPhrase": "fair point",
+    "keyMeaningId": "masuk akal juga / bener juga katamu"
+  },
+  {
+    "id": "quick-11-40",
+    "category": "Shopping, Returns & Money",
+    "situation": "Spotting a hidden markdown sticker on the clearance rack",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "No way—this blazer was originally ninety bucks and it's marked down to twenty-two!", "id": "Gila—blazer ini harga aslinya sembilan puluh dolar terus didiskon jadi dua puluh dua!" },
+      { "speaker": "B", "en": "Shut up, is there anything wrong with it?", "id": "Masa sih, ada yang rusak nggak tuh?" },
+      { "speaker": "A", "en": "Not a single flaw! Just last season's color—I'm sprinting to the register.", "id": "Mulus banget tanpa cacat! Cuma warna musim lalu aja—aku langsung lari ke kasir nih." }
+    ],
+    "keyPhrase": "marked down to [price]",
+    "keyMeaningId": "diturunkan/didiskon harganya jadi [sekian]"
+  },
+  {
+    "id": "quick-11-41",
+    "category": "Shopping, Returns & Money",
+    "situation": "Splitting a dinner bill evenly with friends",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Should we just split it straight down the middle?", "id": "Kita bagi rata aja langsung semuanya?" },
+      { "speaker": "B", "en": "Works for me! Looks like forty-two each with tip.", "id": "Aku sih oke! Jatuhnya empat puluh dua per orang udah termasuk tip." },
+      { "speaker": "A", "en": "Cool, put it on your card and I'll Venmo you right now.", "id": "Sip, bayar pakai kartumu dulu aja, langsung aku transfer sekarang." }
+    ],
+    "keyPhrase": "split it straight down the middle",
+    "keyMeaningId": "bagi rata persis"
+  },
+  {
+    "id": "quick-11-42",
+    "category": "Shopping, Returns & Money",
+    "situation": "Asking a waiter for separate checks before ordering",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Quick heads-up—any chance we could do separate checks for this table?", "id": "Info dulu ya mas—nanti mejanya bisa pisah nota nggak ya?" },
+      { "speaker": "B", "en": "For sure, thanks for letting me know early! Makes it way easier.", "id": "Bisa banget, makasih udah bilang dari awal! Jadi jauh lebih gampang." },
+      { "speaker": "A", "en": "Awesome, appreciate it!", "id": "Oke, makasih banyak ya!" }
+    ],
+    "keyPhrase": "quick heads-up",
+    "keyMeaningId": "info/pemberitahuan singkat di awal"
+  },
+  {
+    "id": "quick-11-43",
+    "category": "Shopping, Returns & Money",
+    "situation": "Gently reminding a friend about money they owe",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, random thing—did you ever get my Venmo request from Friday's concert?", "id": "Eh, ngomong-ngomong—udah dapet notif tagihanku buat tiket konser hari Jumat kemarin belum?" },
+      { "speaker": "B", "en": "Oh man, I totally missed it! Sending it right now—so sorry!", "id": "Ya ampun, beneran kelewat! Ini langsung aku kirim sekarang—maaf banget ya!" },
+      { "speaker": "A", "en": "No sweat at all, just figured it got buried in notifications.", "id": "Santai aja, aku juga mikirnya paling ketimbun notifikasi." }
+    ],
+    "keyPhrase": "no sweat at all",
+    "keyMeaningId": "santuy / nggak masalah sama sekali"
+  },
+  {
+    "id": "quick-11-44",
+    "category": "Shopping, Returns & Money",
+    "situation": "Declining pricey dinner plans because you're on a tight budget",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "We're thinking sushi at that new spot tonight—you in?", "id": "Kita rencana mau makan sushi di tempat baru itu malam ini—ikut nggak?" },
+      { "speaker": "B", "en": "Ooh, I'm gonna have to sit this one out—my budget's super tight till payday.", "id": "Duh, aku skip dulu deh kali ini—danaku lagi mepet banget sampai gajian." },
+      { "speaker": "A", "en": "Totally get it! Want us to just hang at mine and order cheap pizza instead?", "id": "Paham banget! Mau nongkrong di tempatku aja terus patungan pizza murah?" }
+    ],
+    "keyPhrase": "sit this one out",
+    "keyMeaningId": "absen / nggak ikut dulu kali ini"
+  },
+  {
+    "id": "quick-11-45",
+    "category": "Shopping, Returns & Money",
+    "situation": "Trying to cut back on daily coffee spending",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I finally checked my bank statement and almost passed out—I spent two hundred bucks on coffee last month.", "id": "Akhirnya aku ngecek mutasi rekening dan hampir pingsan—bulan lalu habis dua ratus dolar cuma buat kopi." },
+      { "speaker": "B", "en": "Ouch, yeah, those seven-dollar lattes add up crazy fast.", "id": "Aduh, iya sih, kopi tujuh dolaran gitu kalau dikumpulin cepet banget bengkaknya." },
+      { "speaker": "A", "en": "Seriously. Starting tomorrow, I'm making coffee at home.", "id": "Beneran. Mulai besok aku bikin kopi sendiri di rumah." }
+    ],
+    "keyPhrase": "add up",
+    "keyMeaningId": "lama-lama numpuk / jadi banyak banget"
+  },
+  {
+    "id": "quick-11-46",
+    "category": "Shopping, Returns & Money",
+    "situation": "Chipping in for a coworker's birthday gift",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, we're all pitching in for Sam's birthday gift—wanna throw in ten bucks?", "id": "Eh, kita lagi patungan buat kado ulang tahunnya Sam—mau ikutan sepuluh dolar nggak?" },
+      { "speaker": "B", "en": "Yeah, count me in! Cash or transfer?", "id": "Boleh, ikut dong! Tunai apa transfer?" },
+      { "speaker": "A", "en": "Whichever's easier—just send it before four so I can order it.", "id": "Mana aja yang gampang—kirim sebelum jam empat ya biar bisa langsung aku pesan." }
+    ],
+    "keyPhrase": "pitch in",
+    "keyMeaningId": "patungan / ikut urunan"
+  },
+  {
+    "id": "quick-11-47",
+    "category": "Shopping, Returns & Money",
+    "situation": "Realizing you forgot to cancel a free trial subscription",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, another random thirty-dollar charge just hit my card!", "id": "Duh, ada tagihan nyasar tiga puluh dolar lagi masuk ke kartuku!" },
+      { "speaker": "B", "en": "Don't tell me you forgot to cancel a free trial again.", "id": "Jangan bilang kamu lupa batalin free trial lagi." },
+      { "speaker": "A", "en": "Every. Single. Time. I'm canceling it right this second.", "id": "Selalu. Kayak. Gini. Aku batalin detik ini juga." }
+    ],
+    "keyPhrase": "hit my card",
+    "keyMeaningId": "kepotong / masuk ke tagihan kartu"
+  },
+  {
+    "id": "quick-11-48",
+    "category": "Shopping, Returns & Money",
+    "situation": "Talking a friend out of an impulse purchase",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Tell me honestly—do I need a fourth pair of white sneakers?", "id": "Bilang jujur—aku butuh sepatu kets putih keempat nggak sih?" },
+      { "speaker": "B", "en": "Put them down and walk away slowly. You haven't even broken in the last pair.", "id": "Taruh lagi terus jalan pergi pelan-pelan. Yang kemarin aja belum bener-bener kamu pakai." },
+      { "speaker": "A", "en": "Haha, okay, thank you for being my voice of reason.", "id": "Haha, oke deh, makasih udah jadi suara akal sehatku." }
+    ],
+    "keyPhrase": "broken in [shoes]",
+    "keyMeaningId": "dipakai sampai nyaman/lemas (sepatu baru)"
+  },
+  {
+    "id": "quick-11-49",
+    "category": "Shopping, Returns & Money",
+    "situation": "Paying for a friend's snack when the card machine is cash-only",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh shoot, it's cash-only and I've literally got zero bills on me.", "id": "Waduh, cuma terima tunai dan aku beneran nggak bawa uang kertas sama sekali." },
+      { "speaker": "B", "en": "Don't sweat it, I've got you—it's only five bucks.", "id": "Santai aja, aku yang bayarin dulu—cuma lima dolar doang kok." },
+      { "speaker": "A", "en": "You're a lifesaver! Coffee's on me next time.", "id": "Penyelamat banget! Kopi berikutnya aku yang traktir." }
+    ],
+    "keyPhrase": "I've got you",
+    "keyMeaningId": "aku yang bayarin / beresin dulu"
+  },
+  {
+    "id": "quick-11-50",
+    "category": "Shopping, Returns & Money",
+    "situation": "Setting money aside right on payday",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Payday finally hit! First thing I'm doing is moving half straight to savings.", "id": "Akhirnya gajian masuk! Hal pertama yang kulakuin: pindahin setengahnya langsung ke tabungan." },
+      { "speaker": "B", "en": "Smart—if I leave it in checking, I act like I'm rich for three days.", "id": "Pinter tuh—kalau masih di rekening utama, aku suka berasa orang kaya selama tiga hari." },
+      { "speaker": "A", "en": "Haha, yup! Out of sight, out of mind.", "id": "Haha, bener banget! Nggak kelihatan jadi nggak kepikiran buat jajan." }
+    ],
+    "keyPhrase": "out of sight, out of mind",
+    "keyMeaningId": "kalau nggak kelihatan ya nggak kepikiran"
+  }
+]

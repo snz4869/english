@@ -1,0 +1,806 @@
+[
+  {
+    "id": "stories-01-1",
+    "title": "The Regular at Corner Table Four",
+    "subtitle": "How a quiet morning habit turned into an unexpected friendship",
+    "genre": "Slice of Life",
+    "level": "Everyday",
+    "readTimeMin": 4,
+    "summary": "Niatnya cuma numpang Wi-Fi kafe buat kerja pagi, eh malah ketemu teman ngobrol paling asik tanpa disangka-sangka.",
+    "segments": [
+      {
+        "en": "I'm not much of a morning person, so ending up at the same tiny cafe at 7:30 every weekday still surprises me. It started because my apartment Wi-Fi kept acting up right before morning calls.",
+        "id": "Aku bukan tipe orang yang jago bangun pagi, jadi berakhir nongkrong di kafe mungil yang sama tiap jam 7:30 di hari kerja masih bikin aku heran sendiri. Awalnya gara-gara Wi-Fi apartemenku sering ngadat tepat sebelum meeting pagi.",
+        "highlight": ["not much of a morning person", "ending up", "kept acting up"]
+      },
+      {
+        "en": "The place had six tables, and corner table four was always taken by a silver-haired guy in a faded corduroy jacket. He never brought a laptop, just a thick leather notebook and a fountain pen.",
+        "id": "Tempatnya punya enam meja, dan meja pojok nomor empat selalu ditempati bapak-bapak berambut perak yang pakai jaket korduroi pudar. Dia nggak pernah bawa laptop, cuma buku catatan kulit tebal dan pulpen tinta.",
+        "highlight": ["was always taken", "faded corduroy jacket"]
+      },
+      {
+        "en": "For the first two weeks, we didn't say a word to each other beyond a polite nod when our eyes met. I'd order my oat latte, plug in my headphones, and dive straight into my inbox while he scribbled away.",
+        "id": "Selama dua minggu pertama, kami nggak ngomong sepatah kata pun selain anggukan sopan pas pandangan kami ketemu. Aku pesan oat latte, pasang headphone, dan langsung nyemplung ke kotak masuk emailku sementara dia asyik mencoret-coret bukunya.",
+        "highlight": ["beyond a polite nod", "dive straight into", "scribbled away"]
+      },
+      {
+        "en": "Then one rainy Thursday, I rushed in soaked to the bone and realized I'd left my laptop charger at home. My battery was sitting at a terrifying four percent, and my first client call was ten minutes away.",
+        "id": "Lalu di suatu Kamis yang hujan, aku buru-buru masuk dalam keadaan basah kuyup dan baru sadar charger laptopku ketinggalan di rumah. Baterainya tinggal empat persen yang bikin deg-degan, padahal panggilan klien pertamaku tinggal sepuluh menit lagi.",
+        "highlight": ["soaked to the bone", "ten minutes away"]
+      },
+      {
+        "en": "I must have looked completely panicked, because the guy at table four leaned over and slid an extra USB-C cable across the aisle. \"Saved me from a dead phone yesterday,\" he said with an easy grin, \"figure it's your turn today.\"",
+        "id": "Muka panikku pasti kelihatan banget, soalnya bapak di meja empat itu mencondongkan badan dan menyodorkan kabel USB-C cadangan ke mejaku. \"Kemarin kabel ini nyelametin HP-ku yang mati,\" katanya sambil nyengir santai, \"kayaknya hari ini giliran kamu.\"",
+        "highlight": ["leaned over", "with an easy grin", "your turn"]
+      },
+      {
+        "en": "That tiny favor broke the ice for good, and I learned his name was Arthur. Turns out he'd retired from teaching history three years ago and spent his mornings writing short essays about the neighborhood.",
+        "id": "Bantuan kecil itu langsung mencairkan suasana buat selamanya, dan aku jadi tahu namanya Arthur. Ternyata dia udah pensiun ngajar sejarah tiga tahun lalu dan ngabisin paginya buat nulis esai-esai pendek tentang lingkungan sekitar.",
+        "highlight": ["broke the ice", "for good", "Turns out"]
+      },
+      {
+        "en": "Before long, we fell into a routine of our own without even planning it. Whenever I wrapped up my morning rush, I'd grab a second almond croissant and pull up a chair across from him for twenty minutes.",
+        "id": "Nggak lama kemudian, kami kebentuk rutinitas sendiri tanpa direncanakan sama sekali. Tiap kali kerjaan pagiku kelar, aku bakal beli croissant almond kedua terus narik kursi di depannya buat ngobrol dua puluh menit.",
+        "highlight": ["fell into a routine", "wrapped up", "pull up a chair"]
+      },
+      {
+        "en": "Arthur had a knack for making ordinary things sound fascinating, from the old bakery that burned down in the eighties to why the streetlamps still buzzed after midnight. Listening to him felt like stepping off a fast-moving treadmill and catching my breath.",
+        "id": "Arthur punya bakat bikin hal-hal biasa kedengaran menarik, mulai dari toko roti tua yang kebakaran di tahun delapan puluhan sampai kenapa lampu jalanan masih berdengung lewat tengah malam. Dengerin dia rasanya kayak turun dari treadmill yang lari kencang dan bisa narik napas lega.",
+        "highlight": ["had a knack for", "catching my breath"]
+      },
+      {
+        "en": "One morning, I noticed table four was empty, which honestly threw me off more than I expected. When he didn't show up the next day either, I actually asked the barista if everything was okay.",
+        "id": "Suatu pagi, aku sadar meja empat kosong, yang jujur aja bikin aku agak kaget lebih dari yang kuduga. Pas besoknya dia nggak muncul juga, aku sampai nanya ke barista apakah semuanya baik-baik aja.",
+        "highlight": ["threw me off", "show up"]
+      },
+      {
+        "en": "She told me he'd gone to visit his daughter in Seattle for two weeks, and left a small brown paper bag behind the counter with my name on it. Inside was a battered paperback novel about an old Tokyo coffee shop, with a sticky note tucked into the cover.",
+        "id": "Si barista bilang dia lagi pergi jenguk anak perempuannya di Seattle selama dua minggu, dan nitipin kantong kertas cokelat kecil di balik konter dengan namaku di atasnya. Isinya novel paperback bekas tentang kedai kopi tua di Tokyo, lengkap sama sticky note yang diselipin di sampulnya.",
+        "highlight": ["behind the counter", "tucked into"]
+      },
+      {
+        "en": "The note simply read: \"Keep table four warm for me—and skip the decaf, life's too short.\" I couldn't help laughing out loud right there by the pastry case while a couple of commuters glanced over.",
+        "id": "Catatannya cuma bertuliskan: \"Jagain meja empat buat aku ya—dan jangan pesan kopi decaf, hidup terlalu singkat.\" Aku nggak tahan buat nggak ketawa keras di dekat etalase kue sementara beberapa pekerja lain melirik ke arahku.",
+        "highlight": ["couldn't help laughing", "glanced over"]
+      },
+      {
+        "en": "My apartment Wi-Fi got fixed months ago, by the way, so I don't technically need to leave the house anymore. Still, every weekday at 7:30, you know exactly where to find me.",
+        "id": "Ngomong-ngomong, Wi-Fi apartemenku udah dibenerin berbulan-bulan lalu, jadi sebenernya aku nggak perlu keluar rumah lagi. Tapi tetap aja, tiap hari kerja jam 7:30 pagi, kamu tahu persis di mana nyari aku.",
+        "highlight": ["by the way", "don't technically need"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "not much of a [noun]",
+        "meaningId": "bukan tipe orang yang terlalu suka atau jago soal sesuatu",
+        "exampleEn": "I'm not much of a morning person, so 6 a.m. flights are rough.",
+        "type": "chunk"
+      },
+      {
+        "term": "act up",
+        "meaningId": "ngadat, bermasalah, atau bertingkah (alat/tubuh)",
+        "exampleEn": "My knee always acts up right before it rains.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "soaked to the bone",
+        "meaningId": "basah kuyup sampai ke tulang / basah total",
+        "exampleEn": "We forgot our raincoats and got soaked to the bone.",
+        "type": "idiom"
+      },
+      {
+        "term": "break the ice",
+        "meaningId": "mencairkan suasana yang kaku saat pertama berinteraksi",
+        "exampleEn": "His silly joke really broke the ice at the start of the meeting.",
+        "type": "idiom"
+      },
+      {
+        "term": "for good",
+        "meaningId": "untuk selamanya, permanen",
+        "exampleEn": "After years of moving around, they finally settled down for good.",
+        "type": "chunk"
+      },
+      {
+        "term": "wrap up",
+        "meaningId": "menyelesaikan sesuatu (kerjaan, rapat, acara)",
+        "exampleEn": "Let's wrap up this call and grab some lunch.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "have a knack for",
+        "meaningId": "punya bakat alami atau keahlian khusus dalam suatu hal",
+        "exampleEn": "She has a knack for remembering everyone's birthday.",
+        "type": "chunk"
+      },
+      {
+        "term": "throw someone off",
+        "meaningId": "bikin kaget, bingung, atau mengacaukan fokus",
+        "exampleEn": "The sudden change in schedule really threw me off.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "couldn't help [verb]-ing",
+        "meaningId": "nggak bisa menahan diri untuk melakukan sesuatu",
+        "exampleEn": "I couldn't help smiling when I saw the puppy.",
+        "type": "chunk"
+      }
+    ],
+    "retellPrompts": [
+      "What made the narrator start going to the cafe every morning, and how did they finally talk to Arthur?",
+      "Have you ever made an unexpected friend just by showing up at the same place regularly?",
+      "Retell the ending of the story—what did Arthur leave behind when he went out of town?"
+    ]
+  },
+  {
+    "id": "stories-01-2",
+    "title": "Rainy Tuesday Without an Umbrella",
+    "subtitle": "How getting stuck in a downpour turned into the best part of my week",
+    "genre": "Slice of Life",
+    "level": "Casual",
+    "readTimeMin": 4,
+    "summary": "Sok-sokan percaya ramalan cuaca dan nggak bawa payung, eh malah terjebak hujan deras dan nemu momen hangat di pinggir jalan.",
+    "segments": [
+      {
+        "en": "I checked my weather app before leaving the office, saw a pathetic ten percent chance of rain, and left my umbrella sitting by the door. Big mistake—the sky opened up the exact second I stepped off the subway stairs.",
+        "id": "Aku ngecek aplikasi cuaca sebelum keluar kantor, lihat peluang hujan cuma sepuluh persen yang kelihatan remeh, terus ninggalin payungku di dekat pintu. Kesalahan besar—langit langsung tumpah pas banget di detik aku naik tangga stasiun bawah tanah.",
+        "highlight": ["the sky opened up", "Big mistake"]
+      },
+      {
+        "en": "Within thirty seconds, the sidewalk turned into a shallow river and everyone around me started sprinting for cover. I ducked under the narrow green awning of a corner ramen shop, shaking water off my sleeves like a stray dog.",
+        "id": "Dalam tiga puluh detik, trotoar berubah jadi sungai dangkal dan semua orang di sekitarku mulai lari cari tempat berteduh. Aku nyelip di bawah kanopi hijau sempit milik kedai ramen di pojokan, mengibas-ngibaskan air dari lengan bajuku kayak anjing jalanan.",
+        "highlight": ["sprinting for cover", "ducked under"]
+      },
+      {
+        "en": "I pulled out my phone to call a rideshare, only to see the surge price had tripled because half the city had the exact same idea. There was no way I was paying forty bucks for a ten-minute ride home.",
+        "id": "Aku ngeluarin HP buat pesan ojek online, eh malah lihat tarif lonjakannya naik tiga kali lipat gara-gara separuh kota punya ide yang sama. Nggak sudi banget aku bayar empat puluh dolar cuma buat perjalanan sepuluh menit ke rumah.",
+        "highlight": ["only to see", "no way I was paying"]
+      },
+      {
+        "en": "So I sighed, leaned against the foggy shop window, and resigned myself to waiting it out. Beside me stood a girl in bright yellow rain boots holding a half-eaten bag of roasted chestnuts and looking surprisingly unbothered.",
+        "id": "Jadi aku cuma menghela napas, bersandar di jendela kaca kedai yang berembun, dan pasrah nunggu hujan reda. Di sebelahku berdiri seorang cewek bersepatu bot hujan kuning cerah sambil megang sekantong kacang kastanye panggang yang udah kemakan setengah, mukanya santai banget kayak nggak terganggu sama sekali.",
+        "highlight": ["resigned myself to", "waiting it out"]
+      },
+      {
+        "en": "\"Rough Tuesday?\" she asked, nodding at my drenched tote bag as a massive thunderclap rattled the awning above us. \"Tell me about it,\" I laughed, \"the weather app totally lied to me.\"",
+        "id": "\"Hari Selasa yang berat ya?\" tanyanya sambil ngangguk ke arah tote bag-ku yang kuyup pas suara guntur gede menggetarkan kanopi di atas kami. \"Bener banget,\" aku ketawa, \"aplikasi cuacanya bener-bener nipu aku.\"",
+        "highlight": ["Tell me about it", "totally lied to me"]
+      },
+      {
+        "en": "She offered me a warm chestnut from her paper bag, and honestly, it hit the spot better than anything I'd eaten all day. We got to talking while watching cars splash through the puddles like boats.",
+        "id": "Dia nawarin aku kastanye hangat dari kantong kertasnya, dan jujur aja, rasanya nendang banget, lebih enak dari semua yang kumakan seharian. Kami jadi ngobrol sambil nontonin mobil-mobil menerjang genangan air kayak perahu.",
+        "highlight": ["hit the spot", "got to talking"]
+      },
+      {
+        "en": "Turns out she lived two blocks over from me and always walked home along this street after her evening pottery class. Every time a bus rolled past and sent up a wave of water, we both jumped back together like synchronized swimmers.",
+        "id": "Ternyata dia tinggal dua blok dari rumahku dan selalu jalan kaki lewat jalanan ini sepulang kelas bikin tembikar sore. Tiap kali bus lewat dan nyipratin ombak air, kami berdua kompak lompat mundur bareng kayak perenang indah.",
+        "highlight": ["two blocks over", "jumped back"]
+      },
+      {
+        "en": "After twenty minutes, the rain showed zero signs of letting up, and the smell of rich garlic broth drifting out of the ramen shop was starting to drive us both crazy. I glanced at the door and said, \"You know what? Screw waiting.\"",
+        "id": "Setelah dua puluh menit, hujannya nggak ada tanda-tanda mau reda, dan aroma kaldu bawang putih gurih yang keluar dari kedai ramen mulai bikin kami berdua ngiler parah. Aku melirik pintu dan bilang, \"Tahu nggak? Masa bodoh sama nunggu.\"",
+        "highlight": ["zero signs of letting up", "drive us both crazy"]
+      },
+      {
+        "en": "She didn't hesitate for a second, and a minute later we were squeezed onto two wooden stools by the steamy kitchen counter. Nothing beats a bowl of spicy miso ramen when you're freezing and slightly damp.",
+        "id": "Dia nggak ragu sedetik pun, dan semenit kemudian kami udah duduk dempetan di dua kursi kayu dekat konter dapur yang penuh uap. Nggak ada yang ngalahin semangkuk ramen miso pedas pas badan lagi kedinginan dan agak lembap.",
+        "highlight": ["didn't hesitate for a second", "Nothing beats"]
+      },
+      {
+        "en": "We swapped stories over our bowls—her disasters on the pottery wheel, my chaotic day at work—and completely lost track of time. By the time we stepped back outside, the storm had cleared into a crisp, quiet drizzle.",
+        "id": "Kami tukar cerita sambil makan—kegagalannya di meja putar tembikar, hariku yang berantakan di kantor—dan benar-benar lupa waktu. Pas kami melangkah keluar lagi, badainya udah mereda jadi gerimis sejuk yang tenang.",
+        "highlight": ["swapped stories", "lost track of time"]
+      },
+      {
+        "en": "She popped open a giant clear umbrella and insisted we share it since we were heading the exact same way. Walking under the streetlamps reflected on the wet pavement felt weirdly peaceful, like the city had finally slowed down.",
+        "id": "Dia buka payung transparan gede dan maksa kami pakai bareng karena arah pulang kami sama persis. Jalan di bawah lampu jalanan yang memantul di aspal basah rasanya tenang banget, kayak seluruh kota akhirnya melambat.",
+        "highlight": ["popped open", "slowed down"]
+      },
+      {
+        "en": "We traded numbers at the corner before splitting up, and I walked up my front steps smiling like an idiot. Funny how the days you plan the worst sometimes end up giving you the best stories.",
+        "id": "Kami tukeran nomor di ujung jalan sebelum pisah, dan aku naik tangga depan rumah sambil senyam-senyum sendiri kayak orang aneh. Lucu ya, hari-hari yang rencananya paling berantakan kadang justru ngasih cerita paling berkesan.",
+        "highlight": ["traded numbers", "splitting up"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "the sky opened up",
+        "meaningId": "hujan tiba-tiba turun sangat deras",
+        "exampleEn": "We barely made it to the car before the sky opened up.",
+        "type": "idiom"
+      },
+      {
+        "term": "duck under",
+        "meaningId": "cepat-cepat masuk atau berlindung di bawah sesuatu (atap, kanopi)",
+        "exampleEn": "Let's duck under that café awning until the hail stops.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "resign oneself to [something]",
+        "meaningId": "pasrah atau menerima keadaan yang nggak bisa diubah",
+        "exampleEn": "I resigned myself to eating cold pizza for breakfast.",
+        "type": "chunk"
+      },
+      {
+        "term": "wait [something] out",
+        "meaningId": "menunggu sesuatu yang nggak enak (hujan, macet) sampai selesai",
+        "exampleEn": "We grabbed coffee to wait out the rush-hour traffic.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "Tell me about it",
+        "meaningId": "ungkapan setuju banget karena ikut merasakan hal yang sama",
+        "exampleEn": "\"Mondays are brutal.\" \"Tell me about it—I need three coffees.\"",
+        "type": "idiom"
+      },
+      {
+        "term": "hit the spot",
+        "meaningId": "pas banget, nendang, atau sangat memuaskan (biasanya makanan/minuman)",
+        "exampleEn": "An iced lemonade after a long run really hits the spot.",
+        "type": "idiom"
+      },
+      {
+        "term": "let up",
+        "meaningId": "mereda atau berkurang intensitasnya (hujan, angin, tekanan)",
+        "exampleEn": "The wind didn't let up until well past midnight.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "Nothing beats [something]",
+        "meaningId": "nggak ada yang bisa ngalahin (cara memuji sesuatu paling top)",
+        "exampleEn": "Nothing beats fresh sheets on a Friday night.",
+        "type": "chunk"
+      },
+      {
+        "term": "lose track of time",
+        "meaningId": "lupa waktu karena terlalu asyik",
+        "exampleEn": "I started reading at noon and completely lost track of time.",
+        "type": "idiom"
+      }
+    ],
+    "retellPrompts": [
+      "Why did the narrator end up stranded outside the ramen shop without a ride?",
+      "Tell me about a time bad weather unexpectedly led to a great memory for you.",
+      "How did the two strangers turn an awkward wait in the rain into a fun evening?"
+    ]
+  },
+  {
+    "id": "stories-01-3",
+    "title": "The Neighbor Who Always Baked Too Much",
+    "subtitle": "Warm banana bread, loud timers, and learning to let people in",
+    "genre": "Slice of Life",
+    "level": "Expressive",
+    "readTimeMin": 4,
+    "summary": "Tetangga sebelah punya kebiasaan aneh: selalu bikin kue kebanyakan dan bagi-bagi ke apartemenku, sampai aku sadar alasan di balik loyang-loyang hangat itu.",
+    "segments": [
+      {
+        "en": "When I first moved into 4B, I prided myself on being the ultimate invisible neighbor—quiet, polite, and strictly out of everyone's business. That plan lasted all of three days before Mrs. Lin knocked on my door holding a warm tin of lemon bars.",
+        "id": "Pas pertama kali pindah ke unit 4B, aku bangga banget jadi tetangga tak terlihat paling ideal—tenang, sopan, dan nggak pernah ikut campur urusan orang. Rencana itu cuma bertahan tiga hari sebelum Ibu Lin ngetuk pintuku sambil bawa loyang lemon bar hangat.",
+        "highlight": ["prided myself on", "all of three days"]
+      },
+      {
+        "en": "\"Oh good, you're home,\" she beamed, nudging the tin straight into my hands before I could protest. \"I totally misread the recipe and made enough to feed an army, so do me a favor and take half.\"",
+        "id": "\"Oh bagus, kamu di rumah,\" senyumnya merekah, langsung nyodorin loyang itu ke tanganku sebelum aku sempat nolak. \"Aku salah baca resep nih dan bikinnya kebanyakan buat satu batalion, jadi tolong bantu habisin setengahnya ya.\"",
+        "highlight": ["feed an army", "do me a favor"]
+      },
+      {
+        "en": "I thanked her awkwardly, fully expecting it to be a one-off welcome gesture. Little did I know, Mrs. Lin apparently \"misread\" recipes about twice a week like clockwork.",
+        "id": "Aku bilang makasih dengan agak canggung, mikirnya itu cuma sapaan selamat datang sekali doang. Mana aku tahu, ternyata Ibu Lin \"salah baca\" resep sekitar dua kali seminggu secara rutin tanpa pernah meleset.",
+        "highlight": ["a one-off", "Little did I know", "like clockwork"]
+      },
+      {
+        "en": "One Tuesday it was cinnamon rolls dripping with glaze; the next Friday it was a slightly lopsided chocolate babka. Every single time, she'd deliver it with the exact same sheepish excuse about \"losing track of the measurements.\"",
+        "id": "Suatu Selasa ada cinnamon roll penuh glasir gula; Jumat berikutnya ada babka cokelat yang bentuknya agak miring. Tiap kali ngasih, dia selalu pakai alasan malu-malu yang persis sama soal \"lupa takaran\".",
+        "highlight": ["dripping with glaze", "sheepish excuse"]
+      },
+      {
+        "en": "At first, I felt a little guilty taking free pastries when I barely knew how to boil pasta without setting off the smoke alarm. So I started washing her glass dishes spotless and slipping thank-you notes underneath when I returned them.",
+        "id": "Awalnya, aku agak nggak enak nerima kue gratisan terus, padahal aku masak pasta aja masih sering bikin alarm asap bunyi. Jadi aku mulai nyuci piring kacanya sampai kinclong dan nyelipin catatan terima kasih di bawahnya pas ngembaliin.",
+        "highlight": ["setting off", "spotless", "slipping thank-you notes"]
+      },
+      {
+        "en": "After a month of this silent trade, my curiosity finally got the better of me when I bumped into her sorting mail downstairs. \"Wait a second,\" I teased, \"someone who bakes sourdough from scratch doesn't accidentally double a recipe four times.\"",
+        "id": "Setelah sebulan tukar-menukar diam-diam gini, rasa penasaranku akhirnya menang pas aku papasan sama dia lagi nyortir surat di lantai bawah. \"Tunggu deh,\" godaku, \"orang yang bikin roti sourdough dari nol nggak mungkin nggak sengaja dobelin resep empat kali berturut-turut.\"",
+        "highlight": ["got the better of me", "bumped into", "from scratch"]
+      },
+      {
+        "en": "She paused, caught red-handed, and let out a soft laugh that made the corners of her eyes crinkle. \"Alright, you got me,\" she admitted, leaning against the mailboxes.",
+        "id": "Dia berhenti sebentar, ketahuan basah, lalu ketawa pelan yang bikin sudut matanya berkerut hangat. \"Oke, kamu menang,\" akunya sambil bersandar di deretan kotak surat.",
+        "highlight": ["caught red-handed", "you got me"]
+      },
+      {
+        "en": "She explained that her youngest son had moved across the country for grad school that fall, leaving her kitchen way too quiet for her liking. Baking kept her hands busy, sure, but nobody wants to eat an entire pan of brownies alone.",
+        "id": "Dia cerita kalau anak bungsunya baru pindah ke ujung negara buat kuliah S2 musim gugur itu, bikin dapurnya terasa terlalu sepi buat seleranya. Bikin kue memang bikin tangannya sibuk, tapi jelas nggak ada yang mau ngabisin seloyang penuh brownies sendirian.",
+        "highlight": ["way too quiet for her liking", "kept her hands busy"]
+      },
+      {
+        "en": "Hearing that hit closer to home than I expected—I'd moved to the city for work six months ago and still ate most dinners scrolling on my couch. For the first time, I realized how much those ten-second hallway drop-offs meant to both of us.",
+        "id": "Denger itu rasanya kena banget di hati lebih dari yang kuduga—aku pindah ke kota ini buat kerja enam bulan lalu dan masih sering makan malam sendirian sambil scrolling HP di sofa. Untuk pertama kalinya, aku sadar betapa berartinya momen singkat sepuluh detik di depan pintu itu buat kami berdua.",
+        "highlight": ["hit closer to home", "For the first time"]
+      },
+      {
+        "en": "The next Sunday, instead of just dropping off her empty pie dish, I knocked and held up two cartons of fancy vanilla ice cream. \"Since you clearly messed up another apple pie,\" I grinned, \"figured we'd better team up on the leftovers.\"",
+        "id": "Minggu berikutnya, alih-alih cuma naruh piring pai kosongnya, aku ngetuk pintu sambil ngacungin dua kotak es krim vanila enak. \"Karena kayaknya kamu bikin pai apelnya gagal takaran lagi,\" cengirku, \"kayaknya kita harus kerja sama ngabisin sisanya.\"",
+        "highlight": ["messed up", "team up on"]
+      },
+      {
+        "en": "Her face lit up immediately, and she waved me straight into a kitchen that smelled like toasted sugar and nutmeg. We ended up sitting at her tiny round table for two hours, trading stories over melting scoops and strong black tea.",
+        "id": "Wajahnya langsung bersinar, dan dia melambaikan tangan nyuruh aku langsung masuk ke dapur yang wanginya kayak gula panggang dan pala. Kami berakhir duduk di meja bundarnya yang mungil selama dua jam, tukar cerita ditemani es krim yang meleleh dan teh hitam pekat.",
+        "highlight": ["lit up", "waved me straight into"]
+      },
+      {
+        "en": "Now, Sunday afternoons have an unofficial rule: she handles the oven, and I bring the toppings. Turns out being a good neighbor isn't about staying invisible—it's about showing up with a spoon.",
+        "id": "Sekarang, Minggu sore punya aturan nggak tertulis: dia yang urus oven, aku yang bawa topping-nya. Ternyata jadi tetangga yang baik itu bukan soal jadi nggak kelihatan—tapi soal datang bawa sendok.",
+        "highlight": ["unofficial rule", "showing up"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "pride oneself on [something]",
+        "meaningId": "merasa bangga banget atas kemampuan atau sikap tertentu",
+        "exampleEn": "He prides himself on never missing a deadline.",
+        "type": "chunk"
+      },
+      {
+        "term": "feed an army",
+        "meaningId": "porsi makanan yang saking banyaknya cukup buat orang sekampung/satu pasukan",
+        "exampleEn": "Whenever my grandma cooks, she makes enough to feed an army.",
+        "type": "idiom"
+      },
+      {
+        "term": "a one-off",
+        "meaningId": "kejadian yang cuma terjadi sekali dan nggak berulang",
+        "exampleEn": "Don't worry about the late fee; they said it was a one-off mistake.",
+        "type": "vocab"
+      },
+      {
+        "term": "like clockwork",
+        "meaningId": "rutin, teratur banget, dan tepat waktu kayak jarum jam",
+        "exampleEn": "Every morning at eight, the mail truck arrives like clockwork.",
+        "type": "idiom"
+      },
+      {
+        "term": "get the better of [someone]",
+        "meaningId": "menguasai atau ngalahin pertahanan diri (biasanya rasa penasaran/emosi)",
+        "exampleEn": "Curiosity got the better of me, so I peeked inside the box.",
+        "type": "idiom"
+      },
+      {
+        "term": "from scratch",
+        "meaningId": "dari nol atau bahan mentah tanpa bahan instan",
+        "exampleEn": "Making pasta from scratch takes patience, but it's worth it.",
+        "type": "chunk"
+      },
+      {
+        "term": "caught red-handed",
+        "meaningId": "tertangkap basah lagi melakukan sesuatu",
+        "exampleEn": "I caught my cat red-handed knocking over my water glass.",
+        "type": "idiom"
+      },
+      {
+        "term": "hit close to home",
+        "meaningId": "terasa sangat relate atau menyentuh pengalaman pribadi",
+        "exampleEn": "That movie scene about leaving hometowns really hit close to home.",
+        "type": "idiom"
+      },
+      {
+        "term": "mess up",
+        "meaningId": "bikin berantakan, salah, atau gagal",
+        "exampleEn": "I totally messed up the directions and took us the wrong way.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "light up",
+        "meaningId": "berbinar-binar atau langsung ceria (wajah/mata)",
+        "exampleEn": "Her face lit up the moment she saw her dog at the gate.",
+        "type": "phrasal-verb"
+      }
+    ],
+    "retellPrompts": [
+      "What funny excuse did Mrs. Lin always use when she brought baked goods over?",
+      "Why did the narrator decide to bring ice cream to Mrs. Lin's apartment on Sunday?",
+      "What is a small gesture a neighbor or friend did for you that meant more than they realized?"
+    ]
+  },
+  {
+    "id": "stories-01-4",
+    "title": "One Hour Without My Phone on the Train",
+    "subtitle": "What happens when your battery hits zero and you actually look up",
+    "genre": "Slice of Life",
+    "level": "Everyday",
+    "readTimeMin": 4,
+    "summary": "HP mati total pas baru naik kereta satu jam penuh bikin panik di awal, tapi malah ngajarin rasanya benar-benar hadir di momen sekarang.",
+    "segments": [
+      {
+        "en": "My phone died the exact moment I tapped my digital ticket at the train gate. No warning beep, no low-battery pop-up—just a tiny spinning circle and a pitch-black screen.",
+        "id": "HP-ku mati tepat di detik aku nge-tap tiket digital di gerbang kereta. Nggak ada bunyi peringatan, nggak ada pop-up baterai lemah—cuma lingkaran muter kecil terus layar hitam pekat.",
+        "highlight": ["the exact moment", "pitch-black screen"]
+      },
+      {
+        "en": "I patted down my pockets in a mini panic, hoping a power bank would magically materialize out of thin air. Spoiler alert: it didn't, and I had a full fifty-five-minute ride ahead of me.",
+        "id": "Aku nepuk-nepuk semua saku dengan panik kecil, berharap power bank muncul secara ajaib dari udara kosong. Spoiler: nggak ada, dan di depanku masih ada perjalanan penuh lima puluh lima menit.",
+        "highlight": ["patted down", "out of thin air"]
+      },
+      {
+        "en": "The first ten minutes felt downright uncomfortable, like I'd left my shoes at home. Every few seconds, my thumb twitched toward my pocket out of pure muscle memory before I caught myself.",
+        "id": "Sepuluh menit pertama rasanya bener-bener nggak nyaman, kayak aku lupa pakai sepatu dari rumah. Tiap beberapa detik, jempolku refleks gerak ke arah saku karena kebiasaan otot sebelum akhirnya aku sadar sendiri.",
+        "highlight": ["downright uncomfortable", "out of pure muscle memory", "caught myself"]
+      },
+      {
+        "en": "Without a podcast in my ears or a feed to refresh, the train carriage suddenly seemed ten times louder. I could hear the rhythmic clack of the tracks, rustling paper bags, and a toddler in the next row narrating every truck he saw.",
+        "id": "Tanpa podcast di telinga atau timeline buat di-refresh, gerbong kereta mendadak terasa sepuluh kali lebih ramai suara. Aku bisa dengar ketukan berirama rel kereta, suara gemerisik kantong kertas, dan balita di baris sebelah yang lagi jadi komentator buat tiap truk yang dia lihat.",
+        "highlight": ["ten times louder", "rhythmic clack"]
+      },
+      {
+        "en": "Since I had nothing else to do, I leaned my head against the cool window and actually watched the city slide by. I've taken this exact route a hundred times, yet I barely recognized half the backyards and rooftop gardens.",
+        "id": "Karena nggak ada lagi yang bisa kulakuin, aku nyenderin kepala ke kaca jendela yang dingin dan beneran merhatiin kota lewat di depan mata. Aku udah naik rute yang sama ini ratusan kali, tapi aku hampir nggak ngenalin separuh halaman belakang rumah dan taman atapnya.",
+        "highlight": ["slide by", "barely recognized"]
+      },
+      {
+        "en": "Across the aisle, an older woman was knitting a bright tangerine scarf with impressive speed, her fingers moving like a blur. Two seats down, a college kid was fast asleep with his backpack hugged tight against his chest.",
+        "id": "Di seberang lorong, seorang ibu lagi merajut syal warna oranye cerah dengan kecepatan luar biasa, jari-jarinya gerak secepat kilat. Dua kursi di depannya, seorang mahasiswa tidur pulas sambil meluk ranselnya erat-erat di dada.",
+        "highlight": ["like a blur", "fast asleep"]
+      },
+      {
+        "en": "Somewhere around the halfway mark, the fidgety urge to check notifications completely faded away. My brain finally stopped jumping from tab to tab and started drifting through random, half-forgotten memories.",
+        "id": "Sekitar setengah perjalanan, rasa gelisah pengin ngecek notifikasi perlahan menghilang total. Otakku akhirnya berhenti loncat dari satu tab ke tab lain dan mulai ngelamun ngingat kenangan-kenangan acak yang hampir terlupa.",
+        "highlight": ["halfway mark", "faded away"]
+      },
+      {
+        "en": "I remembered an old summer road trip with my cousins, a song I used to love in high school, and an idea for a project I'd been putting off for months. Funny how ideas show up the second you give your mind a little breathing room.",
+        "id": "Aku keingat perjalanan liburan musim panas dulu bareng sepupu-sepupuku, lagu yang dulu kusuka pas SMA, sama ide proyek yang udah kutunda berbulan-bulan. Lucu ya gimana ide-ide muncul pas detik kamu ngasih pikiranmu sedikit ruang buat bernapas.",
+        "highlight": ["putting off", "breathing room"]
+      },
+      {
+        "en": "Near the last stretch, the late-afternoon sun dipped low and turned the whole train golden. Even the scuffed plastic seats and smudged windows looked kinda cinematic for a minute there.",
+        "id": "Mendekati akhir rute, matahari sore turun rendah dan bikin seluruh gerbong berubah warna keemasan. Bahkan kursi plastik yang baret-baret dan kaca jendela yang kotor kelihatan agak sinematik sebentar di situ.",
+        "highlight": ["last stretch", "for a minute there"]
+      },
+      {
+        "en": "When the conductor finally announced my stop, I almost couldn't believe the hour was already up. Usually that ride drags on forever, even when I'm glued to a screen the whole time.",
+        "id": "Pas kondektur akhirnya ngumumin pemberhentianku, aku hampir nggak percaya satu jam udah lewat aja. Biasanya perjalanan itu terasa lama banget, padahal aku mantengin layar terus sepanjang jalan.",
+        "highlight": ["already up", "drags on forever", "glued to a screen"]
+      },
+      {
+        "en": "I walked home slowly under the streetlamps before plugging my phone into the wall, enjoying the quiet hum in my head a little longer. Of course, twenty unread messages popped up the second it booted back on.",
+        "id": "Aku jalan pulang pelan-pelan di bawah lampu jalan sebelum nyolokin HP ke stopkontak, menikmati ketenangan di kepalaku sedikit lebih lama. Tentu aja, dua puluh pesan belum terbaca langsung bermunculan pas detik HP-nya nyala lagi.",
+        "highlight": ["booted back on"]
+      },
+      {
+        "en": "None of them were urgent, naturally. Now, whenever I catch this train, I sometimes flip on airplane mode on purpose just to buy myself an hour of quiet.",
+        "id": "Nggak ada satu pun yang mendesak, tentu saja. Sekarang, tiap kali naik kereta ini, aku kadang sengaja nyalain mode pesawat cuma buat beli satu jam ketenangan buat diriku sendiri.",
+        "highlight": ["on purpose", "buy myself"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "out of thin air",
+        "meaningId": "muncul tiba-tiba secara ajaib dari ketiadaan",
+        "exampleEn": "She pulled a spare hair tie out of thin air right before photos.",
+        "type": "idiom"
+      },
+      {
+        "term": "downright [adjective]",
+        "meaningId": "benar-benar atau sungguh (penekanan kuat, sering untuk hal negatif/aneh)",
+        "exampleEn": "Walking outside without a coat in January is downright freezing.",
+        "type": "vocab"
+      },
+      {
+        "term": "catch oneself [doing something]",
+        "meaningId": "baru sadar lagi melakukan sesuatu secara refleks atau nggak sengaja",
+        "exampleEn": "I caught myself humming that annoying commercial jingle again.",
+        "type": "chunk"
+      },
+      {
+        "term": "fade away",
+        "meaningId": "perlahan menghilang, memudar, atau berkurang",
+        "exampleEn": "The noise from the street slowly faded away after midnight.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "put [something] off",
+        "meaningId": "menunda-nunda melakukan sesuatu",
+        "exampleEn": "Stop putting off your dentist appointment and just book it.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "breathing room",
+        "meaningId": "ruang atau waktu luang buat istirahat, mikir, atau nggak terburu-buru",
+        "exampleEn": "Finishing early gave us some breathing room before the presentation.",
+        "type": "idiom"
+      },
+      {
+        "term": "drag on",
+        "meaningId": "berlangsung terlalu lama sampai terasa membosankan",
+        "exampleEn": "That afternoon lecture dragged on for nearly three hours.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "glued to [a screen/TV]",
+        "meaningId": "terpaku atau menatap layar terus tanpa bisa lepas",
+        "exampleEn": "Everyone in the room was glued to the screen during the final match.",
+        "type": "idiom"
+      },
+      {
+        "term": "on purpose",
+        "meaningId": "dengan sengaja",
+        "exampleEn": "I left my laptop at the office on purpose so I wouldn't work tonight.",
+        "type": "chunk"
+      }
+    ],
+    "retellPrompts": [
+      "How did the narrator feel during the first ten minutes without their phone compared to the end of the ride?",
+      "What small details did the narrator notice on the train once they stopped looking at a screen?",
+      "When was the last time you spent an hour completely offline, and what did you notice?"
+    ]
+  },
+  {
+    "id": "stories-01-5",
+    "title": "The Secondhand Jacket With a Note Inside",
+    "subtitle": "A twenty-dollar thrift find that came with somebody else's good luck",
+    "genre": "Slice of Life",
+    "level": "Casual",
+    "readTimeMin": 4,
+    "summary": "Beli jaket bekas murah di toko thrift, eh malah nemu catatan tulisan tangan di saku dalam yang bikin hari Senin buram jadi terasa hangat.",
+    "segments": [
+      {
+        "en": "I wasn't even planning on shopping that Saturday—I only stepped into the thrift store to kill twenty minutes before my haircut. At the back of the rack, I spotted a faded olive jacket that fit me like a glove.",
+        "id": "Sebenarnya aku nggak berniat belanja Sabtu itu—aku cuma masuk ke toko barang bekas buat bunuh waktu dua puluh menit sebelum potong rambut. Di bagian belakang gantungan, aku lihat jaket warna zaitun pudar yang pas banget di badanku kayak dibuat khusus.",
+        "highlight": ["kill twenty minutes", "fit me like a glove"]
+      },
+      {
+        "en": "The tag said eighteen bucks, and the elbows were broken in enough to feel cozy without looking shabby. Naturally, I snapped it up on the spot and wore it out the door.",
+        "id": "Label harganya tertulis delapan belas dolar, dan bagian sikunya udah lentur buat rasa nyaman tanpa kelihatan lusuh. Tentu aja langsung kubeli saat itu juga dan kupakai keluar toko.",
+        "highlight": ["broken in", "snapped it up", "on the spot"]
+      },
+      {
+        "en": "Two days later, Monday hit me like a ton of bricks—I overslept, spilled coffee down my shirt, and got chewed out over a mix-up that wasn't even my fault. Walking home in the chilly wind, I shoved my hands deep into the jacket's inner pocket.",
+        "id": "Dua hari kemudian, hari Senin menghantamku berat banget—aku kesiangan, ketumpahan kopi di kemeja, dan kena omel gara-gara salah paham yang bahkan bukan salahku. Pas jalan pulang diterpa angin dingin, aku masukin tanganku dalam-dalam ke saku bagian dalam jaket itu.",
+        "highlight": ["hit me like a ton of bricks", "got chewed out"]
+      },
+      {
+        "en": "My fingers brushed against a folded square of lined notebook paper tucked right into the seam. I pulled it out under a streetlight, half expecting a crumpled grocery list or an old dry-cleaning receipt.",
+        "id": "Jariku menyentuh selembar kertas buku tulis bergaris yang terlipat rapi terselip di jahitan saku. Aku ngeluarinnya di bawah lampu jalan, setengah ngira itu cuma daftar belanjaan lecek atau struk laundry lama.",
+        "highlight": ["brushed against", "half expecting"]
+      },
+      {
+        "en": "Instead, someone had written in neat blue ink: \"Hey stranger. If you're wearing this on a rough day, take a breath and go get the cinnamon bun at Harbor Bakery—my treat.\" Underneath, taped flat to the paper, was a crisp five-dollar bill.",
+        "id": "Ternyata malah ada tulisan tinta biru rapi: \"Hai orang asing. Kalau kamu lagi pakai jaket ini di hari yang berat, tarik napas dan pergi beli roti kayu manis di Harbor Bakery—aku yang traktir.\" Di bawahnya, ditempel rata pakai selotip di kertas, ada uang lima dolar yang masih mulus.",
+        "highlight": ["a rough day", "my treat"]
+      },
+      {
+        "en": "I stood there on the sidewalk staring at it, honestly stunned for a solid ten seconds. Out of all the days to find a random five-dollar pep talk, it landed on the exact evening I felt completely wiped out.",
+        "id": "Aku berdiri aja di trotoar memandangi kertas itu, jujur bengong selama sepuluh detik penuh. Dari sekian banyak hari buat nemuin pesan penyemangat lima dolar acak gini, eh jatuhnya pas banget di sore pas aku ngerasa capek banget secara mental.",
+        "highlight": ["pep talk", "completely wiped out"]
+      },
+      {
+        "en": "Harbor Bakery was only three blocks out of my way, and the golden \"OPEN\" sign was still glowing in the window. I figured the universe—or whoever used to own this jacket—deserved to have their instructions followed.",
+        "id": "Harbor Bakery cuma muter tiga blok dari jalanku, dan papan bertuliskan \"OPEN\" warna keemasan masih menyala di jendela. Aku mikir semesta—atau siapa pun pemilik lama jaket ini—layak buat diturutin pesannya.",
+        "highlight": ["out of my way", "figured"]
+      },
+      {
+        "en": "When I handed the bill to the teenage cashier, I half-jokingly told him the backstory behind it. His eyes widened, and he grabbed the biggest, stickiest bun straight off the cooling tray instead of the display case.",
+        "id": "Pas aku ngasih uangnya ke kasir remaja itu, sambil setengah bercanda aku ceritain kisah di balik uang itu. Matanya membesar, dan dia langsung ngambilin roti paling gede dan paling melimpah gulanya dari loyang pendingin alih-alih dari etalase.",
+        "highlight": ["half-jokingly", "His eyes widened"]
+      },
+      {
+        "en": "I ate it warm on a bench outside, watching the harbor lights flicker across the dark water. My awful Monday hadn't magically vanished, of course, yet it suddenly felt a whole lot smaller.",
+        "id": "Aku makannya selagi hangat di bangku luar, nontonin lampu pelabuhan berkelip di atas air yang gelap. Hari Seninku yang kacau memang nggak hilang secara ajaib, tentu aja, tapi mendadak terasa jauh lebih kecil dan ringan.",
+        "highlight": ["a whole lot smaller"]
+      },
+      {
+        "en": "Back home, I hung the jacket up carefully and smoothed the note flat on my kitchen counter. I thought about tossing the paper, since I'd already spent the bill, until a much better idea crossed my mind.",
+        "id": "Sampai rumah, aku gantung jaketnya baik-baik dan ngeratain kertas catatan itu di meja dapur. Sempat kepikiran buat buang kertasnya karena uangnya udah kepakai, sampai sebuah ide yang jauh lebih bagus melintas di pikiranku.",
+        "highlight": ["crossed my mind"]
+      },
+      {
+        "en": "I flipped the note over, grabbed a pen, and added my own line underneath: \"Used the five bucks on a bad Monday—worked like a charm.\" Then I taped a fresh five-dollar bill right next to it and slipped it back into the pocket.",
+        "id": "Aku balik kertas catatannya, ambil pulpen, dan nambahin kalimatku sendiri di bawahnya: \"Udah pakai lima dolarnya pas hari Senin yang buruk—manjur banget.\" Terus aku tempelin uang lima dolar baru persis di sebelahnya dan nyelipinnya balik ke saku.",
+        "highlight": ["flipped the note over", "worked like a charm"]
+      },
+      {
+        "en": "Hopefully I won't need to dig into that pocket anytime soon—or maybe one day I'll pass the jacket along when I outgrow it. Either way, it feels pretty cool knowing a little bit of kindness is tucked right next to my ribs.",
+        "id": "Semoga aku nggak perlu ngorek saku itu lagi dalam waktu dekat—atau mungkin suatu hari aku bakal hibahin jaket ini pas udah nggak muat lagi. Apa pun itu, rasanya keren aja tahu ada sedikit kebaikan terselip tepat di dekat dadaku.",
+        "highlight": ["pass the jacket along", "Either way"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "kill [time]",
+        "meaningId": "mengisi atau menghabiskan waktu luang sambil menunggu sesuatu",
+        "exampleEn": "We got to the airport early, so we killed an hour browsing duty-free.",
+        "type": "chunk"
+      },
+      {
+        "term": "fit like a glove",
+        "meaningId": "pas banget ukurannya di badan, kayak dibuat khusus",
+        "exampleEn": "Those vintage jeans fit like a glove—you have to buy them.",
+        "type": "idiom"
+      },
+      {
+        "term": "broken in",
+        "meaningId": "sudah lentur dan nyaman dipakai karena sudah pernah dipakai (sepatu/jaket)",
+        "exampleEn": "These boots hurt at first, but now they're nicely broken in.",
+        "type": "chunk"
+      },
+      {
+        "term": "snap [something] up",
+        "meaningId": "langsung beli atau ambil cepat-cepat sebelum keduluan orang lain",
+        "exampleEn": "The concert tickets were half off, so I snapped two up right away.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "hit [someone] like a ton of bricks",
+        "meaningId": "menghantam keras atau bikin kaget/kewalahan banget secara emosional maupun fisik",
+        "exampleEn": "After the exam ended, exhaustion hit me like a ton of bricks.",
+        "type": "idiom"
+      },
+      {
+        "term": "get chewed out",
+        "meaningId": "kena semprot, dimarahi habis-habisan",
+        "exampleEn": "He got chewed out by his manager for missing the client call.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "my treat",
+        "meaningId": "aku yang traktir / bayarin",
+        "exampleEn": "Put your wallet away—coffee is my treat today.",
+        "type": "chunk"
+      },
+      {
+        "term": "wiped out",
+        "meaningId": "capek banget, kehabisan tenaga (fisik maupun mental)",
+        "exampleEn": "After moving boxes all afternoon, I'm completely wiped out.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "work like a charm",
+        "meaningId": "berhasil mulus dan manjur banget",
+        "exampleEn": "Adding a pinch of salt to the soup worked like a charm.",
+        "type": "idiom"
+      }
+    ],
+    "retellPrompts": [
+      "What happened on Monday that made finding the note inside the jacket feel so timely?",
+      "Describe what the narrator decided to do with the note after buying the cinnamon bun.",
+      "Have you ever found something unexpected inside secondhand clothes, a library book, or an old bag?"
+    ]
+  },
+  {
+    "id": "stories-01-6",
+    "title": "Sunday Market Rituals",
+    "subtitle": "Iced coffee, loud vendors, and resetting for the week ahead",
+    "genre": "Slice of Life",
+    "level": "Expressive",
+    "readTimeMin": 4,
+    "summary": "Ritual Minggu pagi ke pasar kaget: dari aroma kopi dingin dan buah segar sampai trik kecil buat nge-reset otak sebelum Senin datang.",
+    "segments": [
+      {
+        "en": "If I don't make it to the Sunday street market by nine, my whole week feels slightly off-kilter. It's not even about needing groceries—half the time my fridge is already packed—it's just the one morning I don't rush.",
+        "id": "Kalau aku nggak sempat datang ke pasar jalanan hari Minggu sebelum jam sembilan, seluruh mingguku terasa agak janggal. Bahkan bukan soal butuh belanjaan—setengah waktu kulkasku sebenernya udah penuh—itu cuma satu-satunya pagi di mana aku nggak buru-buru.",
+        "highlight": ["off-kilter", "half the time"]
+      },
+      {
+        "en": "I start every lap the exact same way, grabbing a bitter iced Vietnamese coffee from a tiny cart painted bright blue. The owner knows my order by heart and always hands it over with a quick, \"Easy on the ice, right?\"",
+        "id": "Aku selalu mulai putaran dengan cara yang persis sama, beli es kopi Vietnam pahit dari gerobak mungil yang dicat biru cerah. Pemiliknya udah hafal pesananku di luar kepala dan selalu nyodorin sambil bilang cepat, \"Esnya sedikit aja, kan?\"",
+        "highlight": ["by heart", "Easy on the ice"]
+      },
+      {
+        "en": "From there, I wander past tents bursting with heirloom tomatoes, basil, and strawberries that actually smell like fruit. There's a cheerful kind of chaos—dogs sniffing crumbs, kids eyeing honey sticks, and a street guitarist playing nearby.",
+        "id": "Dari situ, aku jalan ngelewatin tenda-tenda penuh tomat warna-warni, kemangi, dan stroberi yang aromanya beneran wangi buah. Ada semacam kekacauan yang ceria—anjing-anjing ngendus remahan, anak-anak ngelirik permen madu, dan gitaris jalanan main musik di dekat situ.",
+        "highlight": ["bursting with", "cheerful kind of chaos"]
+      },
+      {
+        "en": "My favorite stop is always Marco's fruit stand at the far end, mostly because he refuses to let anyone leave without tasting half his stock. \"Try this peach,\" he'll insist, slicing a piece straight off a pocket knife, \"if it's not sweet, don't pay me.\"",
+        "id": "Perhentian favoritku selalu lapak buah Marco di ujung jalan, terutama karena dia nggak bakal biarin siapa pun pergi sebelum nyicipin separuh stoknya. \"Cobain persik ini,\" paksanya sambil motong langsung pakai pisau lipat, \"kalau nggak manis, nggak usah bayar.\"",
+        "highlight": ["at the far end", "half his stock"]
+      },
+      {
+        "en": "Of course, his fruit is always ridiculously sweet, which is how I end up carrying three pounds of peaches I definitely didn't budget space for. Every single week I fall for it hook, line, and sinker, and I never once regret it.",
+        "id": "Tentu aja, buahnya selalu manis banget nggak ketulungan, yang bikin aku berakhir nenteng satu setengah kilo buah persik yang jelas nggak masuk rencana ruang kulkasku. Tiap minggu aku selalu kena jebakannya bulat-bulat, dan nggak pernah sekalipun aku nyesel.",
+        "highlight": ["fall for it", "hook, line, and sinker"]
+      },
+      {
+        "en": "Next door, a quiet baker sells crusty country loaves still crackling as they cool down on wooden racks. By 9:45 she's usually sold clean out, so getting my hands on one feels like winning a tiny neighborhood lottery.",
+        "id": "Di sebelahnya, seorang pembuat roti pendiam jual roti kampung berkerak renyah yang masih bunyi krek-krek pas lagi didinginin di rak kayu. Jam 9:45 biasanya udah ludes tak bersisa, jadi bisa dapet satu aja rasanya kayak menang lotre kecil di kompleks.",
+        "highlight": ["sold clean out", "getting my hands on"]
+      },
+      {
+        "en": "Sometimes I bump into old classmates walking their dogs, and we block the aisle for five minutes catching up. Even solo, there's something comforting about rubbing shoulders with neighbors.",
+        "id": "Kadang aku papasan sama teman sekolah lama yang lagi ngajak jalan anjingnya, terus kami ngeblokir jalan lima menit buat tukar kabar. Meski sendirian pun, ada rasa nyaman berdesakan santai sama tetangga.",
+        "highlight": ["catching up", "rubbing shoulders with"]
+      },
+      {
+        "en": "Around ten, the sun climbs high enough to bake the asphalt, and my canvas tote starts cutting into my shoulder. That's my cue to swing by the flower stall for a five-dollar bunch of wildflowers—nothing fancy, just whatever looks lively.",
+        "id": "Sekitar jam sepuluh, matahari mulai cukup tinggi buat memanggang aspal, dan tote bag kanvasku mulai bikin bahuku pegal. Itu tandanya aku mampir ke kios bunga buat beli seikat bunga liar lima dolar—nggak usah yang mewah, pokoknya yang kelihatan segar aja.",
+        "highlight": ["cutting into my shoulder", "my cue to", "swing by"]
+      },
+      {
+        "en": "Walking back to my apartment with a baguette sticking out of my bag makes me feel briefly like a character in a French movie. Then I trip over a crack in the sidewalk and snap right back to reality.",
+        "id": "Jalan pulang ke apartemen dengan roti baguette nongol dari tasku bikin aku ngerasa sesaat kayak tokoh di film Prancis. Habis itu aku kesandung retakan trotoar dan langsung sadar balik ke dunia nyata.",
+        "highlight": ["sticking out of", "snap right back to reality"]
+      },
+      {
+        "en": "Once I'm home, I put on a vinyl record, slice up the bread with salted butter, and stick the flowers in an old jam jar. All that busy noise from the market fades into a quiet, sun-drenched kitchen.",
+        "id": "Begitu sampai rumah, aku muter piringan hitam, motong roti pakai mentega asin, terus naro bunganya di toples selai bekas. Semua keramaian pasar tadi memudar jadi dapur tenang yang bermandikan cahaya matahari.",
+        "highlight": ["slice up", "sun-drenched"]
+      },
+      {
+        "en": "By noon, my Monday list is still waiting on my desk, and my inbox hasn't cleared itself. Yet somehow, after two hours of wandering and chatting, the week ahead doesn't look half as scary.",
+        "id": "Menjelang siang, daftar kerjaan hari Seninku masih nunggu di meja, dan kotak masuk emailku belum bersih sendiri. Tapi entah gimana, setelah dua jam jalan-jalan dan ngobrol, minggu di depan nggak kelihatan setengah menakutkannya kayak tadi.",
+        "highlight": ["half as scary", "week ahead"]
+      },
+      {
+        "en": "People always talk about needing big vacations to recharge, and sure, I wouldn't turn down a beach trip. Still, most weeks, a good peach and a blue coffee cart do the trick just fine.",
+        "id": "Orang-orang selalu ngomong soal butuh liburan besar buat nge-charge energi, dan ya, aku juga nggak bakal nolak liburan ke pantai. Tapi buat kebanyakan minggu, sebutir persik enak dan gerobak kopi biru udah cukup banget buat balikin semangat.",
+        "highlight": ["turn down", "do the trick"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "off-kilter",
+        "meaningId": "agak janggal, nggak seimbang, atau kerasa ada yang kurang pas",
+        "exampleEn": "Without my morning walk, my focus feels off-kilter all day.",
+        "type": "vocab"
+      },
+      {
+        "term": "by heart",
+        "meaningId": "hafal di luar kepala",
+        "exampleEn": "I've seen that movie so many times I know the lines by heart.",
+        "type": "chunk"
+      },
+      {
+        "term": "easy on [something]",
+        "meaningId": "jangan terlalu banyak pakai sesuatu (es, gula, garam)",
+        "exampleEn": "Could you go easy on the chili sauce? I can't handle too much spice.",
+        "type": "chunk"
+      },
+      {
+        "term": "hook, line, and sinker",
+        "meaningId": "terjebak atau percaya bulat-bulat tanpa ragu",
+        "exampleEn": "He told me a crazy April Fools' story and I fell for it hook, line, and sinker.",
+        "type": "idiom"
+      },
+      {
+        "term": "sold clean out",
+        "meaningId": "habis terjual ludes tak bersisa",
+        "exampleEn": "By lunchtime, the bakery was sold clean out of garlic bread.",
+        "type": "chunk"
+      },
+      {
+        "term": "get one's hands on",
+        "meaningId": "berhasil mendapatkan sesuatu yang dicari atau langka",
+        "exampleEn": "It's almost impossible to get your hands on front-row seats.",
+        "type": "idiom"
+      },
+      {
+        "term": "rub shoulders with",
+        "meaningId": "berbaur, berdekatan, atau bergaul dengan orang lain",
+        "exampleEn": "At the indie film festival, you get to rub shoulders with young directors.",
+        "type": "idiom"
+      },
+      {
+        "term": "swing by",
+        "meaningId": "mampir sebentar di sela-sela perjalanan",
+        "exampleEn": "Can you swing by the pharmacy on your way home?",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "turn down",
+        "meaningId": "menolak tawaran atau ajakan",
+        "exampleEn": "I could never turn down a free slice of cheesecake.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "do the trick",
+        "meaningId": "berhasil, cukup manjur untuk mencapai hasil yang diinginkan",
+        "exampleEn": "A twenty-minute nap should do the trick before the night shift.",
+        "type": "idiom"
+      }
+    ],
+    "retellPrompts": [
+      "Walk through the narrator's Sunday market route from start to finish in your own words.",
+      "What small weekly ritual helps you reset before a busy Monday?",
+      "Why does the narrator say a peach and a blue coffee cart can replace a big vacation?"
+    ]
+  }
+]

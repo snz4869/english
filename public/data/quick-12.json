@@ -1,0 +1,657 @@
+[
+  {
+    "id": "quick-12-01",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Realizing your phone is at 2% right before ordering a ride",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, my phone's at two percent. Think it'll hold out till my Grab gets here?", "id": "Duh, HP-ku tinggal dua persen. Kira-kira tahan nggak ya sampai Grab-ku datang?" },
+      { "speaker": "B", "en": "Doubt it. Put it on low power mode right now, or just use mine.", "id": "Kayaknya nggak deh. Nyalain mode hemat daya sekarang, atau pakai HP-ku aja." },
+      { "speaker": "A", "en": "Wait, yeah, let me screenshot the plate number first just in case.", "id": "Eh iya juga, bentar aku screenshot pelat nomornya dulu buat jaga-jaga." }
+    ],
+    "keyPhrase": "hold out till [X]",
+    "keyMeaningId": "bertahan sampai [X]"
+  },
+  {
+    "id": "quick-12-02",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Borrowing a friend's power bank at a cafe",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, does that power bank still have any juice left?", "id": "Hei, power bank itu masih ada isinya nggak?" },
+      { "speaker": "B", "en": "Yeah, like half a bar, I think. Here, plug in—it's USB-C.", "id": "Masih kayaknya, sekitar setengah lah. Nih colok aja, kabelnya USB-C." },
+      { "speaker": "A", "en": "Lifesaver. My battery just tanks whenever I turn on hotspot.", "id": "Penyelamat banget. Baterai HP-ku langsung drop tiap kali nyalain hotspot." }
+    ],
+    "keyPhrase": "have any juice left",
+    "keyMeaningId": "masih ada dayanya/baterainya"
+  },
+  {
+    "id": "quick-12-03",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Wireless earbuds dying right in the middle of a call",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait—say that again? My left earbud just cut out completely.", "id": "Bentar—coba ulangi? Earbud kiriku baru aja mati total." },
+      { "speaker": "B", "en": "Oh, I was saying let's push the meeting to three. Dead battery?", "id": "Oh, aku bilang rapatnya kita geser ke jam tiga aja. Baterainya habis?" },
+      { "speaker": "A", "en": "Yep, forgot to snap them back into the case last night. Switching to speaker.", "id": "Iya nih, lupa masukin lagi ke case-nya semalam. Aku ganti ke speaker ya." }
+    ],
+    "keyPhrase": "cut out completely",
+    "keyMeaningId": "mati/putus total"
+  },
+  {
+    "id": "quick-12-04",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Laptop shutting down unexpectedly during a coffee shop work session",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "No way, my laptop just died out of nowhere! I swear it was at thirty percent.", "id": "Nggak mungkin, laptopku baru aja mati mendadak! Padahal perasaan masih tiga puluh persen." },
+      { "speaker": "B", "en": "Oh man, did you save what you were working on?", "id": "Waduh, udah sempat ke-save belum yang tadi lagi kamu kerjain?" },
+      { "speaker": "A", "en": "Hopefully Google Docs caught it. There's a wall outlet right behind you, right?", "id": "Semoga Google Docs udah nge-save otomatis. Di belakangmu ada colokan dinding, kan?" },
+      { "speaker": "B", "en": "Yeah, scoot over—let's get you plugged in.", "id": "Ada kok, geser sini—ayo colok dulu." }
+    ],
+    "keyPhrase": "die out of nowhere",
+    "keyMeaningId": "mati mendadak tanpa aba-aba"
+  },
+  {
+    "id": "quick-12-05",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Waking up to a phone that didn't charge overnight",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Are you kidding me? My phone's at four percent after sitting on the charger all night.", "id": "Serius nih? HP-ku cuma empat persen padahal udah dicas semalaman." },
+      { "speaker": "B", "en": "Let me guess—you bumped the power strip off with your foot again.", "id": "Coba aku tebak—kamu kesenggol matiin stopkontaknya lagi pakai kaki." },
+      { "speaker": "A", "en": "No, wait... the cable wasn't pushed all the way into the brick. Ugh, classic.", "id": "Bukan, bentar... kabelnya nggak nyolok mentok ke kepalanya. Duh, kebiasaan deh." }
+    ],
+    "keyPhrase": "pushed all the way in",
+    "keyMeaningId": "dicolok sampai mentok/penuh"
+  },
+  {
+    "id": "quick-12-06",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Smartwatch battery draining unusually fast",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Has your watch been draining crazy fast since the last update?", "id": "Jam tanganmu baterainya ikut boros banget nggak sejak update terakhir?" },
+      { "speaker": "B", "en": "Actually yeah, barely makes it to bedtime now. Try restarting it.", "id": "Iya lho, sekarang nyaris nggak kuat sampai jam tidur. Coba di-restart deh." },
+      { "speaker": "A", "en": "Already did twice. Guess I'll turn off always-on display for a bit.", "id": "Udah dua kali malah. Kayaknya aku matiin dulu aja fitur always-on display-nya." }
+    ],
+    "keyPhrase": "barely makes it to [X]",
+    "keyMeaningId": "nyaris nggak tahan sampai [X]"
+  },
+  {
+    "id": "quick-12-07",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Checking if a friend has a portable charger before a concert",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Quick check before we head out—did you grab a power bank?", "id": "Cek cepat sebelum berangkat—kamu bawa power bank nggak?" },
+      { "speaker": "B", "en": "Yep, topped it off this morning. Both ports work.", "id": "Bawa dong, udah aku cas penuh tadi pagi. Dua port-nya nyala semua." },
+      { "speaker": "A", "en": "Sweet, because taking videos is gonna wreck my battery in an hour.", "id": "Mantap, soalnya ngerekam video pasti bikin bateraiku habis dalam sejam." }
+    ],
+    "keyPhrase": "topped it off",
+    "keyMeaningId": "mengisi sampai penuh"
+  },
+  {
+    "id": "quick-12-08",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Phone overheating while charging in direct sunlight",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, why's my phone saying charging is paused? It's super hot.", "id": "Lho, kok HP-ku muncul notif pengisian daya dijeda? Panas banget lagi." },
+      { "speaker": "B", "en": "You left it baking right by the window. Unplug it and let it cool down.", "id": "Kamu taruh kepanasan pas banget di dekat jendela. Cabut dulu biar adem." },
+      { "speaker": "A", "en": "Oh, good catch. No wonder the screen dimmed all the way down.", "id": "Oh, untung ngeh. Pantesan layarnya tadi langsung meredup sendiri." }
+    ],
+    "keyPhrase": "let it cool down",
+    "keyMeaningId": "biarkan dingin dulu"
+  },
+  {
+    "id": "quick-12-09",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Experiencing terrible Wi-Fi during a team Zoom call",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry—am I breaking up? Everyone's frozen on my screen.", "id": "Eh, maaf—suaraku putus-putus nggak? Semua orang nge-freeze nih di layarku." },
+      { "speaker": "B", "en": "Yeah, you sound like a robot right now. Try killing your video.", "id": "Iya, suaramu kayak robot sekarang. Coba matiin kameramu aja dulu." },
+      { "speaker": "A", "en": "Done. Let me know if that clears it up, otherwise I'll tether to my phone.", "id": "Udah. Kabarin ya kalau udah lancar, kalau belum aku tethering dari HP aja." }
+    ],
+    "keyPhrase": "am I breaking up?",
+    "keyMeaningId": "suaraku putus-putus nggak?"
+  },
+  {
+    "id": "quick-12-10",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Asking for the cafe Wi-Fi password when the connection drops",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Is the cafe Wi-Fi acting up for you too, or is it just my laptop?", "id": "Wi-Fi kafe ini lagi rewel juga nggak di kamu, atau cuma laptopku aja?" },
+      { "speaker": "B", "en": "Nah, it's crawling for me too. Pages are taking forever to load.", "id": "Nggak kok, di aku juga lemot banget. Halaman web lama banget kebukanya." },
+      { "speaker": "A", "en": "Alright, screw it—I'm switching to mobile data before I lose my mind.", "id": "Ya udah deh bodo amat—aku pindah ke kuota HP aja sebelum keburu stres." }
+    ],
+    "keyPhrase": "acting up",
+    "keyMeaningId": "lagi error / rewel"
+  },
+  {
+    "id": "quick-12-11",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Doing the classic router reset at home",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, the Wi-Fi's down again. Connected, no internet.", "id": "Hei, Wi-Fi-nya mati lagi nih. Nyambung sih, tapi nggak ada internetnya." },
+      { "speaker": "B", "en": "Did you try unplugging the router for ten seconds?", "id": "Udah coba cabut colokan routernya sepuluh detik belum?" },
+      { "speaker": "A", "en": "Doing that right now. Fingers crossed it doesn't take five minutes to boot back up.", "id": "Ini lagi dicabut. Semoga aja nggak butuh lima menit buat nyala lagi." },
+      { "speaker": "B", "en": "Keep me posted—I'm trying to push a huge file.", "id": "Kabarin ya—aku lagi mau kirim file gede soalnya." }
+    ],
+    "keyPhrase": "Connected, no internet",
+    "keyMeaningId": "Tersambung, tapi tidak ada internet"
+  },
+  {
+    "id": "quick-12-12",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Public Wi-Fi login page refusing to pop up",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, how did you get on the airport Wi-Fi? The sign-in page won't pop up for me.", "id": "Eh, kok kamu bisa masuk Wi-Fi bandara sih? Halaman login-nya nggak muncul di aku." },
+      { "speaker": "B", "en": "Oh, open a non-HTTPS site or type 1.1.1.1 in your browser. Usually forces it.", "id": "Oh, buka aja situs biasa atau ketik 1.1.1.1 di browser. Biasanya langsung kepancing keluar." },
+      { "speaker": "A", "en": "Whoa, that actually worked immediately. Nice trick!", "id": "Wah, beneran langsung muncul dong. Trik keren tuh!" }
+    ],
+    "keyPhrase": "forces it [to pop up]",
+    "keyMeaningId": "memancing/memaksanya [muncul]"
+  },
+  {
+    "id": "quick-12-13",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Complaining about dead Wi-Fi zones in an apartment",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Why do we pay for fiber if the signal completely dies in the bedroom?", "id": "Ngapain coba kita bayar Wi-Fi fiber kalau di kamar tidur sinyalnya mati total?" },
+      { "speaker": "B", "en": "Thick concrete walls, probably. We honestly just need a mesh extender.", "id": "Tembok betonnya tebal kali. Jujur kita emang butuh penguat sinyal mesh sih." },
+      { "speaker": "A", "en": "Yeah, I'm sick of my Reels buffering every five seconds.", "id": "Iya, capek banget Reels-ku buffering tiap lima detik." }
+    ],
+    "keyPhrase": "completely dies in [X]",
+    "keyMeaningId": "hilang/mati total di [X]"
+  },
+  {
+    "id": "quick-12-14",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Lagging horribly during an online multiplayer game",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Bro, my ping just spiked to four hundred! I'm literally teleporting.", "id": "Bro, ping-ku baru aja lonjak ke empat ratus! Aku beneran teleportasi ke mana-mana." },
+      { "speaker": "B", "en": "Is someone at your place downloading something huge?", "id": "Di rumahmu ada yang lagi download file gede kali?" },
+      { "speaker": "A", "en": "Probably my brother streaming 4K on two screens. Tell the squad I'll be back in a sec.", "id": "Paling adikku lagi streaming 4K di dua layar. Bilangin ke tim aku balik bentar lagi." }
+    ],
+    "keyPhrase": "spiked to [number]",
+    "keyMeaningId": "melonjak tajam ke [angka]"
+  },
+  {
+    "id": "quick-12-15",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Connecting to the wrong Wi-Fi network automatically",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "No wonder nothing's loading—my phone latched onto the weak 2.4G network again.", "id": "Pantesan nggak jalan-jalan—HP-ku nyangkut ke jaringan 2.4G yang lemot lagi." },
+      { "speaker": "B", "en": "Just hit 'forget network' on that one so it sticks to 5G.", "id": "Klik 'lupakan jaringan' aja yang itu biar HP-mu nempel terus di 5G." },
+      { "speaker": "A", "en": "Smart. Should've done that ages ago.", "id": "Pinter juga. Harusnya udah kulakuin dari dulu." }
+    ],
+    "keyPhrase": "latched onto [X]",
+    "keyMeaningId": "nyangkut/otomatis tersambung ke [X]"
+  },
+  {
+    "id": "quick-12-16",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Sharing a phone hotspot to send an urgent email",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, mind if I hop on your hotspot real quick? Office Wi-Fi just tanked.", "id": "Hei, boleh numpang hotspot bentar nggak? Wi-Fi kantor baru aja ambruk." },
+      { "speaker": "B", "en": "Go ahead, I just flipped it on. Same password as last time.", "id": "Silakan, baru aja kunyalain. Password-nya masih sama kayak kemarin." },
+      { "speaker": "A", "en": "Got it, sending this deck now and then I'll hop right off.", "id": "Oke masuk, aku kirim presentasi ini dulu abis itu langsung putusin." }
+    ],
+    "keyPhrase": "hop on your hotspot",
+    "keyMeaningId": "numpang pakai hotspot kamu"
+  },
+  {
+    "id": "quick-12-17",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "An app crashing right at checkout",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Are you serious?! The food app just crashed right as I hit pay.", "id": "Seriusan?! Aplikasi makanannya baru aja force close pas aku pencet bayar." },
+      { "speaker": "B", "en": "Ugh, check your bank app first before you reorder—make sure it didn't double-charge.", "id": "Duh, cek aplikasi bankmu dulu sebelum pesan ulang—pastikan nggak kepotong dua kali." },
+      { "speaker": "A", "en": "Good call. Nothing went through, thank goodness. Let me force-close and reopen it.", "id": "Bener juga. Nggak ada yang kepotong sih, syukurlah. Bentar aku tutup paksa terus buka lagi." }
+    ],
+    "keyPhrase": "hit pay",
+    "keyMeaningId": "pencet tombol bayar"
+  },
+  {
+    "id": "quick-12-18",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Browser freezing because of way too many open tabs",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Why is Chrome eating up all my RAM? Everything's stuttering.", "id": "Kenapa Chrome makan semua RAM-ku sih? Semuanya jadi patah-patah gini." },
+      { "speaker": "B", "en": "How many tabs do you have open right now? Be honest.", "id": "Kamu lagi buka berapa tab sekarang? Jujur aja." },
+      { "speaker": "A", "en": "Okay, maybe like... eighty? Look, I might need them later!", "id": "Oke, mungkin sekitar... delapan puluh? Eh, siapa tahu nanti butuh!" },
+      { "speaker": "B", "en": "Bookmark them and close half of that mess, man.", "id": "Bookmark aja terus tutup setengahnya lah, astaga." }
+    ],
+    "keyPhrase": "eating up all my RAM",
+    "keyMeaningId": "menghabiskan semua RAM"
+  },
+  {
+    "id": "quick-12-19",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Forced Windows or macOS update right before a presentation",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "No, no, no—it's doing the 'updating, do not turn off' screen right before my pitch!", "id": "Jangan dong—malah muncul layar 'sedang update, jangan matikan' pas banget sebelum presentasiku!" },
+      { "speaker": "B", "en": "Oh brutal! Do you have the slides on Drive so we can pull them up on my laptop?", "id": "Waduh parah! File slide-nya ada di Drive nggak biar kita buka di laptopku aja?" },
+      { "speaker": "A", "en": "Yeah, thank God I backed it up this morning. Here, let me log in on yours.", "id": "Ada, untung banget udah ku-backup tadi pagi. Sini, aku login di laptopmu." }
+    ],
+    "keyPhrase": "pull them up on [X]",
+    "keyMeaningId": "membukanya di [X]"
+  },
+  {
+    "id": "quick-12-20",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "A weird UI glitch after updating a social app",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Did Instagram move all the buttons around again, or is my app glitching out?", "id": "Instagram geser posisi semua tombol lagi, atau aplikasiku aja yang lagi nge-bug?" },
+      { "speaker": "B", "en": "Probably another A/B test. Mine looks totally normal.", "id": "Paling tes fitur baru lagi. Punyaku kelihatan normal-normal aja tuh." },
+      { "speaker": "A", "en": "I hate when they tweak the layout without warning. Keeps messing up my muscle memory.", "id": "Sebel banget kalau mereka ngubah tampilan tanpa aba-aba. Bikin salah pencet terus." }
+    ],
+    "keyPhrase": "glitching out",
+    "keyMeaningId": "lagi error / nge-bug"
+  },
+  {
+    "id": "quick-12-21",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Clearing cache to fix a buggy mobile banking app",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "My banking app just keeps spinning on a white screen. Been like this all morning.", "id": "Aplikasi bank-ku muter terus di layar putih. Dari tadi pagi begini melulu." },
+      { "speaker": "B", "en": "Try clearing the cache or checking the App Store—maybe they pushed a hotfix.", "id": "Coba bersihin cache-nya atau cek App Store—kali aja mereka udah rilis perbaikan." },
+      { "speaker": "A", "en": "Oh, yep, there's an update pending. Let's see if that sorts it out.", "id": "Oh iya bener, ada update yang nunggu. Coba lihat bener apa nggak abis ini." }
+    ],
+    "keyPhrase": "sorts it out",
+    "keyMeaningId": "membereskannya / menyelesaikannya"
+  },
+  {
+    "id": "quick-12-22",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Touchscreen going haywire with ghost touches",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, look—my phone's clicking random stuff on its own! It's possessed.", "id": "Eh lihat deh—HP-ku pencet-pencet sendiri sembarangan! Kesurupan nih kayaknya." },
+      { "speaker": "B", "en": "Is there a drop of water on the screen, or is that your cracked protector?", "id": "Ada tetesan air di layar nggak, atau tempered glass-mu yang retak?" },
+      { "speaker": "A", "en": "Wait, yeah, there's a tiny smudge of rain on the corner. Let me wipe it off.", "id": "Eh iya, ada cipratan hujan dikit di pojok. Bentar aku lap dulu." }
+    ],
+    "keyPhrase": "on its own",
+    "keyMeaningId": "sendirian / otomatis tanpa disentuh"
+  },
+  {
+    "id": "quick-12-23",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Bluetooth refusing to pair with a car stereo",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Why won't my phone pair with the car? It's just stuck on 'connecting'.", "id": "Kenapa HP-ku nggak mau nyambung ke mobil sih? Cuma mentok di tulisan 'menyambungkan'." },
+      { "speaker": "B", "en": "Toggle Bluetooth off and back on, or delete the car from your list and re-pair.", "id": "Matiin terus nyalain lagi Bluetooth-nya, atau hapus dulu koneksi mobilnya terus sambung ulang." },
+      { "speaker": "A", "en": "Okay, re-pairing worked. Finally got my playlist back.", "id": "Oke, sambung ulang berhasil. Akhirnya playlist-ku nyala juga." }
+    ],
+    "keyPhrase": "stuck on [X]",
+    "keyMeaningId": "mentok/macet di [X]"
+  },
+  {
+    "id": "quick-12-24",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Accidently turning on a screen reader or accessibility shortcut",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Uh, why is my phone suddenly reading everything out loud when I tap?", "id": "Eh, kok HP-ku tiba-tiba bacain semua tulisan keras-keras pas aku sentuh?" },
+      { "speaker": "B", "en": "Haha, you turned on TalkBack! Press and hold both volume keys to shut it off.", "id": "Haha, kamu kepencet nyalain TalkBack tuh! Tekan tahan kedua tombol volume buat matiinnya." },
+      { "speaker": "A", "en": "Oh thank god, that was driving me nuts. Wouldn't even let me scroll!", "id": "Ya ampun makasih banget, bikin pusing tahu. Mau scroll aja nggak bisa tadi!" }
+    ],
+    "keyPhrase": "driving me nuts",
+    "keyMeaningId": "bikin aku gila / pusing tujuh keliling"
+  },
+  {
+    "id": "quick-12-25",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Dark mode suddenly turning off after an app update",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Ow, my eyes! Why did this app blind me with light mode out of nowhere?", "id": "Aduh, mataku! Kenapa aplikasi ini tiba-tiba bikin silau pakai mode terang sih?" },
+      { "speaker": "B", "en": "Did it reset your preferences after updating? Check the theme settings.", "id": "Pengaturannya ke-reset abis update kali? Cek di menu tema deh." },
+      { "speaker": "A", "en": "Yep, switched itself back to system default. Fixed it.", "id": "Bener, balik sendiri ke pengaturan sistem. Udah kubenerin." }
+    ],
+    "keyPhrase": "switched itself back to [X]",
+    "keyMeaningId": "berubah sendiri balik ke [X]"
+  },
+  {
+    "id": "quick-12-26",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Debating whether to upgrade a four-year-old phone",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Think it's finally time I upgrade? My battery health is down to seventy-four percent.", "id": "Menurutmu udah waktunya aku ganti HP belum? Kesehatan baterainya udah turun ke tujuh puluh empat persen." },
+      { "speaker": "B", "en": "Honestly, if the phone still feels snappy, just swap the battery. Saves you a ton.", "id": "Jujur ya, kalau HP-nya masih ngebut, ganti baterainya aja. Hemat banget tuh." },
+      { "speaker": "A", "en": "True, though the camera's starting to look kinda dated too. We'll see.", "id": "Bener sih, tapi kameranya juga udah mulai kerasa jadul. Lihat nanti deh." }
+    ],
+    "keyPhrase": "still feels snappy",
+    "keyMeaningId": "masih terasa responsif/ngebut"
+  },
+  {
+    "id": "quick-12-27",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Running out of phone storage while trying to take a photo",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, 'Storage Almost Full' again! It won't even let me snap one picture.", "id": "Duh, 'Penyimpanan Hampir Penuh' lagi! Buat jepret satu foto aja nggak dikasih." },
+      { "speaker": "B", "en": "Dump your WhatsApp media folder—I bet you've got gigs of random group memes.", "id": "Bersihin folder media WhatsApp-mu gih—pasti isinya bergiga-giga meme grup nggak jelas." },
+      { "speaker": "A", "en": "Wait... four gigabytes just in cached videos?! Okay, clearing that right now.", "id": "Bentar... empat gigabyte cuma dari video yang numpuk?! Oke, langsung aku hapus sekarang." }
+    ],
+    "keyPhrase": "Dump [X]",
+    "keyMeaningId": "Buang/bersihkan [X]"
+  },
+  {
+    "id": "quick-12-28",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Setting up a brand new phone and migrating data",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Ooh, nice! You finally pulled the trigger on the new phone?", "id": "Wih, keren! Akhirnya jadi juga beli HP baru?" },
+      { "speaker": "B", "en": "Yeah, traded my old one in. Still waiting for all my chats to finish restoring, though.", "id": "Iya, tukar tambah sama yang lama. Tapi masih nunggu semua chat-ku kelar dipulihin nih." },
+      { "speaker": "A", "en": "Don't forget to move your authenticator app before you wipe the old one!", "id": "Jangan lupa pindahin aplikasi autentikatormu sebelum HP lamanya di-reset total!" }
+    ],
+    "keyPhrase": "pulled the trigger on [X]",
+    "keyMeaningId": "akhirnya mutusin beli/ambil [X]"
+  },
+  {
+    "id": "quick-12-29",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Showing off a tiny scratch or crack on a new phone",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait, don't tell me you already cracked the screen. You literally got it last week!", "id": "Eh, jangan bilang layarnya udah retak. Kamu baru beli minggu lalu lho!" },
+      { "speaker": "B", "en": "Chill, it's just the tempered glass! Caught the edge of my desk.", "id": "Santai, itu cuma anti-goresnya doang! Tadi kepentok ujung meja." },
+      { "speaker": "A", "en": "Phew. That screen protector earned its keep right away.", "id": "Syukurlah. Anti-goresnya langsung kebayar tuntas tuh fungsinya." }
+    ],
+    "keyPhrase": "earned its keep",
+    "keyMeaningId": "terbukti berguna / balik modal fungsinya"
+  },
+  {
+    "id": "quick-12-30",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Comparing base storage options before buying a phone",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Should I bother paying extra for the 256-gig model, or is 128 enough?", "id": "Perlu nggak sih bayar lebih buat yang 256 giga, atau 128 udah cukup?" },
+      { "speaker": "B", "en": "Get 256, hands down. Apps alone are huge now, and you'll hold onto it for years.", "id": "Ambil 256, mutlak. Aplikasi sekarang aja ukurannya gede-gede, lagian bakal kamu pakai bertahun-tahun." },
+      { "speaker": "A", "en": "Yeah, fair point. Better than paying for cloud storage every month forever.", "id": "Iya juga sih, masuk akal. Daripada bayar cloud storage tiap bulan selamanya." }
+    ],
+    "keyPhrase": "hands down",
+    "keyMeaningId": "jelas / tanpa ragu lagi"
+  },
+  {
+    "id": "quick-12-31",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Switching from Android to iPhone (or vice versa) and missing a feature",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "How's the switch going? Getting used to the new OS yet?", "id": "Gimana proses pindah HP-nya? Udah mulai terbiasa sama sistem barunya?" },
+      { "speaker": "B", "en": "Mostly, yeah, but I keep swiping from the right edge expecting a back button.", "id": "Sebagian besar udah sih, cuma masih sering geser dari pinggir kanan ngira ada tombol back." },
+      { "speaker": "A", "en": "Haha, give it a week. Your thumb'll rewire itself.", "id": "Haha, kasih waktu seminggu. Nanti jempolmu kebiasa sendiri." }
+    ],
+    "keyPhrase": "Getting used to [X]",
+    "keyMeaningId": "mulai terbiasa dengan [X]"
+  },
+  {
+    "id": "quick-12-32",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Testing out a new phone's zoom camera",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, zoom in on that sign across the street—let's see how crisp the new camera is.", "id": "Wah, coba zoom papan nama di seberang jalan tuh—lihat seberapa tajem kamera barunya." },
+      { "speaker": "B", "en": "Check this out. Five-X optical, zero blur.", "id": "Lihat nih. Zoom optik lima kali, nggak nge-blur sama sekali." },
+      { "speaker": "A", "en": "Okay, I'm jealous. My phone turns anything past two-X into an oil painting.", "id": "Oke, aku iri. HP-ku kalau udah lewat dua kali langsung jadi kayak lukisan cat minyak." }
+    ],
+    "keyPhrase": "Check this out",
+    "keyMeaningId": "Lihat nih / Coba lihat ini"
+  },
+  {
+    "id": "quick-12-33",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Realizing a phone trade-in deal isn't as good as advertised",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, how much did they offer for your old phone?", "id": "Eh, mereka nawar berapa buat HP lamamu?" },
+      { "speaker": "B", "en": "Like half of what the website estimated because of one tiny dent on the frame.", "id": "Cuma setengah dari estimasi di web gara-gara ada satu penyok kecil di pinggirannya." },
+      { "speaker": "A", "en": "Ouch, classic. You're way better off selling it yourself online.", "id": "Aduh, udah ketebak. Mendingan kamu jual sendiri aja online." }
+    ],
+    "keyPhrase": "You're way better off [doing X]",
+    "keyMeaningId": "Jauh lebih untung kalau kamu [melakukan X]"
+  },
+  {
+    "id": "quick-12-34",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Catching an AI chatbot making up fake facts",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, double-check that citation—the AI might've just made it up.", "id": "Bentar, cek ulang kutipan itu—takutnya AI-nya barusan ngarang bebas." },
+      { "speaker": "B", "en": "No way, it sounded super confident! Let me look up the actual paper.", "id": "Masa sih, jawabannya meyakinkan banget lho! Bentar aku cari jurnal aslinya." },
+      { "speaker": "A", "en": "Yeah, never trust it blindly on stats or links. It hallucinates stuff smoothly.", "id": "Iya, jangan pernah percaya mentah-mentah soal data atau link. Ngawurnya tuh alus banget." },
+      { "speaker": "B", "en": "Yup, total hallucination. Good thing you caught that.", "id": "Beneran ngarang dong. Untung banget kamu ngeh." }
+    ],
+    "keyPhrase": "made it up",
+    "keyMeaningId": "mengarangnya / bikin-bikin sendiri"
+  },
+  {
+    "id": "quick-12-35",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Using AI to rewrite an awkward email to a client",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Can you read this email? I'm trying to sound polite without sounding like a pushover.", "id": "Tolong baca email ini dong? Aku pengen kedengeran sopan tapi nggak lembek." },
+      { "speaker": "B", "en": "Honestly, it's a bit stiff. Toss it into an AI prompt and tell it 'firm but friendly, under four lines.'", "id": "Jujur agak kaku sih. Masukin ke AI aja terus suruh 'tegas tapi ramah, maksimal empat baris.'" },
+      { "speaker": "A", "en": "Ooh, smart—just make sure I strip out all the em-dashes and corporate buzzwords after.", "id": "Eh pinter—yang penting nanti aku hapusin tanda strip panjang sama kata-kata kaku khas AI-nya." }
+    ],
+    "keyPhrase": "Toss it into [X]",
+    "keyMeaningId": "Lempar/masukin aja ke [X]"
+  },
+  {
+    "id": "quick-12-36",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Summarizing a massive PDF with an AI tool",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, you already read that whole sixty-page report?", "id": "Lho, kamu udah kelar baca laporan enam puluh halaman itu?" },
+      { "speaker": "B", "en": "Kinda! I uploaded it to an AI tool for the key takeaways, then skimmed the main charts.", "id": "Setengahnya lah! Aku upload ke AI buat ambil poin-poin intinya, terus baru baca cepat grafik utamanya." },
+      { "speaker": "A", "en": "Nice, saves hours as long as you verify the numbers.", "id": "Mantap, hemat waktu berjam-jam asal angkanya tetap dicek lagi." }
+    ],
+    "keyPhrase": "key takeaways",
+    "keyMeaningId": "poin-poin penting / kesimpulan utama"
+  },
+  {
+    "id": "quick-12-37",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Voice-to-text completely mishearing what you said",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Haha, what did you just send me? 'Meet me at the duck pond for lunch'?", "id": "Haha, kamu barusan kirim apa ke aku? 'Ketemuan di kolam bebek buat makan siang'?" },
+      { "speaker": "B", "en": "Oh no! I used voice-to-text—I said 'food court,' not 'duck pond!'", "id": "Ya ampun! Aku pakai dikte suara—tadi aku bilang 'food court', bukan 'kolam bebek'!" },
+      { "speaker": "A", "en": "Gotta love autocorrect and noisy streets. See you at the food court.", "id": "Emang kocak nih autocorrect ketemu jalanan berisik. Sampai ketemu di food court." }
+    ],
+    "keyPhrase": "voice-to-text",
+    "keyMeaningId": "fitur ubah suara jadi teks / dikte suara"
+  },
+  {
+    "id": "quick-12-38",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "AI coding assistant suggesting an outdated library",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Why is this throwing a deprecation error? I literally copied what the AI gave me.", "id": "Kenapa ini muncul error usang terus sih? Padahal aku udah persis ngikutin kode dari AI." },
+      { "speaker": "B", "en": "Yeah, it's probably pulling from an old version of the docs. Paste the actual error back in.", "id": "Iya, paling dia ngambil dari dokumentasi versi lama. Paste balik aja pesan error-nya ke sana." },
+      { "speaker": "A", "en": "Wait, let me just check the official docs myself—takes two minutes.", "id": "Bentar, aku cek dokumentasi resminya sendiri aja deh—cuma butuh dua menit." }
+    ],
+    "keyPhrase": "throwing [an] error",
+    "keyMeaningId": "memunculkan pesan error"
+  },
+  {
+    "id": "quick-12-39",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Using an AI image editor to remove a stranger from a vacation photo",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "This beach shot would be perfect if that guy in neon shorts wasn't photobombing the back.", "id": "Foto pantai ini bakal sempurna banget kalau nggak ada mas-mas celana neon nyempil di belakang." },
+      { "speaker": "B", "en": "Just use the magic eraser tool on your phone. Takes two taps.", "id": "Pakai fitur penghapus ajaib di HP-mu aja. Cuma butuh dua kali tap." },
+      { "speaker": "A", "en": "Whoa, wait—it actually blended the waves in cleanly! Can't even tell he was there.", "id": "Wah, gila—ombaknya beneran keisi mulus! Nggak kelihatan bekasnya sama sekali." }
+    ],
+    "keyPhrase": "Can't even tell",
+    "keyMeaningId": "Nggak kelihatan/ketahuan sama sekali"
+  },
+  {
+    "id": "quick-12-40",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "An AI meeting summary missing the whole point of a discussion",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Did you read the AI meeting recap? It says we agreed to launch tomorrow.", "id": "Kamu udah baca rangkuman rapat dari AI belum? Katanya kita sepakat rilis besok." },
+      { "speaker": "B", "en": "Wait, what?! We spent twenty minutes saying we're delaying it two weeks!", "id": "Hah, apa?! Kita dua puluh menit bahas kalau rilisnya ditunda dua minggu!" },
+      { "speaker": "A", "en": "Yeah, someone joked 'let's just ship tomorrow' and the bot took it literally. Better edit that fast.", "id": "Iya, tadi ada yang bercanda 'rilis besok aja yuk' terus bot-nya nganggap serius. Mending cepetan diedit." }
+    ],
+    "keyPhrase": "took it literally",
+    "keyMeaningId": "menganggapnya secara harfiah / serius"
+  },
+  {
+    "id": "quick-12-41",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Practicing English speaking with a voice AI before an interview",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, were you talking to someone in your room just now?", "id": "Eh, barusan kamu lagi ngobrol sama orang di kamar?" },
+      { "speaker": "B", "en": "Haha, nah, just doing mock interview questions with an AI voice bot.", "id": "Haha, nggak kok, lagi latihan wawancara pakai bot suara AI aja." },
+      { "speaker": "A", "en": "Oh, smart! Does it actually call you out when you say 'um' too much?", "id": "Oh, keren! Emang dia bisa negur kalau kamu kebanyakan bilang 'emm'?" },
+      { "speaker": "B", "en": "Yeah, brutally honest—told me I rushed my answers.", "id": "Iya, jujur banget—katanya jawabanku tadi kecepetan." }
+    ],
+    "keyPhrase": "call you out",
+    "keyMeaningId": "menegur / nunjukin kesalahan kamu"
+  },
+  {
+    "id": "quick-12-42",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Hitting the daily free-tier limit on an AI tool",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, I just got locked out of the smart model until seven PM.", "id": "Duh, aku baru aja kena limit model pintarnya sampai jam tujuh malam." },
+      { "speaker": "B", "en": "Already? What were you even generating?", "id": "Udah habis aja? Emang kamu bikin apaan sih?" },
+      { "speaker": "A", "en": "Debugging one stubborn spreadsheet formula back and forth. Guess I'm switching to another tab.", "id": "Benerin satu rumus spreadsheet yang bandel bolak-balik. Pindah ke AI sebelah dulu deh." }
+    ],
+    "keyPhrase": "got locked out of [X]",
+    "keyMeaningId": "terkunci / kena limit dari [X]"
+  },
+  {
+    "id": "quick-12-43",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Dealing with a finicky charging cable that only works at one angle",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Don't touch my desk! My cable's at the exact angle where it actually charges.", "id": "Jangan senggol mejaku! Kabelku lagi di posisi pas banget biar mau ngecas nih." },
+      { "speaker": "B", "en": "Bro, that cord is frayed to pieces. Just toss it before it sparks.", "id": "Bro, kabel itu udah terkelupas parah. Buang aja deh sebelum keluar percikan api." },
+      { "speaker": "A", "en": "I know, I know, I have a new braided one in my cart. Just gotta survive today.", "id": "Tahu kok, tahu, udah aku masukin keranjang kabel baru yang anyaman. Bertahan hari ini aja dulu." }
+    ],
+    "keyPhrase": "frayed to pieces",
+    "keyMeaningId": "terkelupas / rusak parah"
+  },
+  {
+    "id": "quick-12-44",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Realizing nobody has a Lightning cable anymore",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, anyone around here have an iPhone charger? The old Lightning kind?", "id": "Hei, di sini ada yang bawa casan iPhone nggak? Yang colokan Lightning lama?" },
+      { "speaker": "B", "en": "Oof, sorry, everyone at this table's on USB-C now.", "id": "Aduh, maaf, semua orang di meja ini udah pakai USB-C semua sekarang." },
+      { "speaker": "A", "en": "Man, I feel like a dinosaur holding onto this phone.", "id": "Duh, berasa jadi dinosaurus nih masih bertahan sama HP ini." }
+    ],
+    "keyPhrase": "holding onto [X]",
+    "keyMeaningId": "masih mempertahankan/pakai [X]"
+  },
+  {
+    "id": "quick-12-45",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Using a slow 5-watt brick instead of a fast charger",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Why's it saying 'two hours until full'? Isn't this a fast charger?", "id": "Kok tulisannya 'dua jam sampai penuh'? Ini bukan fast charger ya?" },
+      { "speaker": "B", "en": "The cable might be fine, but that little white brick is like five watts. It's gonna crawl.", "id": "Kabelnya sih aman, tapi kepala casan putih kecil itu paling cuma lima watt. Bakal lemot banget." },
+      { "speaker": "A", "en": "Ah, no wonder. Here, can I borrow your chunky GaN adapter for twenty minutes?", "id": "Oh, pantesan. Boleh pinjam kepala casan GaN kamu yang gede itu dua puluh menit nggak?" }
+    ],
+    "keyPhrase": "It's gonna crawl",
+    "keyMeaningId": "Bakal jalan super lambat"
+  },
+  {
+    "id": "quick-12-46",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Dust or lint stuck inside a phone's charging port",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "My charger keeps popping right back out—like it won't click into the port anymore.", "id": "Casanku copot terus—kayak nggak mau ngeklik masuk ke lubangnya lagi." },
+      { "speaker": "B", "en": "Check inside with a flashlight. Probably packed with pocket lint.", "id": "Cek dalamnya pakai senter deh. Paling ketumpukan debu kantong celana." },
+      { "speaker": "A", "en": "Wait... eww, yeah, there's a whole clump in there! Hand me a wooden toothpick?", "id": "Bentar... ih, iya bener, ada gumpalan debu di dalam! Minta tusuk gigi kayu dong?" }
+    ],
+    "keyPhrase": "packed with [X]",
+    "keyMeaningId": "penuh sesak/ketumpukan sama [X]"
+  },
+  {
+    "id": "quick-12-47",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Discovering a hotel room has outlets everywhere except near the bed",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Why do hotels always put the only free outlet all the way across the room?", "id": "Kenapa sih hotel selalu naruh satu-satunya colokan kosong di ujung ruangan sana?" },
+      { "speaker": "B", "en": "Right? Look behind the nightstand though—sometimes there's one hidden behind the lamp.", "id": "Iya kan? Coba intip belakang nakas deh—kadang ada colokan ngumpet di balik lampu." },
+      { "speaker": "A", "en": "Ooh, jackpot! Wait—nope, that's a weird flat plug. Guess my phone's sleeping by the TV.", "id": "Eh, ketemu! Eh—nggak jadi, colokannya gepeng aneh gitu. HP-ku tidur dekat TV aja deh." }
+    ],
+    "keyPhrase": "all the way across [X]",
+    "keyMeaningId": "jauh banget di seberang [X]"
+  },
+  {
+    "id": "quick-12-48",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Realizing you need a USB-C dongle for an older projector",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, this meeting room only has an HDMI cable. Please tell me someone brought a dongle.", "id": "Bentar, ruang rapat ini cuma ada kabel HDMI. Tolong bilang ada yang bawa konverter." },
+      { "speaker": "B", "en": "Check my backpack's front pocket—there should be a silver USB-C hub in there.", "id": "Cek kantong depan tasku—harusnya ada hub USB-C warna silver di situ." },
+      { "speaker": "A", "en": "Found it! Thank goodness—Apple and their no-port life nearly got us.", "id": "Ketemu! Untung banget—kebiasaan laptop minim port hampir aja bikin repot." }
+    ],
+    "keyPhrase": "nearly got us",
+    "keyMeaningId": "hampir aja bikin kita celaka/repot"
+  },
+  {
+    "id": "quick-12-49",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Waiting on a two-factor authentication code that never arrives",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, I hit 'resend code' three times and the SMS still isn't coming through.", "id": "Duh, udah pencet 'kirim ulang kode' tiga kali tapi SMS-nya tetap nggak masuk-masuk." },
+      { "speaker": "B", "en": "Sometimes switching airplane mode on and off kicks the signal awake.", "id": "Kadang nyalain-matiin mode pesawat bisa mancing sinyalnya bangun lagi." },
+      { "speaker": "A", "en": "Trying it... oh, boom, all three texts just flooded in at once.", "id": "Dicoba... nah tuh, langsung masuk bertiga sekaligus." }
+    ],
+    "keyPhrase": "isn't coming through",
+    "keyMeaningId": "nggak masuk-masuk / nggak tembus"
+  },
+  {
+    "id": "quick-12-50",
+    "category": "Tech, Apps & Troubleshooting",
+    "situation": "Sharing a laptop charger with a coworker who forgot theirs",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, is your laptop charger USB-C? Left mine on my kitchen counter.", "id": "Hei, casan laptopmu USB-C bukan? Punyaku ketinggalan di meja dapur." },
+      { "speaker": "B", "en": "Yeah, sixty-five watts. Should top yours up pretty quick—take it till lunch.", "id": "Iya, enam puluh lima watt. Harusnya cepet ngisi punyamu—pakai aja sampai jam makan siang." },
+      { "speaker": "A", "en": "You're a legend. Let me know the second you start running low.", "id": "Penyelamat banget. Langsung bilang ya begitu bateraimu mulai menipis." }
+    ],
+    "keyPhrase": "start running low",
+    "keyMeaningId": "mulai menipis / hampir habis"
+  }
+]

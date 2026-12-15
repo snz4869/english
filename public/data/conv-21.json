@@ -1,0 +1,986 @@
+[
+  {
+    "id": "conv-21-1",
+    "title": "Calling a Friend Because Texting Is Taking Too Long",
+    "subtitle": "Two friends ditch a 20-message text thread to sort out weekend plans in two minutes",
+    "category": "Phone Calls & Voice Notes",
+    "level": "Casual",
+    "setting": "A Tuesday evening phone call after both friends have been texting back and forth for twenty minutes",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Chloe", "role": "Event coordinator", "voiceGender": "female" },
+      { "id": "B", "name": "Marcus", "role": "Graphic designer", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, sorry for ambushing you with a phone call, but my thumbs were literally about to fall off.",
+        "id": "Oke, maaf ya tiba-tiba nelpon gini, tapi jempolku beneran udah mau copot rasanya.",
+        "note": "'Ambushing you with a phone call' dipakai bercanda karena zaman sekarang nelpon mendadak sering kerasa kayak 'serangan'.",
+        "chunks": ["ambushing you", "literally about to fall off"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, thank you. I saw the typing bubbles pop up three times and was like, yeah, just call me.",
+        "id": "Jujur, makasih banget. Aku liat tulisan 'typing'-nya muncul tiga kali dan langsung mikir, udah telpon aja deh.",
+        "note": "'Typing bubbles' itu indikator titik-titik waktu orang lagi ngetik di chat.",
+        "chunks": ["Honestly, thank you", "typing bubbles"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right? Like, we've been going back and forth since five o'clock and we still don't have a plan.",
+        "id": "Kan? Dari jam lima tadi kita bolak-balik chat doang dan tetep aja belum ada rencana yang fix.",
+        "note": "'Going back and forth' artinya saling balas atau debat ringan tanpa cepat beres.",
+        "chunks": ["going back and forth"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, so let's knock this out in two minutes. Are we actually doing the cabin trip this Saturday or pushing it?",
+        "id": "Oke, yuk kita beresin ini dalam dua menit. Kita beneran jadi ke kabin Sabtu ini atau mau diundur?",
+        "note": "'Knock this out' artinya ngeberesin sesuatu dengan cepat dan efisien.",
+        "chunks": ["knock this out", "pushing it"]
+      },
+      {
+        "speaker": "A",
+        "en": "I say we go for it. Everyone's already cleared their schedule, and the weather actually looks decent for once.",
+        "id": "Menurutku gas aja sih. Semua orang udah ngosongin jadwal, dan cuacanya akhirnya kelihatan lumayan bagus.",
+        "note": "'For once' nambahin kesan lega/sindirian ringan karena sebelumnya sering nggak sesuai harapan.",
+        "chunks": ["go for it", "cleared their schedule", "for once"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, really? Last I checked it was supposed to pour all afternoon.",
+        "id": "Eh, serius? Terakhir aku cek katanya bakal hujan deres seharian pas sore.",
+        "note": "'Last I checked' cara santai bilang 'seingatku pas terakhir aku lihat info'.",
+        "chunks": ["Last I checked", "supposed to pour"]
+      },
+      {
+        "speaker": "A",
+        "en": "Nope, it shifted! Now it's just cloudy in the morning and sunny by noon. Check the app, I'm not making it up.",
+        "id": "Nggak kok, udah geser! Sekarang cuma mendung pas pagi dan cerah pas siang. Cek aja aplikasinya, aku nggak ngarang.",
+        "note": "'Making it up' artinya ngarang atau bohong kecil.",
+        "chunks": ["not making it up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fair enough, I'll take your word for it. So what's the deal with rides? Can you fit four people in your car?",
+        "id": "Masuk akal sih, aku percaya aja deh sama kamu. Terus urusan tebengan gimana? Mobilmu muat empat orang nggak?",
+        "note": "'I'll take your word for it' artinya 'oke aku percaya kata-katamu tanpa perlu ngecek'.",
+        "chunks": ["Fair enough", "take your word for it", "what's the deal with"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, easy—as long as nobody brings a suitcase the size of a fridge. Tell Leo to pack light this time.",
+        "id": "Muat banget—asal nggak ada yang bawa koper segede kulkas aja. Bilangin Leo kali ini bawa barangnya yang ringkes.",
+        "note": "'Pack light' artinya bawa barang seperlunya aja biar nggak ribet.",
+        "chunks": ["as long as", "pack light"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ha! Good luck with that. He brought a full espresso setup on a two-day camping trip last summer.",
+        "id": "Ha! Susah tuh. Musim panas kemaren aja dia bawa alat espresso lengkap pas kemping dua hari.",
+        "note": "'Good luck with that' sering dipakai dengan nada bercanda saat sesuatu agak mustahil terjadi.",
+        "chunks": ["Good luck with that"]
+      },
+      {
+        "speaker": "A",
+        "en": "No way, I totally forgot about that. Okay, I'm putting him in charge of coffee then, no complaints from me.",
+        "id": "Seriusan, aku lupa banget soal itu. Oke deh, aku kasih dia tugas ngurusin kopi sekalian, aku nggak bakal protes.",
+        "note": "'Putting him in charge of...' artinya nyerahin tanggung jawab bagian tertentu ke dia.",
+        "chunks": ["No way", "in charge of", "no complaints from me"]
+      },
+      {
+        "speaker": "B",
+        "en": "Smart move. Wait—what time are we heading out? Nine-ish?",
+        "id": "Langkah cerdas. Eh bentar—kita berangkat jam berapa nih? Sekitar jam sembilan?",
+        "note": "Akhiran '-ish' di 'nine-ish' berarti 'kurang lebih jam sembilan', santai dan fleksibel.",
+        "chunks": ["Smart move", "heading out", "Nine-ish"]
+      },
+      {
+        "speaker": "A",
+        "en": "Let's aim for nine, which means we'll probably roll out by nine-thirty knowing us.",
+        "id": "Targetin jam sembilan aja, yang artinya paling baru jalan setengah sepuluh sih tau sendiri kita gimana.",
+        "note": "'Roll out' adalah bahasa gaul santai buat 'mulai berangkat/jalan'.",
+        "chunks": ["aim for", "roll out", "knowing us"]
+      },
+      {
+        "speaker": "B",
+        "en": "Story of our lives. Alright, drop that in the group chat so everyone's on the same page, and I'll handle snacks.",
+        "id": "Udah tabiat kita banget. Oke, taruh infonya di grup chat ya biar semua sepakat, nanti aku yang urus camilan.",
+        "note": "'On the same page' artinya semua orang punya pemahaman dan info yang sama.",
+        "chunks": ["Story of our lives", "drop that in", "on the same page"]
+      },
+      {
+        "speaker": "A",
+        "en": "Done. See how much faster that was? Talk later!",
+        "id": "Siap. Liat kan jauh lebih cepet gini? Nanti ngobrol lagi ya!",
+        "note": "'Talk later!' penutup telepon yang ringkas dan akrab antar teman.",
+        "chunks": ["Talk later"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "going back and forth",
+        "meaningId": "bolak-balik chat / diskusi panjang tanpa putus",
+        "textbookAlt": "exchanging many messages without reaching a decision",
+        "tip": "Dipakai banget pas ngerasa chat atau negosiasi udah kelamaan muter-muter."
+      },
+      {
+        "phrase": "knock this out",
+        "meaningId": "beresin ini dengan cepat",
+        "textbookAlt": "complete this task quickly",
+        "tip": "Terdengar energik dan praktis untuk urusan kerjaan maupun rencana hangout."
+      },
+      {
+        "phrase": "Last I checked",
+        "meaningId": "seingatku pas terakhir aku cek",
+        "textbookAlt": "according to the last information I saw",
+        "tip": "Enak dipakai buat ngasih info tanpa terdengar terlalu yakin atau menggurui."
+      },
+      {
+        "phrase": "take your word for it",
+        "meaningId": "aku percaya aja sama omonganmu",
+        "textbookAlt": "I will trust what you say",
+        "tip": "Respons santai buat nutup perdebatan kecil atau nerima info dari teman."
+      },
+      {
+        "phrase": "pack light",
+        "meaningId": "bawa barang seperlunya / nggak usah banyak-banyak",
+        "textbookAlt": "bring only a small amount of luggage",
+        "tip": "Frasa wajib kalau lagi ngatur road trip atau liburan bareng."
+      },
+      {
+        "phrase": "on the same page",
+        "meaningId": "sepemahaman / infonya udah sama semua",
+        "textbookAlt": "everyone agrees and understands the plan",
+        "tip": "Bisa dipakai di tongkrongan maupun di kantor saat nyamain rencana."
+      },
+      {
+        "phrase": "Story of our lives",
+        "meaningId": "udah nasib / kebiasaan kita banget",
+        "textbookAlt": "that happens to us all the time",
+        "tip": "Dipakai dengan nada ketawa pas kebiasaan lama yang kocak keulang lagi."
+      }
+    ],
+    "culturalNote": "Di kalangan anak muda atau teman dekat, menelepon tanpa janjian dulu kadang dianggap agak 'intens' karena orang terbiasa chat. Makanya, wajar banget kalau penelepon buka obrolan dengan alasan santai atau bercanda seperti 'sorry for ambushing you with a call' sebelum langsung masuk ke inti pembicaraan biar lebih cepat beres."
+  },
+  {
+    "id": "conv-21-2",
+    "title": "Dealing With Bad Signal on a Phone Call",
+    "subtitle": "Trying to finish a quick call while one person walks into a dead zone",
+    "category": "Phone Calls & Voice Notes",
+    "level": "Everyday",
+    "setting": "Dan is walking into an underground parking garage while Priya is calling him about a gift pickup",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Priya", "role": "Pharmacist", "voiceGender": "female" },
+      { "id": "B", "name": "Dan", "role": "Physical therapist", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey Dan! Quick question—did you already swing by the bakery, or are you still near downtown?",
+        "id": "Hei Dan! Nanya cepet dong—kamu udah sempet mampir ke toko kue belum, atau masih di deket pusat kota?",
+        "note": "'Swing by' artinya mampir sebentar di tengah perjalanan.",
+        "chunks": ["Quick question", "swing by"]
+      },
+      {
+        "speaker": "B",
+        "en": "Uh, yeah, I'm actually walking to my car right—wait, what did you say about the—",
+        "id": "Eh, iya, aku sebenernya lagi jalan ke mobil seka—bentar, tadi kamu bilang apa soal—",
+        "note": "Kalimat kepotong nunjukin sinyal mulai nggak stabil di tengah jalan.",
+        "chunks": ["walking to my car"]
+      },
+      {
+        "speaker": "A",
+        "en": "Whoa, hold on, you're breaking up pretty bad. All I caught was 'walking to my car.'",
+        "id": "Waduh, bentar, suaramu putus-putus parah nih. Yang ketangkep cuma 'lagi jalan ke mobil' doang.",
+        "note": "'You're breaking up' adalah frasa paling standar dan natural buat bilang suara telepon putus-putus.",
+        "chunks": ["breaking up", "All I caught was"]
+      },
+      {
+        "speaker": "B",
+        "en": "Can you hear me now? I just stepped into the parking garage, so my signal's probably tanking.",
+        "id": "Sekarang kedengeran nggak? Aku barusan masuk parkiran basement nih, jadi sinyalku kayaknya langsung anjlok.",
+        "note": "'Tanking' artinya turun drastis atau anjlok dengan cepat.",
+        "chunks": ["Can you hear me now", "signal's probably tanking"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, you sound like a robot right now. Like, straight out of a 2005 sci-fi movie.",
+        "id": "Iya, suaramu kayak robot banget sekarang. Persis kayak dari film fiksi ilmiah tahun 2005.",
+        "note": "'Sound like a robot' sering dipakai bercanda pas audio lag atau terdistorsi.",
+        "chunks": ["sound like a robot", "straight out of"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, okay, hang on—let me walk back up to the street real quick. Give me ten seconds.",
+        "id": "Haha, oke, tahan dulu—aku jalan balik ke atas ke pinggir jalan bentar ya. Kasih aku sepuluh detik.",
+        "note": "'Hang on' artinya tunggu sebentar tanpa nutup telepon.",
+        "chunks": ["hang on", "real quick"]
+      },
+      {
+        "speaker": "A",
+        "en": "Take your time, I'm just sitting in traffic anyway.",
+        "id": "Santai aja, aku juga lagi kejebak macet kok.",
+        "note": "'Take your time' artinya nggak usah buru-buru.",
+        "chunks": ["Take your time", "sitting in traffic"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, I'm back outside. Is that any better?",
+        "id": "Oke, aku udah balik di luar nih. Udah mendingan belum?",
+        "note": "'Is that any better?' cara natural nanya apakah kualitas suara/situasi udah membaik.",
+        "chunks": ["Is that any better"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, crystal clear! Night and day difference. Okay, so I was asking if you grabbed Maya's cake yet.",
+        "id": "Oh, jernih banget! Beda jauh sama tadi. Oke, jadi tadi aku nanya kamu udah ngambil kuenya Maya belum.",
+        "note": "'Crystal clear' artinya jernih banget; 'night and day difference' berarti perbedaannya sangat kontras.",
+        "chunks": ["crystal clear", "Night and day difference"]
+      },
+      {
+        "speaker": "B",
+        "en": "Gotcha. No, not yet—I'm actually parked two blocks away from the bakery, so I can run in right now.",
+        "id": "Oh ngerti. Belum kok—aku kebetulan parkir dua blok dari toko kuenya, jadi aku bisa langsung masuk sekarang.",
+        "note": "'Gotcha' kependekan dari 'I got you', artinya 'oke, paham/ketangkep'.",
+        "chunks": ["Gotcha", "two blocks away"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, you're a lifesaver! Can you ask if they threw candles in the box? I forgot to check the box when I ordered.",
+        "id": "Eh, kamu penyelamat banget! Bisa sekalian tanyain nggak mereka udah masukin lilin di kotaknya belum? Aku lupa ngecek pas pesen.",
+        "note": "'You're a lifesaver' pujian ekspresif pas seseorang bantuin di saat genting.",
+        "chunks": ["you're a lifesaver", "threw candles in the box"]
+      },
+      {
+        "speaker": "B",
+        "en": "For sure, I'll double-check before I leave. Wait—did you say the chocolate mousse one or strawberry?",
+        "id": "Pasti, nanti aku cek ulang sebelum pergi. Eh bentar—tadi kamu bilang yang chocolate mousse atau stroberi?",
+        "note": "'Double-check' artinya ngecek sekali lagi biar yakin nggak salah.",
+        "chunks": ["For sure", "double-check"]
+      },
+      {
+        "speaker": "A",
+        "en": "Chocolate mousse! Oh, and—hello? Dan? Did I lose you again?",
+        "id": "Chocolate mousse! Oh, dan—halo? Dan? Putus lagi nih?",
+        "note": "'Did I lose you?' cara umum nanya apakah sambungan telepon terputus atau lawan bicara nggak dengar.",
+        "chunks": ["Did I lose you"]
+      },
+      {
+        "speaker": "B",
+        "en": "No, I'm still here! A bus just roared right past me and drowned you out. Chocolate mousse, candles—got it.",
+        "id": "Nggak, aku masih di sini! Tadi ada bus ngebut lewat persis di sebelahku, suaramu ketutup. Chocolate mousse, lilin—siap.",
+        "note": "'Drowned you out' artinya suara bising sekitar nutupin suaramu.",
+        "chunks": ["still here", "drowned you out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Awesome. Just text me when you're on your way so I don't keep bugging you with bad reception!",
+        "id": "Mantap. Chat aja ya nanti pas udah jalan biar aku nggak gangguin terus dengan sinyal jelek gini!",
+        "note": "'Keep bugging you' artinya terus-terusan ganggu atau ngerepotin.",
+        "chunks": ["on your way", "bugging you", "bad reception"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "breaking up",
+        "meaningId": "suaranya putus-putus (di telepon)",
+        "textbookAlt": "your voice is cutting in and out due to poor connection",
+        "tip": "Jangan bilang 'your voice is broken', karena di telepon frasa alaminya selalu 'you're breaking up'."
+      },
+      {
+        "phrase": "All I caught was",
+        "meaningId": "yang ketangkep / kedengeran sama aku cuma",
+        "textbookAlt": "the only part I heard was",
+        "tip": "Berguna banget biar lawan bicara nggak perlu ngulang dari awal, cukup bagian yang hilang aja."
+      },
+      {
+        "phrase": "signal's tanking",
+        "meaningId": "sinyalnya lagi anjlok / turun drastis",
+        "textbookAlt": "the reception is getting much worse",
+        "tip": "Kata 'tank' dalam percakapan sehari-hari sering berarti turun drastis (bisa buat sinyal, nilai, atau mood)."
+      },
+      {
+        "phrase": "crystal clear",
+        "meaningId": "jernih banget / kedengeran jelas sekali",
+        "textbookAlt": "very easy to hear clearly",
+        "tip": "Pas banget dipakai buat ngekonfirmasi kalau suaranya udah normal lagi."
+      },
+      {
+        "phrase": "Did I lose you?",
+        "meaningId": "putus ya? / kamu masih di situ?",
+        "textbookAlt": "are we still connected on the call?",
+        "tip": "Jauh lebih natural daripada 'are you still on the line?' yang terdengar kaku."
+      },
+      {
+        "phrase": "drowned you out",
+        "meaningId": "nutupin suaramu (karena suara bising lain)",
+        "textbookAlt": "was louder than your voice",
+        "tip": "Cocok dipakai pas ada sirene, bus lewat, atau musik keras di sekitarmu."
+      }
+    ],
+    "culturalNote": "Saat sinyal jelek di telepon berbahasa Inggris, penutur asli jarang bilang 'the network is bad'. Mereka hampir selalu bilang 'you're breaking up', 'you're cutting out', atau 'I'm in a dead zone', lalu langsung ngasih solusi cepat seperti 'let me call you right back' atau pindah ke tempat terbuka."
+  },
+  {
+    "id": "conv-21-3",
+    "title": "Apologizing for Taking Three Days to Reply",
+    "subtitle": "A friend calls with an overdue apology after accidentally ghosting a message all week",
+    "category": "Phone Calls & Voice Notes",
+    "level": "Expressive",
+    "setting": "Thursday afternoon; Tessa calls Noah while making tea after realizing she never actually hit send on Monday",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Tessa", "role": "Freelance illustrator", "voiceGender": "female" },
+      { "id": "B", "name": "Noah", "role": "Music producer", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Noah! Okay, before you say anything, I am officially the worst friend on the planet. Three days—I know, I'm sorry!",
+        "id": "Noah! Oke, sebelum kamu ngomong apa-apa, aku resmi jadi temen paling parah sedunia. Tiga hari baru bales—iya tau, maaf banget!",
+        "note": "'The worst friend on the planet' hiperbola bercanda buat nunjukin rasa bersalah yang tulus tapi santai.",
+        "chunks": ["before you say anything", "the worst friend on the planet"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hahaha, dude, breathe! I was honestly half-expecting a dramatic voice note, not an actual phone call.",
+        "id": "Hahaha, santai bro, tarik napas dulu! Jujur aku tadi kirain bakal dapet voice note penuh drama, bukan telpon beneran.",
+        "note": "'Half-expecting' artinya sempat ngira atau nebak setengah yakin hal itu bakal terjadi.",
+        "chunks": ["breathe", "half-expecting"]
+      },
+      {
+        "speaker": "A",
+        "en": "I figured I owed you at least a real voice after leaving you on read since Monday!",
+        "id": "Aku pikir aku utang suara asli nih minimal, setelah nge-read chat kamu doang dari Senin!",
+        "note": "'Leaving you on read' artinya ngebaca chat tapi nggak dibales-bales.",
+        "chunks": ["owed you", "leaving you on read"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, you didn't even leave me on read—you just never opened it, which honestly felt kinda peaceful.",
+        "id": "Eh, kamu bahkan nggak nge-read doang—kamu emang nggak buka chat-nya, yang jujur kerasa agak damai sih.",
+        "note": "Candaan ringan antar teman biar yang minta maaf nggak ngerasa terlalu bersalah.",
+        "chunks": ["never opened it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, it gets worse! I saw the notification while I was rushing out the door, replied in my head, and totally thought I'd texted you back.",
+        "id": "Oh, ini lebih parah lagi! Aku liat notifnya pas lagi buru-buru keluar rumah, udah bales di kepala, dan beneran ngira udah bales chat kamu.",
+        "note": "'Replied in my head' pengalaman klasik banget pas orang baca notif tapi lupa ngetik beneran.",
+        "chunks": ["it gets worse", "replied in my head"]
+      },
+      {
+        "speaker": "B",
+        "en": "No way, I literally do that all the time! Then three days later you open the app and get hit with massive guilt.",
+        "id": "Seriusan, aku juga gitu mulu tiap hari! Terus tiga hari kemudian pas buka aplikasinya langsung kena serangan rasa bersalah gede banget.",
+        "note": "'Get hit with massive guilt' artinya tiba-tiba ngerasa bersalah banget pas baru sadar.",
+        "chunks": ["all the time", "massive guilt"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yes! My stomach literally dropped when I saw 'Monday, 11:14 a.m.' sitting there untouched.",
+        "id": "Bener banget! Perutku langsung melilit pas liat tulisan 'Senin, 11.14 pagi' masih nongkrong nggak kesentuh.",
+        "note": "'My stomach dropped' artinya kaget atau deg-degan mendadak karena sadar ada yang salah/kelupaan.",
+        "chunks": ["stomach literally dropped", "sitting there untouched"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, you're totally fine. I figured you were buried in that client deadline you told me about anyway.",
+        "id": "Jujur, nggak apa-apa banget kok. Aku juga nebaknya kamu lagi ketimbun deadline klien yang kemaren kamu ceritain.",
+        "note": "'Buried in...' artinya lagi sibuk banget sampe kayak 'ketimbun' kerjaan.",
+        "chunks": ["you're totally fine", "buried in"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, don't even remind me. Three rounds of last-minute edits—my brain has basically turned to mush.",
+        "id": "Duh, jangan diingetin deh. Tiga kali revisi dadakan—otakku rasanya udah lembek kayak bubur.",
+        "note": "'Turned to mush' artinya udah capek banget sampe nggak bisa mikir jernih.",
+        "chunks": ["don't even remind me", "last-minute edits", "turned to mush"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oof, brutal. Well, did you at least wrap it up, or are they still blowing up your inbox?",
+        "id": "Waduh, sadis. Nah, minimal udah beres belum, atau mereka masih ngebombardir inbox kamu?",
+        "note": "'Blowing up your inbox' artinya ngirimin banyak banget pesan/email bertubi-tubi.",
+        "chunks": ["wrap it up", "blowing up your inbox"]
+      },
+      {
+        "speaker": "A",
+        "en": "Sent the final files twenty minutes ago, thank goodness. Now I'm trying to rejoin society.",
+        "id": "Barusan kirim file final dua puluh menit lalu, untung banget. Sekarang lagi nyoba balik bersosialisasi lagi nih.",
+        "note": "'Rejoin society' cara lucu bilang mau keluar goa/mulai aktif interaksi lagi setelah sibuk parah.",
+        "chunks": ["thank goodness", "rejoin society"]
+      },
+      {
+        "speaker": "B",
+        "en": "Welcome back to the land of the living! Hey, so about what I texted you—are you still down for ramen tomorrow night?",
+        "id": "Selamat datang kembali di dunia orang hidup! Eh, terus soal yang aku chat kemaren—kamu masih mau makan ramen besok malem?",
+        "note": "'Land of the living' candaan yang sering nyambung sama orang yang baru kelar kerja lembur atau baru bangun.",
+        "chunks": ["land of the living", "still down for"]
+      },
+      {
+        "speaker": "A",
+        "en": "A hundred percent yes. Honestly, if someone puts a bowl of spicy ramen in front of me, I might cry happy tears.",
+        "id": "Seratus persen mau! Jujur, kalau ada yang naruh semangkuk ramen pedes di depanku, aku bisa nangis terharu kayaknya.",
+        "note": "'Happy tears' artinya nangis saking seneng atau leganya.",
+        "chunks": ["A hundred percent", "happy tears"]
+      },
+      {
+        "speaker": "B",
+        "en": "Deal. Seven o'clock at the usual spot? And hey, no apologizing tomorrow—you earned a stress-free dinner.",
+        "id": "Sepakat. Jam tujuh di tempat biasa ya? Dan eh, besok nggak usah minta maaf lagi—kamu berhak dapet makan malem bebas stres.",
+        "note": "'You earned...' dipakai buat bilang seseorang pantas dapet hal baik setelah kerja keras.",
+        "chunks": ["usual spot", "stress-free"]
+      },
+      {
+        "speaker": "A",
+        "en": "You're the best, Noah. Seriously, thank you for being so chill about it. See you tomorrow!",
+        "id": "Kamu emang paling baik, Noah. Serius, makasih udah santai banget soal ini. Sampai ketemu besok!",
+        "note": "'Being so chill about it' artinya nggak baper atau nggak ngebesarin masalah.",
+        "chunks": ["You're the best", "chill about it"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "leaving you on read",
+        "meaningId": "cuma nge-read chat kamu tanpa bales",
+        "textbookAlt": "reading your message without replying",
+        "tip": "Istilah super populer untuk kondisi pesan udah terbaca (centang biru) tapi nggak dibalas."
+      },
+      {
+        "phrase": "replied in my head",
+        "meaningId": "udah bales di dalam pikiran (tapi lupa ngetik beneran)",
+        "textbookAlt": "mentally composed a response without sending it",
+        "tip": "Alasan paling jujur dan relatable kalau lupa bales chat teman."
+      },
+      {
+        "phrase": "my stomach dropped",
+        "meaningId": "perutku langsung melilit / kaget banget pas sadar",
+        "textbookAlt": "I suddenly felt anxious or shocked",
+        "tip": "Ekspresi kuat tapi santai buat ngegambarin momen panik kecil."
+      },
+      {
+        "phrase": "buried in",
+        "meaningId": "ketimbun / sibuk banget sama",
+        "textbookAlt": "overwhelmed with",
+        "tip": "Biasanya diikuti kata benda seperti 'work', 'emails', atau 'deadlines'."
+      },
+      {
+        "phrase": "blowing up your inbox",
+        "meaningId": "ngebombardir chat/email kamu",
+        "textbookAlt": "sending you a large number of messages",
+        "tip": "Bisa juga diganti 'blowing up my phone' kalau yang masuk telpon atau chat terus-terusan."
+      },
+      {
+        "phrase": "still down for",
+        "meaningId": "masih oke / masih mau ikutan buat",
+        "textbookAlt": "still interested in doing",
+        "tip": "Frasa wajib anak muda buat ngecek apakah teman masih jadi ikut rencana."
+      },
+      {
+        "phrase": "chill about it",
+        "meaningId": "santai / nggak baper soal itu",
+        "textbookAlt": "relaxed and understanding about the situation",
+        "tip": "Pujian bagus buat teman yang pengertian pas kita lagi telat atau salah."
+      }
+    ],
+    "culturalNote": "Dalam budaya pertemanan modern berbahasa Inggris, telat membalas chat berhari-hari itu hal yang sangat umum terjadi. Daripada menulis permintaan maaf yang kaku seperti 'I apologize for the delayed response' (yang cuma cocok buat email kantor), ke teman dekat jauh lebih hangat kalau pakai pengakuan jujur plus sedikit humor, seperti 'I replied in my head' atau menelepon sebentar."
+  },
+  {
+    "id": "conv-21-4",
+    "title": "Coordinating a Pickup Outside a Busy Station",
+    "subtitle": "Navigating traffic, wrong exits, and lookalike cars to meet at rush hour",
+    "category": "Phone Calls & Voice Notes",
+    "level": "Everyday",
+    "setting": "Friday at 5:45 p.m. outside a crowded downtown train station with horns honking in the background",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Elena", "role": "Nurse", "voiceGender": "female" },
+      { "id": "B", "name": "Tyler", "role": "Sales rep", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey! Just walked out of the station—where are you parked? It is absolute madness out here.",
+        "id": "Hei! Baru keluar stasiun nih—kamu parkir di sebelah mana? Di luar sini kacau banget ramenya.",
+        "note": "'Absolute madness' cara ekspresif buat bilang suasananya macet, rame, dan semrawut.",
+        "chunks": ["walked out of", "absolute madness"]
+      },
+      {
+        "speaker": "B",
+        "en": "Tell me about it! I'm stuck in the pickup lane right now. Which exit did you come out of?",
+        "id": "Jangan ditanya lagi! Aku lagi kejebak di jalur jemput sekarang. Kamu keluar dari pintu yang mana?",
+        "note": "'Pickup lane' adalah jalur khusus drop-off/jemput penumpang di depan stasiun atau bandara.",
+        "chunks": ["Tell me about it", "pickup lane"]
+      },
+      {
+        "speaker": "A",
+        "en": "Uh, the main one by the big glass doors? There's a food truck selling tacos right across from me.",
+        "id": "Eh, pintu utama yang ada pintu kaca besarnya itu? Ada food truck jualan taco persis di seberangku.",
+        "note": "Pakai patokan visual kayak food truck jauh lebih gampang daripada nama jalan pas lagi rame.",
+        "chunks": ["right across from me"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, okay, I see the taco truck! Wait—are you by the crosswalk or closer to the taxi stand?",
+        "id": "Oh, oke, aku liat truk taconya! Bentar—kamu di deket zebra cross atau lebih deket ke pangkalan taksi?",
+        "note": "'Crosswalk' (US) artinya zebra cross atau penyeberangan pejalan kaki.",
+        "chunks": ["crosswalk", "taxi stand"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right by the taxi stand, next to a guy holding way too many balloons. Do you see me yet?",
+        "id": "Persis di deket pangkalan taksi, sebelah mas-mas yang megang balon kebanyakan. Udah kelihatan belum aku?",
+        "note": "'Do you see me yet?' pertanyaan umum pas saling nyari di keramaian.",
+        "chunks": ["Do you see me yet"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hold on, let me inch forward past this delivery van. Okay, I'm pulling up right behind a silver SUV—do you see a blue hatchback?",
+        "id": "Tahan bentar, aku maju pelan-pelan ngelewatin mobil boks ini. Oke, aku berhenti persis di belakang SUV silver—kamu liat mobil hatchback biru nggak?",
+        "note": "'Inch forward' artinya maju dikit demi dikit pas macet; 'pulling up' artinya merapat/berhenti di pinggir jalan.",
+        "chunks": ["inch forward", "pulling up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait... I see two blue hatchbacks! Put your hazards on so I don't hop into a random stranger's car.",
+        "id": "Bentar... aku liat dua hatchback biru! Nyalain lampu hazard dong biar aku nggak salah masuk mobil orang asing.",
+        "note": "'Put your hazards on' artinya nyalain lampu darurat (kedip dua-duanya) biar gampang dikenali.",
+        "chunks": ["Put your hazards on", "hop into"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, please don't do that! Okay, hazards are on—flashing right now. Do you see me?",
+        "id": "Haha, jangan sampe kejadian ya! Oke, hazard udah nyala—lagi kedip-kedip sekarang. Kelihatan nggak?",
+        "note": "'Flashing right now' artinya lampunya lagi berkedip sekarang.",
+        "chunks": ["hazards are on"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait—yeah! I'm waving at you! You're literally ten feet ahead of me.",
+        "id": "Bentar—iya! Aku lagi lambai-lambai ke kamu nih! Kamu beneran cuma tiga meter di depanku.",
+        "note": "'Ten feet ahead' di AS biasa pakai satuan feet buat jarak pendek (sekitar 3 meter).",
+        "chunks": ["waving at you", "ahead of me"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh! Spotted you! Okay, stay right there, I can't back up because there's a bus riding my bumper.",
+        "id": "Oh! Ketemu! Oke, tunggu situ aja ya, aku nggak bisa mundur soalnya ada bus mepet banget di belakang.",
+        "note": "'Spotted you!' artinya 'ketemu/kelihatan kamu!'; 'riding my bumper' berarti kendaraan di belakang nempel banget jaraknya.",
+        "chunks": ["Spotted you", "back up", "riding my bumper"]
+      },
+      {
+        "speaker": "A",
+        "en": "Got it, I'm weaving through the crowd now. Don't move—if you get waved along by traffic, just circle the block!",
+        "id": "Oke, aku lagi nyempil ngelewatin kerumunan nih. Jangan jalan dulu—kalau disuruh maju sama petugas, muter blok aja ya!",
+        "note": "'Weaving through the crowd' artinya jalan selap-selip di antara banyak orang.",
+        "chunks": ["weaving through", "circle the block"]
+      },
+      {
+        "speaker": "B",
+        "en": "No, I'm holding my ground for ten seconds, I don't care if the guy behind me honks. Actually, hurry up, he's definitely gonna honk.",
+        "id": "Nggak, aku tahan dulu sepuluh detik, bodo amat sama yang di belakang mau klakson. Eh, cepetan deh, kayaknya dia beneran mau ngeklakson.",
+        "note": "'Holding my ground' artinya tetap bertahan di posisi meskipun didesak.",
+        "chunks": ["holding my ground", "hurry up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Running! Wait—is your trunk unlocked or should I just throw my bag in the backseat?",
+        "id": "Lari nih! Eh—bagasimu kebuka nggak atau aku lempar aja tasku ke jok belakang?",
+        "note": "'Throw my bag in the backseat' artinya taruh tas dengan cepat di kursi belakang.",
+        "chunks": ["trunk unlocked", "backseat"]
+      },
+      {
+        "speaker": "B",
+        "en": "Just toss it in the backseat and jump in! Traffic cop's giving me the side-eye.",
+        "id": "Taruh aja di jok belakang terus langsung masuk! Pak polisinya udah ngeliatin sinis tuh.",
+        "note": "'Giving me the side-eye' artinya melirik curiga atau nggak suka.",
+        "chunks": ["jump in", "giving me the side-eye"]
+      },
+      {
+        "speaker": "A",
+        "en": "I'm at your door right now—annnd we're good! Hanging up!",
+        "id": "Aku udah di pintu mobilmu nih—daaan aman! Aku tutup ya!",
+        "note": "'We're good' artinya semua udah beres dan aman; 'Hanging up' berarti nutup telponnya sekarang.",
+        "chunks": ["we're good", "Hanging up"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "inch forward",
+        "meaningId": "maju dikit-dikit / merayap di kemacetan",
+        "textbookAlt": "move the vehicle forward very slowly",
+        "tip": "Gambaran visual yang pas banget pas nyetir di jalanan padat."
+      },
+      {
+        "phrase": "pulling up",
+        "meaningId": "merapat / berhenti di pinggir untuk jemput",
+        "textbookAlt": "stopping the car beside the curb",
+        "tip": "Dipakai juga pas baru nyampe di depan rumah teman ('I'm pulling up now')."
+      },
+      {
+        "phrase": "put your hazards on",
+        "meaningId": "nyalain lampu hazard",
+        "textbookAlt": "turn on your emergency flashers",
+        "tip": "Cara paling cepat ngasih tau supir/teman biar mobilnya gampang ditemuin."
+      },
+      {
+        "phrase": "Spotted you",
+        "meaningId": "ketemu / udah kelihatan nih kamu",
+        "textbookAlt": "I see you now",
+        "tip": "Singkat dan antusias pas akhirnya nemu orang yang lagi dicari."
+      },
+      {
+        "phrase": "riding my bumper",
+        "meaningId": "mepet banget di belakang mobilku",
+        "textbookAlt": "driving too closely behind my car",
+        "tip": "Alternatif santai dari kata 'tailgating'."
+      },
+      {
+        "phrase": "circle the block",
+        "meaningId": "muter balik satu blok jalan",
+        "textbookAlt": "drive around the surrounding streets and return",
+        "tip": "Berguna banget kalau nggak boleh berhenti lama di depan stasiun atau gedung."
+      },
+      {
+        "phrase": "giving me the side-eye",
+        "meaningId": "ngelirik sinis / curiga",
+        "textbookAlt": "looking at me disapprovingly",
+        "tip": "Slang populer yang sering dipakai buat situasi agak tegang tapi lucu."
+      }
+    ],
+    "culturalNote": "Pas jemput orang di stasiun atau bandara yang ramai di negara berbahasa Inggris, penutur asli biasanya langsung nyebut warna dan tipe mobil ('silver SUV', 'blue hatchback') plus nyalain lampu hazard, daripada ribet ngejelasin nomor pelat kendaraan. Ini jauh lebih cepat ketangkep mata dari kejauhan."
+  },
+  {
+    "id": "conv-21-5",
+    "title": "Leaving a Natural Casual Voicemail",
+    "subtitle": "Maya leaves a chill voicemail after missing Jordan, and Jordan calls right back laughing about it",
+    "category": "Phone Calls & Voice Notes",
+    "level": "Casual",
+    "setting": "Maya calls Jordan about an extra concert ticket, hits his voicemail, leaves a casual message, and Jordan calls back two minutes later",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Maya", "role": "Copywriter", "voiceGender": "female" },
+      { "id": "B", "name": "Jordan", "role": "High school teacher", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hey, you've reached Jordan! Leave your name and a quick message and I'll get back to you—unless you're trying to sell me insurance, in which case, please don't.",
+        "id": "Hai, kamu tersambung ke Jordan! Tinggalin nama sama pesan singkat ya nanti aku hubungin balik—kecuali kalau mau nawarin asuransi, kalau itu nggak usah deh.",
+        "note": "'You've reached...' adalah kalimat pembuka standar di rekaman voicemail pribadi.",
+        "chunks": ["you've reached", "get back to you"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey Jordan, it's Maya! Haha, love the greeting. Anyway, I'm just calling real quick because my sister bailed on Friday's concert, so I suddenly have a spare ticket.",
+        "id": "Hai Jordan, ini Maya! Haha, suka banget sama salam voicemail-nya. Pokoknya aku cuma telpon bentar nih soalnya adikku batal ikut konser Jumat nanti, jadi aku mendadak punya tiket lebih.",
+        "note": "'Bailed on' artinya ngebatalin janji secara mendadak atau kabur dari rencana.",
+        "chunks": ["it's Maya", "bailed on", "spare ticket"]
+      },
+      {
+        "speaker": "A",
+        "en": "I remembered you saying last month that you wanted to see them live, so I figured I'd offer it to you first before putting it in the group chat.",
+        "id": "Aku inget bulan lalu kamu pernah bilang pengen nonton mereka live, jadi aku pikir aku tawarin ke kamu dulu sebelum aku lempar ke grup chat.",
+        "note": "'Figured I'd...' artinya 'aku mikir sebaiknya aku...' — sangat halus dan natural.",
+        "chunks": ["figured I'd", "see them live"]
+      },
+      {
+        "speaker": "A",
+        "en": "It's Friday at eight at the Rialto, and you don't even have to pay me full price—honestly, just buy me tacos before the show and we're even.",
+        "id": "Acaranya Jumat jam delapan di Rialto, dan kamu nggak usah bayar harga penuh kok—jujur, traktir aku taco aja sebelum nonton udah impas kita.",
+        "note": "'We're even' artinya udah lunas, impas, nggak ada utang budi lagi.",
+        "chunks": ["full price", "we're even"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, and no pressure at all if you're busy! Just shoot me a text or call me back whenever you get a chance. Alright, talk soon—bye!",
+        "id": "Oh, dan santai aja ya kalau kamu sibuk! Chat aja atau telpon balik kapan pun kamu sempet. Oke, nanti ngobrol lagi—dadah!",
+        "note": "'No pressure at all' ngilangin rasa nggak enak kalau penerima nggak bisa ikut.",
+        "chunks": ["no pressure at all", "shoot me a text", "whenever you get a chance"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, first of all—did you seriously just leave me an actual voicemail? I saw the notification and thought someone got arrested!",
+        "id": "Oke, pertama-tama—kamu seriusan barusan ninggalin voicemail beneran? Aku liat notifnya langsung mikir ada yang ketangkep polisi!",
+        "note": "Anak muda jarang ninggalin voicemail kecuali penting, makanya reaksi Jordan langsung bercanda kaget pas nelpon balik.",
+        "chunks": ["first of all", "actual voicemail"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, stop judging me! My hands were full of groceries, so tapping 'call' was easier than typing out a whole paragraph.",
+        "id": "Hei, jangan nge-judge dong! Tanganku lagi penuh belanjaan, jadi pencet 'call' lebih gampang daripada ngetik satu paragraf penuh.",
+        "note": "'Hands were full' berarti lagi sibuk megang barang sampai nggak bisa ngetik.",
+        "chunks": ["stop judging me", "hands were full"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fair, fair. Wait—so you actually listened to my whole greeting? I forgot I even recorded that.",
+        "id": "Masuk akal sih. Eh bentar—jadi kamu beneran dengerin salam voicemail-ku sampe abis? Aku sampe lupa pernah ngerekam itu.",
+        "note": "Banyak orang pasang salam voicemail lucu pas baru beli HP lalu lupa sendiri bertahun-tahun.",
+        "chunks": ["Fair, fair"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yep, every word. Now tell me you didn't just call back to roast my voicemail etiquette—are you in for Friday or what?",
+        "id": "Iya, tiap kata kudengerin. Sekarang bilang dong kamu nelpon balik bukan cuma buat ngeledikin etika voicemail-ku—jadi ikut Jumat nanti nggak?",
+        "note": "'Are you in... or what?' cara langsung dan akrab buat minta kepastian.",
+        "chunks": ["roast my", "are you in"]
+      },
+      {
+        "speaker": "B",
+        "en": "Are you kidding me? Of course I'm in! I've had their new album on repeat all week.",
+        "id": "Ya kali nolak! Jelas ikut dong! Aku lagi muter album barunya mereka terus semingguan ini.",
+        "note": "'On repeat' artinya diputar berulang-ulang terus.",
+        "chunks": ["Are you kidding me", "on repeat"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yes!! Thank goodness you're free, I was low-key worried I'd end up going solo.",
+        "id": "Yes!! Untung banget kamu kosong, aku agak khawatir ujung-ujungnya harus nonton sendirian.",
+        "note": "'Low-key worried' artinya diam-diam atau agak ngerasa khawatir dikit.",
+        "chunks": ["Thank goodness", "low-key worried", "end up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Never gonna happen on my watch. Wait, does your taco offer still stand, or do I owe you actual cash too?",
+        "id": "Nggak bakal kejadian selama ada aku. Eh, tawaran taco tadi masih berlaku nggak, atau aku tetep utang uang beneran juga?",
+        "note": "'On my watch' gaya bercanda heroik yang artinya 'selama aku masih bisa bantu/jaga'.",
+        "chunks": ["on my watch", "still stand"]
+      },
+      {
+        "speaker": "A",
+        "en": "Tacos and maybe some chips and guac, and I'm happy. Just don't flake on me like my sister did!",
+        "id": "Taco sama mungkin keripik tortilla plus guacamole, aku udah seneng kok. Pokoknya jangan batal mendadak kayak adikku ya!",
+        "note": "'Flake on me' adalah slang buat orang yang suka ngebatalin janji di detik-detik terakhir.",
+        "chunks": ["chips and guac", "flake on me"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wouldn't dream of it. I'm locking it into my calendar right now so it's official.",
+        "id": "Nggak kepikiran sama sekali buat batal. Langsung aku kunci di kalender sekarang biar resmi.",
+        "note": "'Wouldn't dream of it' cara halus dan meyakinkan bilang 'mana mungkin aku lakuin itu'.",
+        "chunks": ["Wouldn't dream of it", "locking it into my calendar"]
+      },
+      {
+        "speaker": "A",
+        "en": "Sweet! Oh, and seriously, consider leaving a normal voicemail sometime—it's kinda refreshing!",
+        "id": "Asyik! Oh, dan serius deh, sesekali cobain ninggalin voicemail beneran—agak nyegerin tau!",
+        "note": "'Sweet!' seruan singkat yang artinya 'keren/mantap!'.",
+        "chunks": ["kinda refreshing"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "you've reached",
+        "meaningId": "kamu tersambung ke (pembuka voicemail)",
+        "textbookAlt": "you have called the phone of",
+        "tip": "Ungkapan baku tapi tetap santai yang dipakai hampir di semua rekaman voicemail."
+      },
+      {
+        "phrase": "bailed on",
+        "meaningId": "batalin janji / ninggalin rencana mendadak",
+        "textbookAlt": "canceled plans with",
+        "tip": "Lebih kasual daripada 'canceled', sering dipakai kalau temen tiba-tiba nggak jadi ikut."
+      },
+      {
+        "phrase": "we're even",
+        "meaningId": "kita impas / lunas ya",
+        "textbookAlt": "neither of us owes the other anything",
+        "tip": "Pas banget pas ganti biaya tiket pakai traktiran makan atau kopi."
+      },
+      {
+        "phrase": "shoot me a text",
+        "meaningId": "kirim aku chat singkat",
+        "textbookAlt": "send me a text message",
+        "tip": "Jauh lebih sering dipakai di percakapan sehari-hari daripada 'send me an SMS/message'."
+      },
+      {
+        "phrase": "low-key worried",
+        "meaningId": "agak / diam-diam khawatir",
+        "textbookAlt": "slightly concerned",
+        "tip": "'Low-key' dipakai buat ngelembutin perasaan biar kedengeran nggak terlalu dramatis."
+      },
+      {
+        "phrase": "flake on me",
+        "meaningId": "batal mendadak / PHP-in janji",
+        "textbookAlt": "fail to show up as promised",
+        "tip": "Kalau seseorang sering batalin janji, dia biasa disebut 'flaky'."
+      },
+      {
+        "phrase": "Wouldn't dream of it",
+        "meaningId": "mana mungkin aku begitu / nggak bakal kepikiran",
+        "textbookAlt": "I would never do that",
+        "tip": "Cara hangat dan meyakinkan buat ngebales candaan atau kekhawatiran teman."
+      }
+    ],
+    "culturalNote": "Saat meninggalkan voicemail kasual dalam bahasa Inggris, strukturnya simpel banget: sebut nama kita di awal ('Hey Jordan, it's Maya'), langsung masuk ke alasan nelpon ('just calling real quick because...'), lalu tutup dengan kalimat tanpa beban ('no pressure, shoot me a text whenever'). Hindari kalimat kaku kayak 'Please return my call at your earliest convenience' kecuali untuk urusan kantor formal."
+  },
+  {
+    "id": "conv-21-6",
+    "title": "Quick Check-In Call While Running Errands",
+    "subtitle": "Multitasking through grocery aisles while checking what's actually left in the fridge",
+    "category": "Phone Calls & Voice Notes",
+    "level": "Expressive",
+    "setting": "Saturday afternoon; Hannah is walking through a busy grocery store with earbuds in while Ben is at home folding laundry",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Hannah", "role": "Marketing manager", "voiceGender": "female" },
+      { "id": "B", "name": "Ben", "role": "Architect", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, you busy? I'm doing a quick grocery run and figured I'd check in before I hit checkout.",
+        "id": "Hei, lagi sibuk nggak? Aku lagi belanja bulanan kilat nih dan kepikiran ngecek dulu sebelum bayar ke kasir.",
+        "note": "'Grocery run' artinya pergi belanja kebutuhan dapur/harian; 'hit checkout' berarti menuju kasir.",
+        "chunks": ["grocery run", "check in", "hit checkout"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nah, just folding laundry and pretending to watch a documentary. How's the store—total zoo?",
+        "id": "Nggak kok, cuma lagi lipetin baju sambil pura-pura nonton dokumenter. Tokonya gimana—rame banget kayak kebun binatang?",
+        "note": "'Total zoo' idiom seru buat nyebut tempat yang rame, berisik, dan penuh orang.",
+        "chunks": ["folding laundry", "total zoo"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, it's packed. Somebody just took the last cart with four working wheels, so mine's drifting to the left like a broken shopping-cart meme.",
+        "id": "Oh, penuh sesak. Ada orang baru aja ngambil troli terakhir yang keempat rodanya waras, jadi punyaku ngepot ke kiri terus kayak meme troli rusak.",
+        "note": "'It's packed' artinya tempatnya penuh banget sama orang.",
+        "chunks": ["it's packed", "drifting to the left"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, classic. Hey, while you're still in the aisles, can you check if we need olive oil? I think we're running low.",
+        "id": "Haha, klasik banget. Eh, mumpung kamu masih di lorong belanjaan, bisa cek nggak kita butuh minyak zaitun? Kayaknya udah mau abis deh.",
+        "note": "'Running low' artinya persediaannya udah menipis dan hampir habis.",
+        "chunks": ["in the aisles", "running low"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, aren't you literally ten feet away from the kitchen? Go look in the pantry, lazy!",
+        "id": "Bentar, bukannya kamu cuma tiga meter dari dapur ya? Sana liat di lemari makanan, dasar males!",
+        "note": "'Pantry' adalah lemari atau rak tempat nyimpen bahan makanan kering di dapur.",
+        "chunks": ["pantry"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, alright, I'm getting up! Hold on, putting you on speaker for two seconds... okay, yeah, there's literally a tablespoon left in the bottle.",
+        "id": "Iya, iya, aku berdiri nih! Tahan bentar, aku speaker dulu dua detik... oke, beneran sisa sesendok makan doang di botolnya.",
+        "note": "'Putting you on speaker' artinya nyalain mode loudspeaker biar tangan bebas gerak.",
+        "chunks": ["putting you on speaker", "a tablespoon left"]
+      },
+      {
+        "speaker": "A",
+        "en": "Good catch! Grabbing a big bottle now. Anything else while I'm still dodging strollers in aisle four?",
+        "id": "Untung kecek! Aku ambil botol besar sekarang. Ada lagi nggak mumpung aku masih ngindarin kereta bayi di lorong empat?",
+        "note": "'Good catch!' pujian cepat pas ada hal penting yang untungnya sempet disadari.",
+        "chunks": ["Good catch", "dodging strollers"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, if they have those spicy tortilla chips we liked last week, toss a bag in! Wait—no, make it two, those disappeared in one night.",
+        "id": "Ooh, kalau ada keripik tortilla pedes yang kita suka minggu lalu, masukin sebungkus dong! Eh—jangan, dua aja deh, kemaren semalem langsung ludes.",
+        "note": "'Toss a bag in' artinya masukin sebungkus ke keranjang belanjaan dengan santai.",
+        "chunks": ["toss a bag in", "make it two"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, two bags? Who are you kidding, you're gonna eat a whole bag by yourself tonight.",
+        "id": "Bentar, dua bungkus? Mau bohongin siapa sih, ntar malem juga sebungkus bakal kamu abisin sendirian.",
+        "note": "'Who are you kidding?' ungkapan bercanda saat tahu alasan lawan bicara nggak meyakinkan.",
+        "chunks": ["Who are you kidding", "by yourself"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, I'm sharing! Mostly. Oh, also—did you already swing by the dry cleaner's or are you doing that on the way home?",
+        "id": "Hei, aku bagi-bagi kok! Sebagian besar sih. Oh iya—kamu udah mampir ke laundry belum atau sekalian pas jalan pulang?",
+        "note": "'On the way home' artinya sekalian di rute perjalanan pulang ke rumah.",
+        "chunks": ["swing by", "on the way home"]
+      },
+      {
+        "speaker": "A",
+        "en": "Already knocked that out before the store! Your blazer's riding shotgun right now.",
+        "id": "Udah beres sebelum ke toko tadi! Blazermu lagi duduk manis di kursi depan sekarang.",
+        "note": "'Riding shotgun' awalnya istilah duduk di kursi penumpang depan mobil, sering dipakai bercanda buat barang juga.",
+        "chunks": ["knocked that out", "riding shotgun"]
+      },
+      {
+        "speaker": "B",
+        "en": "Look at you being all productive on a Saturday. Wanna grab takeout on your way back so neither of us has to cook?",
+        "id": "Wih, produktif banget hari Sabtu gini. Mau sekalian beli makan bungkus nggak di jalan pulang biar kita berdua nggak usah masak?",
+        "note": "'Grab takeout' artinya beli makanan siap saji buat dibawa pulang (bungkus).",
+        "chunks": ["Look at you", "grab takeout"]
+      },
+      {
+        "speaker": "A",
+        "en": "Say less! Thai place around the corner? I can call in an order right after I pay.",
+        "id": "Nggak usah ngomong dua kali! Restoran Thailand di tikungan deket rumah? Aku bisa telpon pesen pas kelar bayar ini.",
+        "note": "'Say less!' slang modern yang artinya 'setuju banget, nggak perlu bujuk lagi!'.",
+        "chunks": ["Say less", "around the corner", "call in an order"]
+      },
+      {
+        "speaker": "B",
+        "en": "You read my mind. Get the pad see ew with extra spice, and drive safe—text me if you need help carrying bags up.",
+        "id": "Pas banget sama pikiranku. Pesenin pad see ew yang ekstra pedes ya, terus hati-hati di jalan—chat aja kalau butuh bantuan bawa belanjaan ke atas.",
+        "note": "'You read my mind' artinya 'kamu bisa nebak pikiranku / kita mikir hal yang sama'.",
+        "chunks": ["You read my mind", "drive safe"]
+      },
+      {
+        "speaker": "A",
+        "en": "Will do! Alright, stepping into the checkout line—see you in twenty!",
+        "id": "Siap laksanakan! Oke, aku masuk antrean kasir dulu—ketemu dua puluh menit lagi!",
+        "note": "'See you in twenty' singkatan natural dari 'twenty minutes'.",
+        "chunks": ["Will do", "see you in twenty"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "grocery run",
+        "meaningId": "pergi belanja kebutuhan harian/dapur",
+        "textbookAlt": "a trip to the supermarket",
+        "tip": "Kata 'run' di belakang aktivitas ('coffee run', 'errand run') bikin terdengar ringan dan cepat."
+      },
+      {
+        "phrase": "running low",
+        "meaningId": "udah mau abis / persediaan menipis",
+        "textbookAlt": "almost out of supply",
+        "tip": "Bisa dipakai buat bahan makanan, bensin, sampai baterai HP ('my battery is running low')."
+      },
+      {
+        "phrase": "putting you on speaker",
+        "meaningId": "aku nyalain loudspeaker ya",
+        "textbookAlt": "switching the call to speakerphone",
+        "tip": "Sopan dan natural diucapin sebelum nge-speaker biar lawan bicara tau suaranya bisa kedengeran sekitar."
+      },
+      {
+        "phrase": "Good catch",
+        "meaningId": "untung kecek / jeli banget",
+        "textbookAlt": "thank you for noticing that",
+        "tip": "Dipakai waktu seseorang ngingetin detail penting yang hampir kelewat."
+      },
+      {
+        "phrase": "riding shotgun",
+        "meaningId": "duduk di kursi penumpang depan",
+        "textbookAlt": "sitting in the front passenger seat",
+        "tip": "Idiom klasik yang seru dipakai buat orang atau barang berharga yang ditaruh di kursi depan."
+      },
+      {
+        "phrase": "Say less",
+        "meaningId": "setuju banget / gaskeun tanpa mikir panjang",
+        "textbookAlt": "you do not need to convince me further",
+        "tip": "Ekspresi super populer untuk langsung mengiyakan ide seru seperti makanan atau hangout."
+      },
+      {
+        "phrase": "You read my mind",
+        "meaningId": "pikiran kita sama persis!",
+        "textbookAlt": "I was thinking the exact same thing",
+        "tip": "Respons hangat pas pasangan atau teman ngusulin hal yang memang lagi kita pengen."
+      }
+    ],
+    "culturalNote": "Di negara berbahasa Inggris, telepon singkat pas lagi belanja atau nyetir ('check-in call') itu sangat wajar dan sering terdengar super santai, bahkan tanpa 'How are you?'. Orang biasanya langsung buka dengan 'Hey, you busy?' atau 'Quick question', dan nutupnya dengan estimasi waktu seperti 'see you in twenty' (tanpa kata 'minutes')."
+  }
+]

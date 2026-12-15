@@ -1,0 +1,975 @@
+[
+  {
+    "id": "conv-16-1",
+    "title": "Asking the Server What's Actually Worth Ordering",
+    "subtitle": "Getting real, unfiltered menu recommendations instead of generic bestsellers",
+    "category": "Restaurants, Bars & Street Food",
+    "level": "Everyday",
+    "setting": "A busy neighborhood bistro on a Friday night, with a giant chalkboard menu on the wall",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Maya", "role": "Hungry diner", "voiceGender": "female" },
+      { "id": "B", "name": "Jordan", "role": "Friendly server", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, sorry—everything on this menu looks amazing and my brain's kinda short-circuiting.",
+        "id": "Hai, maaf ya—semua yang ada di menu kelihatan enak banget, otakku jadi agak nge-lag nih.",
+        "note": "'My brain's kinda short-circuiting' adalah cara lucu dan santai buat bilang lagi bingung milih.",
+        "chunks": ["looks amazing", "kinda short-circuiting"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, I feel you. Happens to pretty much everyone on their first visit. What kinda mood are you in?",
+        "id": "Haha, aku ngerti banget. Hampir semua orang yang baru pertama kali ke sini juga gitu. Kamu lagi pengen makan yang kayak gimana?",
+        "note": "'I feel you' artinya 'aku paham/ngerti banget rasanya'.",
+        "chunks": ["I feel you", "pretty much everyone", "What kinda mood are you in?"]
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly? Something comforting, maybe a little crispy, and definitely not sad salad vibes.",
+        "id": "Jujur ya? Yang bikin nyaman di perut, mungkin yang agak garing-garing gitu, yang jelas bukan menu salad yang menyedihkan.",
+        "note": "'Honestly?' di awal kalimat dipakai buat langsung jujur tanpa basa-basi.",
+        "chunks": ["Honestly?", "something comforting", "sad salad vibes"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fair enough. Okay, so between you and me, skip the truffle flatbread—it's fine, just kinda overhyped.",
+        "id": "Masuk akal sih. Oke, ini rahasia kita aja ya, skip aja truffle flatbread-nya—lumayan sih, cuma agak terlalu dilebih-lebihkan.",
+        "note": "'Between you and me' dipakai buat ngasih bocoran jujur seolah lagi bisik-bisik.",
+        "chunks": ["Fair enough", "between you and me", "skip the"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, I love the honesty. Thank you for saving me from menu regret.",
+        "id": "Wah, aku suka kejujurannya. Makasih ya udah nyelamatin aku dari penyesalan salah pesan.",
+        "note": "'Menu regret' adalah istilah santai buat nyesel karena salah pilih makanan.",
+        "chunks": ["love the honesty", "saving me from"]
+      },
+      {
+        "speaker": "B",
+        "en": "Anytime. Now, if you want the real standout, you can't go wrong with the braised short rib.",
+        "id": "Sama-sama. Nah, kalau kamu mau yang beneran juara, kamu gak bakal salah pilih kalau pesan braised short rib.",
+        "note": "'You can't go wrong with...' artinya pilihan yang hampir pasti enak dan aman.",
+        "chunks": ["Anytime", "the real standout", "can't go wrong with"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, isn't that super heavy though? I still wanna be able to walk out of here.",
+        "id": "Eh bentar, tapi itu gak terlalu berat banget di perut? Aku masih pengen sanggup jalan keluar dari sini lho.",
+        "note": "'Heavy' untuk makanan berarti bikin cepat kenyang atau agak enek kalau kebanyakan.",
+        "chunks": ["Wait, isn't that", "walk out of here"]
+      },
+      {
+        "speaker": "B",
+        "en": "It's rich, yeah, but they serve it with this bright pickled fennel slaw that cuts right through it.",
+        "id": "Emang agak gurih pekat sih, tapi disajiinnya bareng acar adas segar yang bikin rasanya seimbang dan gak enek.",
+        "note": "'Cuts right through it' maksudnya rasa segar/asamnya menetralkan rasa gurih atau berlemak.",
+        "chunks": ["It's rich", "cuts right through it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, you're selling me on it. What about sides? Anything people usually sleep on?",
+        "id": "Oke, aku mulai tergoda nih. Kalau menu pendampingnya gimana? Ada yang sering gak dilirik orang padahal enak?",
+        "note": "'Sleep on something' artinya meremehkan atau melewatkan sesuatu yang sebenarnya bagus.",
+        "chunks": ["you're selling me on it", "sleep on"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, hundred percent the blistered green beans with chili crisp. They're honestly to die for.",
+        "id": "Oh, seratus persen buncis bakarnya yang pakai chili crisp. Itu jujur enak banget parah sih.",
+        "note": "'To die for' dipakai buat muji makanan yang rasanya luar biasa enak.",
+        "chunks": ["hundred percent", "to die for"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, how spicy are we talking? Like a gentle kick, or am I gonna be sweating?",
+        "id": "Bentar, pedesnya seberapa nih? Masih pedes sopan atau bakal bikin aku keringetan?",
+        "note": "'How spicy are we talking?' adalah cara natural buat nanya level pedas yang spesifik.",
+        "chunks": ["how spicy are we talking", "gentle kick"]
+      },
+      {
+        "speaker": "B",
+        "en": "Totally manageable—just a warm tingle, nothing crazy. You'll be fine.",
+        "id": "Masih aman banget kok—cuma anget-anget pedas gitu, gak lebay. Kamu pasti aman.",
+        "note": "'Nothing crazy' menenangkan lawan bicara kalau levelnya gak ekstrem.",
+        "chunks": ["Totally manageable", "nothing crazy"]
+      },
+      {
+        "speaker": "A",
+        "en": "Awesome. Let's lock in the short rib and those green beans then—oh, and just sparkling water for now.",
+        "id": "Mantap. Kalau gitu aku fix pesan short rib sama buncisnya ya—oh, sama air soda dulu aja sementara.",
+        "note": "'Lock in' berarti memantapkan pilihan pesanan.",
+        "chunks": ["lock in", "for now"]
+      },
+      {
+        "speaker": "B",
+        "en": "Solid lineup. I'll go put that order in right away for you.",
+        "id": "Kombinasi mantap. Aku langsung masukin pesanannya ke dapur ya.",
+        "note": "'Put an order in' adalah ungkapan sehari-hari pelayan saat mengirim pesanan ke dapur.",
+        "chunks": ["Solid lineup", "put that order in"]
+      },
+      {
+        "speaker": "A",
+        "en": "You're a lifesaver, thanks so much!",
+        "id": "Kamu penyelamat banget, makasih banyak ya!",
+        "note": "'You're a lifesaver' ungkapan hangat saat seseorang sangat membantu.",
+        "chunks": ["You're a lifesaver"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "between you and me",
+        "meaningId": "rahasia kita aja nih / jujur di antara kita",
+        "textbookAlt": "To be completely honest with you",
+        "tip": "Dipakai sebelum ngasih opini jujur atau bocoran yang gak diomongin di depan semua orang."
+      },
+      {
+        "phrase": "can't go wrong with",
+        "meaningId": "pasti aman / gak bakal salah pilih kalau pesan...",
+        "textbookAlt": "I strongly recommend",
+        "tip": "Cocok banget saat merekomendasikan menu andalan yang hampir semua orang suka."
+      },
+      {
+        "phrase": "sleep on (something)",
+        "meaningId": "melewatkan / gak ngeh kalau sesuatu itu bagus",
+        "textbookAlt": "overlook or underestimate",
+        "tip": "Sering dipakai di kalimat seperti 'Don't sleep on the fries!' (Jangan sampai kelewatan kentangnya!)."
+      },
+      {
+        "phrase": "to die for",
+        "meaningId": "enak banget / juara parah",
+        "textbookAlt": "extremely delicious",
+        "tip": "Hiperbola ramah dan super umum buat memuji makanan atau dessert."
+      },
+      {
+        "phrase": "you're selling me on it",
+        "meaningId": "kamu bikin aku tertarik / mulai tergoda nih",
+        "textbookAlt": "You have convinced me",
+        "tip": "Dipakai pas lagi dibujuk atau dijelasin sesuatu dan kamu mulai setuju."
+      },
+      {
+        "phrase": "put that order in",
+        "meaningId": "masukin pesanannya (ke dapur)",
+        "textbookAlt": "submit your order to the kitchen",
+        "tip": "Frasa standar yang sering banget diucapin server di restoran kasual."
+      }
+    ],
+    "culturalNote": "Di restoran kasual di Amerika atau negara berbahasa Inggris lainnya, ngobrol santai sama server buat nanya rekomendasi jujur itu hal yang sangat wajar dan malah disukai. Server biasanya hafal menu mana yang beneran enak dan mana yang cuma mahal. Kalau kamu bilang suka rasa tertentu (misalnya 'something crispy' atau 'not too heavy'), mereka bisa langsung ngarahin ke menu yang paling pas."
+  },
+  {
+    "id": "conv-16-2",
+    "title": "Sending Back a Cold Dish Without Being Rude",
+    "subtitle": "Fixing a kitchen mix-up politely while keeping the vibe totally friendly",
+    "category": "Restaurants, Bars & Street Food",
+    "level": "Casual",
+    "setting": "A cozy neighborhood Italian spot during the Saturday dinner rush",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Chloe", "role": "Polite diner", "voiceGender": "female" },
+      { "id": "B", "name": "Marcus", "role": "Attentive server", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Excuse me—hey, sorry to flag you down, I know you guys are slammed right now.",
+        "id": "Permisi—hei, maaf manggil mendadak, aku tahu kalian lagi super sibuk banget sekarang.",
+        "note": "'Slammed' artinya sibuk banget atau kewalahan (khususnya di restoran).",
+        "chunks": ["flag you down", "slammed right now"]
+      },
+      {
+        "speaker": "B",
+        "en": "No worries at all! Everything okay over here?",
+        "id": "Gak masalah sama sekali! Semuanya aman di meja ini?",
+        "note": "'No worries at all' langsung mencairkan suasana biar tamu gak merasa bersalah.",
+        "chunks": ["No worries at all", "Everything okay"]
+      },
+      {
+        "speaker": "A",
+        "en": "I really hate to be that person, honestly, but my carbonara actually came out barely lukewarm.",
+        "id": "Aku gak enak banget sebenernya jadi tamu yang ribet, tapi pasta carbonara-ku datengnya hampir dingin gitu, cuma hangat-hangat kuku.",
+        "note": "'I hate to be that person' dipakai buat merendah sebelum menyampaikan komplain supaya gak terkesan galak.",
+        "chunks": ["hate to be that person", "barely lukewarm"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh man, I'm so sorry about that. Like, cold in the middle?",
+        "id": "Wah aduh, maaf banget ya. Kayak dingin di bagian tengahnya gitu?",
+        "note": "'Oh man' adalah reaksi empati yang santai dan tulus.",
+        "chunks": ["I'm so sorry about that"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, kinda room temp all the way through. It probably just sat under the heat lamp a bit too long.",
+        "id": "Iya, kayak udah suhu ruang semua. Kayaknya kelamaan nunggu di meja saji deh.",
+        "note": "'Room temp' adalah singkatan natural dari 'room temperature'.",
+        "chunks": ["room temp", "all the way through"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, totally my bad for not catching that before I brought it out. Let me get you a fresh one made right now.",
+        "id": "Duh, salahku banget gak ngecek dulu sebelum aku anter ke sini. Biar aku bikinin yang baru sekarang juga ya.",
+        "note": "'My bad' artinya 'salahku' secara santai; 'catching that' berarti menyadari kesalahan.",
+        "chunks": ["totally my bad", "get you a fresh one"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, you don't even have to remake the whole thing if they can just heat it up—I don't wanna waste food.",
+        "id": "Oh, gak usah dibikin ulang semuanya kok kalau emang bisa dipanasin aja—aku gak mau buang-buang makanan.",
+        "note": "Menawarkan opsi simpel menunjukkan niat baik dan gak cari gara-gara.",
+        "chunks": ["don't even have to", "waste food"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nah, with carbonara, if you reheat it the eggs scramble and it gets weird. Trust me, you deserve a fresh plate.",
+        "id": "Jangan, kalau carbonara dipanasin ulang telurnya nanti menggumpal dan teksturnya jadi aneh. Percaya deh, kamu berhak dapet piring yang baru.",
+        "note": "'Gets weird' artinya hasilnya bakal aneh atau rusak.",
+        "chunks": ["Trust me", "deserve a fresh plate"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, okay, fair point on the scrambled eggs. Thanks for being so cool about it.",
+        "id": "Haha, oke, bener juga soal telurnya tadi. Makasih ya udah nanggepinnya santai banget.",
+        "note": "'Being cool about it' berarti bersikap ramah dan gak tersinggung.",
+        "chunks": ["fair point", "so cool about it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Of course! I'll tell the chef to fire a new one on the fly so you're not waiting forever.",
+        "id": "Pastinya! Aku bilang ke chef biar langsung dibikinin cepet sekarang, jadi kamu gak nunggu kelamaan.",
+        "note": "'On the fly' adalah istilah dapur yang berarti 'dibuat buru-buru/prioritas segera'.",
+        "chunks": ["fire a new one", "on the fly", "waiting forever"]
+      },
+      {
+        "speaker": "A",
+        "en": "Seriously, no rush at all—I've still got my drink and some garlic bread to snack on.",
+        "id": "Serius deh, santai aja gak usah buru-buru—aku masih ada minum sama garlic bread buat ngemil kok.",
+        "note": "'No rush at all' membantu server gak merasa tertekan.",
+        "chunks": ["no rush at all", "snack on"]
+      },
+      {
+        "speaker": "B",
+        "en": "Still, I'm gonna grab you another glass of wine or a soda on the house while you wait, okay?",
+        "id": "Tetep aja, aku ambilin segelas wine atau soda lagi ya, gratis dari kita sambil kamu nunggu, oke?",
+        "note": "'On the house' berarti ditraktir pihak restoran / gratis.",
+        "chunks": ["on the house", "while you wait"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, you really don't need to do that, it's totally fine!",
+        "id": "Eh, beneran gak usah repot-repot gitu, santai aja kok!",
+        "note": "Respon sopan saat ditawari kompensasi gratis.",
+        "chunks": ["don't need to do that", "totally fine"]
+      },
+      {
+        "speaker": "B",
+        "en": "I insist. Happens to the best of us—I'll be right back with your drink and a piping-hot pasta in like five minutes.",
+        "id": "Aku maksa nih. Namanya juga musibah dapur—aku balik bentar lagi bawa minum sama pasta yang masih ngebul dalam lima menitan ya.",
+        "note": "'Piping-hot' artinya panas mengepul yang pas banget buat makanan.",
+        "chunks": ["I insist", "Happens to the best of us", "piping-hot"]
+      },
+      {
+        "speaker": "A",
+        "en": "You're awesome, Marcus. Thank you!",
+        "id": "Kamu keren banget, Marcus. Makasih ya!",
+        "note": "Menyebut nama server di akhir bikin interaksi terasa akrab dan personal.",
+        "chunks": ["You're awesome"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "flag you down",
+        "meaningId": "manggil / melambaikan tangan ke pelayan",
+        "textbookAlt": "get your attention",
+        "tip": "Sangat umum dipakai kalau kita manggil pelayan yang lagi lewat."
+      },
+      {
+        "phrase": "slammed",
+        "meaningId": "super sibuk / kewalahan",
+        "textbookAlt": "extremely busy",
+        "tip": "Istilah populer di dunia restoran dan kafe buat kondisi lagi ramai-ramainya."
+      },
+      {
+        "phrase": "hate to be that person",
+        "meaningId": "gak enak sih jadi orang yang komplain / ribet",
+        "textbookAlt": "I do not want to seem difficult",
+        "tip": "Kalimat pembuka paling ampuh biar keluhanmu terdengar sopan dan gak nyebelin."
+      },
+      {
+        "phrase": "on the fly",
+        "meaningId": "dibikin kilat / langsung diprioritaskan",
+        "textbookAlt": "immediately / as a top priority",
+        "tip": "Istilah asli dapur restoran saat pesanan harus dibuat mendadak dan cepat."
+      },
+      {
+        "phrase": "on the house",
+        "meaningId": "gratis dari restoran / ditraktir resto",
+        "textbookAlt": "complimentary / free of charge",
+        "tip": "Bisa dipakai untuk minuman, dessert, atau hidangan pengganti sebagai permintaan maaf."
+      },
+      {
+        "phrase": "piping-hot",
+        "meaningId": "panas mengepul / baru mateng banget",
+        "textbookAlt": "very hot",
+        "tip": "Kolokasi alami khusus makanan atau minuman yang disajikan panas."
+      }
+    ],
+    "culturalNote": "Mengembalikan makanan yang dingin atau salah di restoran Barat bukan hal yang tabu selama cara nyampainnya sopan. Kuncinya ada di nada bicara yang ramah dan kalimat penyangga seperti 'I hate to be that person' atau 'Sorry to bother you'. Restoran justru lebih senang dikasih tahu langsung di tempat supaya bisa memperbaiki keadaan daripada tamu pulang kecewa dan kasih ulasan jelek."
+  },
+  {
+    "id": "conv-16-3",
+    "title": "Trying Street Food Together in a New City",
+    "subtitle": "Navigating a lively night market, sharing skewers, and surviving the chili sauce",
+    "category": "Restaurants, Bars & Street Food",
+    "level": "Expressive",
+    "setting": "A crowded, smoky night market alley lined with neon signs and sizzling woks",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Tessa", "role": "Adventurous traveler", "voiceGender": "female" },
+      { "id": "B", "name": "Devon", "role": "Foodie travel buddy", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, hold up—do you smell that? Whatever's on that grill right now is calling my name.",
+        "id": "Oke, bentar deh—kamu nyium bau itu gak? Apa pun yang lagi dibakar di panggangan itu kayaknya manggil-manggil aku deh.",
+        "note": "'Calling my name' ungkapan seru buat makanan yang kelihatan/tercium menggoda banget.",
+        "chunks": ["hold up", "calling my name"]
+      },
+      {
+        "speaker": "B",
+        "en": "Bro, look at the line at that cart! Half the neighborhood is standing there—that's gotta be the move.",
+        "id": "Wah, lihat deh antrean di gerobak itu! Setengah warga sini ngumpul di sana—fix itu yang paling bener buat dicoba.",
+        "note": "'That's gotta be the move' artinya itu pilihan atau keputusan yang paling tepat.",
+        "chunks": ["look at the line", "that's gotta be the move"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right? Rule number one of street food: always follow the crowd. Let's hop in line.",
+        "id": "Bener banget, kan? Aturan nomor satu jajan kaki lima: ikutin keramaian. Yuk langsung ngantre.",
+        "note": "'Hop in line' cara santai buat bilang ikut mengantre.",
+        "chunks": ["follow the crowd", "hop in line"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, I don't even know what those skewers are, though. Crispy pork belly? Or mystery meat?",
+        "id": "Eh bentar, aku bahkan gak tahu itu sate apaan lho. Perut babi garing? Atau daging misterius?",
+        "note": "'Mystery meat' candaan ringan pas belum yakin isi makanannya apa.",
+        "chunks": ["don't even know", "mystery meat"]
+      },
+      {
+        "speaker": "A",
+        "en": "Pretty sure it's charred pork skewers with garlic glaze. Either way, we're splitting one order so we can pace ourselves.",
+        "id": "Kayaknya sih sate bakar saus bawang putih gitu. Apa pun itu, kita patungan seporsi aja biar gak langsung kekenyangan.",
+        "note": "'Pace ourselves' artinya ngatur tempo makan biar gak cepat kenyang di awal.",
+        "chunks": ["Pretty sure", "splitting one order", "pace ourselves"]
+      },
+      {
+        "speaker": "B",
+        "en": "Smart. I still wanna save room for those fried dumplings two stalls down.",
+        "id": "Bener juga. Aku masih mau nyisain ruang di perut buat pangsit goreng di dua tenda depan sana.",
+        "note": "'Save room for' frasa wajib kalau lagi wisata kuliner.",
+        "chunks": ["save room for", "two stalls down"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, look—the lady just handed them over. Should I dunk mine in that bright red sauce?",
+        "id": "Eh lihat—ibunya baru ngasih satenya nih. Aku celupin ke saus merah menyala itu gak ya?",
+        "note": "'Dunk' berarti mencelupkan makanan ke dalam saus atau kuah.",
+        "chunks": ["handed them over", "dunk mine in"]
+      },
+      {
+        "speaker": "B",
+        "en": "Maybe just do a tiny dip first. That stuff looks like it could melt stainless steel.",
+        "id": "Mending celup dikit aja dulu deh. Sausnya kelihatan kayak bisa melelehkan besi baja tuh.",
+        "note": "Hiperbola kocak buat menggambarkan saus yang kelihatan pedas mematikan.",
+        "chunks": ["a tiny dip", "melt stainless steel"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, cheers! Mmm—oh, wow. Wait... oh no. Okay, yeah, that definitely packs a punch!",
+        "id": "Oke, selamat makan! Mmm—eh, wah. Bentar... waduh. Oke, iya, ini pedesnya nendang banget!",
+        "note": "'Packs a punch' artinya punya rasa atau efek yang kuat banget (sering buat rasa pedas atau asam).",
+        "chunks": ["packs a punch"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hahaha, your face just turned bright red! Is it good though?",
+        "id": "Hahaha, muka kamu langsung merah padam! Tapi enak gak?",
+        "note": "Reaksi spontan dan akrab antar teman traveling.",
+        "chunks": ["turned bright red", "good though"]
+      },
+      {
+        "speaker": "A",
+        "en": "My mouth is literally on fire, in the best possible way. Here, take a bite—no wimping out.",
+        "id": "Mulutku beneran kayak kebakar, tapi enak parah sih. Nih, gigit satu—gak boleh pengecut.",
+        "note": "'Wimp out' artinya mundur atau gak berani mencoba.",
+        "chunks": ["literally on fire", "take a bite", "no wimping out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Alright, alright, give it here... Oh man. That smoky crunch plus the lime? Worth every bit of the sweat.",
+        "id": "Iya, iya, sini mana... Ya ampun. Renyah bakarnya ketemu perasan jeruk nipisnya? Sepadan banget sama keringetnya.",
+        "note": "'Worth every bit of...' artinya sangat sepadan meski harus berjuang.",
+        "chunks": ["give it here", "Worth every bit of"]
+      },
+      {
+        "speaker": "A",
+        "en": "Told you! Honestly, this beats any fancy sit-down spot we had bookmarked.",
+        "id": "Apa aku bilang! Jujur, ini ngalahin semua restoran mahal yang udah kita simpan di daftar.",
+        "note": "'Sit-down spot' adalah restoran biasa yang pakai meja dan pelayan (lawan kata street food/takeout).",
+        "chunks": ["Told you!", "beats any", "sit-down spot"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hands down. Now, please tell me there's a mango sticky rice stall nearby before my tongue falls off.",
+        "id": "Mutlak menang. Sekarang tolong bilang ada yang jual mango sticky rice di dekat sini sebelum lidahku copot.",
+        "note": "'Hands down' dipakai untuk menegaskan sesuatu menang telak tanpa keraguan.",
+        "chunks": ["Hands down", "tongue falls off"]
+      },
+      {
+        "speaker": "A",
+        "en": "Look to your left, buddy. Cold coconut cream, coming right up.",
+        "id": "Nengok ke kiri deh, Bro. Santan dingin siap meluncur nih.",
+        "note": "'Coming right up' ekspresi ceria kalau sesuatu yang ditunggu udah di depan mata.",
+        "chunks": ["Look to your left", "coming right up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Best night ever. Let's grab two and eat 'em on the curb.",
+        "id": "Malam terbaik sih ini. Yuk beli dua terus makan di pinggiran trotoar.",
+        "note": "'Eat 'em' adalah bentuk lisan santai dari 'eat them'.",
+        "chunks": ["Best night ever", "eat 'em on the curb"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "that's gotta be the move",
+        "meaningId": "fix itu pilihan yang paling tepat",
+        "textbookAlt": "That seems like the best option",
+        "tip": "Ungkapan kasual modern yang sering dipakai anak muda pas milih tempat makan atau aktivitas."
+      },
+      {
+        "phrase": "pace ourselves",
+        "meaningId": "ngatur tempo biar gak cepat kenyang/capek",
+        "textbookAlt": "eat slowly so we do not get full too quickly",
+        "tip": "Bisa dipakai pas makan banyak ronde, minum, atau lagi jalan jauh."
+      },
+      {
+        "phrase": "save room for",
+        "meaningId": "nyisain ruang di perut buat...",
+        "textbookAlt": "keep some appetite for",
+        "tip": "Frasa klasik sebelum makan dessert atau pindah ke jajanan berikutnya."
+      },
+      {
+        "phrase": "packs a punch",
+        "meaningId": "rasanya nendang / kuat banget",
+        "textbookAlt": "has a very strong flavor",
+        "tip": "Cocok buat saus pedas, kopi kental, atau bumbu yang aromanya tajam."
+      },
+      {
+        "phrase": "no wimping out",
+        "meaningId": "jangan ciut / jangan pengecut ah",
+        "textbookAlt": "do not back down",
+        "tip": "Bercandaan ringan buat nantang teman nyobain makanan pedas atau ekstrem."
+      },
+      {
+        "phrase": "sit-down spot",
+        "meaningId": "restoran makan di tempat (bukan kaki lima/takeaway)",
+        "textbookAlt": "full-service restaurant",
+        "tip": "Membedakan restoran formal/kasual dengan gerobak jajanan atau konter cepat saji."
+      },
+      {
+        "phrase": "Hands down",
+        "meaningId": "jelas menang telak / gak ada lawan",
+        "textbookAlt": "Without a doubt",
+        "tip": "Dipakai buat nyatain opini yang udah gak perlu didebat lagi."
+      }
+    ],
+    "culturalNote": "Saat wisata kuliner bareng teman di luar negeri, konsep 'sharing one order' atau 'splitting an order' sangat umum supaya bisa nyobain lebih banyak gerobak tanpa langsung kekenyangan. Di kebanyakan pasar malam, penjual kaki lima juga gak keberatan kalau dua orang cuma beli satu porsi buat dicicipi berdua."
+  },
+  {
+    "id": "conv-16-4",
+    "title": "Ordering Drinks and Mocktails at a Rooftop Spot",
+    "subtitle": "Asking the bartender for a zero-proof drink that isn't just sugary juice",
+    "category": "Restaurants, Bars & Street Food",
+    "level": "Everyday",
+    "setting": "A breezy rooftop bar at sunset overlooking the city skyline",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Priya", "role": "Rooftop guest", "voiceGender": "female" },
+      { "id": "B", "name": "Elena", "role": "Craft bartender", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey there! Love the vibe up here—just hoping the wind doesn't steal my hair.",
+        "id": "Hai! Suka banget suasana di atas sini—semoga anginnya gak bikin rambutku acak-acakan aja ya.",
+        "note": "Basa-basi ramah yang natural saat baru duduk di bar.",
+        "chunks": ["Love the vibe", "up here"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, welcome! You picked the best hour for the view. What can I get started for you?",
+        "id": "Haha, selamat datang! Kamu dateng di jam terbaik buat lihat pemandangannya. Mau pesan minum apa nih?",
+        "note": "'What can I get started for you?' adalah sapaan standar bartender yang ramah.",
+        "chunks": ["picked the best hour", "What can I get started for you?"]
+      },
+      {
+        "speaker": "A",
+        "en": "So I'm actually taking it easy tonight—no alcohol for me. Do you guys have any good zero-proof options?",
+        "id": "Jadi aku lagi gak minum alkohol dulu malam ini. Di sini ada pilihan minuman non-alkohol yang enak gak?",
+        "note": "'Zero-proof' adalah istilah modern di bar untuk mocktail atau minuman tanpa alkohol.",
+        "chunks": ["taking it easy tonight", "zero-proof options"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, totally! We've got a whole mocktail section, or I can just whip something up off-menu if you want.",
+        "id": "Oh, ada banget! Kita punya daftar mocktail sendiri, atau aku juga bisa bikinin racikan khusus di luar menu kalau kamu mau.",
+        "note": "'Whip something up' artinya meracik atau membuat sesuatu secara cepat dan kreatif.",
+        "chunks": ["whip something up", "off-menu"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, off-menu sounds fun. I just really don't want something super sweet that tastes like kids' punch.",
+        "id": "Eh, racikan di luar menu kedengeran seru. Aku cuma beneran gak mau yang terlalu manis kayak sirup anak kecil gitu.",
+        "note": "Menjelaskan apa yang gak disukai membantu bartender menebak selera kita.",
+        "chunks": ["sounds fun", "super sweet"]
+      },
+      {
+        "speaker": "B",
+        "en": "Say no more—nobody wants a sugar bomb. Do you like tart, citrusy stuff, or more herbal?",
+        "id": "Siap, ngerti banget—gak ada yang mau minuman yang kemanisan. Kamu lebih suka yang asem segar jeruk-jerukan, atau yang agak herbal?",
+        "note": "'Say no more' artinya 'udah cukup, aku langsung paham maksudmu'.",
+        "chunks": ["Say no more", "sugar bomb", "tart, citrusy stuff"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, kinda both? Like, crisp, maybe a little ginger or rosemary, and heavy on the fizz.",
+        "id": "Wah, boleh dua-duanya gak? Kayak yang segar, mungkin ada jahe atau rosemary dikit, dan sodanya yang banyak.",
+        "note": "'Heavy on the...' berarti minta porsi bahan tertentu dilebihkan.",
+        "chunks": ["kinda both", "heavy on the fizz"]
+      },
+      {
+        "speaker": "B",
+        "en": "Got the perfect thing. How about a yuzu-grapefruit spritz with smoked rosemary and a tiny splash of ginger beer?",
+        "id": "Ada nih yang paling pas. Gimana kalau yuzu-grapefruit spritz pakai smoked rosemary sama sedikit ginger beer?",
+        "note": "'A tiny splash of' artinya cuma dituang sedikit sebagai penambah rasa.",
+        "chunks": ["Got the perfect thing", "tiny splash of"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, wait—that sounds way better than half the cocktails on the list. Let's do it!",
+        "id": "Oke, bentar—itu kedengerannya jauh lebih enak daripada setengah cocktail di menu. Jadiin yang itu!",
+        "note": "'Let's do it!' ekspresi antusias saat sepakat sama pilihan.",
+        "chunks": ["way better than", "Let's do it"]
+      },
+      {
+        "speaker": "B",
+        "en": "Awesome. Want a salted rim on that, or keep it clean?",
+        "id": "Mantap. Mau pinggiran gelasnya dikasih garam, atau polos biasa aja?",
+        "note": "'Keep it clean' berarti gak usah ditambah garnish atau pinggiran garam/gula.",
+        "chunks": ["salted rim", "keep it clean"]
+      },
+      {
+        "speaker": "A",
+        "en": "Let's keep it clean—actually, dealer's choice, whatever you think tastes better.",
+        "id": "Polos aja deh—eh sebenernya terserah kamu aja deh, mana yang menurutmu rasanya lebih cocok.",
+        "note": "'Dealer's choice' artinya menyerahkan keputusan sepenuhnya ke bartender/pembuatnya.",
+        "chunks": ["dealer's choice", "tastes better"]
+      },
+      {
+        "speaker": "B",
+        "en": "I'll do a light Tajín rim on half the glass so you can switch it up.",
+        "id": "Aku kasih bubuk Tajín tipis di setengah pinggiran gelasnya aja ya, biar kamu bisa gonta-ganti sensasinya.",
+        "note": "'Switch it up' artinya ganti variasi biar gak bosan.",
+        "chunks": ["half the glass", "switch it up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Genius. Can I also start a tab, or should I pay as I go?",
+        "id": "Jenius. Aku bisa buka tab dulu gak, atau bayar langsung tiap pesan?",
+        "note": "'Start a tab' artinya mencatat pesanan di kartu kredit/tagihan dan bayar sekaligus di akhir.",
+        "chunks": ["start a tab", "pay as I go"]
+      },
+      {
+        "speaker": "B",
+        "en": "Up to you—I can hold a card to open a tab, or just ring it up whenever. Coming right up!",
+        "id": "Terserah kamu—aku bisa simpan kartu buat buka tab, atau langsung bayar per pesanan. Minumannya segera datang ya!",
+        "note": "'Ring it up' berarti memasukkan transaksi ke mesin kasir.",
+        "chunks": ["Up to you", "ring it up"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "taking it easy tonight",
+        "meaningId": "lagi santai aja malam ini / gak minum alkohol dulu",
+        "textbookAlt": "I am choosing not to drink alcohol tonight",
+        "tip": "Cara paling santai buat bilang kamu lagi gak minum keras tanpa perlu jelasin panjang lebar."
+      },
+      {
+        "phrase": "zero-proof",
+        "meaningId": "tanpa alkohol / non-alkohol",
+        "textbookAlt": "non-alcoholic",
+        "tip": "Istilah kekinian di bar dan restoran modern yang kedengeran lebih elegan daripada 'kiddie drink'."
+      },
+      {
+        "phrase": "whip something up",
+        "meaningId": "bikinin/racikin sesuatu secara cepat dan kreatif",
+        "textbookAlt": "prepare a custom drink quickly",
+        "tip": "Bisa dipakai buat bartender yang meracik minuman atau teman yang lagi masak cepat di dapur."
+      },
+      {
+        "phrase": "heavy on the (something)",
+        "meaningId": "dibanyakin bagian... nya",
+        "textbookAlt": "with extra",
+        "tip": "Berguna banget buat pesan minuman atau makanan, misalnya 'heavy on the ice' atau 'heavy on the garlic'."
+      },
+      {
+        "phrase": "dealer's choice",
+        "meaningId": "terserah kamu aja yang racik / pilih",
+        "textbookAlt": "whatever you recommend",
+        "tip": "Asalnya dari permainan kartu, dipakai di bar saat kamu percaya penuh sama selera bartendernya."
+      },
+      {
+        "phrase": "start a tab",
+        "meaningId": "buka bon/tagihan berjalan buat dibayar di akhir",
+        "textbookAlt": "keep an open bill",
+        "tip": "Di bar Amerika, biasanya bartender bakal minta kartu kredit/debit buat ditahan sementara selama tab terbuka."
+      }
+    ],
+    "culturalNote": "Tren minuman 'zero-proof' sekarang lagi naik daun banget di bar-bar kota besar. Kamu gak perlu malu pesan minuman tanpa alkohol—bartender profesional justru sering senang ditantang bikin mocktail kompleks yang gak terlalu manis. Tips tambahan: kalau kamu pesan minuman di bar dan bilang 'keep it light on the sugar', hasilnya hampir pasti jauh lebih segar."
+  },
+  {
+    "id": "conv-16-5",
+    "title": "Catching Up Over Late-Night Ramen",
+    "subtitle": "Two old friends unloading a chaotic week over steaming bowls of noodles",
+    "category": "Restaurants, Bars & Street Food",
+    "level": "Expressive",
+    "setting": "A tiny, steamy 12-seat ramen counter at 11:30 PM on a Thursday",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Noah", "role": "Exhausted old friend", "voiceGender": "male" },
+      { "id": "B", "name": "Hana", "role": "Overworked old friend", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Dude, it's been forever. Why does it take us three months and a scheduling miracle just to eat noodles?",
+        "id": "Bro, udah lama banget gak ketemu. Kenapa sih kita butuh tiga bulan dan keajaiban jadwal cuma buat makan mie bareng?",
+        "note": "'It's been forever' adalah hiperbola ramah saat udah lama gak ketemu teman.",
+        "chunks": ["it's been forever", "scheduling miracle"]
+      },
+      {
+        "speaker": "B",
+        "en": "I know, I'm the worst. Honestly, I've just been running on autopilot all month.",
+        "id": "Iya tahu, aku emang parah banget. Jujur, sebulan ini aku kayak hidup pakai mode autopilot aja.",
+        "note": "'Running on autopilot' berarti jalanin rutinitas tanpa mikir karena terlalu sibuk/capek.",
+        "chunks": ["I'm the worst", "running on autopilot"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, tell me about it. Wait—oh, thank god, here come the bowls. Look at that broth.",
+        "id": "Duh, jangan ditanya deh. Eh—alhamdulillah, akhirnya ramennya dateng juga. Lihat tuh kuahnya.",
+        "note": "'Tell me about it' artinya 'iya banget, aku juga ngerasain hal yang sama'.",
+        "chunks": ["tell me about it", "here come the bowls"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh man, that smells insane. Give me one sec, I need a sip before I can form full sentences.",
+        "id": "Ya ampun, wanginya gila banget. Bentar ya, aku butuh nyicip kuahnya dulu sebelum otakku bisa nyusun kalimat bener.",
+        "note": "'Form full sentences' candaan pas lagi kelaparan atau kelelahan banget.",
+        "chunks": ["smells insane", "form full sentences"]
+      },
+      {
+        "speaker": "A",
+        "en": "Take your time. Okay, so spill—what's actually been going on with your job? You sounded super burned out on text.",
+        "id": "Santai aja. Oke, sekarang cerita—sebenernya kerjaanmu lagi kenapa sih? Kemarin di chat kamu kedengeran capek mental banget.",
+        "note": "'Spill' artinya buruan ceritain gosip atau kabar terbarunya.",
+        "chunks": ["Take your time", "so spill", "burned out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Long story short, my manager quit out of nowhere and dumped two whole projects onto my desk.",
+        "id": "Singkat cerita, manajerku tiba-tiba resign dan langsung ngelempar dua proyek gede ke mejaku.",
+        "note": "'Out of nowhere' berarti mendadak tanpa tanda-tanda sebelumnya.",
+        "chunks": ["Long story short", "out of nowhere"]
+      },
+      {
+        "speaker": "A",
+        "en": "No way. Without a raise or anything?",
+        "id": "Seriusan? Tanpa naik gaji atau apa gitu?",
+        "note": "'No way' ekspresi kaget yang super umum.",
+        "chunks": ["No way", "or anything"]
+      },
+      {
+        "speaker": "B",
+        "en": "Zero! Just a 'we really appreciate your hustle' email. I almost walked out on Tuesday, not gonna lie.",
+        "id": "Nol besar! Cuma dapet email 'kami sangat menghargai kerja kerasmu'. Hari Selasa kemarin aku hampir aja cabut, jujur nih.",
+        "note": "'Not gonna lie' (NGL) dipakai buat ngaku hal yang agak nekat atau jujur banget.",
+        "chunks": ["walked out", "not gonna lie"]
+      },
+      {
+        "speaker": "A",
+        "en": "Don't even get me started on corporate 'appreciation' emails. Are you seriously thinking about leaving?",
+        "id": "Jangan bahas email 'apresiasi' kantor deh, bikin emosi. Kamu beneran kepikiran buat resign?",
+        "note": "'Don't even get me started on...' dipakai kalau suatu topik bisa bikin kita ngoceh panjang lebar.",
+        "chunks": ["Don't even get me started on"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, yeah. I brushed up my resume last night while eating cereal out of a mug. Peak adulthood.",
+        "id": "Jujur, iya. Semalam aku rapiin CV sambil makan sereal di gelas. Puncak kedewasaan banget gak tuh.",
+        "note": "'Peak adulthood' adalah sarkasme lucu soal hidup orang dewasa yang berantakan.",
+        "chunks": ["brushed up my resume", "Peak adulthood"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, zero judgment here—I had cold pizza for breakfast. Hey, if you need a referral at my company, say the word.",
+        "id": "Haha, gak usah malu—aku aja sarapan pizza dingin. Eh, kalau kamu butuh referral di kantorku, tinggal ngomong aja ya.",
+        "note": "'Say the word' artinya 'bilang aja, aku siap bantu'.",
+        "chunks": ["zero judgment", "say the word"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, really? I might actually take you up on that once my brain stops melting.",
+        "id": "Seriusan nih? Kayaknya aku beneran bakal nerima tawaranmu itu begitu otakku udah gak mumet lagi.",
+        "note": "'Take you up on that' berarti menerima tawaran baik seseorang.",
+        "chunks": ["take you up on that"]
+      },
+      {
+        "speaker": "A",
+        "en": "Anytime. Anyway, eat up before the noodles get soggy—and tell me your spicy egg actually turned out good.",
+        "id": "Kapan aja. Udah, buruan makan sebelum mienya kelembekan—terus kasih tahu telur pedesmu enak gak tuh.",
+        "note": "'Eat up' ajakan ramah supaya langsung makan selagi hangat.",
+        "chunks": ["eat up", "get soggy"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, this broth completely brought me back to life. Seriously, thanks for dragging me out tonight.",
+        "id": "Wah, kuah ini beneran bikin nyawaku balik lagi. Serius deh, makasih ya udah maksa aku keluar malam ini.",
+        "note": "'Brought me back to life' hiperbola hangat buat makanan yang langsung bikin segar.",
+        "chunks": ["brought me back to life", "dragging me out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Hey, that's what late-night ramen's for. Let's actually make this a regular thing—not just sending memes at midnight.",
+        "id": "Ya emang itu gunanya ramen tengah malam. Ayo dong beneran kita rutinin gini—jangan cuma kirim-kiriman meme doang tiap tengah malam.",
+        "note": "'Make this a regular thing' artinya membiasakan ketemuan rutin.",
+        "chunks": ["make this a regular thing"]
+      },
+      {
+        "speaker": "B",
+        "en": "Deal. Same spot next month, minus the crisis.",
+        "id": "Deal. Tempat yang sama bulan depan ya, tapi tanpa drama kerjaan lagi.",
+        "note": "'Minus the crisis' artinya 'tanpa masalahnya lagi'.",
+        "chunks": ["Same spot", "minus the crisis"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "it's been forever",
+        "meaningId": "udah lama banget gak ketemu",
+        "textbookAlt": "It has been a very long time",
+        "tip": "Sapaan paling alami dan hangat saat akhirnya ketemu teman lama yang sibuk."
+      },
+      {
+        "phrase": "running on autopilot",
+        "meaningId": "jalanin hari secara otomatis tanpa mikir karena kecapekan",
+        "textbookAlt": "going through the motions mechanically",
+        "tip": "Pas banget buat nggambarin minggu kerja yang padet sampai gak sadar waktu."
+      },
+      {
+        "phrase": "Long story short",
+        "meaningId": "singkat cerita / intinya aja nih",
+        "textbookAlt": "To summarize briefly",
+        "tip": "Dipakai sebelum merangkum kejadian panjang jadi satu-dua kalimat aja."
+      },
+      {
+        "phrase": "Don't even get me started on",
+        "meaningId": "jangan mulai bahas soal... deh (bisa panjang nanti)",
+        "textbookAlt": "I have strong negative feelings about",
+        "tip": "Cocok dipakai saat teman menyinggung hal yang sama-sama bikin kalian kesal."
+      },
+      {
+        "phrase": "say the word",
+        "meaningId": "tinggal bilang aja / kapan pun kamu siap",
+        "textbookAlt": "just let me know",
+        "tip": "Cara keren dan meyakinkan buat nawarin bantuan ke teman dekat."
+      },
+      {
+        "phrase": "take you up on that",
+        "meaningId": "terima tawaranmu itu",
+        "textbookAlt": "accept your offer",
+        "tip": "Selalu dipakai buat merespons tawaran baik, misalnya 'I'll take you up on that coffee sometime'."
+      },
+      {
+        "phrase": "make this a regular thing",
+        "meaningId": "bikin ini jadi agenda rutin",
+        "textbookAlt": "do this consistently",
+        "tip": "Sering diucapin di akhir nongkrong seru biar gak wacana doang."
+      }
+    ],
+    "culturalNote": "Di kedai ramen tradisional maupun modern, makan sambil menyeruput mie dengan suara (slurping) itu justru wajar dan sering dianggap tanda kalau makanannya enak. Selain itu, kedai ramen larut malam di kota-kota besar emang jadi tempat favorit buat 'catch up' santai karena suasananya akrab, cepat, dan gak butuh dress code formal."
+  },
+  {
+    "id": "conv-16-6",
+    "title": "Leaving a Tip and Figuring Out Group Tab Math",
+    "subtitle": "Splitting a shared tapas bill without awkwardness or double-tipping",
+    "category": "Restaurants, Bars & Street Food",
+    "level": "Casual",
+    "setting": "A lively tapas bar at the end of a group dinner as the paper check lands on the table",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Kai", "role": "Friend holding the receipt", "voiceGender": "male" },
+      { "id": "B", "name": "Becca", "role": "Friend doing mental math", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Alright, everyone's favorite part of the night—the bill just dropped. Who's good at math?",
+        "id": "Oke, bagian paling favorit semua orang malam ini—tagihannya baru turun. Siapa yang jago ngitung nih?",
+        "note": "'The bill just dropped' adalah candaan santai pas struk ditaruh di meja.",
+        "chunks": ["the bill just dropped", "good at math"]
+      },
+      {
+        "speaker": "B",
+        "en": "Definitely not me after two sangrias, haha. Hand it over though, let's see what the damage is.",
+        "id": "Jelas bukan aku setelah minum dua gelas sangria, haha. Tapi sini mana, lihat dulu total kerusakannya berapa.",
+        "note": "'See what the damage is' ungkapan kocak buat ngecek total tagihan yang kemungkinan mahal.",
+        "chunks": ["Hand it over", "what the damage is"]
+      },
+      {
+        "speaker": "A",
+        "en": "Total before tip is two-forty. Honestly, we all shared basically everything—should we just split it down the middle?",
+        "id": "Total sebelum tip dua ratus empat puluh dolar. Jujur kita tadi makan bareng semua sih—kita bagi rata aja gimana?",
+        "note": "'Split it down the middle' artinya membagi tagihan sama rata.",
+        "chunks": ["split it down the middle"]
+      },
+      {
+        "speaker": "B",
+        "en": "Works for me, except remember Sam only had water and like two bites of fries. We shouldn't stick him with cocktail math.",
+        "id": "Aku sih oke, cuma inget Sam tadi cuma minum air putih sama nyomot kentang dua biji. Jangan sampai dia ikut bayarin cocktail kita.",
+        "note": "'Stick someone with...' berarti bikin orang lain nanggung biaya yang bukan punya dia.",
+        "chunks": ["Works for me", "stick him with"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, true, good catch. Let's knock twenty bucks off for Sam and split the rest among the four of us.",
+        "id": "Oh, bener juga, untung kamu ngeh. Kita kurangin dua puluh dolar buat Sam, terus sisanya kita bagi berempat aja.",
+        "note": "'Good catch' pujian cepat saat seseorang sadar detail penting yang hampir terlewat.",
+        "chunks": ["good catch", "knock twenty bucks off"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, hold on—look at the bottom of the receipt. Did they already add auto-grat for a group of five?",
+        "id": "Eh, bentar deh—lihat bagian bawah struknya. Mereka udah otomatis masukin biaya tip karena kita berlima ya?",
+        "note": "'Auto-grat' singkatan populer dari 'automatic gratuity' (tip wajib otomatis untuk rombongan).",
+        "chunks": ["hold on", "auto-grat"]
+      },
+      {
+        "speaker": "A",
+        "en": "Whoa, good eyes! Yeah, it says eighteen percent service charge right there. Glad we checked before double-tipping.",
+        "id": "Wah, jeli banget matamu! Iya tuh, tertulis biaya layanan delapan belas persen di situ. Untung kita cek dulu sebelum ngasih tip dobel.",
+        "note": "'Double-tipping' sering kejadian kalau tamu gak teliti baca struk yang udah ada service charge-nya.",
+        "chunks": ["good eyes", "double-tipping"]
+      },
+      {
+        "speaker": "B",
+        "en": "Seriously, saved us like forty bucks. Though our server was super attentive—wanna throw in a few extra bucks anyway?",
+        "id": "Seriusan, nyelamatin kita sekitar empat puluh dolar tuh. Tapi pelayan kita tadi cekatan banget sih—mau tambahin beberapa dolar lagi gak?",
+        "note": "'Throw in' berarti ikut nyumbang atau nambahin sedikit uang ke kumpulan.",
+        "chunks": ["throw in a few extra bucks"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, totally. Let's round the whole thing up to three hundred and call it even.",
+        "id": "Iya, setuju banget. Kita buletin aja semuanya jadi tiga ratus biar gampang ngitungnya.",
+        "note": "'Round up' membulatkan angka ke atas; 'call it even' artinya sepakat selesai dan adil.",
+        "chunks": ["round the whole thing up", "call it even"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, I only have a twenty in cash on me. Mind if I just put it all on my card, or do you wanna put it on yours?",
+        "id": "Bentar, aku cuma bawa uang tunai dua puluh dolar nih. Kamu keberatan gak kalau aku bayar pakai kartuku semua, atau pakai kartumu aja?",
+        "note": "'On me' di sini artinya uang yang ada di dompet/saku saat itu.",
+        "chunks": ["in cash on me", "put it on yours"]
+      },
+      {
+        "speaker": "A",
+        "en": "I'll just put it on my card for the points, no big deal. Everyone can just shoot me a Venmo tonight.",
+        "id": "Biar pakai kartuku aja sekalian ngumpulin poin, santai kok. Nanti kalian tinggal transfer via Venmo aja malam ini.",
+        "note": "'Shoot me a Venmo' cara kasual buat minta ditransfer lewat aplikasi pembayaran.",
+        "chunks": ["for the points", "no big deal", "shoot me a Venmo"]
+      },
+      {
+        "speaker": "B",
+        "en": "Done—I'll drop my twenty on the table as the extra tip so we don't even have to mess with the receipt math.",
+        "id": "Beres—uang dua puluh dolarku aku taruh aja di meja buat tambahan tip, jadi gak usah ribet ngitung ulang di struk.",
+        "note": "'Mess with' artinya repot-repot ngurusin sesuatu yang ribet.",
+        "chunks": ["mess with", "extra tip"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ooh, look at you solving group math in ten seconds. That's seventy each for the three of us, and Sam owes thirty.",
+        "id": "Wah, mantap juga kamu nyelesein hitungan grup dalam sepuluh detik. Jadinya kita bertiga masing-masing tujuh puluh, dan Sam tiga puluh.",
+        "note": "Membagi angka bulat bikin semua orang di meja langsung paham tanpa kalkulator.",
+        "chunks": ["solving group math", "Sam owes thirty"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, shouldn't you cover a bit less since I'm dropping cash?",
+        "id": "Eh, bukannya bagianmu harusnya lebih dikit karena aku udah naruh tunai?",
+        "note": "Memastikan teman yang bayar pakai kartu gak nombok kebanyakan.",
+        "chunks": ["cover a bit less"]
+      },
+      {
+        "speaker": "A",
+        "en": "Don't sweat it, I had two extra tapas anyway. Just send me sixty-five and we're good!",
+        "id": "Santai aja gak usah dipikirin, aku tadi juga nambah dua piring tapas kok. Kirim aja enam puluh lima, beres!",
+        "note": "'Don't sweat it' ungkapan santai untuk bilang 'gak usah dipusingin'.",
+        "chunks": ["Don't sweat it", "we're good"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "see what the damage is",
+        "meaningId": "cek total tagihannya berapa nih (bercanda)",
+        "textbookAlt": "look at the total amount on the bill",
+        "tip": "Sering banget dipakai pas mau lihat bon restoran, tagihan servis mobil, atau belanjaan mahal."
+      },
+      {
+        "phrase": "split it down the middle",
+        "meaningId": "bagi rata aja",
+        "textbookAlt": "divide the bill equally",
+        "tip": "Awalnya buat bagi dua sama rata, tapi sering dipakai santai juga buat bagi rata di grup."
+      },
+      {
+        "phrase": "auto-grat",
+        "meaningId": "tip otomatis yang langsung dimasukin ke tagihan",
+        "textbookAlt": "automatic gratuity / mandatory service charge",
+        "tip": "Waspada ini kalau makan rombongan (biasanya 5–6 orang ke atas) di Amerika biar gak bayar tip dua kali."
+      },
+      {
+        "phrase": "throw in a few extra bucks",
+        "meaningId": "nambahin beberapa dolar ekstra",
+        "textbookAlt": "contribute a small additional amount",
+        "tip": "Bucks adalah bahasa gaul paling umum buat menyebut uang dolar."
+      },
+      {
+        "phrase": "shoot me a Venmo",
+        "meaningId": "transferin aku lewat Venmo ya",
+        "textbookAlt": "send me your share via payment app",
+        "tip": "Di AS, Venmo atau Zelle dipakai seperti transfer bank instan/QRIS buat patungan antar teman."
+      },
+      {
+        "phrase": "Don't sweat it",
+        "meaningId": "santai aja / gak usah dipikirin",
+        "textbookAlt": "Do not worry about it",
+        "tip": "Ungkapan ramah kalau ada selisih kecil dan kamu gak mau bikin teman merasa berutang."
+      }
+    ],
+    "culturalNote": "Di restoran di Amerika Serikat, sistem tipping biasanya 18%–22% dari total tagihan sebelum pajak. Kalau kamu makan beramai-ramai (seringnya 5 atau 6 orang ke atas), banyak restoran otomatis menambahkan 'service charge' atau 'automatic gratuity' (auto-grat) sebesar 18%–20% di bagian bawah struk. Selalu cek struk sebelum menulis angka tip tambahan supaya gak sengaja bayar tip dua kali!"
+  }
+]

@@ -1,0 +1,961 @@
+[
+  {
+    "id": "conv-11-1",
+    "title": "First Date Coffee Chat That Clicks Instantly",
+    "subtitle": "Two people realize within ten minutes that they actually have tons in common",
+    "category": "Dating, Crushes & Romance",
+    "level": "Everyday",
+    "setting": "A cozy neighborhood coffee shop on a sunny Saturday afternoon",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Maya", "role": "First date (graphic designer)", "voiceGender": "female" },
+      { "id": "B", "name": "Liam", "role": "First date (podcast producer)", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, wait—so you actually drove across town just for this iced oat latte?",
+        "id": "Eh bentar—jadi kamu beneran nyetir nyebrang kota cuma demi es oat latte ini?",
+        "note": "Pakai 'Okay, wait—' untuk bereaksi kaget tapi antusias di tengah obrolan.",
+        "chunks": ["Okay, wait—", "across town"]
+      },
+      {
+        "speaker": "B",
+        "en": "Look, when someone swears a place has the best cardamom bun in the city, I gotta investigate.",
+        "id": "Denger ya, kalau ada yang bilang tempat ini punya cardamom bun terenak sekota, aku wajib selidikin.",
+        "note": "'I gotta' = 'I have got to' versi santai sehari-hari; 'swears' di sini artinya yakin banget/rekomendasiin banget.",
+        "chunks": ["when someone swears", "I gotta"]
+      },
+      {
+        "speaker": "A",
+        "en": "Fair enough! No pressure, right? If it's terrible, it's totally on me.",
+        "id": "Masuk akal sih! Nggak ada beban ya? Kalau nggak enak, salahku sepenuhnya deh.",
+        "note": "'It's totally on me' di sini artinya 'aku yang tanggung jawab/salah', bukan soal bayar.",
+        "chunks": ["Fair enough", "totally on me"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, even if the pastry flops, the company's already pretty great, so I'm good.",
+        "id": "Jujur, kalaupun kuenya zonk, temen ngobrolnya udah asyik banget kok, jadi aman.",
+        "note": "Pujian halus (smooth compliment) yang nggak kedengeran lebay atau kaku.",
+        "chunks": ["the company's already pretty great", "I'm good"]
+      },
+      {
+        "speaker": "A",
+        "en": "Smooth. Did you rehearse that in the car, or are you always like this?",
+        "id": "Mulus banget. Kamu latihan dulu ya di mobil, atau emang selalu gini?",
+        "note": "Respons bercanda ('teasing') saat lawan bicara ngasih gombalan ringan.",
+        "chunks": ["Smooth.", "are you always like this"]
+      },
+      {
+        "speaker": "B",
+        "en": "I plead the fifth. Anyway, how's your week been? You mentioned a crazy deadline.",
+        "id": "Aku no comment deh. Eh ngomong-ngomong, minggumu gimana? Kemarin kamu sempet cerita lagi dikejar deadline gila.",
+        "note": "'I plead the fifth' adalah ungkapan bercanda biar nggak usah jawab (asalnya dari hukum AS).",
+        "chunks": ["I plead the fifth", "how's your week been"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, don't remind me. My client changed the whole color palette at four p.m. on Friday.",
+        "id": "Duh, jangan diingetin deh. Klienku ganti semua palet warnanya jam empat sore pas hari Jumat.",
+        "note": "'Don't remind me' dipakai saat topik bikin capek atau kesal ringan.",
+        "chunks": ["don't remind me"]
+      },
+      {
+        "speaker": "B",
+        "en": "No way! On a Friday afternoon? That should honestly be illegal.",
+        "id": "Seriusan?! Pas Jumat sore? Itu jujur harusnya ilegal sih.",
+        "note": "'No way!' sangat umum dipakai untuk kaget dan ikut sebel sebagai bentuk empati.",
+        "chunks": ["No way!", "should honestly be illegal"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right?! I ended up ordering Thai food and stress-watching baking shows till midnight.",
+        "id": "Kan?! Akhirnya aku pesen makanan Thailand terus nonton acara masak buat buang stres sampai tengah malam.",
+        "note": "'Stress-watching' adalah gabungan kata santai (melakukan sesuatu buat melampiaskan stres).",
+        "chunks": ["Right?!", "ended up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, hold on—which baking show? Because this could be a make-or-break moment.",
+        "id": "Bentar, tahan dulu—acara masak yang mana nih? Soalnya ini bisa jadi penentu lanjut apa nggaknya kita.",
+        "note": "'Make-or-break moment' dipakai bercanda seolah selera tontonan menentukan masa depan kencan.",
+        "chunks": ["Wait, hold on", "make-or-break moment"]
+      },
+      {
+        "speaker": "A",
+        "en": "Great British Bake Off, obviously. Nobody yells, and everyone just hugs over soggy cake.",
+        "id": "Great British Bake Off lah, jelas. Nggak ada yang teriak-teriak, semua pelukan gara-gara kue bantat.",
+        "note": "'Obviously' di akhir kalimat memberi kesan antusias dan menganggap itu pilihan paling tepat.",
+        "chunks": ["obviously"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, thank goodness. I was gonna say, if you said anything else, I'd have to walk out.",
+        "id": "Ya ampun, syukurlah. Tadinya aku mau bilang, kalau kamu jawab acara lain, aku harus cabut nih.",
+        "note": "'I was gonna say' sering dipakai sebelum melontarkan candaan atau komentar spontan.",
+        "chunks": ["thank goodness", "I was gonna say"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, noted! Wait, I just realized we've been talking for an hour and haven't even touched our drinks.",
+        "id": "Haha, catet! Eh, aku baru sadar kita udah ngobrol sejam dan minuman kita belum kesentuh sama sekali.",
+        "note": "Tanda kencan berjalan lancar ('clicking'): lupa waktu dan lupa minum.",
+        "chunks": ["I just realized", "haven't even touched"]
+      },
+      {
+        "speaker": "B",
+        "en": "That's kinda the best sign, though, isn't it? Wanna grab a quick walk through the park after this?",
+        "id": "Tapi itu justru pertanda paling bagus nggak sih? Mau jalan santai bentar lewat taman habis ini?",
+        "note": "'Kinda' memperhalus kalimat; 'grab a quick walk' terasa lebih kasual daripada 'go for a walk'.",
+        "chunks": ["That's kinda", "Wanna grab a quick walk"]
+      },
+      {
+        "speaker": "A",
+        "en": "I'd really love that. Just let me finish this cardamom bun first—I'm starving!",
+        "id": "Aku mau banget! Tapi kasih aku waktu ngabisin cardamom bun ini dulu ya—laper banget nih!",
+        "note": "'I'd really love that' terdengar hangat dan tulus untuk menerima ajakan lanjut kencan.",
+        "chunks": ["I'd really love that", "I'm starving"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "Fair enough",
+        "meaningId": "Masuk akal sih / Oke, adil lah",
+        "textbookAlt": "That is a reasonable point.",
+        "tip": "Dipakai buat mengiyakan alasan seseorang dengan nada santai tanpa terdengar kaku."
+      },
+      {
+        "phrase": "I plead the fifth",
+        "meaningId": "Aku nggak mau jawab ah / No comment (bercanda)",
+        "textbookAlt": "I prefer not to answer that question.",
+        "tip": "Sangat populer di obrolan santai Amerika saat digoda dan pura-pura menghindar."
+      },
+      {
+        "phrase": "ended up + V-ing",
+        "meaningId": "ujung-ujungnya malah / akhirnya jadi...",
+        "textbookAlt": "Ultimately, I decided to...",
+        "tip": "Cocok buat cerita kejadian yang awalnya nggak direncanakan tapi akhirnya dilakukan."
+      },
+      {
+        "phrase": "make-or-break moment",
+        "meaningId": "momen penentu (lanjut atau gagal)",
+        "textbookAlt": "a critical deciding factor",
+        "tip": "Sering dipakai secara bercanda di kencan pertama soal hal sepele seperti selera musik atau film."
+      },
+      {
+        "phrase": "I was gonna say",
+        "meaningId": "Tadinya aku mau bilang...",
+        "textbookAlt": "I was about to mention that...",
+        "tip": "Dalam spoken English, 'going to' hampir selalu diucapkan 'gonna'."
+      },
+      {
+        "phrase": "I'd really love that",
+        "meaningId": "Aku seneng banget / Mau banget tuh",
+        "textbookAlt": "Yes, that sounds like an agreeable plan.",
+        "tip": "Cara hangat dan antusias buat bilang 'iya' waktu diajak jalan lanjut."
+      }
+    ],
+    "culturalNote": "Di budaya kencan kasual negara berbahasa Inggris, kencan pertama lewat kopi ('coffee date') sangat populer karena low-pressure dan gampang diakhiri kalau nggak cocok. Makanya, pas obrolan terasa nyambung ('clicking'), ngajak aktivitas lanjutan spontan seperti 'grab a quick walk' jadi sinyal positif yang jelas banget tanpa terkesan buru-buru."
+  },
+  {
+    "id": "conv-11-2",
+    "title": "Asking a Friend for Honest Dating Advice",
+    "subtitle": "Decoding mixed signals from someone you really like over late-night snacks",
+    "category": "Dating, Crushes & Romance",
+    "level": "Casual",
+    "setting": "Sitting on the living room couch with takeout fries on a Tuesday night",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Noah", "role": "Asking for advice", "voiceGender": "male" },
+      { "id": "B", "name": "Chloe", "role": "Brutally honest best friend", "voiceGender": "female" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, Chloe, I need you to be brutally honest with me—no sugarcoating.",
+        "id": "Oke, Chloe, aku butuh kamu jujur sejujur-jujurnya sama aku—jangan diperhalus.",
+        "note": "'No sugarcoating' artinya langsung aja kasih tahu kenyataannya meski agak pahit.",
+        "chunks": ["brutally honest", "no sugarcoating"]
+      },
+      {
+        "speaker": "B",
+        "en": "Uh oh. Is this about Jordan again? Pass me a fry and spill.",
+        "id": "Waduh. Ini soal Jordan lagi ya? Oper kentangnya dulu sini, terus cerita.",
+        "note": "'Spill' (singkatan dari 'spill the tea/beans') berarti 'ayo ceritain semua detailnya'.",
+        "chunks": ["Uh oh", "spill"]
+      },
+      {
+        "speaker": "A",
+        "en": "So we hung out twice, right? And both times were super fun, like, we laughed the whole night.",
+        "id": "Jadi kan kita udah jalan dua kali ya. Dua-duanya seru banget, kayak, kita ketawa-ketawa semaleman.",
+        "note": "Kata 'like' di tengah kalimat adalah filler natural saat bercerita.",
+        "chunks": ["hung out", "like"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, sounds promising so far. What's the catch?",
+        "id": "Oke, sejauh ini kedengerannya menjanjikan. Terus masalahnya di mana?",
+        "note": "'What's the catch?' dipakai buat nanya sisi negatif atau kejanggalan dari cerita yang kedengeran bagus.",
+        "chunks": ["sounds promising", "What's the catch?"]
+      },
+      {
+        "speaker": "A",
+        "en": "She takes like eight hours to text back, and when I asked about this weekend, she just said, 'Maybe!'",
+        "id": "Dia bales chat-nya tuh kayak delapan jam gitu, terus pas aku ajak ketemu weekend ini, dia cuma bilang, 'Liat nanti ya!'",
+        "note": "Menirukan chat orang lain dalam obrolan biasanya disertai nada bingung atau kesal.",
+        "chunks": ["text back", "she just said"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh. Yeah, a solo 'Maybe' with an exclamation mark? That's kinda rough, buddy.",
+        "id": "Aduh. Iya sih, bales 'Maybe' doang pakai tanda seru? Itu agak nyesek sih, sob.",
+        "note": "'Rough' dalam bahasa gaul berarti 'berat/kurang bagus situasinya'; 'buddy' bikin nada tetap bersahabat.",
+        "chunks": ["kinda rough"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right? I mean, maybe she's just swamped at work? She did say her boss has been intense lately.",
+        "id": "Kan? Maksudku, mungkin dia lagi sibuk banget di kantor aja kali ya? Dia emang sempat bilang bosnya lagi rese belakangan ini.",
+        "note": "'Swamped' = kebanjiran kerjaan; 'did say' dipakai buat menekankan pembelaan.",
+        "chunks": ["I mean", "swamped at work"]
+      },
+      {
+        "speaker": "B",
+        "en": "Noah, listen to me. When someone actually wants to see you, they'll say, 'I can't Saturday, how about Tuesday?'",
+        "id": "Noah, dengerin aku ya. Kalau seseorang beneran mau ketemu kamu, dia bakal bilang, 'Sabtu aku nggak bisa, gimana kalau Selasa?'",
+        "note": "Nada tegas tapi peduli dari sahabat yang ngasih reality check.",
+        "chunks": ["listen to me", "how about"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, I hate how much sense that makes. So you think I'm getting breadcrumbed?",
+        "id": "Duh, sebel banget kenapa omonganmu masuk akal semua. Jadi menurutmu aku lagi di-PHP-in dikit-dikit gitu?",
+        "note": "'Breadcrumbed' = istilah kencan modern saat seseorang ngasih perhatian kecil biar kamu tetep nunggu tanpa niat serius.",
+        "chunks": ["how much sense that makes", "getting breadcrumbed"]
+      },
+      {
+        "speaker": "B",
+        "en": "I wouldn't jump straight to that, maybe she's just on the fence. Either way, you shouldn't be chasing her.",
+        "id": "Nggak langsung ke situ juga sih, mungkin dia masih ragu-ragu aja. Pokoknya, kamu nggak seharusnya ngejar-ngejar dia terus.",
+        "note": "'On the fence' = masih di tengah-tengah / belum bisa mutusin.",
+        "chunks": ["jump straight to that", "on the fence"]
+      },
+      {
+        "speaker": "A",
+        "en": "Fair. So what do I do? Leave her on read? Play it cool?",
+        "id": "Bener juga. Terus aku harus gimana? Di-read doang? Jaim santai aja?",
+        "note": "'Leave someone on read' = baca chat tanpa bales; 'play it cool' = bersikap santai seolah nggak terlalu kepikiran.",
+        "chunks": ["Leave her on read", "Play it cool"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nah, don't play games. Just say, 'Cool, hit me up if you're free!' and then literally drop it.",
+        "id": "Nggak usah main tarik-ulur ah. Bilang aja, 'Oke, kabarin aja kalau kosong!' habis itu udah, lupain dulu.",
+        "note": "'Hit me up' = kabari aku (santai); 'drop it' = berhenti mikirin/bahas itu.",
+        "chunks": ["play games", "hit me up"]
+      },
+      {
+        "speaker": "A",
+        "en": "And if she never hits me up?",
+        "id": "Terus kalau dia nggak pernah ngabarin balik gimana?",
+        "note": "Pertanyaan singkat penuh keraguan yang sangat natural diucapkan.",
+        "chunks": ["hits me up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Then boom, you got your answer without wasting another month overthinking it. Now eat your fries.",
+        "id": "Ya berarti beres, kamu udah dapet jawabannya tanpa buang-buang waktu sebulan buat overthinking. Udah, makan kentangmu tuh.",
+        "note": "'Boom' di awal kalimat nunjukin kesimpulan yang cepet dan jelas.",
+        "chunks": ["without wasting", "overthinking it"]
+      },
+      {
+        "speaker": "A",
+        "en": "God, why do you always have to be right? Thanks, Chloe. I needed that reality check.",
+        "id": "Ya ampun, kenapa sih kamu harus selalu bener? Makasih ya, Chloe. Aku emang butuh ditampar kenyataan barusan.",
+        "note": "'Reality check' dipakai saat sadar akan kenyataan setelah dinasihati.",
+        "chunks": ["reality check"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "no sugarcoating",
+        "meaningId": "nggak usah diperhalus / apa adanya aja",
+        "textbookAlt": "Please give me completely unfiltered feedback.",
+        "tip": "Pakai saat kamu minta pendapat jujur dari teman tanpa takut tersinggung."
+      },
+      {
+        "phrase": "What's the catch?",
+        "meaningId": "Terus masalahnya / jebakannya di mana?",
+        "textbookAlt": "What is the disadvantage in this situation?",
+        "tip": "Cocok buat ngerespons cerita yang awalnya kedengeran mulus banget tapi pasti ada 'tapi'-nya."
+      },
+      {
+        "phrase": "swamped at work",
+        "meaningId": "lagi sibuk parah / kebanjiran kerjaan di kantor",
+        "textbookAlt": "overwhelmed with professional responsibilities",
+        "tip": "Jauh lebih natural daripada terus-terusan bilang 'very busy at work'."
+      },
+      {
+        "phrase": "on the fence",
+        "meaningId": "masih ragu-ragu / belum mutusin",
+        "textbookAlt": "undecided or ambivalent",
+        "tip": "Bisa dipakai untuk soal asmara, pilihan kerjaan, atau rencana liburan."
+      },
+      {
+        "phrase": "play it cool",
+        "meaningId": "bersikap santai / nggak kelihatan terlalu ngebet",
+        "textbookAlt": "act calmly and nonchalantly",
+        "tip": "Sering muncul di obrolan dating biar nggak kelihatan panik atau kelewat antusias."
+      },
+      {
+        "phrase": "hit me up",
+        "meaningId": "kabari aku / chat aku aja",
+        "textbookAlt": "contact me at your convenience",
+        "tip": "Sangat umum diucapkan antar teman atau gebetan; di chat sering disingkat 'HMU'."
+      },
+      {
+        "phrase": "reality check",
+        "meaningId": "tamparan kenyataan / penyadaran",
+        "textbookAlt": "an objective assessment of the situation",
+        "tip": "Dipakai waktu teman bikin kamu sadar soal situasi yang selama ini kamu tutupin."
+      }
+    ],
+    "culturalNote": "Dalam budaya dating modern di negara Barat, aturan tak tertulis soal 'effort' itu cukup jelas: kalimat seperti 'If they wanted to, they would' sering jadi patokan. Membalas ajakan hanya dengan 'Maybe' tanpa ngasih jadwal alternatif biasanya dianggap sinyal halus kurang tertarik, dan sahabat dekat diharapkan bisa langsung ngasih 'reality check' tanpa basa-basi."
+  },
+  {
+    "id": "conv-11-3",
+    "title": "Debriefing After an Awkward First Date",
+    "subtitle": "Calling your friend the second you get home to recap an unforgettable disaster",
+    "category": "Dating, Crushes & Romance",
+    "level": "Expressive",
+    "setting": "Phone call from the bedroom right after getting back from a date",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Elena", "role": "Just got back from the date", "voiceGender": "female" },
+      { "id": "B", "name": "Marcus", "role": "Eager friend on FaceTime", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Marcus. Don't even say hi. Just sit down, because you are not gonna believe this.",
+        "id": "Marcus. Nggak usah bilang hai dulu. Duduk aja, soalnya kamu nggak bakal percaya cerita ini.",
+        "note": "Pembukaan dramatis yang langsung ngasih tahu kalau ada kejadian kocak atau aneh.",
+        "chunks": ["Don't even say hi", "you are not gonna believe this"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, you're home already?! It's only eight-thirty! What happened?",
+        "id": "Bentar, kamu udah di rumah aja?! Baru jam setengah sembilan padahal! Kenapa emang?",
+        "note": "Nada kaget dan penasaran karena kencannya selesai jauh lebih cepat dari dugaan.",
+        "chunks": ["Wait, you're home already?!"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, so first ten minutes, totally normal, right? Then he pulls out a literal spreadsheet.",
+        "id": "Oke, jadi sepuluh menit pertama normal-normal aja kan? Eh tiba-tiba dia ngeluarin tabel Excel beneran dong.",
+        "note": "'A literal...' dipakai buat nekanin hal yang kedengeran kayak candaan tapi kejadian beneran.",
+        "chunks": ["totally normal, right?", "a literal"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hold up—a spreadsheet?! For what, splitting the dinner bill?",
+        "id": "Tahan dulu—spreadsheet?! Buat apaan, buat bagi tagihan makan malam?",
+        "note": "'Hold up' = tunggu bentar, ada yang aneh nih.",
+        "chunks": ["Hold up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Worse! It was a 'compatibility matrix' with a point system. I am dead serious.",
+        "id": "Lebih parah! Itu semacam 'matriks kecocokan' pakai sistem poin. Aku seriusan nggak bohong.",
+        "note": "'I am dead serious' dipakai saat cerita sesuatu yang terlalu absurd buat dipercaya.",
+        "chunks": ["I am dead serious"]
+      },
+      {
+        "speaker": "B",
+        "en": "No! Stop lying to me right now! Did he actually score you in front of your face?!",
+        "id": "Nggak mungkin! Jangan bohong sama aku sekarang! Emang dia beneran ngasih skor di depan mukamu?!",
+        "note": "'Stop lying to me' di sini bukan nuduh bohong beneran, melainkan ekspresi syok yang heboh.",
+        "chunks": ["Stop lying to me", "in front of your face"]
+      },
+      {
+        "speaker": "A",
+        "en": "He asked if I'd ever lived abroad, and when I said no, he typed something and frowned! Like, excuse me?!",
+        "id": "Dia nanya aku pernah tinggal di luar negeri nggak, pas aku jawab belum, dia ngetik sesuatu terus cemberut! Kayak, permisi ya?!",
+        "note": "'Like, excuse me?!' adalah reaksi geregetan atas perilaku orang yang nggak sopan.",
+        "chunks": ["Like, excuse me?!"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh my god, I'm dying. How did you not burst out laughing right there?",
+        "id": "Ya ampun, ngakak banget aku. Kok kamu bisa tahan nggak ketawa meledak di tempat sih?",
+        "note": "'I'm dying' (of laughter) berarti ketawa sampai nggak kuat.",
+        "chunks": ["I'm dying", "burst out laughing"]
+      },
+      {
+        "speaker": "A",
+        "en": "I had to bite the inside of my cheek so hard! And then—wait, it gets better—his mom called.",
+        "id": "Aku sampai gigit pipi bagian dalam kenceng banget! Terus nih—bentar, masih ada lanjutannya—ibunya nelpon.",
+        "note": "'It gets better' biasanya dipakai secara sarkastik saat ceritanya makin absurd.",
+        "chunks": ["it gets better"]
+      },
+      {
+        "speaker": "B",
+        "en": "No way. Did he put her on speaker? Tell me he didn't put her on speaker.",
+        "id": "Jangan bilang. Dia nyalain speaker nggak? Bilang sama aku dia nggak nyalain speaker.",
+        "note": "Pengulangan kalimat ('Tell me he didn't...') memperkuat ketegangan cerita.",
+        "chunks": ["put her on speaker", "Tell me he didn't"]
+      },
+      {
+        "speaker": "A",
+        "en": "He put her on speaker AND asked me to say hi while he went to the restroom!",
+        "id": "Dia nyalain speaker TERUS nyuruh aku nyapa ibunya sementara dia pergi ke toilet!",
+        "note": "Penekanan pada 'AND' nunjukin puncaknya kekacauan situasi itu.",
+        "chunks": ["while he went to the restroom"]
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, yeah, I'd have fake-sneezed and sprinted out the back door. How'd you even bail?",
+        "id": "Oke, fix, kalau aku udah pura-pura bersin terus kabur lewat pintu belakang. Kamu cara kaburnya gimana tuh?",
+        "note": "'Bail' artinya cabut atau ninggalin situasi/acara lebih awal.",
+        "chunks": ["sprinted out", "bail"]
+      },
+      {
+        "speaker": "A",
+        "en": "I told him my roommate locked herself out—which, sorry for throwing you under the bus—and dipped.",
+        "id": "Aku bilang aja temen sekamarku kekunci di luar—maaf ya bawa-bawa namamu—terus langsung cabut.",
+        "note": "'Throw someone under the bus' = mengorbankan/nyalahin orang lain demi menyelamatkan diri (di sini bercanda); 'dipped' = cabut cepet.",
+        "chunks": ["throwing you under the bus", "dipped"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, use me as an excuse anytime, I got your back. Wait—what's his rating on YOUR spreadsheet?",
+        "id": "Hei, pakai namaku buat alasan kapan aja boleh kok, aku dukung penuh. Bentar—skor dia di spreadsheet-MU berapa nih?",
+        "note": "'I got your back' = aku selalu siap bantuin/belain kamu.",
+        "chunks": ["I got your back"]
+      },
+      {
+        "speaker": "A",
+        "en": "Negative ten out of ten. Honestly, at least I got a solid story out of it, right?",
+        "id": "Minus sepuluh dari sepuluh. Jujur sih, setidaknya aku dapet cerita seru dari kejadian ini, ya kan?",
+        "note": "Cara positif menutup kejadian zonk dengan menertawakan pengalamannya.",
+        "chunks": ["Negative ten out of ten", "got a solid story out of it"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "I am dead serious",
+        "meaningId": "Aku serius banget / Nggak becanda sama sekali",
+        "textbookAlt": "I assure you this is completely true.",
+        "tip": "Pakai saat kamu cerita hal gila dan pengen temanmu percaya kalau itu beneran terjadi."
+      },
+      {
+        "phrase": "it gets better",
+        "meaningId": "tunggu dulu, masih ada yang lebih parah/gila",
+        "textbookAlt": "Surprisingly, there is even more to the story.",
+        "tip": "Sering dipakai secara sarkastik waktu cerita kejadian buruk yang makin lama makin kacau."
+      },
+      {
+        "phrase": "bail",
+        "meaningId": "cabut / batalin / ninggalin tempat lebih awal",
+        "textbookAlt": "leave the engagement prematurely",
+        "tip": "Kata kerja kasual banget buat keluar dari kencan atau acara yang nggak nyaman."
+      },
+      {
+        "phrase": "throwing you under the bus",
+        "meaningId": "ngorbanin / bawa-bawa nama kamu biar aku aman",
+        "textbookAlt": "blaming you unfairly to escape",
+        "tip": "Kalau dipakai antar sahabat soal alasan kabur dari kencan, nadanya bercanda."
+      },
+      {
+        "phrase": "dipped",
+        "meaningId": "langsung cabut / ngilang cepet",
+        "textbookAlt": "departed quickly",
+        "tip": "Slang modern yang sering dipakai di akhir cerita ('and then I just dipped')."
+      },
+      {
+        "phrase": "I got your back",
+        "meaningId": "Aku siap backup / Aku belain kamu",
+        "textbookAlt": "You can always count on my support.",
+        "tip": "Ungkapan hangat buat nunjukin solidaritas ke teman dekat atau pasangan."
+      }
+    ],
+    "culturalNote": "Istilah 'debriefing' (curhat rekap langsung setelah kencan) adalah tradisi wajib di kalangan anak muda saat pacaran modern. Biasanya teman yang udah siap nunggu kabar bakal ngasih dukungan moral sambil menertawakan kejadian absurd bareng-bareng biar suasana hati langsung membaik."
+  },
+  {
+    "id": "conv-11-4",
+    "title": "Planning a Low-Key Anniversary Dinner",
+    "subtitle": "Skipping the pricey tasting menu for something cozy that feels more like you",
+    "category": "Dating, Crushes & Romance",
+    "level": "Everyday",
+    "setting": "Kitchen counter while making morning coffee together on a Sunday",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Priya", "role": "Partner (2 years together)", "voiceGender": "female" },
+      { "id": "B", "name": "Daniel", "role": "Partner (2 years together)", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, random thought—our two-year anniversary is next Thursday. Have we figured out what we're doing?",
+        "id": "Eh, kepikiran nih—anniversary dua tahun kita Kamis depan lho. Kita udah nentuin mau ngapain belum sih?",
+        "note": "'Random thought' dipakai untuk membuka topik baru secara natural tanpa terkesan mendesak.",
+        "chunks": ["random thought", "figured out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Whoa, next Thursday already? Where did this year even go?",
+        "id": "Wah, udah Kamis depan aja? Tahun ini cepet banget lewatnya sih?",
+        "note": "'Where did this year even go?' adalah ungkapan klise yang hangat saat waktu terasa berlalu cepat.",
+        "chunks": ["Where did this year even go?"]
+      },
+      {
+        "speaker": "A",
+        "en": "I know, right? Anyway, I looked at that fancy French place downtown, and honestly, it looks kinda stuffy.",
+        "id": "Iya kan? Eh ngomong-ngomong, aku sempet cek resto Prancis mewah di pusat kota, dan jujur kelihatannya agak kaku gitu.",
+        "note": "'Stuffy' berarti suasananya terlalu formal sampai bikin nggak nyaman buat ngobrol santai.",
+        "chunks": ["I know, right?", "kinda stuffy"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, I'm not really feeling a three-hour tasting menu either. Plus, I'd probably still be hungry after.",
+        "id": "Iya, aku juga lagi nggak pengen menu fine dining tiga jam gitu sih. Lagian, paling habis makan aku masih laper.",
+        "note": "'I'm not really feeling...' cara sopan dan santai bilang 'aku kurang sreg/pengen'.",
+        "chunks": ["not really feeling", "Plus"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, true. What if we keep it super low-key this year? Maybe cook something special at home?",
+        "id": "Haha, bener juga. Gimana kalau tahun ini kita bikin santai aja? Kayak masak menu spesial di rumah gitu?",
+        "note": "'Low-key' = santai, nggak heboh, nggak usah pamer atau mahal.",
+        "chunks": ["What if we", "super low-key"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, I'm down! Like what—that handmade pasta we kept saying we'd try?",
+        "id": "Wah, aku ayo banget! Masak apa nih—pasta buatan sendiri yang kemarin-kemarin kita bilang mau coba?",
+        "note": "'I'm down!' artinya 'aku setuju/ikut!' dengan semangat.",
+        "chunks": ["I'm down!"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yes! And we can grab a good bottle of wine, put on our playlist, and eat on the balcony.",
+        "id": "Iya! Terus kita bisa beli wine yang enak, nyalain playlist kita, terus makan di balkon.",
+        "note": "Memakai 'we can...' bikin rencana terasa kolaboratif dan ringan.",
+        "chunks": ["grab a good bottle", "put on our playlist"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, I love that. No dressing up, no shouting over loud restaurant music, no overpriced valet.",
+        "id": "Eh, aku suka banget ide itu. Nggak perlu dandan ribet, nggak perlu teriak-teriak ngalahin musik resto, nggak perlu bayar valet mahal.",
+        "note": "Menyebut daftar hal negatif dengan pola 'No..., no..., no...' bikin poinnya kerasa lega banget.",
+        "chunks": ["dressing up", "shouting over"]
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. Just sweatpants, good food, and maybe a movie after if we don't pass out by ten.",
+        "id": "Persis. Cukup pakai celana santai, makanan enak, sama mungkin nonton film habis itu kalau kita belum ketiduran jam sepuluh.",
+        "note": "'Pass out' di konteks santai artinya ketiduran pulas karena kenyang/capek, bukan pingsan beneran.",
+        "chunks": ["pass out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, speak for yourself, I can totally stay up past ten! ...Probably.",
+        "id": "Hei, jangan samain dong, aku pasti kuat melek lewat jam sepuluh! ...Kayaknya sih.",
+        "note": "'Speak for yourself' dipakai bercanda saat nggak setuju sama anggapan pasangan.",
+        "chunks": ["speak for yourself", "stay up past ten"]
+      },
+      {
+        "speaker": "A",
+        "en": "Uh-huh, we'll see about that. Oh, should we do gifts, or just skip them this time?",
+        "id": "Iya deh, kita liat aja nanti. Oh iya, kita perlu tukeran kado nggak, atau skip aja kali ini?",
+        "note": "'We'll see about that' = nada menggoda penuh keraguan ('liat aja nanti buktinya').",
+        "chunks": ["we'll see about that", "should we do"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, I'd rather put that budget toward our weekend trip next month.",
+        "id": "Jujur, aku lebih milih uangnya kita alokasin buat liburan akhir pekan kita bulan depan aja.",
+        "note": "'I'd rather...' sangat sopan dan jelas untuk menyatakan preferensi.",
+        "chunks": ["I'd rather", "put that budget toward"]
+      },
+      {
+        "speaker": "A",
+        "en": "Same! Let's still write each other little cards, though. I'm a sucker for those.",
+        "id": "Sama! Tapi kita tetep saling tulis kartu ucapan kecil yuk. Aku lemah banget sama hal gituan.",
+        "note": "'I'm a sucker for...' artinya aku gampang luluh / suka banget sama hal itu.",
+        "chunks": ["I'm a sucker for"]
+      },
+      {
+        "speaker": "B",
+        "en": "Deal. I'll handle the dessert too—maybe tiramisu from that bakery you love.",
+        "id": "Sepakat. Aku yang urus dessert-nya juga deh—mungkin tiramisu dari toko kue favoritmu itu.",
+        "note": "'I'll handle...' = biar aku yang beresin/siapin.",
+        "chunks": ["Deal.", "I'll handle"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, now you're speaking my language. Happy early anniversary, babe.",
+        "id": "Oke, sekarang baru kamu ngertiin mauku banget. Happy anniversary duluan ya, sayang.",
+        "note": "'You're speaking my language' artinya idemu pas banget sama seleraku.",
+        "chunks": ["you're speaking my language"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "kinda stuffy",
+        "meaningId": "agak kaku / terlalu formal dan bikin nggak santai",
+        "textbookAlt": "somewhat overly formal and rigid",
+        "tip": "Dipakai buat restoran, acara, atau tempat yang suasananya terlalu kaku."
+      },
+      {
+        "phrase": "not really feeling ...",
+        "meaningId": "lagi kurang sreg / nggak terlalu pengen ...",
+        "textbookAlt": "I do not feel inclined to...",
+        "tip": "Cara paling halus dan kasual buat nolak ide tanpa terdengar kasar."
+      },
+      {
+        "phrase": "super low-key",
+        "meaningId": "santai banget / sederhana tanpa heboh",
+        "textbookAlt": "very understated and relaxed",
+        "tip": "Sangat sering dipakai buat menggambarkan rencana perayaan, ulang tahun, atau kencan."
+      },
+      {
+        "phrase": "I'm down!",
+        "meaningId": "Aku ikut / Ayo banget!",
+        "textbookAlt": "I enthusiastically agree to that.",
+        "tip": "Respons singkat nan antusias kalau kamu setuju sama ajakan seseorang."
+      },
+      {
+        "phrase": "speak for yourself",
+        "meaningId": "kamu aja kali, jangan bawa-bawa aku (bercanda)",
+        "textbookAlt": "That may apply to you, not me.",
+        "tip": "Dipakai buat nyanggah pernyataan pasangan/teman dengan nada bercanda."
+      },
+      {
+        "phrase": "I'm a sucker for ...",
+        "meaningId": "aku gampang luluh / lemah banget sama ...",
+        "textbookAlt": "I have a strong fondness for...",
+        "tip": "Cocok buat ngungkapin hal kecil romantis yang selalu bikin kamu seneng."
+      },
+      {
+        "phrase": "you're speaking my language",
+        "meaningId": "nah itu baru seleraku / nyambung banget sama mauku",
+        "textbookAlt": "Now you are suggesting something I truly like.",
+        "tip": "Respons seru pas lawan bicara nyebut hal favorit kamu (misalnya soal makanan)."
+      }
+    ],
+    "culturalNote": "Di banyak hubungan jangka panjang, perayaan anniversary nggak selalu harus makan malam mahal di restoran bintang lima. Pasangan modern sering memilih merayakan secara 'low-key' di rumah, karena ngobrolin ekspektasi soal bujet, kado, dan kenyamanan bareng-bareng jauh lebih dihargai daripada kejutan yang bikin canggung atau boros."
+  },
+  {
+    "id": "conv-11-5",
+    "title": "Checking In After a Minor Couple Argument",
+    "subtitle": "Clearing the air over leftover awkwardness before going to bed",
+    "category": "Dating, Crushes & Romance",
+    "level": "Expressive",
+    "setting": "Sitting at the edge of the bed late in the evening after an awkward dinner",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Hannah", "role": "Partner initiating the check-in", "voiceGender": "female" },
+      { "id": "B", "name": "Ethan", "role": "Partner who was quiet earlier", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey... do you have a minute? I don't really wanna go to sleep with things feeling weird between us.",
+        "id": "Hei... ada waktu bentar nggak? Aku sebenernya nggak mau tidur dalam kondisi kita masih canggung gini.",
+        "note": "Mengawali percakapan sensitif dengan lembut tanpa menyalahkan pihak lain.",
+        "chunks": ["do you have a minute", "feeling weird between us"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, of course. Come sit down. I've been replaying dinner in my head too, honestly.",
+        "id": "Iya, tentu aja. Sini duduk. Jujur aku juga kepikiran terus soal pas makan malam tadi.",
+        "note": "'Replaying ... in my head' berarti terus memikirkan ulang kejadian yang barusan lewat.",
+        "chunks": ["replaying dinner in my head"]
+      },
+      {
+        "speaker": "A",
+        "en": "Look, when I snapped at you about being late, I was way more stressed about work than I let on.",
+        "id": "Denger ya, pas tadi aku bentak kamu soal telat itu, aku sebenernya lagi stres banget soal kerjaan dibanding yang kelihatan.",
+        "note": "'Snapped at you' = tiba-tiba ngomong ketus/ngegas; 'than I let on' = lebih dari yang aku tunjukin.",
+        "chunks": ["snapped at you", "than I let on"]
+      },
+      {
+        "speaker": "B",
+        "en": "I get that, and I'm sorry I got defensive right away instead of just asking if you were okay.",
+        "id": "Aku ngerti kok, dan maaf juga tadi aku langsung defensif alih-alih nanya kamu baik-baik aja atau nggak.",
+        "note": "Mengakui reaksi sendiri ('got defensive') bikin suasana cepat mencair.",
+        "chunks": ["I get that", "got defensive"]
+      },
+      {
+        "speaker": "A",
+        "en": "I still shouldn't have taken it out on you. You were literally stuck in traffic—it wasn't your fault.",
+        "id": "Tetep aja aku nggak seharusnya ngelampiasin ke kamu. Kamu beneran kejebak macet—itu bukan salahmu.",
+        "note": "'Take it out on someone' artinya melampiaskan kekesalan ke orang lain yang nggak salah.",
+        "chunks": ["taken it out on you", "wasn't your fault"]
+      },
+      {
+        "speaker": "B",
+        "en": "True, though I could've texted you sooner so you weren't just sitting there waiting.",
+        "id": "Iya sih, tapi harusnya aku nge-chat kamu lebih cepet juga biar kamu nggak nungguin di sana sendirian.",
+        "note": "'I could've...' mengakui bagian yang bisa diperbaiki tanpa menyalahkan pasangan.",
+        "chunks": ["I could've"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, that definitely threw me off, because I thought you forgot completely.",
+        "id": "Iya, itu sih yang bikin aku agak kaget tadi, soalnya aku kira kamu beneran lupa.",
+        "note": "'Threw me off' = bikin bingung, kaget, atau mood-nya berantakan.",
+        "chunks": ["threw me off"]
+      },
+      {
+        "speaker": "B",
+        "en": "Never. I had my phone on silent after that meeting, which was dumb on my part.",
+        "id": "Nggak mungkin lah. HP-ku ke-silent abis meeting tadi, emang teledor sih aku.",
+        "note": "'On my part' = dari sisiku / kesalahanku.",
+        "chunks": ["on my part"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, fair enough. Can we agree next time to just give each other a quick heads-up?",
+        "id": "Oke, masuk akal. Lain kali kita sepakat buat ngasih kabar singkat dulu ya?",
+        "note": "'Give someone a heads-up' artinya ngasih info/peringatan lebih awal.",
+        "chunks": ["give each other a quick heads-up"]
+      },
+      {
+        "speaker": "B",
+        "en": "One hundred percent. And hey, if you've had a brutal day, just tell me—don't bottle it up.",
+        "id": "Seratus persen setuju. Terus hei, kalau harimu lagi berat banget, bilang aja ke aku—jangan dipendem sendiri.",
+        "note": "'Bottle it up' = memendam perasaan atau stres sendirian sampai akhirnya meledak.",
+        "chunks": ["One hundred percent", "bottle it up"]
+      },
+      {
+        "speaker": "A",
+        "en": "I'm working on it, I promise. Thanks for not making me feel like the bad guy here.",
+        "id": "Aku lagi belajar buat gitu kok, janji. Makasih ya udah nggak bikin aku kerasa kayak orang paling jahat di sini.",
+        "note": "'The bad guy' = pihak yang sepenuhnya salah dalam suatu konflik.",
+        "chunks": ["I'm working on it", "the bad guy"]
+      },
+      {
+        "speaker": "B",
+        "en": "Always on the same team, right? Even when we're hangry.",
+        "id": "Kita selalu satu tim, kan? Bahkan pas lagi laper berat sampai emosian.",
+        "note": "'Hangry' (hungry + angry) adalah candaan ringan buat mencairkan ketegangan.",
+        "chunks": ["on the same team", "hangry"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, especially when we're hangry. Are we good now?",
+        "id": "Haha, apalagi pas lagi laper berat. Kita udah baikan kan sekarang?",
+        "note": "'Are we good now?' cara simpel dan tulus memastikan nggak ada lagi ganjalan.",
+        "chunks": ["Are we good now?"]
+      },
+      {
+        "speaker": "B",
+        "en": "We're more than good. Come here—let's actually get some sleep.",
+        "id": "Lebih dari baikan. Sini peluk—ayo beneran tidur sekarang.",
+        "note": "'We're more than good' nunjukin hubungan balik hangat sepenuhnya.",
+        "chunks": ["more than good"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "snapped at you",
+        "meaningId": "bentak / ngomong ketus ke kamu",
+        "textbookAlt": "spoke sharply to you out of frustration",
+        "tip": "Dipakai saat mengakui kalau kamu kelepasan ngomong kasar/ketus karena emosi."
+      },
+      {
+        "phrase": "taken it out on you",
+        "meaningId": "ngelampiasin kekesalan ke kamu",
+        "textbookAlt": "vented my frustration onto you",
+        "tip": "Selalu berpola 'take [something] out on [someone]'."
+      },
+      {
+        "phrase": "threw me off",
+        "meaningId": "bikin aku kaget / buyar / nggak nyaman",
+        "textbookAlt": "unsettled me or disrupted my expectations",
+        "tip": "Bagus buat jelasin kenapa sesuatu bikin kamu bingung tanpa terkesan nuduh."
+      },
+      {
+        "phrase": "give someone a heads-up",
+        "meaningId": "ngasih kabar/info duluan sebelum kejadian",
+        "textbookAlt": "notify someone in advance",
+        "tip": "Bisa dipakai di hubungan asmara maupun di tempat kerja."
+      },
+      {
+        "phrase": "bottle it up",
+        "meaningId": "mendem perasaan sendirian",
+        "textbookAlt": "suppress your emotions",
+        "tip": "Metaforanya dari menutup rapat emosi di dalam botol sampai penuh."
+      },
+      {
+        "phrase": "Are we good now?",
+        "meaningId": "Kita udah baikan / aman kan sekarang?",
+        "textbookAlt": "Have we resolved our disagreement?",
+        "tip": "Ungkapan paling natural buat mastiin suasana udah balik normal setelah cekcok kecil."
+      }
+    ],
+    "culturalNote": "Dalam komunikasi pasangan yang sehat di budaya Barat, istilah 'checking in' dan 'clearing the air' sangat ditekankan agar konflik kecil nggak numpuk jadi dendam. Menggunakan 'I statements' (seperti 'I was stressed' daripada 'You always make me mad') membantu pasangan tetap merasa 'on the same team' saat berbaikan."
+  },
+  {
+    "id": "conv-11-6",
+    "title": "Talking About Green Flags and Red Flags",
+    "subtitle": "Trading dating stories and figuring out what actually matters in a partner",
+    "category": "Dating, Crushes & Romance",
+    "level": "Casual",
+    "setting": "Walking back from brunch on a crisp Sunday afternoon",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Zoe", "role": "Close friend", "voiceGender": "female" },
+      { "id": "B", "name": "Devon", "role": "Close friend", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, be honest—what's your biggest green flag in someone? Like, instant heart-eyes.",
+        "id": "Oke, jujur nih—green flag paling gede menurutmu di diri seseorang tuh apa? Yang langsung bikin jatuh hati gitu.",
+        "note": "'Instant heart-eyes' adalah bahasa gaul dari emoji mata hati, artinya langsung kagum/naksir.",
+        "chunks": ["green flag", "instant heart-eyes"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hmm, easy. When they're super nice to waiters and delivery drivers—no fake politeness, just genuinely kind.",
+        "id": "Hmm, gampang. Pas mereka baik banget sama pelayan resto dan kurir—bukan sopan yang dibuat-buat, tapi emang tulus ramah.",
+        "note": "'Easy' di awal jawaban artinya pertanyaan itu gampang banget dijawab.",
+        "chunks": ["genuinely kind"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, a hundred percent. If someone snaps at a server, I'm out before the appetizers even arrive.",
+        "id": "Oh, seratus persen setuju. Kalau ada yang judes ke pelayan, aku udah ilfeel duluan bahkan sebelum makanan pembuka dateng.",
+        "note": "'I'm out' = aku langsung mundur/nggak lanjut.",
+        "chunks": ["I'm out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Same. Wait, what about you? What's something weird that's secretly a huge green flag for you?",
+        "id": "Sama. Bentar, kalau kamu gimana? Hal random apa yang diem-diem jadi green flag gede buatmu?",
+        "note": "Pertanyaan follow-up yang seru buat bikin obrolan makin dalem dan personal.",
+        "chunks": ["what about you", "secretly a huge green flag"]
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, don't laugh—when a guy actually remembers tiny details I mentioned weeks ago.",
+        "id": "Oke, jangan ketawa ya—pas cowok beneran inget detail kecil yang aku ceritain berminggu-minggu lalu.",
+        "note": "'Don't laugh' bikin suasana akrab sebelum cerita hal yang agak sentimental.",
+        "chunks": ["don't laugh", "tiny details"]
+      },
+      {
+        "speaker": "B",
+        "en": "Like what, your coffee order or your dog's birthday?",
+        "id": "Kayak apa tuh, pesenan kopimu atau ulang tahun anjingmu?",
+        "note": "Contoh spesifik yang bikin obrolan terasa hidup.",
+        "chunks": ["Like what"]
+      },
+      {
+        "speaker": "A",
+        "en": "Both! Like, I casually said I hate cilantro once, and he made sure my tacos didn't have any. Bare minimum? Maybe, but I melted.",
+        "id": "Dua-duanya! Kayak, aku cuma nyeletuk sekali nggak suka daun ketumbar, eh dia pastiin taco-ku nggak dikasih. Hal standar? Mungkin, tapi aku langsung meleleh.",
+        "note": "'Bare minimum' adalah istilah populer buat usaha paling dasar yang seharusnya emang dilakukan pasangan.",
+        "chunks": ["casually said", "Bare minimum", "I melted"]
+      },
+      {
+        "speaker": "B",
+        "en": "Nah, active listening is rare nowadays, give them credit! Okay, flip side—biggest red flag?",
+        "id": "Nggak ah, mau dengerin beneran tuh udah langka sekarang, hargain dong! Oke, kebalikannya—red flag paling gede?",
+        "note": "'Flip side' = sisi sebaliknya; 'give them credit' = akui kelebihannya.",
+        "chunks": ["give them credit", "flip side"]
+      },
+      {
+        "speaker": "A",
+        "en": "When literally ALL their exes are 'crazy.' Like, buddy, what's the common denominator here?",
+        "id": "Pas hampir SEMUA mantannya dibilang 'gila'. Kayak, mas, benang merahnya dari semua itu siapa coba?",
+        "note": "'Common denominator' dipakai sebagai sindiran cerdas kalau masalahnya sebenarnya ada di orang itu sendiri.",
+        "chunks": ["common denominator"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, yes! Huge red flag. Mine is when someone can never just say, 'My bad, I messed up.'",
+        "id": "Haha, bener banget! Red flag gede tuh. Kalau aku, pas seseorang nggak pernah bisa bilang, 'Maaf, aku salah.'",
+        "note": "'My bad, I messed up' terdengar jauh lebih ringan dan natural daripada 'I apologize for my mistake'.",
+        "chunks": ["My bad", "I messed up"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, zero accountability. Everything turns into a whole debate instead of a quick sorry.",
+        "id": "Duh, nggak mau tanggung jawab sama sekali. Semuanya malah jadi debat panjang padahal tinggal minta maaf.",
+        "note": "'Zero accountability' = nggak ada rasa tanggung jawab atas kesalahannya sendiri.",
+        "chunks": ["zero accountability", "turns into a whole debate"]
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. Wait, what about 'beige flags'? Have you seen those silly ones online?",
+        "id": "Persis. Eh bentar, kalau 'beige flag' gimana? Pernah liat yang lucu-lucu di internet nggak?",
+        "note": "'Beige flag' adalah kebiasaan aneh/unik pasangan yang nggak bahaya tapi bikin mikir 'kok gitu ya?'.",
+        "chunks": ["beige flags"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, like eating cereal with water? Yeah, I draw the line at that—that's straight-up jail time.",
+        "id": "Oh, kayak makan sereal pakai air putih? Iya, kalau itu sih aku nggak sanggup—itu udah pantes masuk penjara sih.",
+        "note": "'Draw the line at...' = batas toleransi aku sampai situ aja; 'jail time' = candaan hiperbolis.",
+        "chunks": ["draw the line at", "straight-up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, fair! Honestly, after talking about all this, I feel like my standards just got way clearer.",
+        "id": "Haha, setuju! Jujur, habis ngobrolin semua ini, aku ngerasa standarku jadi makin jelas sih.",
+        "note": "Penutup hangat yang merangkum hasil obrolan santai tapi bermakna.",
+        "chunks": ["I feel like", "way clearer"]
+      },
+      {
+        "speaker": "A",
+        "en": "Good! Never settle for less than someone who checks your tacos for cilantro, Devon.",
+        "id": "Bagus! Jangan pernah mau sama orang yang usahanya lebih rendah dari ngecekin daun ketumbar di taco-mu, Devon.",
+        "note": "'Never settle for less' = jangan pernah puas dengan standar yang di bawah harapanmu.",
+        "chunks": ["Never settle for less"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "I'm out",
+        "meaningId": "aku mundur / langsung ilfeel / nggak ikut lagi",
+        "textbookAlt": "I would immediately lose interest.",
+        "tip": "Ekspresi singkat penuh penekanan kalau ada batas toleransi yang dilanggar."
+      },
+      {
+        "phrase": "bare minimum",
+        "meaningId": "standar paling dasar / usaha minimal yang wajar",
+        "textbookAlt": "the basic expected standard of effort",
+        "tip": "Sering dipakai di obrolan dating untuk mempertanyakan apakah perlakuan baik itu spesial atau memang kewajiban dasar."
+      },
+      {
+        "phrase": "flip side",
+        "meaningId": "sisi sebaliknya / kebalikannya",
+        "textbookAlt": "on the other hand",
+        "tip": "Cara cepat dan natural buat ganti sudut pandang topik yang lagi dibahas."
+      },
+      {
+        "phrase": "My bad, I messed up",
+        "meaningId": "Salahku sih, aku yang keliru",
+        "textbookAlt": "I apologize; I made an error.",
+        "tip": "Kombinasi santai tapi tulus buat ngakuin kesalahan tanpa kedengeran kaku."
+      },
+      {
+        "phrase": "draw the line at ...",
+        "meaningId": "nggak bisa tolerir lagi soal ... / batasanku di ...",
+        "textbookAlt": "I refuse to accept...",
+        "tip": "Sering dipakai buat bercanda soal kebiasaan aneh tapi juga bisa buat batasan serius."
+      },
+      {
+        "phrase": "Never settle for less",
+        "meaningId": "Jangan pernah mau nerima yang di bawah standarmu",
+        "textbookAlt": "Do not accept anything below your standards.",
+        "tip": "Kalimat penyemangat klasik antar sahabat soal milih pasangan atau karier."
+      }
+    ],
+    "culturalNote": "Konsep 'green flags' (tanda positif), 'red flags' (tanda bahaya), dan 'beige flags' (kebiasaan unik yang bikin geleng-geleng kepala tapi nggak berbahaya) sangat populer di budaya kencan gen Z dan milenial. Ngobrolin hal ini bareng teman bukan cuma seru buat gosip, tapi juga cara santai buat nyaring nilai apa yang beneran penting dalam hubungan."
+  }
+]

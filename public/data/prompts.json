@@ -1,0 +1,2178 @@
+[
+  {
+    "id": "prompt-01",
+    "title": "The First 30 Minutes of Your Morning",
+    "category": "Daily Life",
+    "level": "Everyday",
+    "promptEn": "What do the first 30 minutes of your morning actually look like—are you super organized or barely awake?",
+    "promptId": "Seperti apa sih 30 menit pertama pagimu yang sebenarnya—apakah kamu super teratur atau masih setengah sadar?",
+    "suggestedChunks": [
+      {
+        "en": "hit the snooze button",
+        "id": "menekan tombol tunda alarm"
+      },
+      {
+        "en": "scroll through my phone",
+        "id": "gulir layar ponselku"
+      },
+      {
+        "en": "function without coffee",
+        "id": "beraktivitas tanpa kopi"
+      },
+      {
+        "en": "ease into the day",
+        "id": "memulai hari dengan santai"
+      },
+      {
+        "en": "set the tone for",
+        "id": "menentukan suasana untuk"
+      }
+    ],
+    "followUps": [
+      "What is the very first thing you reach for when you wake up?",
+      "How long does it usually take before you feel fully awake?",
+      "If you could change one thing about your mornings, what would it be?"
+    ],
+    "sampleOpenerEn": "Honestly, my mornings are a bit of a slow start. I usually hit the snooze button at least twice before I finally drag myself out of bed. Until I grab a glass of water and some coffee, I'm basically on autopilot.",
+    "sampleOpenerId": "Jujur, pagiku biasanya dimulai dengan agak lambat. Aku sering pencet tombol snooze minimal dua kali sebelum akhirnya memaksakan diri bangun dari kasur. Sebelum minum segelas air dan kopi, aku masih kayak jalan otomatis aja."
+  },
+  {
+    "id": "prompt-02",
+    "title": "Early Bird or Night Owl?",
+    "category": "Daily Life",
+    "level": "Everyday",
+    "promptEn": "When does your brain actually turn on—early in the morning or late at night—and how does that mess with your schedule?",
+    "promptId": "Kapan otakmu sebenarnya mulai jalan—pagi-pagi sekali atau larut malam—dan gimana itu memengaruhi jadwalmu?",
+    "suggestedChunks": [
+      {
+        "en": "a total night owl",
+        "id": "orang yang benar-benar aktif di malam hari"
+      },
+      {
+        "en": "get a second wind",
+        "id": "mendapat tenaga tambahan lagi"
+      },
+      {
+        "en": "stay up way too late",
+        "id": "begadang sampai terlalu larut"
+      },
+      {
+        "en": "drag myself out of bed",
+        "id": "memaksakan diri bangun dari tempat tidur"
+      },
+      {
+        "en": "peak productivity hours",
+        "id": "jam-jam paling produktif"
+      }
+    ],
+    "followUps": [
+      "What time do you usually get your best work or ideas done?",
+      "Have you ever tried switching your sleep schedule, and did it stick?",
+      "What happens when you have to wake up super early for something?"
+    ],
+    "sampleOpenerEn": "I'm definitely a total night owl, even though I keep wishing I wasn't. Around 10 p.m., when everyone else is winding down, I suddenly get a second wind and want to clean my room or start a project. Of course, that means I always regret it at 7 a.m.",
+    "sampleOpenerId": "Aku jelas tipe anak malam banget, meskipun aku sering berharap nggak begitu. Sekitar jam 10 malam, pas orang lain mulai siap tidur, aku malah mendadak dapat energi baru buat beres-beres kamar atau mulai proyek. Tentu saja, ujung-ujungnya aku selalu nyesel jam 7 pagi."
+  },
+  {
+    "id": "prompt-03",
+    "title": "Unwinding After a Long Day",
+    "category": "Daily Life",
+    "level": "Casual",
+    "promptEn": "After a completely draining day, what is your go-to way to decompress and switch off?",
+    "promptId": "Setelah hari yang benar-benar menguras tenaga, apa cara andalanmu buat santai dan melepas penat?",
+    "suggestedChunks": [
+      {
+        "en": "take a long hot shower",
+        "id": "mandi air hangat yang lama"
+      },
+      {
+        "en": "switch my brain off",
+        "id": "mengistirahatkan otakku"
+      },
+      {
+        "en": "crash on the couch",
+        "id": "rebahan santai di sofa"
+      },
+      {
+        "en": "recharge my batteries",
+        "id": "mengisi ulang energiku"
+      },
+      {
+        "en": "put on something mindless",
+        "id": "menyetel tontonan ringan tanpa mikir"
+      }
+    ],
+    "followUps": [
+      "Do you prefer being totally alone when you're tired, or hanging out with someone?",
+      "What kind of food or drink makes that evening routine feel complete?",
+      "How can you tell when you've finally relaxed?"
+    ],
+    "sampleOpenerEn": "The second I get home from a rough day, I take a long hot shower to wash the stress off. Then I throw on my ugliest, most comfortable T-shirt and crash on the couch with something mindless on TV. That quiet hour really helps me recharge my batteries.",
+    "sampleOpenerId": "Begitu sampai rumah setelah hari yang berat, aku langsung mandi air hangat agak lama buat buang stres. Habis itu, aku pakai kaus paling jelek tapi paling nyaman dan rebahan di sofa sambil nyetel tontonan ringan di TV. Satu jam yang tenang itu beneran ngebantu ngecas energiku lagi."
+  },
+  {
+    "id": "prompt-04",
+    "title": "The App That Steals Your Time",
+    "category": "Daily Life",
+    "level": "Casual",
+    "promptEn": "Be honest—which app on your phone eats up way more of your time than you'd like to admit?",
+    "promptId": "Jujur nih—aplikasi apa di HP-mu yang paling banyak nyuri waktumu lebih dari yang mau kamu akui?",
+    "suggestedChunks": [
+      {
+        "en": "lose track of time",
+        "id": "lupa waktu"
+      },
+      {
+        "en": "tell myself just five minutes",
+        "id": "bilang ke diri sendiri cuma lima menit"
+      },
+      {
+        "en": "fall into a rabbit hole",
+        "id": "keterusan nonton atau baca hal yang bikin penasaran"
+      },
+      {
+        "en": "check my screen time",
+        "id": "mengecek durasi layar ponselku"
+      },
+      {
+        "en": "out of pure habit",
+        "id": "cuma karena kebiasaan"
+      }
+    ],
+    "followUps": [
+      "What kind of content usually hooks you on that app?",
+      "Have you ever tried deleting it or setting a daily limit?",
+      "If you got those hours back each week, what would you do instead?"
+    ],
+    "sampleOpenerEn": "For me, it's definitely short-form video apps—I always tell myself just five minutes before bed. Next thing I know, an hour has gone by and I'm watching someone restore a rusty frying pan. I honestly open it out of pure habit without even thinking.",
+    "sampleOpenerId": "Buatku, jelas aplikasi video pendek—aku selalu bilang ke diri sendiri cuma lima menit sebelum tidur. Tahu-tahu, satu jam sudah lewat dan aku lagi nonton orang bersihin wajan karatan. Jujur aku sering bukanya cuma karena kebiasaan tanpa mikir."
+  },
+  {
+    "id": "prompt-05",
+    "title": "Your Grocery Shopping Style",
+    "category": "Daily Life",
+    "level": "Everyday",
+    "promptEn": "When you go grocery shopping, do you stick to a strict list or do random snacks mysteriously jump into your basket?",
+    "promptId": "Kalau lagi belanja kebutuhan harian, kamu tipe yang patuh sama daftar belanja atau camilan random sering tiba-tiba masuk keranjang?",
+    "suggestedChunks": [
+      {
+        "en": "shop on an empty stomach",
+        "id": "belanja dalam keadaan lapar"
+      },
+      {
+        "en": "impulse buys",
+        "id": "belanja impulsif tanpa rencana"
+      },
+      {
+        "en": "stick to my list",
+        "id": "mengikuti daftar belanjaku"
+      },
+      {
+        "en": "walk down the snack aisle",
+        "id": "melewati lorong camilan"
+      },
+      {
+        "en": "end up with way more than",
+        "id": "akhirnya membeli jauh lebih banyak dari"
+      }
+    ],
+    "followUps": [
+      "What is one item that always makes it into your cart even when you don't need it?",
+      "Do you enjoy grocery shopping, or do you try to get in and out as fast as possible?",
+      "What's the biggest difference when you shop hungry versus full?"
+    ],
+    "sampleOpenerEn": "I always start with good intentions and write a neat list on my phone. The problem is, I usually shop on an empty stomach, so I somehow end up with way more than I planned. Every single time I walk down the snack aisle, at least two impulse buys sneak into my basket.",
+    "sampleOpenerId": "Aku selalu mulai dengan niat baik dan nulis daftar belanja yang rapi di HP. Masalahnya, aku sering belanja pas lagi lapar, jadi entah gimana belanjanya selalu jauh lebih banyak dari rencana. Tiap kali lewat lorong camilan, minimal dua barang impulsif pasti nyelinap masuk keranjang."
+  },
+  {
+    "id": "prompt-06",
+    "title": "A Chore You Secretly Don't Mind",
+    "category": "Daily Life",
+    "level": "Expressive",
+    "promptEn": "Is there a boring everyday chore—like washing dishes or folding laundry—that you actually find weirdly relaxing?",
+    "promptId": "Ada nggak pekerjaan rumah yang membosankan—kayak cuci piring atau lipat baju—yang menurutmu justru anehnya bikin rileks?",
+    "suggestedChunks": [
+      {
+        "en": "oddly satisfying",
+        "id": "memuaskan dengan cara yang unik"
+      },
+      {
+        "en": "put on a podcast",
+        "id": "menyetel podcast"
+      },
+      {
+        "en": "zone out for a bit",
+        "id": "melamun santai sebentar"
+      },
+      {
+        "en": "see instant results",
+        "id": "langsung melihat hasilnya"
+      },
+      {
+        "en": "clear my head",
+        "id": "menjernihkan pikiranku"
+      }
+    ],
+    "followUps": [
+      "What chore do you absolutely hate doing no matter what?",
+      "Do you listen to anything while you do chores, or do you prefer silence?",
+      "How does a clean space affect your mood during the week?"
+    ],
+    "sampleOpenerEn": "People think I'm weird for this, but I actually don't mind washing the dishes at night. I put on a good podcast, stand by the sink, and just zone out for twenty minutes. There's something oddly satisfying about waking up to a totally clean kitchen.",
+    "sampleOpenerId": "Orang-orang sering mikir aku aneh soal ini, tapi aku sebenarnya nggak keberatan cuci piring malam-malam. Aku nyetel podcast yang seru, berdiri di depan wastafel, dan santai melamun selama dua puluh menit. Ada rasa puas tersendiri pas bangun pagi melihat dapur sudah bersih total."
+  },
+  {
+    "id": "prompt-07",
+    "title": "Your Ideal Lazy Sunday",
+    "category": "Daily Life",
+    "level": "Casual",
+    "promptEn": "If you have zero plans and nowhere to be this Sunday, how are you spending the day from morning to night?",
+    "promptId": "Kalau hari Minggu ini kamu nggak ada rencana dan nggak harus ke mana-mana, gimana kamu bakal menghabiskan hari dari pagi sampai malam?",
+    "suggestedChunks": [
+      {
+        "en": "sleep in without an alarm",
+        "id": "tidur puas tanpa alarm"
+      },
+      {
+        "en": "take things slow",
+        "id": "menjalani hari dengan santai"
+      },
+      {
+        "en": "grab a late brunch",
+        "id": "makan siang agak telat"
+      },
+      {
+        "en": "get a breath of fresh air",
+        "id": "keluar mencari udara segar"
+      },
+      {
+        "en": "wrap up the weekend",
+        "id": "menutup akhir pekan"
+      }
+    ],
+    "followUps": [
+      "Do you feel guilty if you spend a whole Sunday doing nothing, or do you love it?",
+      "Do you usually prep anything for Monday on Sunday evening?",
+      "Who would you invite—or would it be a solo day?"
+    ],
+    "sampleOpenerEn": "My ideal Sunday starts with sleeping in without an alarm and staying in bed until I actually feel hungry. I'd grab a late brunch somewhere cozy, maybe take a slow walk to get a breath of fresh air, and then do practically nothing all evening.",
+    "sampleOpenerId": "Hari Minggu idealku dimulai dengan bangun siang tanpa alarm dan tetap di kasur sampai benar-benar lapar. Aku bakal makan brunch di tempat yang nyaman, mungkin jalan santai sebentar buat cari udara segar, terus malamnya nggak ngapa-ngapain sama sekali."
+  },
+  {
+    "id": "prompt-08",
+    "title": "Your Ultimate Comfort Food",
+    "category": "Food & Fun",
+    "level": "Everyday",
+    "promptEn": "What is that one comfort food that instantly fixes your mood whenever you've had a rough week?",
+    "promptId": "Apa satu makanan penghibur yang langsung bikin mood kamu membaik tiap kali habis melewati minggu yang berat?",
+    "suggestedChunks": [
+      {
+        "en": "hits the spot",
+        "id": "pas banget dan memuaskan"
+      },
+      {
+        "en": "warm and comforting",
+        "id": "hangat dan menenangkan"
+      },
+      {
+        "en": "brings back memories",
+        "id": "membawa kembali kenangan"
+      },
+      {
+        "en": "never fails to cheer me up",
+        "id": "selalu berhasil bikin aku ceria lagi"
+      },
+      {
+        "en": "extra crispy on the outside",
+        "id": "ekstra renyah di bagian luar"
+      }
+    ],
+    "followUps": [
+      "Do you make it yourself, or is there a specific place you order it from?",
+      "Since when has this been your favorite comfort food?",
+      "What drink goes best with it?"
+    ],
+    "sampleOpenerEn": "Nothing beats a steaming bowl of spicy noodle soup on a rainy evening. It's warm and comforting, and honestly it never fails to cheer me up after a stressful day. Add a soft-boiled egg on top, and it just hits the spot every single time.",
+    "sampleOpenerId": "Nggak ada yang ngalahin semangkuk mi kuah pedas yang masih mengepul di malam hujan. Rasanya hangat dan menenangkan, dan jujur selalu berhasil bikin aku ceria lagi setelah hari yang penuh tekanan. Tinggal tambah telur setengah matang di atasnya, rasanya langsung pas banget tiap kali."
+  },
+  {
+    "id": "prompt-09",
+    "title": "Same Order Every Time or Menu Explorer?",
+    "category": "Food & Fun",
+    "level": "Casual",
+    "promptEn": "When you eat at your favorite spot, do you order the exact same dish every time or always try something new?",
+    "promptId": "Kalau makan di tempat favoritmu, kamu selalu pesan menu yang itu-itu lagi atau selalu coba hal baru?",
+    "suggestedChunks": [
+      {
+        "en": "play it safe",
+        "id": "main aman"
+      },
+      {
+        "en": "stick to my usual",
+        "id": "tetap pesan menu andalanku"
+      },
+      {
+        "en": "have food envy",
+        "id": "iri melihat makanan orang lain"
+      },
+      {
+        "en": "branch out a little",
+        "id": "mencoba variasi baru sedikit"
+      },
+      {
+        "en": "too good to pass up",
+        "id": "terlalu enak untuk dilewatkan"
+      }
+    ],
+    "followUps": [
+      "What's your 'usual' order at your favorite cafe or restaurant?",
+      "Have you ever regretted trying something new instead of your favorite?",
+      "Do you like sharing dishes with friends so you can taste a bit of everything?"
+    ],
+    "sampleOpenerEn": "I always tell myself I'm going to branch out a little and order something different, then I open the menu and stick to my usual anyway. Why risk getting food envy when you already know what tastes amazing? Once I find a favorite dish, it's just too good to pass up.",
+    "sampleOpenerId": "Aku selalu bilang ke diri sendiri bakal coba menu baru, tapi begitu buka buku menu, ujung-ujungnya tetap pesan menu andalanku juga. Ngapain ambil risiko nyesel lihat makanan orang lain kalau sudah tahu mana yang enak banget? Sekali nemu menu favorit, susah banget buat dilewatkan."
+  },
+  {
+    "id": "prompt-10",
+    "title": "A Hilarious Kitchen Disaster",
+    "category": "Food & Fun",
+    "level": "Expressive",
+    "promptEn": "Tell me about a time you tried cooking or baking something and it went completely wrong.",
+    "promptId": "Ceritain dong pengalaman waktu kamu coba masak atau bikin kue dan hasilnya gagal total.",
+    "suggestedChunks": [
+      {
+        "en": "set off the smoke alarm",
+        "id": "memicu alarm asap berbunyi"
+      },
+      {
+        "en": "looked nothing like the photo",
+        "id": "hasilnya jauh beda dari foto resep"
+      },
+      {
+        "en": "mixed up the ingredients",
+        "id": "tertukar bahan-bahannya"
+      },
+      {
+        "en": "salvage what was left",
+        "id": "menyelamatkan sisa yang masih bisa dimakan"
+      },
+      {
+        "en": "ordered takeout instead",
+        "id": "akhirnya pesan makanan dari luar saja"
+      }
+    ],
+    "followUps": [
+      "Did anyone else have to taste it, or did you hide the evidence?",
+      "Did you ever try making that dish again later?",
+      "What's a dish you actually feel confident cooking now?"
+    ],
+    "sampleOpenerEn": "Once I tried to surprise my family with homemade pancakes, and I somehow mixed up the salt and the sugar. They actually looked amazing and golden brown, so everyone took a huge bite at the same time. Needless to say, we threw the whole batch out and ordered takeout instead.",
+    "sampleOpenerId": "Pernah sekali aku mau kasih kejutan ke keluarga bikin panekuk sendiri, eh entah gimana garam sama gulanya malah ketukar. Bentuknya padahal cakep banget dan cokelat keemasan, jadi semua orang langsung gigit gede barengan. Nggak perlu ditanya lagi, semuanya langsung dibuang dan kami akhirnya pesan makan dari luar."
+  },
+  {
+    "id": "prompt-11",
+    "title": "Street Food vs. Fancy Restaurants",
+    "category": "Food & Fun",
+    "level": "Everyday",
+    "promptEn": "If you had to pick only one for an entire year—street food stalls or nice sit-down restaurants—which wins and why?",
+    "promptId": "Kalau kamu harus pilih satu aja selama setahun penuh—jajanan kaki lima atau restoran bagus—mana yang menang dan kenapa?",
+    "suggestedChunks": [
+      {
+        "en": "hands down",
+        "id": "tanpa ragu lagi"
+      },
+      {
+        "en": "packed with flavor",
+        "id": "penuh cita rasa yang kuat"
+      },
+      {
+        "en": "easy on the wallet",
+        "id": "ramah di kantong"
+      },
+      {
+        "en": "the whole atmosphere",
+        "id": "keseluruhan suasananya"
+      },
+      {
+        "en": "hard to beat",
+        "id": "sulit dikalahkan"
+      }
+    ],
+    "followUps": [
+      "What street food dish could you eat every single week without getting bored?",
+      "When is a sit-down restaurant actually worth the extra money?",
+      "What's the best hidden food stall you've ever found?"
+    ],
+    "sampleOpenerEn": "For me, street food wins hands down, and it's not even close. The food is packed with flavor, it's super easy on the wallet, and watching them cook it fresh right in front of you is half the fun. Fancy restaurants are nice for birthdays, but everyday street food is hard to beat.",
+    "sampleOpenerId": "Buatku, jajanan kaki lima menang telak tanpa ragu. Makanannya kaya rasa banget, ramah di kantong, dan melihat langsung proses masaknya di depan mata itu sudah seru sendiri. Restoran mewah memang oke buat ulang tahun, tapi jajanan kaki lima sehari-hari susah dikalahkan."
+  },
+  {
+    "id": "prompt-12",
+    "title": "Midnight Snack Confessions",
+    "category": "Food & Fun",
+    "level": "Casual",
+    "promptEn": "It's 11:30 p.m. and you're suddenly hungry—what's your go-to or slightly weird late-night snack?",
+    "promptId": "Sudah jam 11.30 malam dan kamu mendadak lapar—apa camilan tengah malam andalanmu atau yang agak unik?",
+    "suggestedChunks": [
+      {
+        "en": "raid the fridge",
+        "id": "mengobrak-abrik isi kulkas"
+      },
+      {
+        "en": "crave something salty",
+        "id": "ngidam sesuatu yang gurih atau asin"
+      },
+      {
+        "en": "too lazy to cook",
+        "id": "terlalu malas untuk masak"
+      },
+      {
+        "en": "a guilty pleasure",
+        "id": "kesenangan kecil yang bikin agak bersalah"
+      },
+      {
+        "en": "hit different at night",
+        "id": "terasa jauh lebih nikmat saat malam"
+      }
+    ],
+    "followUps": [
+      "Do you usually regret eating late at night, or is it totally worth it?",
+      "Are you someone who keeps secret snacks hidden in your room?",
+      "What's the weirdest food combination you secretly love?"
+    ],
+    "sampleOpenerEn": "If I'm awake past 11:30, I almost always end up raiding the fridge for leftover rice or cold pizza. Even simple instant noodles somehow hit different at midnight when the whole house is quiet. It's definitely a guilty pleasure, especially when I'm too lazy to cook anything real.",
+    "sampleOpenerId": "Kalau aku masih melek lewat jam 11.30 malam, hampir pasti ujungnya aku ngubek-ngubek kulkas nyari nasi sisa atau pizza dingin. Bahkan mi instan sederhana entah kenapa rasanya jauh lebih nikmat tengah malam pas seisi rumah sudah sepi. Itu jelas jadi kesenangan nakalku, apalagi pas lagi malas masak beneran."
+  },
+  {
+    "id": "prompt-13",
+    "title": "A Meal You Still Think About",
+    "category": "Food & Fun",
+    "level": "Expressive",
+    "promptEn": "Tell me about one meal you had—fancy or super simple—that was so memorable you still think about it today.",
+    "promptId": "Ceritain satu momen makan yang pernah kamu alami—mau mewah atau sederhana banget—yang saking berkesannya masih kamu ingat sampai sekarang.",
+    "suggestedChunks": [
+      {
+        "en": "melt in your mouth",
+        "id": "lumer di mulut"
+      },
+      {
+        "en": "stumbled upon this tiny place",
+        "id": "tidak sengaja menemukan tempat kecil ini"
+      },
+      {
+        "en": "worth every penny",
+        "id": "sepadan dengan setiap rupiah yang keluar"
+      },
+      {
+        "en": "still dream about",
+        "id": "masih kebayang-bayang sampai sekarang"
+      },
+      {
+        "en": "made it even better",
+        "id": "membuatnya terasa jauh lebih spesial"
+      }
+    ],
+    "followUps": [
+      "Who were you with when you had that meal?",
+      "Have you ever gone back to that place, and was it just as good?",
+      "What made it special—the food itself or the moment?"
+    ],
+    "sampleOpenerEn": "Two years ago, my friends and I got caught in heavy rain and stumbled upon this tiny roadside soup shop. We were freezing and starving, and that hot broth practically melted in our mouths. Honestly, the company and the storm outside made it even better—I still dream about that bowl.",
+    "sampleOpenerId": "Dua tahun lalu, aku dan teman-teman kehujanan deras dan nggak sengaja nemu warung soto kecil di pinggir jalan. Kami lagi kedinginan dan kelaparan berat, dan kuah panasnya rasanya langsung lumer di mulut. Jujur, suasana bareng teman dan badai di luar bikin momennya makin spesial—aku masih sering kebayang semangkuk itu."
+  },
+  {
+    "id": "prompt-14",
+    "title": "Sweet Tooth vs. Savory Cravings",
+    "category": "Food & Fun",
+    "level": "Casual",
+    "promptEn": "If you had to give up either all sweet desserts or all salty, savory snacks forever, which one are you keeping?",
+    "promptId": "Kalau kamu harus merelakan semua dessert manis atau semua camilan gurih asin selamanya, mana yang bakal kamu pertahankan?",
+    "suggestedChunks": [
+      {
+        "en": "have a huge sweet tooth",
+        "id": "suka banget makanan manis"
+      },
+      {
+        "en": "get tired of sweet stuff",
+        "id": "cepat bosan dengan makanan manis"
+      },
+      {
+        "en": "can't resist",
+        "id": "tidak bisa menahan diri dari"
+      },
+      {
+        "en": "give up without thinking twice",
+        "id": "merelakan tanpa pikir dua kali"
+      },
+      {
+        "en": "finish a meal with",
+        "id": "menutup makan dengan"
+      }
+    ],
+    "followUps": [
+      "What is your absolute number-one dessert or savory snack?",
+      "Do your cravings change depending on your mood or stress level?",
+      "Is there a sweet-and-salty combo you think is underrated?"
+    ],
+    "sampleOpenerEn": "I would keep savory snacks and give up sweets without thinking twice. Don't get me wrong, I like ice cream once in a while, but I get tired of sweet stuff pretty fast. Put a bowl of crispy fries or spicy chips in front of me, though, and I just can't resist.",
+    "sampleOpenerId": "Aku bakal mempertahankan camilan gurih dan merelakan makanan manis tanpa pikir dua kali. Jangan salah, aku suka es krim sesekali, tapi aku gampang banget enek sama yang manis-manis. Tapi kalau ditaruh semangkuk kentang goreng renyah atau keripik pedas di depanku, aku beneran nggak bisa nahan diri."
+  },
+  {
+    "id": "prompt-15",
+    "title": "A Hobby That Makes Time Fly",
+    "category": "Daily Life",
+    "level": "Casual",
+    "promptEn": "What is a hobby or pastime you love so much that hours disappear the moment you start doing it?",
+    "promptId": "Apa hobi atau kegiatan santai yang kamu suka banget sampai berjam-jam terasa lewat begitu aja begitu kamu memulainya?",
+    "suggestedChunks": [
+      {
+        "en": "get completely absorbed in",
+        "id": "tenggelam sepenuhnya dalam"
+      },
+      {
+        "en": "pick it up by accident",
+        "id": "memulainya secara tidak sengaja"
+      },
+      {
+        "en": "look up at the clock",
+        "id": "melihat ke arah jam"
+      },
+      {
+        "en": "a creative outlet",
+        "id": "saluran untuk berkreasi"
+      },
+      {
+        "en": "keeps my hands busy",
+        "id": "membuat tanganku tetap sibuk"
+      }
+    ],
+    "followUps": [
+      "How did you first get interested in this hobby?",
+      "Do you prefer doing it alone or sharing it with a community?",
+      "What's a small project or goal you want to try next with it?"
+    ],
+    "sampleOpenerEn": "For me, it's definitely sketching and messing around with digital drawing. I actually picked it up by accident during a boring weekend, and now I get completely absorbed in it. Sometimes I start after dinner, look up at the clock, and realize it's already past midnight.",
+    "sampleOpenerId": "Buatku, jelas bikin sketsa dan iseng gambar digital. Aku sebenarnya mulai hobi ini nggak sengaja pas akhir pekan yang membosankan, dan sekarang aku sering tenggelam banget di dalamnya. Kadang aku mulai habis makan malam, pas lihat jam, ternyata sudah lewat tengah malam."
+  },
+  {
+    "id": "prompt-16",
+    "title": "The Hobby Graveyard",
+    "category": "Daily Life",
+    "level": "Expressive",
+    "promptEn": "Tell me about a hobby you were super hyped to start—maybe you even bought all the gear—and then quit after two weeks.",
+    "promptId": "Ceritain tentang hobi yang awalnya bikin kamu semangat banget—mungkin sampai beli semua peralatannya—tapi terus berhenti setelah dua minggu.",
+    "suggestedChunks": [
+      {
+        "en": "went all in right away",
+        "id": "langsung totalitas di awal"
+      },
+      {
+        "en": "collecting dust in the corner",
+        "id": "berdebu di sudut ruangan"
+      },
+      {
+        "en": "way harder than it looked",
+        "id": "jauh lebih sulit dari kelihatannya"
+      },
+      {
+        "en": "the novelty wore off",
+        "id": "rasa serunya memudar"
+      },
+      {
+        "en": "swear I'll pick it back up",
+        "id": "berjanji akan memulainya lagi nanti"
+      }
+    ],
+    "followUps": [
+      "What made you quit—was it lack of time, frustration, or boredom?",
+      "Do you still have the equipment lying around at home?",
+      "Are you tempted to try another new hobby soon, or are you holding back?"
+    ],
+    "sampleOpenerEn": "Two years ago, I convinced myself I was going to become a guitar player and went all in right away. I bought a nice acoustic guitar, a tuner, and five different picks. Of course, my fingers hurt on day three, the novelty wore off, and now it's just collecting dust in the corner.",
+    "sampleOpenerId": "Dua tahun lalu, aku yakin banget bakal jadi pemain gitar dan langsung totalitas di awal. Aku beli gitar akustik bagus, tuner, dan lima pick berbeda. Tentu saja, di hari ketiga jariku sakit semua, rasa serunya hilang, dan sekarang gitarnya cuma ngumpul debu di pojokan kamar."
+  },
+  {
+    "id": "prompt-17",
+    "title": "Your Ultimate Comfort Rewatch",
+    "category": "Food & Fun",
+    "level": "Casual",
+    "promptEn": "What movie or TV series have you rewatched an embarrassing number of times, and why does it never get old?",
+    "promptId": "Film atau serial TV apa yang sudah kamu tonton ulang sampai berkali-kali, dan kenapa nggak pernah bikin bosan?",
+    "suggestedChunks": [
+      {
+        "en": "know every line by heart",
+        "id": "hafal hampir semua dialognya"
+      },
+      {
+        "en": "play it in the background",
+        "id": "menyetelnya sebagai suara latar"
+      },
+      {
+        "en": "feels like hanging out with friends",
+        "id": "terasa seperti nongkrong bareng teman"
+      },
+      {
+        "en": "holds up really well",
+        "id": "masih sangat bagus meski sudah lama"
+      },
+      {
+        "en": "put it on when I'm stressed",
+        "id": "menyetelnya saat aku sedang stres"
+      }
+    ],
+    "followUps": [
+      "Roughly how many times do you think you've seen it?",
+      "Who is your favorite character, and do you have a favorite scene?",
+      "Do you like starting new shows, or do you mostly stick to old favorites?"
+    ],
+    "sampleOpenerEn": "I must have watched my favorite sitcom at least six times from start to finish. I practically know every line by heart, so I love playing it in the background while I cook or fold clothes. Honestly, the characters feel like hanging out with old friends whenever I'm stressed.",
+    "sampleOpenerId": "Aku kayaknya sudah nonton sitkom favoritku minimal enam kali dari awal sampai tamat. Aku hampir hafal semua dialognya, jadi aku suka banget nyetelnya sebagai suara latar pas lagi masak atau lipat baju. Jujur, karakter-karakternya terasa kayak lagi nongkrong sama teman lama setiap aku lagi stres."
+  },
+  {
+    "id": "prompt-18",
+    "title": "The Soundtrack to Your Day",
+    "category": "Food & Fun",
+    "level": "Everyday",
+    "promptEn": "What kind of music or playlists do you put on when you're commuting, cleaning, or trying to lock in and focus?",
+    "promptId": "Musik atau playlist kayak gimana yang kamu setel pas lagi di perjalanan, beres-beres, atau pas lagi mencoba fokus?",
+    "suggestedChunks": [
+      {
+        "en": "depends on my mood",
+        "id": "tergantung suasana hatiku"
+      },
+      {
+        "en": "lyrics distract me",
+        "id": "liriknya bikin aku terdistraksi"
+      },
+      {
+        "en": "get me pumped up",
+        "id": "membuatku bersemangat"
+      },
+      {
+        "en": "sing along in the shower",
+        "id": "ikut bernyanyi di kamar mandi"
+      },
+      {
+        "en": "tune out the noise",
+        "id": "meredam suara bising di sekitar"
+      }
+    ],
+    "followUps": [
+      "Has your taste in music changed much compared to five years ago?",
+      "Do you have a go-to song that instantly improves your energy?",
+      "Are you a playlist organizer, or do you just hit shuffle on everything?"
+    ],
+    "sampleOpenerEn": "My playlists are kind of all over the place because it really depends on my mood. When I'm trying to focus, lyrics distract me, so I stick to lo-fi beats or movie soundtracks. But when I'm cleaning my room, I blast upbeat pop songs and treat my broom like a microphone.",
+    "sampleOpenerId": "Playlist-ku agak campur aduk karena benar-benar tergantung mood. Kalau lagi berusaha fokus, lirik lagu sering bikin aku buyar, jadi aku pilih musik lo-fi atau soundtrack film. Tapi kalau lagi beres-beres kamar, aku putar lagu pop yang semangat dan anggap sapu kayak mikrofon."
+  },
+  {
+    "id": "prompt-19",
+    "title": "Weird 1 A.M. Video Rabbit Holes",
+    "category": "Food & Fun",
+    "level": "Casual",
+    "promptEn": "What's the weirdest or most random type of video or podcast you somehow end up watching late at night?",
+    "promptId": "Jenis video atau podcast paling aneh atau random apa yang entah kenapa sering berakhir kamu tonton tengah malam?",
+    "suggestedChunks": [
+      {
+        "en": "click on one video",
+        "id": "mengeklik satu video"
+      },
+      {
+        "en": "have zero interest in",
+        "id": "sama sekali tidak punya minat pada"
+      },
+      {
+        "en": "the algorithm knows me too well",
+        "id": "algoritmanya terlalu mengenalku"
+      },
+      {
+        "en": "get weirdly invested",
+        "id": "jadi ikut penasaran secara aneh"
+      },
+      {
+        "en": "can't look away",
+        "id": "tidak bisa berhenti menonton"
+      }
+    ],
+    "followUps": [
+      "What's the strangest fact you've learned from a late-night rabbit hole?",
+      "Do you ever send those random videos to your friends at 2 a.m.?",
+      "Do you watch them to fall asleep, or do they keep you awake?"
+    ],
+    "sampleOpenerEn": "I have zero interest in extreme camping or building log cabins in real life, yet at 1 a.m. I'm suddenly an expert. I'll click on one video of someone building a shelter in the snow, and I get weirdly invested in how they make their campfire. Before I know it, I've watched three forty-minute episodes.",
+    "sampleOpenerId": "Aku sebenarnya sama sekali nggak minat berkemah ekstrem atau bikin kabin kayu di dunia nyata, tapi jam 1 pagi aku mendadak jadi pengamat ahli. Aku klik satu video orang bikin tempat berteduh di salju, terus malah ikutan serius mantengin cara mereka bikin api unggun. Tahu-tahu aku sudah nonton tiga episode berdurasi 40 menit."
+  },
+  {
+    "id": "prompt-20",
+    "title": "A Popular Trend You Just Don't Get",
+    "category": "Hot Takes",
+    "level": "Expressive",
+    "promptEn": "What is one super popular movie, show, or social media trend that everyone seems obsessed with, but you just don't get the hype?",
+    "promptId": "Apa satu film, serial, atau tren media sosial yang lagi digilai semua orang, tapi kamu sama sekali nggak paham letak serunya?",
+    "suggestedChunks": [
+      {
+        "en": "don't get the hype",
+        "id": "tidak paham kenapa orang seheboh itu"
+      },
+      {
+        "en": "give it a fair shot",
+        "id": "memberinya kesempatan dengan serius"
+      },
+      {
+        "en": "feel like I'm the only one",
+        "id": "merasa cuma aku satu-satunya"
+      },
+      {
+        "en": "way too overhyped",
+        "id": "terlalu dilebih-lebihkan"
+      },
+      {
+        "en": "just wasn't my cup of tea",
+        "id": "memang bukan seleraku saja"
+      }
+    ],
+    "followUps": [
+      "Did your friends try to convince you to give it another chance?",
+      "Do you usually avoid super trendy things, or do you try them out first?",
+      "What's something unpopular that you actually think deserves way more love?"
+    ],
+    "sampleOpenerEn": "I'm probably going to get judged for this, but I really don't get the hype around those super long, dark fantasy shows everyone talks about. I tried to give it a fair shot and watched three episodes, and I still had no idea who anyone was. Maybe it's great, but it just wasn't my cup of tea.",
+    "sampleOpenerId": "Aku mungkin bakal dicela karena bilang ini, tapi aku beneran nggak ngerti hebohnya serial fantasi gelap yang super panjang dan diomongin semua orang itu. Aku sudah coba kasih kesempatan dan nonton tiga episode, tapi tetap bingung siapa tokohnya siapa. Mungkin memang bagus, cuma memang bukan seleraku aja."
+  },
+  {
+    "id": "prompt-21",
+    "title": "Your Unpopular Food Opinion",
+    "category": "Hot Takes",
+    "level": "Casual",
+    "promptEn": "What is one food opinion you stand by 100%, even though your friends think you're totally crazy for it?",
+    "promptId": "Apa satu pendapat soal makanan yang kamu pegang teguh 100%, meskipun teman-temanmu menganggapmu aneh banget?",
+    "suggestedChunks": [
+      {
+        "en": "die on this hill",
+        "id": "tetap mempertahankan pendapat ini mati-matian"
+      },
+      {
+        "en": "ruins the whole texture",
+        "id": "merusak seluruh teksturnya"
+      },
+      {
+        "en": "completely overrated",
+        "id": "benar-benar terlalu dilebih-lebihkan"
+      },
+      {
+        "en": "people look at me like I'm crazy",
+        "id": "orang-orang menatapku seolah aku aneh"
+      },
+      {
+        "en": "tastes way better when",
+        "id": "rasanya jauh lebih enak kalau"
+      }
+    ],
+    "followUps": [
+      "Have you ever actually convinced someone to try it your way?",
+      "What food combination do your friends love that you refuse to touch?",
+      "Do you ever argue about food rules at dinner with friends?"
+    ],
+    "sampleOpenerEn": "Okay, I will die on this hill: putting too much melted cheese on everything completely ruins the dish. Whenever I say that at dinner, people look at me like I'm crazy. A little bit is nice, sure, but drowning spicy food in heavy cheese just hides all the real flavor.",
+    "sampleOpenerId": "Oke, aku bakal bertahan mati-matian dengan pendapat ini: menaruh terlalu banyak keju leleh di semua makanan itu beneran merusak hidangannya. Tiap kali aku bilang gitu pas makan bareng, orang-orang lihatin aku kayak aku orang aneh. Sedikit boleh lah, tapi menenggelamkan makanan pedas pakai keju tebal cuma nutupin semua rasa aslinya."
+  },
+  {
+    "id": "prompt-22",
+    "title": "Are Spoilers a Big Deal?",
+    "category": "Hot Takes",
+    "level": "Expressive",
+    "promptEn": "How serious are you about movie or series spoilers—do they totally ruin the experience for you, or do you secretly not mind?",
+    "promptId": "Seberapa serius kamu soal spoiler film atau serial—apakah itu benar-benar merusak pengalaman nonton, atau kamu diam-diam nggak terlalu masalah?",
+    "suggestedChunks": [
+      {
+        "en": "mute all keywords",
+        "id": "membisukan semua kata kunci"
+      },
+      {
+        "en": "ruins the element of surprise",
+        "id": "merusak unsur kejutannya"
+      },
+      {
+        "en": "all about the journey",
+        "id": "yang penting proses ceritanya"
+      },
+      {
+        "en": "accidentally stumble across",
+        "id": "tidak sengaja menemukan"
+      },
+      {
+        "en": "walk out of the room",
+        "id": "langsung keluar dari ruangan"
+      }
+    ],
+    "followUps": [
+      "Have you ever accidentally spoiled something huge for a friend?",
+      "How long should people wait before posting spoilers online?",
+      "Do you ever read the ending of a book or movie on purpose first?"
+    ],
+    "sampleOpenerEn": "Honestly, I'm pretty chill about spoilers unless it's a huge mystery movie I'm watching that same night. For me, watching a good show is all about the journey and how the characters get there. Even if I accidentally stumble across a spoiler online, I'll usually still enjoy watching it unfold.",
+    "sampleOpenerId": "Jujur, aku termasuk santai soal spoiler kecuali itu film misteri besar yang mau aku tonton malam itu juga. Buatku, nonton serial bagus itu soal proses ceritanya dan gimana para karakternya sampai ke titik itu. Kalaupun aku nggak sengaja lihat spoiler di internet, aku biasanya tetap bisa menikmati jalan ceritanya."
+  },
+  {
+    "id": "prompt-23",
+    "title": "An Awkward Moment in Public",
+    "category": "Social & Stories",
+    "level": "Casual",
+    "promptEn": "Tell me about a tiny, awkward moment in public—like waving back at someone who wasn't waving at you—that still makes you cringe.",
+    "promptId": "Ceritain momen kecil yang canggung di tempat umum—kayak balas melambai ke orang yang ternyata bukan melambai ke kamu—yang masih bikin kamu malu kalau diingat.",
+    "suggestedChunks": [
+      {
+        "en": "pretend I was fixing my hair",
+        "id": "pura-pura lagi membenarkan rambut"
+      },
+      {
+        "en": "wanted the ground to swallow me",
+        "id": "rasanya pengin menghilang ditelan bumi"
+      },
+      {
+        "en": "made direct eye contact",
+        "id": "bertatapan mata secara langsung"
+      },
+      {
+        "en": "play it off like nothing happened",
+        "id": "bersikap santai seolah tidak terjadi apa-apa"
+      },
+      {
+        "en": "walked away as fast as I could",
+        "id": "langsung berjalan pergi secepat mungkin"
+      }
+    ],
+    "followUps": [
+      "Did anyone with you notice it happen, or were you alone?",
+      "How long did it take before you could laugh about it?",
+      "What's your go-to move when you realize you just made an awkward mistake?"
+    ],
+    "sampleOpenerEn": "This happened at a busy coffee shop last month and I still cringe thinking about it. Someone smiled and waved right in my direction, so I enthusiastically waved back, only to see their friend walk past my shoulder. I immediately pretended I was fixing my hair and walked away as fast as I could.",
+    "sampleOpenerId": "Ini kejadian di kafe yang ramai bulan lalu dan aku masih ngerasa malu tiap ingat. Ada orang senyum dan melambai persis ke arahku, jadi aku balas melambai dengan semangat, eh ternyata temannya lewat di belakang bahuku. Aku langsung pura-pura benerin rambut dan jalan pergi secepat mungkin."
+  },
+  {
+    "id": "prompt-24",
+    "title": "Running Late Chaos",
+    "category": "Social & Stories",
+    "level": "Expressive",
+    "promptEn": "Tell me about a time you totally misread the schedule, overslept, or ran super late for something important.",
+    "promptId": "Ceritain pengalaman waktu kamu salah baca jadwal, ketiduran, atau telat parah untuk acara yang penting.",
+    "suggestedChunks": [
+      {
+        "en": "my heart dropped",
+        "id": "jantungku serasa jatuh"
+      },
+      {
+        "en": "slept right through my alarm",
+        "id": "tidur pulas dan tidak mendengar alarm"
+      },
+      {
+        "en": "threw on whatever was closest",
+        "id": "asal pakai baju yang paling dekat"
+      },
+      {
+        "en": "turned out to be a false alarm",
+        "id": "ternyata cuma salah paham atau tidak separah itu"
+      },
+      {
+        "en": "ran out the door",
+        "id": "berlari keluar rumah"
+      }
+    ],
+    "followUps": [
+      "Were you normally on time before that, or are you famous for being late?",
+      "What happened once you finally arrived?",
+      "Did that experience change how you set alarms or check schedules?"
+    ],
+    "sampleOpenerEn": "One morning I woke up, looked at the clock, and my heart dropped because I thought I had slept right through my alarm for a 9 a.m. meeting. I threw on whatever was closest and ran out the door without even brushing my hair properly. When I got there, half-breathless, I realized the meeting was actually the next day.",
+    "sampleOpenerId": "Suatu pagi aku bangun, lihat jam, dan jantungku serasa copot karena aku kira aku ketiduran dan kelewatan rapat jam 9 pagi. Aku asal pakai baju yang paling dekat dan langsung lari keluar rumah bahkan tanpa sempat sisiran rapi. Pas sampai sana dengan napas ngos-ngosan, aku baru sadar rapatnya ternyata besok."
+  },
+  {
+    "id": "prompt-25",
+    "title": "The Best Spontaneous Hangout",
+    "category": "Social & Stories",
+    "level": "Everyday",
+    "promptEn": "Tell me about a last-minute, totally unplanned hangout with friends that turned out way better than any big plan.",
+    "promptId": "Ceritain tentang momen nongkrong dadakan sama teman-teman yang sama sekali nggak direncanakan tapi malah jauh lebih seru dari rencana besar.",
+    "suggestedChunks": [
+      {
+        "en": "out of nowhere",
+        "id": "tiba-tiba tanpa diduga"
+      },
+      {
+        "en": "almost didn't go",
+        "id": "hampir saja tidak jadi pergi"
+      },
+      {
+        "en": "zero expectations",
+        "id": "tanpa ekspektasi sama sekali"
+      },
+      {
+        "en": "ended up staying until",
+        "id": "akhirnya betah mengobrol sampai"
+      },
+      {
+        "en": "good vibes all around",
+        "id": "suasananya benar-benar seru dan positif"
+      }
+    ],
+    "followUps": [
+      "Why do you think spontaneous plans often feel better than planned ones?",
+      "What did you guys actually end up doing or talking about?",
+      "Are you usually the friend who suggests spontaneous hangouts, or the one who gets dragged along?"
+    ],
+    "sampleOpenerEn": "Some of my favorite nights started when a friend texted out of nowhere asking if I wanted to grab street food in twenty minutes. I was already in my pajamas and almost didn't go, but I dragged myself out with zero expectations. We ended up sitting on plastic chairs laughing until midnight.",
+    "sampleOpenerId": "Beberapa malam favoritku justru dimulai pas seorang teman tiba-tiba nge-chat ngajak cari makan kaki lima dalam dua puluh menit. Waktu itu aku sudah pakai piyama dan hampir nggak ikut, tapi aku memaksakan diri keluar tanpa ekspektasi apa-apa. Ujung-ujungnya kami malah duduk di kursi plastik sambil ketawa-ketawa sampai tengah malam."
+  },
+  {
+    "id": "prompt-26",
+    "title": "The Wrong-Chat Text Panic",
+    "category": "Social & Stories",
+    "level": "Expressive",
+    "promptEn": "Have you ever sent a text, voice note, or meme to the completely wrong person or group chat? What happened next?",
+    "promptId": "Kamu pernah nggak salah kirim chat, pesan suara, atau meme ke orang atau grup yang salah total? Habis itu gimana kejadiannya?",
+    "suggestedChunks": [
+      {
+        "en": "hit send before checking",
+        "id": "langsung kirim sebelum mengecek"
+      },
+      {
+        "en": "pure panic mode",
+        "id": "langsung panik total"
+      },
+      {
+        "en": "tried to delete it in time",
+        "id": "berusaha menghapusnya sebelum terbaca"
+      },
+      {
+        "en": "double-check the chat name",
+        "id": "mengecek ulang nama ruang obrolannya"
+      },
+      {
+        "en": "laughed it off afterward",
+        "id": "akhirnya menertawakannya setelah itu"
+      }
+    ],
+    "followUps": [
+      "Was it embarrassing, harmless, or really awkward?",
+      "How did the other person react when they saw it?",
+      "Did that teach you to be super careful before hitting send?"
+    ],
+    "sampleOpenerEn": "Luckily it wasn't anything mean, just super embarrassing. I meant to send a dramatic selfie complaining about Monday to my best friend, and I hit send before checking—straight into my work team group chat. I went into pure panic mode trying to delete it, though two people had already seen it.",
+    "sampleOpenerId": "Untungnya bukan pesan yang jahat, cuma malu banget aja. Aku niatnya mau kirim foto selfie lebay sambil ngeluh soal hari Senin ke sahabatku, tapi aku pencet kirim sebelum ngecek—langsung masuk ke grup kerja. Aku langsung panik total berusaha hapus pesannya, walaupun dua orang sudah terlanjur lihat."
+  },
+  {
+    "id": "prompt-27",
+    "title": "A Stranger Who Made Your Day",
+    "category": "Social & Stories",
+    "level": "Casual",
+    "promptEn": "Tell me about a small, kind interaction with a stranger—like a driver, cashier, or neighbor—that unexpectedly lifted your mood.",
+    "promptId": "Ceritain interaksi kecil yang ramah sama orang asing—kayak sopir, kasir, atau tetangga—yang tanpa diduga langsung bikin mood kamu naik.",
+    "suggestedChunks": [
+      {
+        "en": "having a pretty rough morning",
+        "id": "lagi mengalami pagi yang agak berat"
+      },
+      {
+        "en": "caught me off guard",
+        "id": "membuatku kaget tapi senang"
+      },
+      {
+        "en": "a small gesture",
+        "id": "tindakan kecil yang penuh perhatian"
+      },
+      {
+        "en": "completely turned my day around",
+        "id": "benar-benar mengubah hariku jadi baik"
+      },
+      {
+        "en": "restored my faith in people",
+        "id": "mengembalikan kepercayaanku pada kebaikan orang"
+      }
+    ],
+    "followUps": [
+      "Why do you think such a small moment stuck in your memory?",
+      "Have you ever tried to pass that kind of kindness on to someone else?",
+      "Do you usually chat with strangers, or do you keep headphones on?"
+    ],
+    "sampleOpenerEn": "I was having a pretty rough morning last week and standing in line half-asleep for coffee. The barista noticed I looked exhausted, drew a tiny smiley face on my cup, and gave me an extra pastry that was about to close out. That tiny gesture caught me off guard and completely turned my day around.",
+    "sampleOpenerId": "Minggu lalu pagiku lagi berat banget dan aku antre beli kopi sambil setengah ngantuk. Baristanya sadar aku kelihatan capek banget, jadi dia gambar senyum kecil di gelasku dan kasih satu roti tambahan. Sikap kecil itu bikin aku terharu dan benar-benar mengubah hariku jadi jauh lebih baik."
+  },
+  {
+    "id": "prompt-28",
+    "title": "Autocorrect or Misheard Fail",
+    "category": "Social & Stories",
+    "level": "Expressive",
+    "promptEn": "Tell me about a time an autocorrect typo, a misheard lyric, or a misunderstood phrase led to a really funny moment.",
+    "promptId": "Ceritain kejadian waktu typo autocorrect, salah dengar lirik lagu, atau salah paham kata berujung jadi momen yang lucu banget.",
+    "suggestedChunks": [
+      {
+        "en": "didn't realize until later",
+        "id": "baru sadar setelah beberapa saat"
+      },
+      {
+        "en": "for way too many years",
+        "id": "selama bertahun-tahun terlalu lama"
+      },
+      {
+        "en": "autocorrect did me dirty",
+        "id": "autocorrect mengerjaiku habis-habisan"
+      },
+      {
+        "en": "burst out laughing",
+        "id": "langsung tertawa terbahak-bahak"
+      },
+      {
+        "en": "make total sense in my head",
+        "id": "terasa masuk akal banget di kepalaku"
+      }
+    ],
+    "followUps": [
+      "Who was the one who finally corrected you?",
+      "Do you turn autocorrect off now, or do you still trust it?",
+      "Is there an English word or song lyric you used to mix up as a kid?"
+    ],
+    "sampleOpenerEn": "For way too many years, I sang the wrong lyrics to a super famous English pop song because they actually made total sense in my head. One day I sang it out loud in the car with my friends, and everyone just went quiet for two seconds before bursting out laughing. I didn't realize how ridiculous my version sounded until they pulled up the real lyrics.",
+    "sampleOpenerId": "Selama bertahun-tahun, aku selalu nyanyiin lirik yang salah buat satu lagu pop bahasa Inggris yang terkenal banget karena di kepalaku terdengar masuk akal aja. Suatu hari aku nyanyi keras-keras di mobil bareng teman-teman, dan semuanya langsung diam dua detik sebelum ketawa ngakak bareng. Aku baru sadar betapa anehnya versiku pas mereka nunjukin lirik aslinya."
+  },
+  {
+    "id": "prompt-29",
+    "title": "One Tiny Habit That Actually Worked",
+    "category": "Work & Growth",
+    "level": "Casual",
+    "promptEn": "What's one super small daily habit you picked up that unexpectedly made your days feel smoother or less stressful?",
+    "promptId": "Apa satu kebiasaan kecil sehari-hari yang kamu mulai dan ternyata bikin harimu terasa lebih lancar atau nggak terlalu stres?",
+    "suggestedChunks": [
+      {
+        "en": "sounds super basic",
+        "id": "terdengar sangat sederhana"
+      },
+      {
+        "en": "takes less than five minutes",
+        "id": "butuh waktu kurang dari lima menit"
+      },
+      {
+        "en": "makes a huge difference",
+        "id": "membuat perbedaan yang sangat besar"
+      },
+      {
+        "en": "prep things the night before",
+        "id": "menyiapkan barang dari malam sebelumnya"
+      },
+      {
+        "en": "easy enough to stick with",
+        "id": "cukup mudah untuk dipertahankan"
+      }
+    ],
+    "followUps": [
+      "How long did it take before it felt automatic?",
+      "What bigger habit have you tried to build that didn't stick?",
+      "Would you recommend this tiny habit to a busy friend?"
+    ],
+    "sampleOpenerEn": "This sounds super basic, but laying out my clothes and packing my bag the night before changed my mornings completely. It takes less than five minutes before bed, yet it saves me from running around half-awake looking for my keys. Because it's so tiny, it was actually easy enough to stick with.",
+    "sampleOpenerId": "Ini kedengarannya sepele banget, tapi nyiapin baju dan isi tas dari malam sebelumnya benar-benar ngubah pagiku. Cuma butuh kurang dari lima menit sebelum tidur, tapi menyelamatkanku dari panik nyari kunci sambil setengah ngantuk. Karena kecil banget, kebiasaan ini ternyata gampang buat dipertahankan."
+  },
+  {
+    "id": "prompt-30",
+    "title": "Old-School Things You Refuse to Quit",
+    "category": "Hot Takes",
+    "level": "Casual",
+    "promptEn": "Even though everything is digital now, what is one old-school habit—like paper notebooks or physical books—you refuse to give up?",
+    "promptId": "Meskipun sekarang semuanya serba digital, apa satu kebiasaan lama—kayak buku catatan kertas atau buku fisik—yang nggak mau kamu tinggalkan?",
+    "suggestedChunks": [
+      {
+        "en": "nothing beats the feel of",
+        "id": "tidak ada yang mengalahkan sensasi"
+      },
+      {
+        "en": "helps my brain remember",
+        "id": "membantu otakku mengingat"
+      },
+      {
+        "en": "stuck in my old ways",
+        "id": "masih bertahan dengan caraku yang lama"
+      },
+      {
+        "en": "take a break from screens",
+        "id": "istirahat sejenak dari layar"
+      },
+      {
+        "en": "more satisfying than tapping",
+        "id": "lebih memuaskan daripada mengetuk layar"
+      }
+    ],
+    "followUps": [
+      "What made you stick with the old-school version instead of switching?",
+      "Is there anything digital that you actually love and wouldn't go back from?",
+      "Do your friends tease you for keeping this habit?"
+    ],
+    "sampleOpenerEn": "I know everyone uses notes apps now, but I refuse to give up my messy paper to-do list. Crossing a task off with an actual pen is way more satisfying than tapping a little checkbox on my phone. Plus, writing things down by hand really helps my brain remember them and gives me a break from screens.",
+    "sampleOpenerId": "Aku tahu semua orang sekarang pakai aplikasi catatan di HP, tapi aku ogah ninggalin daftar tugas di kertas yang berantakan. Mencoret tugas pakai pulpen beneran rasanya jauh lebih puas daripada cuma nge-tap kotak centang di layar. Selain itu, nulis tangan beneran bantu otakku ingat dan kasih jeda dari layar HP."
+  },
+  {
+    "id": "prompt-31",
+    "title": "Best Career Advice",
+    "category": "Work & Growth",
+    "level": "Everyday",
+    "promptEn": "What's a piece of work or career advice you got that actually turned out to be true?",
+    "promptId": "Apa saran soal kerjaan atau karier yang pernah kamu terima dan ternyata memang benar?",
+    "suggestedChunks": [
+      {
+        "en": "stick with me",
+        "id": "nempel di ingatan saya"
+      },
+      {
+        "en": "at the time, I didn't buy it",
+        "id": "waktu itu saya nggak langsung percaya"
+      },
+      {
+        "en": "pay off in the long run",
+        "id": "terbayar dalam jangka panjang"
+      },
+      {
+        "en": "learn the hard way",
+        "id": "belajar dari pengalaman pahit"
+      },
+      {
+        "en": "make a huge difference",
+        "id": "bikin perbedaan besar"
+      }
+    ],
+    "followUps": [
+      "Who gave you that advice, and what were you going through back then?",
+      "Was there a moment when you finally realized they were right?",
+      "What advice would you give to someone just starting out in your field?"
+    ],
+    "sampleOpenerEn": "Funny enough, the best advice I ever got didn't sound impressive at all when I first heard it. An old manager told me to write down what I actually finished each week instead of just feeling busy. At the time, I thought it sounded tedious, but it completely changed how I see my progress.",
+    "sampleOpenerId": "Lucunya, saran terbaik yang pernah saya dapat kedengarannya biasa saja waktu pertama kali dengar. Mantan manajer saya nyuruh nyatat apa yang benar-benar kelar tiap minggu daripada cuma merasa sibuk. Waktu itu saya pikir ribet banget, tapi ternyata itu mengubah total cara saya melihat progres kerja."
+  },
+  {
+    "id": "prompt-32",
+    "title": "Ideal Workday Rhythm",
+    "category": "Work & Growth",
+    "level": "Everyday",
+    "promptEn": "If you could design your ideal workday from morning to evening, how would you structure it?",
+    "promptId": "Kalau kamu bisa mengatur jadwal hari kerja idealmu dari pagi sampai sore, kamu bakal atur seperti apa?",
+    "suggestedChunks": [
+      {
+        "en": "get into deep focus",
+        "id": "masuk ke fokus mendalam"
+      },
+      {
+        "en": "knock out the tough stuff first",
+        "id": "beresin hal yang berat dulu"
+      },
+      {
+        "en": "hit an afternoon slump",
+        "id": "kena lemas siang hari"
+      },
+      {
+        "en": "wrap things up",
+        "id": "menyelesaikan semuanya"
+      },
+      {
+        "en": "draw a clean line",
+        "id": "bikin batasan yang jelas"
+      }
+    ],
+    "followUps": [
+      "What time of day is your brain sharpest for creative or hard tasks?",
+      "How many meetings a day feels reasonable before your energy drops?",
+      "What's the first thing you do to mentally clock out?"
+    ],
+    "sampleOpenerEn": "Honestly, my dream workday starts slow with coffee and zero notifications for the first hour. I'd knock out my hardest thinking work before lunch while my brain is still fresh. Then I'd save all the quick calls and emails for the afternoon.",
+    "sampleOpenerId": "Jujur, hari kerja impian saya mulai pelan dengan kopi dan nol notifikasi selama satu jam pertama. Saya mau beresin kerjaan yang paling butuh mikir sebelum makan siang pas otak masih segar. Setelah itu baru saya simpan telepon cepat dan email buat sore hari."
+  },
+  {
+    "id": "prompt-33",
+    "title": "Skill Learned the Hard Way",
+    "category": "Work & Growth",
+    "level": "Casual",
+    "promptEn": "What's a work or life skill you only got good at after messing up a few times?",
+    "promptId": "Keterampilan kerja atau hidup apa yang baru kamu kuasai setelah beberapa kali gagal atau salah dulu?",
+    "suggestedChunks": [
+      {
+        "en": "bomb it the first time",
+        "id": "gagal total di percobaan pertama"
+      },
+      {
+        "en": "overthink every detail",
+        "id": "terlalu memikirkan tiap detail"
+      },
+      {
+        "en": "get the hang of it",
+        "id": "mulai paham seluk-beluknya"
+      },
+      {
+        "en": "cringe looking back",
+        "id": "malu sendiri kalau ingat-ingat"
+      }
+    ],
+    "followUps": [
+      "What did one of those early mistakes look like?",
+      "What finally clicked and made it easier?",
+      "How do you handle it now compared to back then?"
+    ],
+    "sampleOpenerEn": "Definitely saying no without writing a three-paragraph apology. Early in my career, I used to say yes to every extra favor and then drown in deadlines. After burning out twice, I finally learned to keep my boundaries short and polite.",
+    "sampleOpenerId": "Pastinya bilang tidak tanpa nulis permintaan maaf sepanjang tiga paragraf. Di awal karier, saya selalu iyain semua permintaan tambahan sampai keteteran sama tenggat waktu. Setelah dua kali kelelahan parah, akhirnya saya belajar pasang batasan secara singkat dan sopan."
+  },
+  {
+    "id": "prompt-34",
+    "title": "Working Solo vs. With a Team",
+    "category": "Work & Growth",
+    "level": "Casual",
+    "promptEn": "Do you do your best work alone with headphones on, or bouncing ideas off other people?",
+    "promptId": "Kamu lebih maksimal kalau kerja sendirian pakai headphone, atau saat lempar-lemparan ide bareng tim?",
+    "suggestedChunks": [
+      {
+        "en": "bounce ideas off someone",
+        "id": "tukar pikiran sama seseorang"
+      },
+      {
+        "en": "get in the zone",
+        "id": "masuk ke mode fokus penuh"
+      },
+      {
+        "en": "depends on the stage",
+        "id": "tergantung tahapannya"
+      },
+      {
+        "en": "lose momentum",
+        "id": "kehilangan ritme atau semangat"
+      },
+      {
+        "en": "sweet spot",
+        "id": "titik pas yang paling enak"
+      }
+    ],
+    "followUps": [
+      "What kind of task makes you crave teamwork the most?",
+      "What's your biggest pet peeve when collaborating with others?",
+      "Do you work better in a quiet room or a buzzing café?"
+    ],
+    "sampleOpenerEn": "For me, it really depends on what stage a project is in. At the start, I love bouncing messy ideas around with a small group because someone always sparks a better angle. Once the plan is clear, though, give me headphones and leave me alone to build it.",
+    "sampleOpenerId": "Buat saya, itu tergantung proyeknya lagi di tahap mana. Di awal, saya suka lempar ide mentah bareng tim kecil karena selalu ada yang memancing sudut pandang lebih bagus. Tapi begitu rencananya jelas, kasih saya headphone dan biarkan saya kerjakan sendiri."
+  },
+  {
+    "id": "prompt-35",
+    "title": "Your Next Big Milestone",
+    "category": "Work & Growth",
+    "level": "Expressive",
+    "promptEn": "What's a goal you're quietly working toward right now that would make you proud a year from today?",
+    "promptId": "Target apa yang diam-diam lagi kamu kejar sekarang yang bakal bikin kamu bangga setahun dari hari ini?",
+    "suggestedChunks": [
+      {
+        "en": "chip away at something",
+        "id": "nyicil pelan-pelan sesuatu"
+      },
+      {
+        "en": "out of my comfort zone",
+        "id": "di luar zona nyaman saya"
+      },
+      {
+        "en": "stay consistent",
+        "id": "tetap konsisten"
+      },
+      {
+        "en": "keep it low-key",
+        "id": "nggak usah diumbar dulu"
+      },
+      {
+        "en": "feel like a huge win",
+        "id": "terasa seperti kemenangan besar"
+      }
+    ],
+    "followUps": [
+      "What made you decide to focus on this goal now?",
+      "What's the hardest part about staying consistent with it?",
+      "How will you celebrate if you pull it off?"
+    ],
+    "sampleOpenerEn": "Right now I'm quietly trying to build a steady creative habit outside of my day job. Nothing dramatic—just thirty minutes a day so I actually finish things instead of hoarding half-written drafts. If I stick with it for a year, that alone will feel like a huge win.",
+    "sampleOpenerId": "Sekarang saya diam-diam lagi coba bangun kebiasaan berkarya yang stabil di luar kerjaan utama. Nggak muluk-muluk—cuma tiga puluh menit sehari biar benar-benar nyelesain sesuatu daripada numpuk draf setengah jadi. Kalau bisa tahan setahun, itu saja sudah terasa seperti kemenangan besar."
+  },
+  {
+    "id": "prompt-36",
+    "title": "The Most Underrated Job Skill",
+    "category": "Work & Growth",
+    "level": "Expressive",
+    "promptEn": "What's one workplace skill people rarely brag about on a resume, even though it makes everyone's life easier?",
+    "promptId": "Skill kerja apa yang jarang dipamerin di CV, padahal sebenarnya bikin hidup semua orang di kantor jauh lebih gampang?",
+    "suggestedChunks": [
+      {
+        "en": "read the room",
+        "id": "peka sama situasi sekitar"
+      },
+      {
+        "en": "fly under the radar",
+        "id": "luput dari perhatian"
+      },
+      {
+        "en": "save everyone's time",
+        "id": "menghemat waktu semua orang"
+      },
+      {
+        "en": "keep a cool head",
+        "id": "tetap tenang kepala dingin"
+      }
+    ],
+    "followUps": [
+      "Can you think of a colleague who was amazing at this?",
+      "Why do you think people overlook it during hiring?",
+      "How can someone actually practice or get better at it?"
+    ],
+    "sampleOpenerEn": "Honestly, knowing how to summarize a messy discussion in three clear bullet points is a superpower. People love talking about big strategy, but the person who calmly clarifies who's doing what saves the whole team hours. It rarely shows up on a resume, yet everyone wants to work with them.",
+    "sampleOpenerId": "Jujur, bisa merangkum diskusi yang ruwet jadi tiga poin jelas itu kayak kekuatan super. Orang suka bahas strategi besar, tapi orang yang dengan tenang memperjelas siapa mengerjakan apa itu menyelamatkan banyak waktu tim. Jarang muncul di CV, tapi semua orang pasti mau kerja bareng dia."
+  },
+  {
+    "id": "prompt-37",
+    "title": "A Trip That Surprised You",
+    "category": "Travel",
+    "level": "Everyday",
+    "promptEn": "Tell me about a place you visited that turned out way better—or way different—than you expected.",
+    "promptId": "Ceritain dong tempat yang pernah kamu kunjungi yang ternyata jauh lebih seru—atau beda banget—dari ekspektasi awalmu.",
+    "suggestedChunks": [
+      {
+        "en": "low expectations going in",
+        "id": "ekspektasi rendah dari awal"
+      },
+      {
+        "en": "blow me away",
+        "id": "bikin saya terpukau"
+      },
+      {
+        "en": "off the beaten path",
+        "id": "jauh dari keramaian turis"
+      },
+      {
+        "en": "soak up the atmosphere",
+        "id": "menikmati suasananya"
+      },
+      {
+        "en": "end up extending",
+        "id": "akhirnya malah memperpanjang"
+      }
+    ],
+    "followUps": [
+      "What made you go there in the first place?",
+      "What's one specific moment from that trip you still picture clearly?",
+      "Would you go back, or leave it as a great one-time memory?"
+    ],
+    "sampleOpenerEn": "A few years ago I tagged along on a weekend trip to a quiet coastal town I'd barely heard of. I went in expecting to get bored after two hours and just read on a bench. Instead, the local night market and laid-back vibe completely won me over.",
+    "sampleOpenerId": "Beberapa tahun lalu saya ikut-ikutan liburan akhir pekan ke kota pantai kecil yang hampir nggak pernah saya dengar. Saya berangkat dengan pikiran bakal bosan setelah dua jam dan cuma baca buku. Eh ternyata pasar malam lokal dan suasananya yang santai bikin saya jatuh hati banget."
+  },
+  {
+    "id": "prompt-38",
+    "title": "Planner vs. Wing-It Traveler",
+    "category": "Travel",
+    "level": "Casual",
+    "promptEn": "When you travel, are you a spreadsheet-by-the-hour planner or a 'let's just see what happens' person?",
+    "promptId": "Kalau lagi traveling, kamu tipe yang bikin jadwal rapi per jam atau yang penting jalan dulu lihat nanti?",
+    "suggestedChunks": [
+      {
+        "en": "wing it",
+        "id": "jalanin saja spontan"
+      },
+      {
+        "en": "loose itinerary",
+        "id": "rencana perjalanan yang santai"
+      },
+      {
+        "en": "anchor my day",
+        "id": "jadi patokan kegiatan hari itu"
+      },
+      {
+        "en": "fomo kicks in",
+        "id": "takut ketinggalan momen seru"
+      },
+      {
+        "en": "leave room for surprises",
+        "id": "sisakan ruang buat kejutan"
+      }
+    ],
+    "followUps": [
+      "Have you ever traveled with someone who has the exact opposite style?",
+      "What's one thing you always book ahead no matter what?",
+      "Did going spontaneous ever lead you to a hidden gem?"
+    ],
+    "sampleOpenerEn": "I like to call myself a half-planner—I hate feeling chained to a minute-by-minute schedule, yet I also panic if I waste half a day hunting for lunch. Usually I pick one anchor spot per day and leave the rest open. That way I don't miss the must-sees, but I still have room to wander.",
+    "sampleOpenerId": "Saya lebih suka bilang diri saya tipe setengah terencana—nggak suka terikat jadwal per menit, tapi panik juga kalau setengah hari habis cuma buat nyari makan siang. Biasanya saya pilih satu tempat utama per hari, sisanya bebas. Jadi yang wajib tetap kedapatan, tapi tetap bisa jalan santai."
+  },
+  {
+    "id": "prompt-39",
+    "title": "Your Dream Slow-Travel Spot",
+    "category": "Travel",
+    "level": "Casual",
+    "promptEn": "If you could spend a whole month living like a local in any city or town, where would you pick and why?",
+    "promptId": "Kalau kamu bisa tinggal sebulan penuh layaknya warga lokal di kota atau daerah mana pun, kamu pilih mana dan kenapa?",
+    "suggestedChunks": [
+      {
+        "en": "live like a local",
+        "id": "hidup seperti warga lokal"
+      },
+      {
+        "en": "get into a little routine",
+        "id": "punya rutinitas kecil"
+      },
+      {
+        "en": "walkable neighborhood",
+        "id": "lingkungan yang enak buat jalan kaki"
+      },
+      {
+        "en": "pace of life",
+        "id": "ritme kehidupan"
+      }
+    ],
+    "followUps": [
+      "What would your average Tuesday look like there?",
+      "What would you miss most about home during that month?",
+      "Would you rather go somewhere totally unfamiliar or somewhere you've loved before?"
+    ],
+    "sampleOpenerEn": "I'd pick a mid-sized mountain town where I could walk to a morning bakery and still see greenery everywhere. Tourist sprints are fun, sure, but I love the idea of having a regular coffee spot where the barista recognizes my order by week two. A slower pace of life sounds unbeatable right now.",
+    "sampleOpenerId": "Saya bakal pilih kota pegunungan ukuran sedang di mana saya bisa jalan kaki ke toko roti pagi hari dan tetap lihat pemandangan hijau di mana-mana. Jalan-jalan kilat memang seru, tapi saya suka bayangan punya kedai kopi langganan yang baristanya sudah hafal pesanan saya di minggu kedua. Ritme hidup yang lebih pelan rasanya nggak ada lawan sekarang."
+  },
+  {
+    "id": "prompt-40",
+    "title": "Best Street Food Memory",
+    "category": "Food & Fun",
+    "level": "Everyday",
+    "promptEn": "What's the best cheap meal or street food you've ever eaten while out exploring or traveling?",
+    "promptId": "Makanan kaki lima atau jajanan murah terenak apa yang pernah kamu makan pas lagi jalan-jalan atau traveling?",
+    "suggestedChunks": [
+      {
+        "en": "humble little stall",
+        "id": "warung atau gerobak sederhana"
+      },
+      {
+        "en": "follow the crowd",
+        "id": "ikutin antrean ramai"
+      },
+      {
+        "en": "hit the spot",
+        "id": "pas banget di lidah"
+      },
+      {
+        "en": "beat any fancy restaurant",
+        "id": "ngalahin restoran mahal mana pun"
+      },
+      {
+        "en": "still crave it",
+        "id": "masih ngidam sampai sekarang"
+      }
+    ],
+    "followUps": [
+      "How did you stumble across that spot?",
+      "Who were you with, and what was the vibe around you?",
+      "Have you ever tried to recreate or find something similar back home?"
+    ],
+    "sampleOpenerEn": "There's this tiny plastic-stool noodle stall I stumbled into late one rainy night, and I still think about it years later. It had maybe four items on the menu, zero English, and a line of locals waiting under umbrellas. One hot bowl of that broth beat every fancy dinner I've ever paid ten times more for.",
+    "sampleOpenerId": "Ada satu warung mie kecil pakai kursi plastik yang nggak sengaja saya temuin pas malam hujan deras, dan masih kepikiran sampai bertahun-tahun kemudian. Menunya paling cuma empat macam, nggak ada tulisan bahasa Inggris, tapi antrean warga lokalnya panjang di bawah payung. Semangkuk kuah hangat itu ngalahin semua makan malam mewah yang harganya sepuluh kali lipat."
+  },
+  {
+    "id": "prompt-41",
+    "title": "When Travel Plans Go Sideways",
+    "category": "Travel",
+    "level": "Expressive",
+    "promptEn": "Have you ever had a trip go totally off-script—a missed train, bad weather, or wrong turn—that turned into a great story?",
+    "promptId": "Pernah nggak perjalananmu melenceng total dari rencana—ketinggalan kereta, cuaca buruk, atau nyasar—tapi malah jadi cerita seru?",
+    "suggestedChunks": [
+      {
+        "en": "go completely sideways",
+        "id": "berantakan di luar rencana"
+      },
+      {
+        "en": "laugh about it now",
+        "id": "sekarang bisa diketawain"
+      },
+      {
+        "en": "make the best of it",
+        "id": "nikmati saja situasi yang ada"
+      },
+      {
+        "en": "silver lining",
+        "id": "hikmah atau sisi baiknya"
+      },
+      {
+        "en": "panic for a hot second",
+        "id": "sempat panik sesaat"
+      }
+    ],
+    "followUps": [
+      "What was going through your head the moment things went wrong?",
+      "Who helped save the day, or how did you improvise?",
+      "Did it change how you prepare for trips afterward?"
+    ],
+    "sampleOpenerEn": "Oh, definitely—once I misread a departure board and watched my last bus pull away while I stood there holding two giant bags. I panicked for a solid minute because my phone battery was at four percent. Luckily, I ended up sharing a cab with two strangers who turned out to be hilarious, and we grabbed late-night snacks together.",
+    "sampleOpenerId": "Oh, pernah banget—sekali waktu saya salah baca papan jadwal dan cuma bisa melongo lihat bus terakhir jalan pas saya lagi pegang dua tas gede. Saya sempat panik beneran karena baterai HP tinggal empat persen. Untungnya, saya malah patungan taksi sama dua orang asing yang ternyata kocak banget, terus kami lanjut jajan tengah malam bareng."
+  },
+  {
+    "id": "prompt-42",
+    "title": "Window Seat or Aisle Seat?",
+    "category": "Travel",
+    "level": "Everyday",
+    "promptEn": "Window seat or aisle seat on a long trip—and what's your non-negotiable travel habit?",
+    "promptId": "Pilih kursi dekat jendela atau lorong kalau perjalanan jauh—dan kebiasaan traveling apa yang wajib banget buatmu?",
+    "suggestedChunks": [
+      {
+        "en": "swear by",
+        "id": "percaya banget sama cara ini"
+      },
+      {
+        "en": "stretch my legs",
+        "id": "meluruskan kaki"
+      },
+      {
+        "en": "zone out",
+        "id": "melamun atau santai lepas pikiran"
+      },
+      {
+        "en": "non-negotiable",
+        "id": "nggak bisa ditawar lagi"
+      }
+    ],
+    "followUps": [
+      "Does your seat choice change depending on how long the ride is?",
+      "What's always in your carry-on or daypack?",
+      "Are you someone who chats with seatmates or keeps headphones on?"
+    ],
+    "sampleOpenerEn": "I'm team window seat all the way, mostly because I love leaning against the wall and pretending the outside world is a movie screen. Even on overnight trips, I'd rather climb over someone once than get bumped by carts all night. And my one non-negotiable is always packing snacks and downloaded podcasts before leaving home.",
+    "sampleOpenerId": "Saya tim kursi jendela garis keras, soalnya paling enak nyender ke dinding sambil nganggep pemandangan luar kayak layar film. Bahkan pas perjalanan malam, saya lebih milih permisi lewat sekali daripada kesenggol troli semalaman. Dan satu hal yang wajib buat saya selalu bawa camilan sama podcast yang sudah di-download sebelum berangkat."
+  },
+  {
+    "id": "prompt-43",
+    "title": "How You Met a Close Friend",
+    "category": "Social & Stories",
+    "level": "Everyday",
+    "promptEn": "How did you meet one of your closest friends, and did you know right away you'd click?",
+    "promptId": "Gimana ceritanya kamu ketemu salah satu sahabat terdekatmu, dan apakah langsung kerasa nyambung dari awal?",
+    "suggestedChunks": [
+      {
+        "en": "hit it off right away",
+        "id": "langsung klop dari awal"
+      },
+      {
+        "en": "total coincidence",
+        "id": "kebetulan banget"
+      },
+      {
+        "en": "grow on me",
+        "id": "lama-lama makin cocok"
+      },
+      {
+        "en": "bond over",
+        "id": "akrab karena kesamaan"
+      },
+      {
+        "en": "fast-forward a few years",
+        "id": "singkat cerita beberapa tahun kemudian"
+      }
+    ],
+    "followUps": [
+      "What was your very first impression of them?",
+      "What shared interest or funny moment cemented the friendship?",
+      "How do you two stay close even when life gets busy?"
+    ],
+    "sampleOpenerEn": "It's actually funny because my closest friend and I barely talked for the first six months we knew each other. We used to sit near each other at a class, and I honestly thought they were super intimidating. Then one day we bonded over complaining about a terrible group project, and we've been inseparable since.",
+    "sampleOpenerId": "Lucu sih soalnya saya sama sahabat terdekat saya tuh hampir nggak pernah ngobrol selama enam bulan pertama kenalan. Kami dulu duduk berdekatan di kelas, dan jujur saya kira dia orangnya galak atau kaku. Eh suatu hari kami malah nyambung gara-gara sama-sama ngeluh soal tugas kelompok yang kacau, dan dari situ lengket terus."
+  },
+  {
+    "id": "prompt-44",
+    "title": "Small Talk Rescue Move",
+    "category": "Social & Stories",
+    "level": "Casual",
+    "promptEn": "When a conversation at a party or work mixer hits an awkward silence, what do you usually say to keep it going?",
+    "promptId": "Kalau obrolan di acara kumpul atau kantor tiba-tiba hening canggung, biasanya kamu lempar topik apa biar lanjut lagi?",
+    "suggestedChunks": [
+      {
+        "en": "break the ice",
+        "id": "mencairkan suasana"
+      },
+      {
+        "en": "awkward lull",
+        "id": "jeda hening yang canggung"
+      },
+      {
+        "en": "go-to question",
+        "id": "pertanyaan andalan"
+      },
+      {
+        "en": "get people talking",
+        "id": "bikin orang semangat cerita"
+      }
+    ],
+    "followUps": [
+      "What kind of small talk question do you secretly hate getting?",
+      "Do you find it easy to talk to strangers, or does it take effort?",
+      "What's the best unexpected conversation you've ever had with someone new?"
+    ],
+    "sampleOpenerEn": "Whenever a chat stalls out, I skip 'so what do you do?' and ask what they've been obsessed with lately—a show, a snack, a hobby, anything. People's faces immediately light up because they get to talk about something fun instead of reciting their job title. Plus, it usually gives me three easy follow-up questions.",
+    "sampleOpenerId": "Tiap obrolan mulai macet, saya lewatin pertanyaan 'kerja di mana?' dan langsung nanya akhir-akhir ini lagi keranjingan apa—entah tontonan, jajanan, hobi, bebas. Muka orang langsung sumringah karena mereka bisa cerita hal seru daripada cuma nyebut jabatan kerja. Ditambah lagi, itu biasanya langsung ngasih saya tiga pertanyaan lanjutan."
+  },
+  {
+    "id": "prompt-45",
+    "title": "Being the New Person in the Room",
+    "category": "Social & Stories",
+    "level": "Casual",
+    "promptEn": "How do you usually handle walking into a room or event where you don't know a single soul?",
+    "promptId": "Biasanya kamu ngapain kalau masuk ke acara atau ruangan di mana kamu nggak kenal satu orang pun?",
+    "suggestedChunks": [
+      {
+        "en": "don't know a soul",
+        "id": "nggak kenal siapa-siapa sama sekali"
+      },
+      {
+        "en": "scope out the room",
+        "id": "mengamati situasi sekitar"
+      },
+      {
+        "en": "hover near the snacks",
+        "id": "standby di dekat meja makanan"
+      },
+      {
+        "en": "look for someone else flying solo",
+        "id": "cari orang lain yang juga sendirian"
+      },
+      {
+        "en": "warm up after ten minutes",
+        "id": "mulai cair setelah sepuluh menit"
+      }
+    ],
+    "followUps": [
+      "Do you prefer arriving early, right on time, or fashionably late?",
+      "What makes you feel instantly welcome when you're the newcomer?",
+      "Have you ever made a real friend just from showing up solo?"
+    ],
+    "sampleOpenerEn": "I'm not gonna lie, the first five minutes always feel a little awkward for me. My signature move is heading straight for the drink table so my hands have something to do while I scan the room. Then I usually look for somebody else standing alone, because I know they're probably relieved to have someone say hi.",
+    "sampleOpenerId": "Nggak bohong ya, lima menit pertama pasti selalu terasa agak canggung buat saya. Jurus andalan saya itu langsung jalan ke meja minuman biar tangan ada pegangan sambil lihat-lihat sekitar. Setelah itu saya biasanya nyari orang lain yang juga berdiri sendirian, soalnya saya tahu mereka pasti lega kalau ada yang nyapa duluan."
+  },
+  {
+    "id": "prompt-46",
+    "title": "A Compliment You Never Forgot",
+    "category": "Social & Stories",
+    "level": "Everyday",
+    "promptEn": "What's a random compliment someone gave you once that still makes you smile when you think about it?",
+    "promptId": "Pujian random apa yang pernah dikasih orang ke kamu dan masih bikin senyum-senyum sendiri kalau diingat?",
+    "suggestedChunks": [
+      {
+        "en": "stick in my head",
+        "id": "nyangkut terus di kepala"
+      },
+      {
+        "en": "catch me off guard",
+        "id": "bikin kaget nggak nyangka"
+      },
+      {
+        "en": "mean the world to me",
+        "id": "berarti banget buat saya"
+      },
+      {
+        "en": "out of nowhere",
+        "id": "datang tiba-tiba tanpa diduga"
+      }
+    ],
+    "followUps": [
+      "Why do you think that specific comment hit so differently?",
+      "Are you good at taking compliments, or do you brush them off?",
+      "Do you try to pass that kind of energy on to other people?"
+    ],
+    "sampleOpenerEn": "Once, a coworker told me out of nowhere that meetings always feel calmer when I'm in the room. It wasn't about my work output or anything flashy, which is probably why it caught me off guard. I still think about it on chaotic days when I feel like I'm barely holding it together.",
+    "sampleOpenerId": "Suatu kali, rekan kerja saya tiba-tiba bilang kalau rapat rasanya selalu lebih tenang kalau ada saya di ruangan. Itu bukan soal hasil kerja atau hal yang mentereng, mungkin makanya bikin saya kaget. Saya masih sering ingat ucapan itu di hari-hari sibuk pas rasanya diri sendiri lagi keteteran."
+  },
+  {
+    "id": "prompt-47",
+    "title": "The Friend Who Always Shows Up",
+    "category": "Social & Stories",
+    "level": "Expressive",
+    "promptEn": "What makes someone a truly great friend to you—especially as life gets busier?",
+    "promptId": "Menurutmu apa yang bikin seseorang jadi teman yang benar-benar hebat—apalagi saat hidup masing-masing makin sibuk?",
+    "suggestedChunks": [
+      {
+        "en": "pick up right where we left off",
+        "id": "nyambung lagi seolah nggak lama pisah"
+      },
+      {
+        "en": "show up when it counts",
+        "id": "hadir di saat-saat penting"
+      },
+      {
+        "en": "low-maintenance friendship",
+        "id": "pertemanan yang santai tanpa tuntutan"
+      },
+      {
+        "en": "root for each other",
+        "id": "saling dukung satu sama lain"
+      },
+      {
+        "en": "give it to me straight",
+        "id": "ngomong jujur apa adanya"
+      }
+    ],
+    "followUps": [
+      "How have your friendships changed compared to five years ago?",
+      "Is there a small gesture from a friend that always means a lot to you?",
+      "What kind of friend do you try to be for the people you care about?"
+    ],
+    "sampleOpenerEn": "For me, the best kind of friendship is one where nobody keeps score. We might go three weeks without texting because work explodes, and then when we finally grab coffee, we pick up right where we left off. Knowing someone is genuinely rooting for you without jealousy is everything.",
+    "sampleOpenerId": "Buat saya, pertemanan terbaik itu yang nggak pakai hitung-hitungan. Kami bisa saja tiga minggu nggak chat karena kerjaan meledak, tapi begitu ketemu ngopi, langsung nyambung lagi kayak baru kemarin ketemu. Tahu ada orang yang tulus dukung kita tanpa rasa iri itu berharga banget."
+  },
+  {
+    "id": "prompt-48",
+    "title": "Speak Up vs. Let It Go",
+    "category": "Social & Stories",
+    "level": "Expressive",
+    "promptEn": "When someone you care about does something that bothers you, do you bring it up right away or let it slide?",
+    "promptId": "Kalau orang terdekat melakukan sesuatu yang bikin kamu kurang nyaman, kamu langsung bahas atau biarin saja?",
+    "suggestedChunks": [
+      {
+        "en": "pick my battles",
+        "id": "pilih-pilih mana yang perlu dipermasalahkan"
+      },
+      {
+        "en": "bottle it up",
+        "id": "dipendam sendiri"
+      },
+      {
+        "en": "clear the air",
+        "id": "meluruskan suasana biar lega"
+      },
+      {
+        "en": "sleep on it",
+        "id": "pikirin semalaman dulu sebelum reaksi"
+      },
+      {
+        "en": "make a mountain out of a molehill",
+        "id": "membesar-besarkan hal sepele"
+      }
+    ],
+    "followUps": [
+      "How do you tell the difference between a minor annoyance and something worth talking through?",
+      "Have you ever waited too long to say something?",
+      "What's your gentle way of starting an honest conversation?"
+    ],
+    "sampleOpenerEn": "I used to bottle everything up just to keep the peace, which honestly never worked because I'd just get quietly grumpy for days. Now I try to sleep on it for one night first to see if it still bugs me in the morning. If it does, I'd rather have a quick, calm chat to clear the air.",
+    "sampleOpenerId": "Dulu saya sering mendam semuanya cuma demi jaga suasana damai, yang jujur nggak pernah berhasil karena ujungnya saya malah kesel diam-diam berhari-hari. Sekarang saya coba bawa tidur semalam dulu buat lihat besok pagi masih ganggu atau nggak. Kalau masih, saya lebih milih ngobrol singkat dan tenang biar sama-sama lega."
+  },
+  {
+    "id": "prompt-49",
+    "title": "Hosting vs. Being a Guest",
+    "category": "Food & Fun",
+    "level": "Casual",
+    "promptEn": "For dinner or a casual hangout, would you rather host people at your place or show up as a guest?",
+    "promptId": "Untuk makan malam atau kumpul santai, kamu lebih suka jadi tuan rumah di tempatmu atau datang sebagai tamu?",
+    "suggestedChunks": [
+      {
+        "en": "play host",
+        "id": "jadi tuan rumah"
+      },
+      {
+        "en": "stress over the cleanup",
+        "id": "pusing mikirin beres-beresnya"
+      },
+      {
+        "en": "bring something to the table",
+        "id": "bawa sesuatu buat dibagi"
+      },
+      {
+        "en": "cozy vibe",
+        "id": "suasana yang hangat dan nyaman"
+      }
+    ],
+    "followUps": [
+      "If you're hosting, what's your go-to food or drink to serve?",
+      "What makes someone an awesome guest in your book?",
+      "Do you secretly enjoy cleaning up afterward, or dread it?"
+    ],
+    "sampleOpenerEn": "As much as I love a cozy night in, I'm definitely happier as a guest than a host. When I host, I spend half the night worrying if everyone's glass is full instead of actually enjoying the conversation. Give me a good dessert to bring over, and I'm the happiest guest in the room.",
+    "sampleOpenerId": "Sesuka-sukanya saya sama acara santai di rumah, saya jelas lebih senang jadi tamu daripada tuan rumah. Soalnya kalau jadi tuan rumah, setengah malam habis buat mikirin gelas orang masih penuh atau nggak daripada nikmatin obrolan. Kasih saja saya tugas bawa makanan penutup, saya bakal jadi tamu paling bahagia."
+  },
+  {
+    "id": "prompt-50",
+    "title": "Social Battery Recharge",
+    "category": "Daily Life",
+    "level": "Everyday",
+    "promptEn": "What do you do to recharge when your social battery hits zero after a busy weekend?",
+    "promptId": "Apa yang biasa kamu lakukan buat ngecas ulang pas baterai sosialmu habis total setelah akhir pekan yang padat?",
+    "suggestedChunks": [
+      {
+        "en": "social battery is drained",
+        "id": "energi sosial sudah habis"
+      },
+      {
+        "en": "do absolutely nothing",
+        "id": "nggak ngapa-ngapain sama sekali"
+      },
+      {
+        "en": "put my phone on silent",
+        "id": "heningkan HP"
+      },
+      {
+        "en": "comfort show",
+        "id": "tontonan favorit yang bikin tenang"
+      },
+      {
+        "en": "feel human again",
+        "id": "berasa segar lagi"
+      }
+    ],
+    "followUps": [
+      "How long does it usually take for you to feel ready to see people again?",
+      "Can you recharge around a close friend or partner, or do you need total quiet?",
+      "What's your sign that you've overbooked your week?"
+    ],
+    "sampleOpenerEn": "Once my social battery hits zero, I need a strict no-plans evening where nobody expects a reply from me. I'll put my phone on silent, order something comforting, and rewatch an old show I've already seen five times. Usually one quiet night like that is all it takes for me to feel human again.",
+    "sampleOpenerId": "Begitu baterai sosial saya nol, saya butuh satu malam bebas rencana tanpa ada yang nungguin balasan chat saya. Saya bakal silent HP, pesan makanan favorit, terus nonton ulang serial lama yang sudah saya tamatin lima kali. Biasanya satu malam tenang kayak gitu cukup buat bikin saya segar lagi."
+  },
+  {
+    "id": "prompt-51",
+    "title": "A Tradition Worth Keeping",
+    "category": "Daily Life",
+    "level": "Casual",
+    "promptEn": "Do you have a small personal, family, or friend-group tradition that you hope never fades away?",
+    "promptId": "Kamu punya tradisi kecil—entah pribadi, keluarga, atau bareng teman—yang kamu harap nggak bakal pernah hilang?",
+    "suggestedChunks": [
+      {
+        "en": "look forward to it all year",
+        "id": "ditunggu-tunggu sepanjang tahun"
+      },
+      {
+        "en": "simple ritual",
+        "id": "ritual sederhana"
+      },
+      {
+        "en": "keep the streak alive",
+        "id": "menjaga kebiasaan ini tetap jalan"
+      },
+      {
+        "en": "anchor us",
+        "id": "jadi pengikat buat kami"
+      }
+    ],
+    "followUps": [
+      "How did that tradition start in the first place?",
+      "Has it changed or evolved as everyone got older?",
+      "Is there a new ritual you'd love to start this year?"
+    ],
+    "sampleOpenerEn": "My friends and I have this silly tradition of getting together every December just to eat cheap hotpot and rank our weirdest memories of the year. Nothing fancy—half the time we're in sweatpants in somebody's living room. Even as everyone's schedules get crazier, nobody skips that night.",
+    "sampleOpenerId": "Saya sama teman-teman punya tradisi konyol tiap bulan Desember buat kumpul makan shabu-shabu murah sambil ngurutin kejadian paling aneh selama setahun. Nggak ada yang mewah—seringnya kami cuma pakai celana santai di ruang tamu salah satu teman. Biar jadwal masing-masing makin padat, malam itu nggak pernah ada yang absen."
+  },
+  {
+    "id": "prompt-52",
+    "title": "An Unpopular Opinion You Stand By",
+    "category": "Hot Takes",
+    "level": "Casual",
+    "promptEn": "What's a totally harmless unpopular opinion you hold—about food, work, movies, or everyday life?",
+    "promptId": "Pendapat nggak populer tapi nggak merugikan siapa-siapa apa yang tetap kamu pegang—soal makanan, kerjaan, film, atau keseharian?",
+    "suggestedChunks": [
+      {
+        "en": "die on this hill",
+        "id": "tetap membela pendapat ini mati-matian"
+      },
+      {
+        "en": "hear me out",
+        "id": "dengerin dulu alasannya"
+      },
+      {
+        "en": "way overrated",
+        "id": "terlalu dilebih-lebihkan"
+      },
+      {
+        "en": "get weird looks",
+        "id": "sering dilihat aneh"
+      },
+      {
+        "en": "stand by it",
+        "id": "tetap yakin sama pendapat ini"
+      }
+    ],
+    "followUps": [
+      "Have you ever managed to convert anyone to your side?",
+      "What usually happens when you bring this up at dinner?",
+      "Do you have another hot take that's almost as controversial?"
+    ],
+    "sampleOpenerEn": "Okay, hear me out: voice notes longer than thirty seconds are honestly kind of rude. I get that it's easier for the sender, but now I have to stop my music, find headphones, and take mental notes just to reply to 'hey, what's up.' Text me three short sentences and I'll love you forever.",
+    "sampleOpenerId": "Oke, dengerin dulu ya: voice note yang lebih dari tiga puluh detik itu jujur agak nyebelin. Saya paham memang gampang buat yang ngirim, tapi saya jadi harus matiin musik, nyari earphone, dan nyatet di kepala cuma buat bales kabar singkat. Kirim teks tiga kalimat pendek saja dan saya bakal berterima kasih banget."
+  },
+  {
+    "id": "prompt-53",
+    "title": "Over-Optimizing Free Time",
+    "category": "Hot Takes",
+    "level": "Expressive",
+    "promptEn": "Do you think people today put too much pressure on making every hobby and weekend 'productive'?",
+    "promptId": "Menurutmu orang zaman sekarang terlalu maksain diri supaya tiap hobi dan akhir pekan harus selalu 'produktif' nggak sih?",
+    "suggestedChunks": [
+      {
+        "en": "turn a hobby into a side hustle",
+        "id": "mengubah hobi jadi kerjaan sampingan"
+      },
+      {
+        "en": "just for the joy of it",
+        "id": "cuma demi senangnya saja"
+      },
+      {
+        "en": "guilt-free rest",
+        "id": "istirahat tanpa rasa bersalah"
+      },
+      {
+        "en": "take the fun out of it",
+        "id": "menghilangkan rasa asyiknya"
+      },
+      {
+        "en": "be okay with being mediocre",
+        "id": "nyaman saja kalau hasilnya biasa saja"
+      }
+    ],
+    "followUps": [
+      "Have you ever caught yourself treating rest like a to-do list item?",
+      "What's something you enjoy doing even though you're not great at it?",
+      "Why do you think it's so hard to just relax guilt-free?"
+    ],
+    "sampleOpenerEn": "Yes, a hundred percent—it feels like nobody is allowed to just enjoy something casually anymore without monetizing it or tracking stats. If you bake bread, someone tells you to start a bakery; if you run slowly, you feel weird not posting your pace. Sometimes doing something badly just for fun is the healthiest thing you can do.",
+    "sampleOpenerId": "Iya, seratus persen setuju—rasanya sekarang nggak ada yang dibolehin nikmatin sesuatu dengan santai tanpa dijadiin duit atau diukur statistiknya. Kalau hobi bikin roti, langsung disuruh buka toko; kalau lari pelan, malah minder nggak posting catatan waktu. Kadang ngelakuin sesuatu secara asal-asalan cuma buat senang itu justru hal paling sehat."
+  },
+  {
+    "id": "prompt-54",
+    "title": "Should Replies Be Instant?",
+    "category": "Hot Takes",
+    "level": "Everyday",
+    "promptEn": "Is it okay to leave a friend's text unanswered for a day or two when you're busy, or does it bother you?",
+    "promptId": "Wajar nggak sih menunda balas chat teman sehari dua hari pas lagi sibuk, atau hal kayak gitu bikin kamu kepikiran?",
+    "suggestedChunks": [
+      {
+        "en": "always on call",
+        "id": "selalu siap sedia dihubungi"
+      },
+      {
+        "en": "mean well",
+        "id": "niatnya baik kok"
+      },
+      {
+        "en": "depends on the message",
+        "id": "tergantung isi pesannya"
+      },
+      {
+        "en": "slip through the cracks",
+        "id": "kelewatan tanpa sengaja"
+      }
+    ],
+    "followUps": [
+      "Are you usually a fast replier or a slow replier yourself?",
+      "Do read receipts help or create unnecessary stress?",
+      "When does a slow reply actually feel disrespectful to you?"
+    ],
+    "sampleOpenerEn": "Honestly, I think we weren't meant to be instantly reachable twenty-four hours a day. Unless it's urgent or we have plans tonight, taking a day or two to reply properly is totally fine by me. I'd much rather get a thoughtful message on Saturday than a rushed 'haha yeah' while someone is stressed.",
+    "sampleOpenerId": "Jujur, menurut saya manusia nggak didesain buat selalu bisa dihubungi instan dua puluh empat jam sehari. Kecuali urusan mendesak atau ada janji malam ini, telat balas sehari dua hari buat saya wajar banget. Saya jauh lebih senang dapat balasan yang niat di hari Sabtu daripada balasan buru-buru pas orangnya lagi stres."
+  },
+  {
+    "id": "prompt-55",
+    "title": "Living Abroad for a Year",
+    "category": "Travel",
+    "level": "Expressive",
+    "promptEn": "If you got an offer to live and work in another country for one year—with logistics covered—would you jump at it?",
+    "promptId": "Kalau dapat tawaran tinggal dan kerja di luar negeri selama setahun—dengan semua urusan beres—kamu bakal langsung sikat?",
+    "suggestedChunks": [
+      {
+        "en": "jump at the chance",
+        "id": "langsung ambil kesempatan itu"
+      },
+      {
+        "en": "once-in-a-lifetime",
+        "id": "kesempatan sekali seumur hidup"
+      },
+      {
+        "en": "homesickness hits",
+        "id": "rasa kangen rumah mulai datang"
+      },
+      {
+        "en": "grow as a person",
+        "id": "berkembang sebagai pribadi"
+      },
+      {
+        "en": "pack my bags tomorrow",
+        "id": "langsung kemas barang besok juga"
+      }
+    ],
+    "followUps": [
+      "What would excite you most—and scare you most—about that year?",
+      "Which country or region would be at the top of your list?",
+      "What's one comfort from home you'd definitely bring in your suitcase?"
+    ],
+    "sampleOpenerEn": "Without even hesitating, yes—I'd pack my bags by the weekend. A year is the perfect length of time because it's long enough to get past the awkward tourist phase, yet short enough that home is still waiting for you. Sure, I'd miss my family and local food, but the perspective you gain is worth it.",
+    "sampleOpenerId": "Tanpa mikir dua kali, iya—saya langsung beres-beres koper akhir pekan ini juga. Setahun itu durasi yang pas banget karena cukup lama buat ngelewatin fase turis canggung, tapi cukup singkat jadi rumah tetap nungguin kita pulang. Memang bakal kangen keluarga sama makanan lokal, tapi pengalaman hidup yang didapat sepadan banget."
+  },
+  {
+    "id": "prompt-56",
+    "title": "A Habit for Five Years From Now",
+    "category": "Daily Life",
+    "level": "Casual",
+    "promptEn": "What's one everyday habit you hope your future self five years from now is already doing effortlessly?",
+    "promptId": "Satu kebiasaan sehari-hari apa yang kamu harap dirimu lima tahun ke depan sudah jalanin tanpa perlu dipaksa?",
+    "suggestedChunks": [
+      {
+        "en": "second nature",
+        "id": "sudah jadi kebiasaan alami"
+      },
+      {
+        "en": "on autopilot",
+        "id": "jalan otomatis tanpa mikir"
+      },
+      {
+        "en": "future me will thank me",
+        "id": "diri saya di masa depan bakal berterima kasih"
+      },
+      {
+        "en": "start tiny",
+        "id": "mulai dari langkah kecil"
+      }
+    ],
+    "followUps": [
+      "What usually gets in the way of doing that habit right now?",
+      "What's a good habit you've already managed to lock in recently?",
+      "Do you prefer tracking habits or keeping things flexible?"
+    ],
+    "sampleOpenerEn": "I really hope five-years-from-now me cooks simple, healthy meals on weeknights without treating it like a huge chore. Right now, by 7 p.m. I'm tired and way too tempted by delivery apps. If cooking became second nature on autopilot, my wallet and energy levels would both thank me.",
+    "sampleOpenerId": "Saya harap banget diri saya lima tahun lagi sudah terbiasa masak makanan rumahan yang simpel dan sehat pas hari kerja tanpa ngerasa itu beban berat. Sekarang tuh jam tujuh malam sudah capek dan gampang banget tergoda aplikasi pesan antar. Kalau masak sudah jalan otomatis, dompet sama energi saya pasti sama-sama senang."
+  },
+  {
+    "id": "prompt-57",
+    "title": "Is Hustle Culture Fading?",
+    "category": "Hot Takes",
+    "level": "Expressive",
+    "promptEn": "Do you think working crazy overtime is still seen as impressive, or are people finally valuing free time more?",
+    "promptId": "Menurutmu lembur gila-gilaan sekarang masih dianggap keren, atau orang-orang akhirnya mulai lebih menghargai waktu luang?",
+    "suggestedChunks": [
+      {
+        "en": "wear burnout like a badge of honor",
+        "id": "membanggakan kelelahan kerja kayak prestasi"
+      },
+      {
+        "en": "shift in mindset",
+        "id": "perubahan pola pikir"
+      },
+      {
+        "en": "work to live",
+        "id": "kerja buat hidup, bukan hidup buat kerja"
+      },
+      {
+        "en": "look good on paper",
+        "id": "kelihatan bagus di permukaan saja"
+      },
+      {
+        "en": "catch up with you",
+        "id": "akhirnya berdampak buruk belakangan"
+      }
+    ],
+    "followUps": [
+      "What's the work culture like among your friends or peers?",
+      "Is there ever a season when grinding extra hard actually makes sense?",
+      "How do you protect your evenings or weekends from work creep?"
+    ],
+    "sampleOpenerEn": "It definitely feels like the tide is turning, at least among the people I talk to. Ten years ago, bragging about surviving on four hours of sleep was weirdly common, like wearing exhaustion as a badge of honor. Nowadays, people are way more impressed if you can do solid work and still have a real life outside the office.",
+    "sampleOpenerId": "Rasanya arahnya memang lagi berubah, setidaknya di lingkaran orang yang sering ngobrol sama saya. Sepuluh tahun lalu, pamer cuma tidur empat jam tuh anehnya sering dianggap hebat, kayak bangga sama rasa capek. Sekarang orang jauh lebih kagum kalau kamu bisa kerja beres tapi tetap punya kehidupan nyata di luar kantor."
+  },
+  {
+    "id": "prompt-58",
+    "title": "What Money Actually Buys",
+    "category": "Hot Takes",
+    "level": "Casual",
+    "promptEn": "People say money can't buy happiness—what's something money actually DOES buy that genuinely improves daily life?",
+    "promptId": "Orang bilang uang nggak bisa beli kebahagiaan—hal apa yang nyatanya BISA dibeli uang dan bikin hidup sehari-hari jauh lebih nyaman?",
+    "suggestedChunks": [
+      {
+        "en": "peace of mind",
+        "id": "ketenangan pikiran"
+      },
+      {
+        "en": "buy back your time",
+        "id": "membeli kembali waktu luangmu"
+      },
+      {
+        "en": "take the edge off",
+        "id": "mengurangi beban atau stres"
+      },
+      {
+        "en": "worth every penny",
+        "id": "sepadan banget sama harganya"
+      }
+    ],
+    "followUps": [
+      "What's a small upgrade you paid for recently that felt worth every penny?",
+      "When does spending more money stop making you happier?",
+      "If you had an extra budget just for convenience, what would you outsource?"
+    ],
+    "sampleOpenerEn": "For me, money buys back your time and lowers everyday friction. Maybe a nicer mattress won't solve your life problems, sure, but waking up without a sore back changes your whole mood. Honestly, peace of mind and skipping annoying errands are worth every penny.",
+    "sampleOpenerId": "Buat saya, uang itu bisa beli waktu kita kembali dan ngurangin ribetnya urusan harian. Kasur yang lebih bagus memang nggak nyelesain semua masalah hidup, tapi bangun tidur tanpa sakit punggung tuh ngubah suasana hati seharian. Jujur, ketenangan pikiran dan bebas dari urusan sepele yang nyebelin itu sepadan banget."
+  },
+  {
+    "id": "prompt-59",
+    "title": "Something You Want to Master",
+    "category": "Work & Growth",
+    "level": "Casual",
+    "promptEn": "If someone handed you ten free hours every week for the next year, what skill or subject would you dive into?",
+    "promptId": "Kalau dikasih waktu luang tambahan sepuluh jam tiap minggu selama setahun ke depan, keterampilan atau bidang apa yang mau kamu dalami?",
+    "suggestedChunks": [
+      {
+        "en": "dive deep into",
+        "id": "mendalami sungguh-sungguh"
+      },
+      {
+        "en": "on my bucket list",
+        "id": "ada di daftar impian saya"
+      },
+      {
+        "en": "from scratch",
+        "id": "mulai dari nol"
+      },
+      {
+        "en": "keep putting it off",
+        "id": "terus menunda-nundanya"
+      },
+      {
+        "en": "open new doors",
+        "id": "membuka peluang baru"
+      }
+    ],
+    "followUps": [
+      "Why has that specific skill been sitting on your bucket list?",
+      "Would you learn it through classes, books, or just hands-on trial and error?",
+      "What's one tiny step you could actually take this month without needing ten hours?"
+    ],
+    "sampleOpenerEn": "Hands down, I'd finally learn how to edit videos or cook regional dishes properly from scratch—something creative where I can see the result right in front of me. It's been sitting on my bucket list forever, and I keep putting it off because work eats up my evenings. Having ten dedicated hours a week would take away every excuse.",
+    "sampleOpenerId": "Nggak pakai ragu, saya akhirnya mau belajar edit video atau masak masakan daerah beneran dari nol—sesuatu yang kreatif dan hasilnya langsung kelihatan di depan mata. Ini sudah lama banget di daftar impian saya, tapi ketunda terus karena kerjaan ngabisin waktu malam. Punya sepuluh jam khusus tiap minggu bakal ngilangin semua alasan."
+  },
+  {
+    "id": "prompt-60",
+    "title": "What Success Feels Like Now",
+    "category": "Work & Growth",
+    "level": "Expressive",
+    "promptEn": "How has your definition of 'a successful life' changed compared to what you thought when you were younger?",
+    "promptId": "Gimana definisimu tentang 'hidup sukses' sekarang berubah dibanding bayanganmu waktu masih lebih muda?",
+    "suggestedChunks": [
+      {
+        "en": "used to chase",
+        "id": "dulu suka mengejar"
+      },
+      {
+        "en": "redefine success",
+        "id": "memaknai ulang arti sukses"
+      },
+      {
+        "en": "wake up without dread",
+        "id": "bangun tidur tanpa rasa tertekan"
+      },
+      {
+        "en": "have enough",
+        "id": "merasa cukup"
+      },
+      {
+        "en": "at the end of the day",
+        "id": "pada akhirnya"
+      }
+    ],
+    "followUps": [
+      "What used to matter a lot to you that barely matters now?",
+      "Who is someone whose lifestyle you genuinely admire right now?",
+      "What does a good, balanced week look like in your current season of life?"
+    ],
+    "sampleOpenerEn": "When I was younger, success meant big titles, flashy milestones, and proving something to everyone watching. Lately, though, I've started measuring it much more quietly—waking up without dread, having energy for people I love, and liking who I am when nobody's looking. It sounds simple, yet it takes real intention to build.",
+    "sampleOpenerId": "Waktu masih muda, sukses buat saya artinya jabatan tinggi, pencapaian mentereng, dan pembuktian ke semua orang. Belakangan ini, saya mulai mengukurnya dengan cara yang jauh lebih tenang—bangun tidur tanpa rasa sesak, punya energi buat orang-orang tersayang, dan nyaman sama diri sendiri. Kedengarannya sederhana, tapi tetap butuh niat nyata buat ngebangunnya."
+  }
+]

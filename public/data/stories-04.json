@@ -1,0 +1,788 @@
+[
+  {
+    "id": "stories-04-1",
+    "title": "My First Presentation When the Slides Wouldn't Load",
+    "subtitle": "How a frozen screen forced me to stop hiding behind bullet points",
+    "genre": "Work & Modern Life",
+    "level": "Everyday",
+    "readTimeMin": 4,
+    "summary": "Slide presentasi pertamaku mendadak macet di depan direktur, dan aku harus nekat ngomong tanpa layar sama sekali.",
+    "segments": [
+      {
+        "en": "I spent an entire weekend tweaking the font sizes on my very first big pitch deck. By Monday morning, every chart looked razor-sharp, and I'd rehearsed my transitions down to the second.",
+        "id": "Aku menghabiskan satu akhir pekan penuh buat ngotak-ngatik ukuran font di deck presentasi besarku yang pertama. Begitu Senin pagi tiba, semua grafiknya kelihatan super rapi, dan aku sudah latihan transisi sampai hitungan detik.",
+        "highlight": ["tweaking", "razor-sharp", "down to the second"]
+      },
+      {
+        "en": "Ten minutes before the meeting, I walked into the glass conference room feeling weirdly confident. Half the leadership team was already seated, nursing their iced lattes and checking emails.",
+        "id": "Sepuluh menit sebelum rapat, aku melangkah masuk ke ruang rapat kaca dengan rasa percaya diri yang agak aneh. Separuh tim pimpinan sudah duduk manis sambil minum es latte dan ngecek email.",
+        "highlight": ["weirdly confident", "nursing their iced lattes"]
+      },
+      {
+        "en": "I plugged in my laptop, smiled at our VP of Product, and clicked 'Present'. Instead of my sleek cover slide, a tiny spinning wheel popped up in the center of the screen.",
+        "id": "Aku colok laptopku, tersenyum ke arah VP of Product kami, lalu klik 'Present'. Bukannya muncul slide pembuka yang kece, malah ikon loading muter-muter kecil yang nongol di tengah layar.",
+        "highlight": ["popped up", "spinning wheel"]
+      },
+      {
+        "en": "At first, I laughed it off and blamed the office Wi-Fi. Everyone chuckled politely, waiting for the cloud file to catch up.",
+        "id": "Awalnya, aku ketawa santai aja dan nyalahin Wi-Fi kantor. Semua orang ikut ketawa sopan sambil nunggu file cloud-nya selesai loading.",
+        "highlight": ["laughed it off", "catch up"]
+      },
+      {
+        "en": "Thirty seconds turned into two painfully quiet minutes, and the spinning wheel wouldn't budge. My palms went clammy, and I could feel my heart hammering against my ribs.",
+        "id": "Tiga puluh detik berubah jadi dua menit yang hening dan canggung banget, tapi ikon muter-muternya tetap nggak bergeming. Telapak tanganku langsung dingin berkeringat, dan aku bisa ngerasain jantungku berdebar kencang banget.",
+        "highlight": ["wouldn't budge", "palms went clammy"]
+      },
+      {
+        "en": "Then the browser crashed completely, leaving a bright error page projected ten feet wide behind me. Somebody in the back offered to grab IT, which meant losing half our slot.",
+        "id": "Lalu browser-nya crash total, menyisakan halaman error terang benderang yang terpampang gede banget di belakangku. Seseorang di belakang nawarin buat manggil orang IT, yang artinya separuh waktu kami bakal kebuang.",
+        "highlight": ["crashed completely", "half our slot"]
+      },
+      {
+        "en": "Before I knew what I was doing, I closed my laptop lid halfway and stepped away from the table. 'Honestly, the numbers are pretty simple—let me just walk you through the story,' I heard myself say.",
+        "id": "Sebelum aku sadar apa yang kulakukan, aku tutup setengah layar laptopku dan melangkah menjauh dari meja. 'Jujur, angkanya cukup simpel kok—biar aku ceritain aja alurnya langsung,' kudengar diriku sendiri ngomong.",
+        "highlight": ["walk you through", "Before I knew what I was doing"]
+      },
+      {
+        "en": "For the next ten minutes, I had nothing to lean on except a dry-erase marker and my own memory. Without slides to read off of, I stopped sounding like a nervous robot.",
+        "id": "Selama sepuluh menit berikutnya, aku nggak punya pegangan apa-apa selain spidol papan tulis dan ingatanku sendiri. Tanpa slide untuk dibaca, aku berhenti kedengaran kayak robot yang lagi gugup.",
+        "highlight": ["lean on", "sound"]
+      },
+      {
+        "en": "I drew three messy boxes on the whiteboard to show why users were dropping off at checkout. People actually leaned forward and started asking real questions instead of staring at their phones.",
+        "id": "Aku gambar tiga kotak berantakan di papan tulis buat nunjukin kenapa pengguna sering kabur pas lagi checkout. Orang-orang malah jadi condong ke depan dan mulai nanya hal-hal serius alih-alih melototin HP mereka.",
+        "highlight": ["dropping off", "leaned forward"]
+      },
+      {
+        "en": "When the VP interrupted to challenge one of my assumptions, I didn't freeze up like I usually do. Because we were just talking like normal humans, we hashed out a better solution right on the spot.",
+        "id": "Pas si VP motong omonganku buat nantang salah satu asumsiku, aku nggak kaku membeku kayak biasanya. Karena kami cuma ngobrol kayak manusia normal, kami langsung nemu solusi yang lebih bagus di tempat.",
+        "highlight": ["freeze up", "hashed out", "right on the spot"]
+      },
+      {
+        "en": "When the clock hit eleven, nobody even cared that the deck never loaded. The VP tapped his pen on the table and said, 'That was the clearest product pitch we've heard all quarter.'",
+        "id": "Pas jam menunjukkan pukul sebelas, nggak ada yang peduli sama sekali kalau deck-nya nggak pernah ke-load. Si VP ngetuk-ngetuk pulpennya di meja dan bilang, 'Itu pitch produk paling jelas yang pernah kami denger sepanjang kuartal ini.'",
+        "highlight": ["nobody even cared", "all quarter"]
+      },
+      {
+        "en": "Walking back to my desk, I realized the slides had mostly been a security blanket for me. Now I still make clean decks, sure, but I always know I can carry the room even if the screen goes dark.",
+        "id": "Pas jalan balik ke mejaku, aku sadar selama ini slide itu lebih banyak jadi selimut pengaman buatku. Sekarang aku tetap bikin deck yang rapi sih, tapi aku selalu tahu kalau aku tetap bisa nguasain ruangan meskipun layarnya mati.",
+        "highlight": ["security blanket", "carry the room", "goes dark"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "tweak",
+        "meaningId": "mengubah atau menyesuaikan sedikit demi sedikit agar lebih pas",
+        "exampleEn": "Let me tweak the ending before I send the draft.",
+        "type": "vocab"
+      },
+      {
+        "term": "down to the second",
+        "meaningId": "sangat detail dan presisi sampai hitungan detik",
+        "exampleEn": "Our train schedule runs down to the second.",
+        "type": "chunk"
+      },
+      {
+        "term": "laugh something off",
+        "meaningId": "menertawakan sesuatu agar tidak terlihat canggung atau serius",
+        "exampleEn": "He tripped on the stairs and tried to laugh it off.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "wouldn't budge",
+        "meaningId": "tidak mau bergerak atau berubah sedikit pun",
+        "exampleEn": "We pushed the heavy door together, but it wouldn't budge.",
+        "type": "chunk"
+      },
+      {
+        "term": "walk someone through",
+        "meaningId": "menjelaskan sesuatu langkah demi langkah dengan jelas",
+        "exampleEn": "Can you walk me through how this spreadsheet works?",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "drop off",
+        "meaningId": "berhenti di tengah jalan atau mengalami penurunan jumlah",
+        "exampleEn": "Sign-ups tend to drop off during the holiday season.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "hash out",
+        "meaningId": "mendiskusikan sesuatu secara terbuka sampai menemukan kesepakatan",
+        "exampleEn": "Let's grab coffee and hash out the details.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "right on the spot",
+        "meaningId": "langsung saat itu juga di tempat tanpa menunda",
+        "exampleEn": "They liked her portfolio so much they hired her right on the spot.",
+        "type": "idiom"
+      },
+      {
+        "term": "security blanket",
+        "meaningId": "sesuatu yang membuat kita merasa aman padahal sebenarnya tidak wajib ada",
+        "exampleEn": "My detailed notes are just a security blanket during interviews.",
+        "type": "idiom"
+      }
+    ],
+    "retellPrompts": [
+      "What happened right after the narrator clicked 'Present', and how did they handle the silence?",
+      "Have you ever had technology fail at the worst possible moment? What did you do?",
+      "Why do you think the pitch worked better without the slides?"
+    ]
+  },
+  {
+    "id": "stories-04-2",
+    "title": "The Coworker Who Spoke in Three-Word Slacks",
+    "subtitle": "Decoding the most terrifyingly brief messages in our company chat",
+    "genre": "Work & Modern Life",
+    "level": "Casual",
+    "readTimeMin": 4,
+    "summary": "Rekan kerjaku yang selalu membalas chat dengan tiga kata singkat bikin aku overthinking tiap hari, sampai akhirnya aku tahu sifat aslinya.",
+    "segments": [
+      {
+        "en": "Every office has that one person whose Slack messages trigger an instant spike in your heart rate. At my agency, that person was Marcus, our senior data analyst.",
+        "id": "Setiap kantor pasti punya satu orang yang pesan Slack-nya langsung bikin detak jantungmu melonjak seketika. Di agensiku, orang itu adalah Marcus, analis data senior kami.",
+        "highlight": ["trigger an instant spike", "data analyst"]
+      },
+      {
+        "en": "While the rest of us peppered our chats with exclamation marks and smiley faces, Marcus treated every message like a telegram charged by the letter. His greatest hits included 'Need a minute,' 'Look at line 4,' and the dreaded 'Call me now.'",
+        "id": "Sementara kami yang lain menghujani chat dengan tanda seru dan emoji senyum, Marcus memperlakukan setiap pesan kayak telegram yang dihitung per huruf. Kalimat andalannya antara lain 'Butuh sebentar,' 'Lihat baris 4,' dan yang paling horor: 'Telepon sekarang.'",
+        "highlight": ["peppered our chats", "the dreaded"]
+      },
+      {
+        "en": "Whenever my laptop chimed with his name, I'd brace myself for a lecture about some typo I'd missed. I once spent forty minutes spiraling over 'Not quite right,' only to find out he meant the chart was slightly misaligned.",
+        "id": "Tiap kali laptopku bunyi dan ada namanya, aku langsung pasang kuda-kuda siap kena ceramah soal typo yang kelewat. Aku pernah menghabiskan empat puluh menit overthinking gara-gara pesan 'Kurang pas dikit,' padahal maksudnya cuma grafiknya agak miring sedikit.",
+        "highlight": ["brace myself", "spiraling over"]
+      },
+      {
+        "en": "After six months of guessing his mood through a screen, we finally got paired up on a messy client audit. When 'Meet at 2' popped up on Tuesday, I walked over to his desk expecting total frostiness.",
+        "id": "Setelah enam bulan menebak-nebak mood-nya lewat layar, akhirnya kami dipasangkan dalam satu proyek audit klien yang ruwet. Pas pesan 'Ketemu jam 2' muncul hari Selasa, aku jalan ke mejanya dengan ekspektasi suasana bakal dingin banget.",
+        "highlight": ["got paired up", "total frostiness"]
+      },
+      {
+        "en": "Instead, Marcus spun around in his chair with a huge grin and slid a fresh pastry across the desk. 'Grabbed an extra almond croissant because this spreadsheet is going to test our will to live,' he said.",
+        "id": "Eh, malah Marcus muter di kursinya sambil senyum lebar dan nyodorin kue pastri yang masih hangat ke mejaku. 'Aku ambil ekstra almond croissant karena spreadsheet ini kayaknya bakal nguji kesabaran hidup kita,' katanya.",
+        "highlight": ["spun around", "test our will to live"]
+      },
+      {
+        "en": "I blinked twice, completely thrown off by how warm and funny he sounded in real life. Over the next two hours, he cracked dry jokes, explained every formula patiently, and never once sounded annoyed.",
+        "id": "Aku sampai kedip dua kali, kaget banget sama betapa hangat dan lucunya dia pas ngobrol langsung. Selama dua jam berikutnya, dia ngelempar candaan garing, jelasin tiap rumus dengan sabar, dan sama sekali nggak kedengaran kesel.",
+        "highlight": ["thrown off", "cracked dry jokes"]
+      },
+      {
+        "en": "Halfway through our second coffee, I finally worked up the nerve to ask about his famously blunt Slack style. He let out a groan and rubbed his temples like he'd heard this complaint before.",
+        "id": "Pas lagi minum kopi kedua, akhirnya aku memberanikan diri nanya soal gaya chat Slack-nya yang terkenal ketus itu. Dia langsung mendesah sambil mijit pelipisnya seolah udah sering denger komplain itu.",
+        "highlight": ["worked up the nerve", "let out a groan"]
+      },
+      {
+        "en": "'Wait, do I come across as angry?' he asked, looking genuinely horrified. 'I just hate staring at chat boxes all day, so I type as fast as I can and hit send!'",
+        "id": "'Tunggu, emang aku kelihatan kayak orang marah ya?' tanyanya dengan ekspresi beneran kaget. 'Aku cuma nggak betah melototin kotak chat seharian, jadi aku ngetik secepat mungkin terus langsung kirim!'",
+        "highlight": ["come across as", "genuinely horrified"]
+      },
+      {
+        "en": "Turns out, Marcus wasn't holding a grudge or quietly judging my work at all. He was literally just trying to save both of us from drowning in endless Slack threads.",
+        "id": "Ternyata, Marcus sama sekali nggak nyimpan dendam atau diam-diam nge-judge kerjaanku. Dia beneran cuma berusaha nyelamatin kami berdua biar nggak tenggelam di thread Slack yang nggak ada habisnya.",
+        "highlight": ["holding a grudge", "drowning in"]
+      },
+      {
+        "en": "After that afternoon, those tiny three-word pings lost all their power over me. Whenever I saw 'Got a sec?' on my monitor, I just pictured a guy eating a croissant and rushing back to his numbers.",
+        "id": "Setelah sore itu, chat singkat tiga kata itu kehilangan semua aura horornya buatku. Tiap lihat pesan 'Ada waktu?' di monitor, aku tinggal bayangin cowok yang lagi makan croissant dan buru-buru balik ngurusin angka.",
+        "highlight": ["lost all their power", "rushing back"]
+      },
+      {
+        "en": "These days, I even match his energy when we're swamped with deadlines. Yesterday he wrote, 'Deck looks solid,' and I replied, 'Thanks, coffee soon.'",
+        "id": "Sekarang, aku malah ngikutin gayanya pas kami lagi keteteran deadline. Kemarin dia nulis, 'Deck mantap,' dan aku bales, 'Makasih, ngopi yuk.'",
+        "highlight": ["match his energy", "swamped with"]
+      },
+      {
+        "en": "He immediately sent back a single thumbs-up emoji, which in Marcus language basically means we're best friends for life. It's funny how much stress disappears once you stop inventing a tone of voice that isn't even there.",
+        "id": "Dia langsung balas satu emoji jempol, yang dalam bahasa Marcus artinya kami sahabatan seumur hidup. Lucu ya gimana banyak banget stres yang langsung hilang begitu kita berhenti ngarang nada bicara yang sebenernya nggak ada.",
+        "highlight": ["thumbs-up emoji", "inventing a tone of voice"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "pepper [something] with",
+        "meaningId": "menaburkan atau memenuhi sesuatu secara merata (misalnya kata atau emoji)",
+        "exampleEn": "She likes to pepper her stories with funny sound effects.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "brace myself",
+        "meaningId": "mempersiapkan diri secara mental menghadapi hal yang tidak menyenangkan",
+        "exampleEn": "I had to brace myself before opening my credit card bill.",
+        "type": "chunk"
+      },
+      {
+        "term": "spiral over",
+        "meaningId": "terjebak pikiran negatif berlebih tentang suatu hal kecil",
+        "exampleEn": "Don't spiral over one awkward comment in the meeting.",
+        "type": "slang"
+      },
+      {
+        "term": "thrown off",
+        "meaningId": "dibuat bingung atau kaget karena sesuatu di luar dugaan",
+        "exampleEn": "I was thrown off by how quiet the city felt on Sunday morning.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "work up the nerve",
+        "meaningId": "mengumpulkan keberanian untuk melakukan atau mengatakan sesuatu",
+        "exampleEn": "It took me weeks to work up the nerve to ask for a raise.",
+        "type": "idiom"
+      },
+      {
+        "term": "come across as",
+        "meaningId": "memberikan kesan tertentu di mata orang lain",
+        "exampleEn": "Short emails can sometimes come across as rude.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "hold a grudge",
+        "meaningId": "menyimpan rasa dendam atau kesal dalam waktu lama",
+        "exampleEn": "She's not the type to hold a grudge over an honest mistake.",
+        "type": "idiom"
+      },
+      {
+        "term": "swamped with",
+        "meaningId": "kewalahan atau sangat sibuk karena tumpukan pekerjaan",
+        "exampleEn": "Sorry I missed your call—I've been swamped with client requests.",
+        "type": "chunk"
+      }
+    ],
+    "retellPrompts": [
+      "Why was the narrator so anxious whenever Marcus sent a message on Slack?",
+      "Do you ever read too much into short text messages from coworkers or friends?",
+      "What changed the narrator's opinion of Marcus during their Tuesday meeting?"
+    ]
+  },
+  {
+    "id": "stories-04-3",
+    "title": "Quitting the Side Hustle That Drained My Weekends",
+    "subtitle": "Learning that not every hobby needs a price tag or a shipping label",
+    "genre": "Work & Modern Life",
+    "level": "Expressive",
+    "readTimeMin": 4,
+    "summary": "Hobi bikin lilin aromaterapi yang awalnya buat melepas penat malah berubah jadi kerjaan kedua yang menyita akhir pekanku—sampai akhirnya aku berani berhenti.",
+    "segments": [
+      {
+        "en": "It started innocently enough as a rainy-Sunday experiment with soy wax and lavender oil. I posted two photos of my homemade candles online, and before I knew it, friends were asking to buy them.",
+        "id": "Semuanya berawal cukup polos dari eksperimen Minggu hujan pakai lilin kedelai dan minyak lavender. Aku nge-post dua foto lilin bikinanku di internet, dan tau-tau teman-temanku udah pada nanya mau beli.",
+        "highlight": ["innocently enough", "before I knew it"]
+      },
+      {
+        "en": "Getting that first payment notification felt like pure magic. In our hustle-obsessed culture, turning a creative outlet into extra cash felt like unlocking some kind of adult cheat code.",
+        "id": "Dapat notifikasi pembayaran pertama rasanya kayak keajaiban murni. Di tengah budaya yang terobsesi sama kerja sampingan, ngubah hobi kreatif jadi duit tambahan berasa kayak nemu cheat code kehidupan dewasa.",
+        "highlight": ["pure magic", "cheat code"]
+      },
+      {
+        "en": "Within three months, though, my tiny kitchen counter had morphed into a full-blown warehouse. Cardboard boxes towered beside the toaster, and sticky labels clung to the bottom of my socks.",
+        "id": "Tapi dalam tiga bulan, meja dapurku yang mungil berubah wujud jadi gudang penuh. Kardus-kardus numpuk tinggi di samping pemanggang roti, dan stiker label lengket nempel di telapak kaus kakiku.",
+        "highlight": ["morphed into", "full-blown"]
+      },
+      {
+        "en": "Every Friday evening after my day job wrapped up, my second shift kicked in. Instead of catching up with friends over dinner, I was melting wax in giant pots and arguing with shipping carriers.",
+        "id": "Tiap Jumat malam begitu kerjaan kantorku selesai, shift keduaku langsung mulai. Alih-alih nongkrong makan malam bareng teman, aku malah sibuk melelehkan lilin di panci raksasa dan berdebat sama kurir pengiriman.",
+        "highlight": ["wrapped up", "kicked in"]
+      },
+      {
+        "en": "I told myself the grind was temporary and that any extra income was worth the exhaustion. Still, by Sunday night, I felt more wiped out than I had on Friday afternoon.",
+        "id": "Aku terus meyakinkan diriku kalau kerja keras ini cuma sementara dan penghasilan tambahan ini sepadan sama capeknya. Tetap aja, pas Minggu malam tiba, badanku rasanya jauh lebih remuk dibanding Jumat sore.",
+        "highlight": ["the grind", "wiped out"]
+      },
+      {
+        "en": "The breaking point hit on a sunny Saturday when my sister invited me to a lakeside picnic. I turned her down flat because twenty custom orders were due by Monday morning.",
+        "id": "Titik puncaknya datang di hari Sabtu yang cerah pas adikku ngajakin piknik ke pinggir danau. Aku nolak mentah-mentah karena ada dua puluh pesanan custom yang harus beres sebelum Senin pagi.",
+        "highlight": ["breaking point", "turned her down flat"]
+      },
+      {
+        "en": "As I stood there stirring hot wax while everyone else was out enjoying the breeze, resentment crept up my throat. I realized I didn't even like the smell of lavender anymore—it just smelled like unpaid overtime.",
+        "id": "Pas aku berdiri di situ ngaduk lilin panas sementara semua orang di luar lagi nikmatin angin sepoi-sepoi, rasa kesal langsung menyergapku. Aku sadar aku bahkan nggak suka lagi sama bau lavender—baunya sekarang cuma kayak lembur nggak dibayar.",
+        "highlight": ["crept up", "unpaid overtime"]
+      },
+      {
+        "en": "That night, I opened my shop dashboard and looked at the actual numbers after subtracting jars, wicks, and ads. Once I factored in my hours, I was paying myself less than minimum wage to ruin my own weekends.",
+        "id": "Malam itu, aku buka dashboard tokoku dan ngelihat angka aslinya setelah dipotong biaya stoples, sumbu, dan iklan. Begitu dihitung jam kerjanya, ternyata aku cuma ngebayar diriku sendiri di bawah UMR buat ngehancurin akhir pekanku sendiri.",
+        "highlight": ["factored in", "minimum wage"]
+      },
+      {
+        "en": "Even so, hitting the 'Pause Store' button took way more courage than launching it ever did. I kept worrying that quitting meant I was lazy or lacked the grit to build something big.",
+        "id": "Meski begitu, mencet tombol 'Pause Store' butuh keberanian jauh lebih gede daripada pas awal buka dulu. Aku terus khawatir kalau berhenti itu artinya aku pemalas atau nggak punya nyali buat bangun sesuatu yang besar.",
+        "highlight": ["lacked the grit", "Pause Store"]
+      },
+      {
+        "en": "I finally posted a short note thanking my customers and shut the storefront down for good. Half expected the internet to call me a failure, yet most people replied with supportive hearts and kind words.",
+        "id": "Akhirnya aku nge-post catatan singkat buat berterima kasih ke pelanggan dan nutup toko itu selamanya. Aku sempat mikir orang-orang bakal ngatain aku gagal, tapi kebanyakan malah balas pakai emoji hati dan kata-kata baik.",
+        "highlight": ["for good", "shut the storefront down"]
+      },
+      {
+        "en": "The following weekend felt weirdly slow, almost like I'd forgotten what free time was supposed to feel like. I slept past nine, read half a novel on the couch, and didn't touch a single roll of packing tape.",
+        "id": "Akhir pekan berikutnya terasa lambat dengan cara yang aneh, hampir kayak aku lupa rasanya punya waktu luang itu gimana. Aku tidur lewat jam sembilan, baca setengah novel di sofa, dan nggak nyentuh lakban packing sama sekali.",
+        "highlight": ["slept past nine", "free time"]
+      },
+      {
+        "en": "I still pour a candle every now and then, strictly as a birthday gift or for my own living room. Turns out, protecting your joy is a much better investment than squeezing profit out of every spare hour.",
+        "id": "Aku masih sesekali bikin lilin kok, tapi murni buat kado ulang tahun atau buat ruang tamuku sendiri. Ternyata, menjaga kebahagiaan diri sendiri itu investasi yang jauh lebih berharga daripada meras cuan dari setiap jam kosong.",
+        "highlight": ["every now and then", "squeezing profit out of"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "morph into",
+        "meaningId": "berubah bentuk atau sifat secara bertahap menjadi sesuatu yang lain",
+        "exampleEn": "A casual chat morphed into a three-hour debate.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "full-blown",
+        "meaningId": "berkembang penuh atau dalam skala besar dan serius",
+        "exampleEn": "What started as a mild cold turned into a full-blown fever.",
+        "type": "vocab"
+      },
+      {
+        "term": "kick in",
+        "meaningId": "mulai bekerja atau mulai berlangsung",
+        "exampleEn": "Wait twenty minutes for the painkiller to kick in.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "the grind",
+        "meaningId": "rutinitas kerja keras yang melelahkan dan berulang-ulang",
+        "exampleEn": "She needed a vacation to escape the daily grind.",
+        "type": "slang"
+      },
+      {
+        "term": "wiped out",
+        "meaningId": "sangat kelelahan sampai kehabisan tenaga",
+        "exampleEn": "After moving apartments all day, we were totally wiped out.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "turn someone down flat",
+        "meaningId": "menolak ajakan atau tawaran secara langsung tanpa ragu",
+        "exampleEn": "They offered him the transfer, and he turned them down flat.",
+        "type": "idiom"
+      },
+      {
+        "term": "factor in",
+        "meaningId": "memasukkan sesuatu ke dalam perhitungan atau pertimbangan",
+        "exampleEn": "Don't forget to factor in travel time when booking the meeting.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "grit",
+        "meaningId": "ketangguhan mental dan kegigihan menghadapi kesulitan",
+        "exampleEn": "Finishing a marathon takes a lot of training and pure grit.",
+        "type": "vocab"
+      },
+      {
+        "term": "for good",
+        "meaningId": "untuk selamanya atau secara permanen",
+        "exampleEn": "After ten years abroad, he decided to move home for good.",
+        "type": "idiom"
+      }
+    ],
+    "retellPrompts": [
+      "How did the narrator's candle hobby accidentally become a stressful second job?",
+      "Have you ever tried turning a hobby into money, or felt pressured to always be productive?",
+      "What made the narrator realize it was time to close the shop for good?"
+    ]
+  },
+  {
+    "id": "stories-04-4",
+    "title": "The Accidental Mentor at a Networking Event",
+    "subtitle": "Why the best career advice came from a stranger hiding near the snack table",
+    "genre": "Work & Modern Life",
+    "level": "Everyday",
+    "readTimeMin": 4,
+    "summary": "Aku dateng ke acara networking dengan niat cuma numpang makan kue dan cepet pulang, tapi malah ketemu mentor terbaikku di dekat meja camilan.",
+    "segments": [
+      {
+        "en": "I've always dreaded networking events because they feel like speed dating with resumes. Five minutes after walking into that loud downtown loft, I already wanted to bolt for the exit.",
+        "id": "Aku selalu ngeri sama acara networking karena rasanya kayak kencan kilat pakai CV. Lima menit setelah masuk ke ruangan loft yang berisik di pusat kota itu, aku udah pengen langsung kabur ke pintu keluar.",
+        "highlight": ["speed dating", "bolt for the exit"]
+      },
+      {
+        "en": "Everyone seemed locked in tight circles, trading impressive job titles over tiny plastic cups of cheap wine. I didn't know a single soul, so I drifted toward the corner snack table to buy myself some time.",
+        "id": "Semua orang kelihatan ngumpul di lingkaran yang rapat, saling pamer jabatan keren sambil pegang gelas plastik isi anggur murahan. Aku nggak kenal satu orang pun, jadi aku minggir ke meja camilan di pojok buat ngulur waktu.",
+        "highlight": ["didn't know a single soul", "buy myself some time"]
+      },
+      {
+        "en": "Standing right next to the cheese tray was a woman in bright yellow sneakers quietly folding a napkin. 'If you eat three mini quiches, legally you're allowed to leave,' she whispered without looking up.",
+        "id": "Berdiri persis di sebelah nampan keju ada seorang ibu-ibu pakai sepatu kets kuning cerah yang lagi tenang ngelipat serbet. 'Kalau kamu makan tiga mini quiche, secara hukum kamu udah boleh pulang kok,' bisiknya tanpa noleh.",
+        "highlight": ["bright yellow sneakers", "allowed to leave"]
+      },
+      {
+        "en": "I burst out laughing, and just like that, the tension melted away. We introduced ourselves—her name was Elena—and skipped right past the usual 'what do you do' small talk.",
+        "id": "Aku langsung ngakak, dan seketika itu juga keteganganku mencair. Kami saling kenalan—namanya Elena—dan langsung ngelewatin basa-basi standar soal 'kamu kerja apa'.",
+        "highlight": ["melted away", "small talk"]
+      },
+      {
+        "en": "Instead, I ended up venting about how lost I felt at work after getting promoted into management. I admitted that every week felt like faking confidence while putting out endless tiny fires.",
+        "id": "Sebaliknya, aku malah keceplosan curhat soal betapa bingungnya aku di kantor setelah dipromosikan jadi manajer. Aku ngaku kalau tiap minggu rasanya kayak pura-pura percaya diri sambil terus-terusan memadamkan masalah kecil yang muncul.",
+        "highlight": ["ended up venting", "putting out endless tiny fires"]
+      },
+      {
+        "en": "Elena listened without rushing to give me a textbook speech. Then she asked one sharp question: 'Are you actually failing, or are you just mad you aren't an expert on day one?'",
+        "id": "Elena dengerin tanpa buru-buru ngasih ceramah ala buku teori. Terus dia nanya satu pertanyaan tajam: 'Kamu beneran gagal, atau cuma kesel karena belum langsung jadi ahli di hari pertama?'",
+        "highlight": ["textbook speech", "on day one"]
+      },
+      {
+        "en": "That sentence hit me like a ton of bricks. I'd spent months beating myself up for not knowing how to run tough performance reviews right out of the gate.",
+        "id": "Kalimat itu menghantamku telak banget. Aku udah berbulan-bulan nyalahin diri sendiri cuma gara-gara belum jago ngadain evaluasi kinerja yang sulit sejak awal.",
+        "highlight": ["hit me like a ton of bricks", "beating myself up", "right out of the gate"]
+      },
+      {
+        "en": "Before we knew it, we'd talked for forty-five minutes while the crowd thinned out around us. Only when the caterer started packing up the plates did I realize I didn't even know Elena's job.",
+        "id": "Nggak kerasa, kami udah ngobrol empat puluh lima menit sampai kerumunan di sekitar mulai sepi. Baru pas pihak katering mulai beresin piring-piring, aku sadar aku bahkan belum tahu pekerjaan Elena apa.",
+        "highlight": ["thinned out", "packing up"]
+      },
+      {
+        "en": "Turns out, she was the director of operations at a huge logistics company—the exact person the whole room had been trying to pitch all night. She handed me her card and told me to email her anytime I hit a wall.",
+        "id": "Ternyata, dia direktur operasional di perusahaan logistik gede—sosok yang dari tadi malem diincer satu ruangan buat diajak kenalan. Dia ngasih kartu namanya dan nyuruh aku email kapan aja kalau aku lagi mentok.",
+        "highlight": ["hit a wall", "the whole room"]
+      },
+      {
+        "en": "I figured she was just being polite, yet I sent a quick thank-you note the next morning anyway. To my surprise, she wrote back within an hour with a calendar link for a twenty-minute coffee chat.",
+        "id": "Kukira dia cuma basa-basi sopan, tapi besok paginya aku tetap kirim email ucapan terima kasih singkat. Kagetnya, dia balas nggak sampai satu jam lengkap sama link kalender buat ngobrol santai dua puluh menit sambil ngopi.",
+        "highlight": ["just being polite", "coffee chat"]
+      },
+      {
+        "en": "That was over a year ago, and Elena still meets with me once a month to talk through tricky team dynamics. She never sugarcoats things, which is exactly why I trust her advice so much.",
+        "id": "Itu udah lebih dari setahun yang lalu, dan Elena masih ketemu aku sebulan sekali buat bahas dinamika tim yang rumit. Dia nggak pernah manis-manisin omongan, dan justru itu yang bikin aku percaya banget sama sarannya.",
+        "highlight": ["talk through", "never sugarcoats things"]
+      },
+      {
+        "en": "I never handed out a single business card at that awful networking mixer, and I barely remember anyone else's face. Funny enough, hiding by the snack table ended up being the smartest career move I ever made.",
+        "id": "Aku nggak bagiin satu pun kartu nama di acara networking yang bikin kikuk itu, dan aku hampir nggak inget muka orang lain. Lucunya, ngumpet di dekat meja camilan malah jadi langkah karier paling cerdas yang pernah kuambil.",
+        "highlight": ["Funny enough", "career move"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "bolt for the exit",
+        "meaningId": "langsung berlari atau buru-buru kabur menuju pintu keluar",
+        "exampleEn": "As soon as the speech ended, half the crowd bolted for the exit.",
+        "type": "idiom"
+      },
+      {
+        "term": "buy [oneself] some time",
+        "meaningId": "mengulur waktu sebentar untuk berpikir atau mempersiapkan diri",
+        "exampleEn": "I asked a quick question just to buy myself some time.",
+        "type": "idiom"
+      },
+      {
+        "term": "vent",
+        "meaningId": "meluapkan unek-unek atau kekesalan kepada seseorang",
+        "exampleEn": "Thanks for letting me vent about my terrible commute.",
+        "type": "vocab"
+      },
+      {
+        "term": "put out fires",
+        "meaningId": "mengatasi masalah-masalah mendadak secara terus-menerus",
+        "exampleEn": "My morning was spent putting out fires instead of coding.",
+        "type": "idiom"
+      },
+      {
+        "term": "hit someone like a ton of bricks",
+        "meaningId": "menyadarkan atau mengejutkan seseorang secara telak dan mendadak",
+        "exampleEn": "When she left, the truth hit me like a ton of bricks.",
+        "type": "idiom"
+      },
+      {
+        "term": "beat yourself up",
+        "meaningId": "terus-menerus menyalahkan atau mengkritik diri sendiri dengan keras",
+        "exampleEn": "Stop beating yourself up over one missed deadline.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "right out of the gate",
+        "meaningId": "sejak detik pertama atau dari awal sekali",
+        "exampleEn": "The new app ran into bugs right out of the gate.",
+        "type": "idiom"
+      },
+      {
+        "term": "hit a wall",
+        "meaningId": "mentok atau tidak bisa maju lagi karena hambatan",
+        "exampleEn": "Whenever I hit a wall in writing, I go for a short walk.",
+        "type": "idiom"
+      },
+      {
+        "term": "sugarcoat",
+        "meaningId": "memperhalus kenyataan pahit agar terdengar lebih manis dari aslinya",
+        "exampleEn": "Give me honest feedback—don't sugarcoat it.",
+        "type": "vocab"
+      }
+    ],
+    "retellPrompts": [
+      "How did Elena break the ice with the narrator next to the snack table?",
+      "What advice did Elena give that really hit home for the narrator?",
+      "Have you ever made an important connection in an unexpected or casual way?"
+    ]
+  },
+  {
+    "id": "stories-04-5",
+    "title": "Working From a Cafe That Played Only 90s Pop",
+    "subtitle": "How nostalgic boy-band choruses somehow rescued my focus",
+    "genre": "Work & Modern Life",
+    "level": "Casual",
+    "readTimeMin": 4,
+    "summary": "Gara-gara mati listrik di rumah, aku terpaksa kerja dari kafe nyentrik yang cuma muter lagu pop tahun 90-an—dan hasilnya di luar dugaan.",
+    "segments": [
+      {
+        "en": "When a power outage knocked out my apartment Wi-Fi on a busy Thursday, I grabbed my charger and sprinted to the nearest coffee shop. I'd walked past 'Retro Beans' a dozen times, though I'd never actually stepped inside.",
+        "id": "Pas mati listrik bikin Wi-Fi apartemenku tumbang di hari Kamis yang lagi sibuk-sibuknya, aku langsung nyamber charger dan lari ke kedai kopi terdekat. Aku udah sering lewat depan 'Retro Beans' belasan kali, tapi belum pernah mampir ke dalam.",
+        "highlight": ["knocked out", "a dozen times"]
+      },
+      {
+        "en": "The moment the bell above the door jingled, I got hit with a wall of pure 1998 nostalgia. Britney Spears was blasting from the speakers, and a neon sign behind the counter blinked 'No Lo-Fi Beats Allowed.'",
+        "id": "Begitu bel di atas pintu berdenting, aku langsung disambut nostalgia tahun 1998 yang kental banget. Lagu Britney Spears menggelegar dari speaker, dan papan neon di belakang kasir kedap-kedip bertuliskan 'Dilarang Putar Musik Lo-Fi.'",
+        "highlight": ["hit with a wall of", "blasting from the speakers"]
+      },
+      {
+        "en": "Normally I need dead silence—or at least rain sounds—to get through a heavy inbox. I almost turned right back around, but my battery was at twelve percent and my client call started in ten.",
+        "id": "Biasanya aku butuh suasana hening total—atau minimal suara hujan—buat beresin tumpukan email yang berat. Aku hampir aja putar balik keluar, tapi bateraiku tinggal dua belas persen dan rapat klien mulai sepuluh menit lagi.",
+        "highlight": ["dead silence", "turned right back around"]
+      },
+      {
+        "en": "I ordered an oat flat white, claimed a booth in the back, and braced myself for the worst workday ever. Backstreet Boys kicked off right as I opened my quarterly report.",
+        "id": "Aku pesan oat flat white, nempatin bangku pojok belakang, dan pasrah bakal ngejalanin hari kerja terburuk. Lagu Backstreet Boys langsung diputar pas banget aku buka laporan kuartalku.",
+        "highlight": ["claimed a booth", "kicked off"]
+      },
+      {
+        "en": "To my complete surprise, something weird happened around song number three. Instead of distracting me, those cheesy, upbeat choruses gave my brain a strange burst of momentum.",
+        "id": "Bikin kaget sendiri, ada hal aneh yang terjadi pas masuk lagu ketiga. Bukannya ganggu konsentrasi, bagian reff yang ceria dan agak norak itu malah ngasih otakku dorongan semangat yang aneh.",
+        "highlight": ["To my complete surprise", "burst of momentum"]
+      },
+      {
+        "en": "At home, I'd usually procrastinate by doomscrolling or reorganizing my desk drawers every twenty minutes. Here, it felt almost impossible to feel stressed while the Spice Girls were telling me what they really, really wanted.",
+        "id": "Di rumah, aku biasanya suka menunda kerjaan dengan doomscrolling atau ngeberesin laci meja tiap dua puluh menit. Di sini, rasanya hampir mustahil buat stres pas lagu Spice Girls lagi nyanyi soal apa yang bener-bener mereka mau.",
+        "highlight": ["doomscrolling", "almost impossible"]
+      },
+      {
+        "en": "My fingers flew across the keyboard in time with the drumbeats. By noon, I'd knocked out three client proposals that had been sitting on my to-do list since Monday.",
+        "id": "Jari-jariku nari cepat di atas keyboard ngikutin ketukan drumnya. Menjelang siang, aku udah beresin tiga proposal klien yang dari hari Senin cuma nongkrong di daftar tugasku.",
+        "highlight": ["flew across the keyboard", "knocked out"]
+      },
+      {
+        "en": "Even the other regulars were clearly hooked on the vibe. Across the room, a guy in a sharp blazer was quietly lip-syncing to Mariah Carey while building a massive Excel model.",
+        "id": "Bahkan pengunjung tetap lainnya juga kelihatan kebawa suasana banget. Di seberang ruangan, seorang cowok pakai blazer rapi diam-diam lagi lip-sync lagu Mariah Carey sambil bikin model Excel yang gede banget.",
+        "highlight": ["hooked on the vibe", "sharp blazer"]
+      },
+      {
+        "en": "When the barista finally swapped in a slow ballad, half the cafe looked up from their laptops in mild panic. He laughed, apologized over the counter, and immediately queued up Ricky Martin.",
+        "id": "Pas si barista akhirnya muter lagu balada yang pelan, separuh isi kafe langsung mendongak dari laptop masing-masing dengan panik ringan. Dia ketawa, minta maaf dari balik meja kasir, lalu langsung masang lagu Ricky Martin.",
+        "highlight": ["mild panic", "queued up"]
+      },
+      {
+        "en": "By the time my apartment power came back on at five, I didn't even want to leave. My shoulders weren't hunched up to my ears, and for once, I didn't feel brain-dead at the end of a workday.",
+        "id": "Pas listrik apartemenku akhirnya nyala lagi jam lima sore, aku malah nggak pengen pulang. Bahuku nggak tegang naik sampai kuping, dan tumben banget aku nggak ngerasa otakku nge-hang di akhir hari kerja.",
+        "highlight": ["hunched up", "brain-dead"]
+      },
+      {
+        "en": "Looking back, maybe my home office wasn't actually helping me focus—it was just isolating me in total quiet. A little ridiculous joy in the background turned out to be the missing ingredient.",
+        "id": "Kalau dipikir-pikir lagi, mungkin ruang kerjaku di rumah emang nggak bantu fokus—malah bikin aku terisolasi dalam sepi yang kaku. Sedikit keseruan konyol di latar belakang ternyata jadi bahan rahasia yang selama ini hilang.",
+        "highlight": ["Looking back", "missing ingredient"]
+      },
+      {
+        "en": "Now I still work from home on quiet mornings, sure. Whenever a deadline starts feeling heavy, though, you know exactly where to find me—tapping my foot under a neon sign, cranking through slides to 90s pop.",
+        "id": "Sekarang aku masih tetap WFH pas pagi yang tenang, tentu aja. Tapi kapan pun deadline mulai terasa berat, kamu tahu persis di mana nyari aku—goyangin kaki di bawah lampu neon, ngebut ngerjain slide ditemani lagu pop 90-an.",
+        "highlight": ["tapping my foot", "cranking through"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "knock out",
+        "meaningId": "membuat mati/tumbang (listrik), atau menyelesaikan tugas dengan cepat",
+        "exampleEn": "Let's knock out the easy tasks before lunch.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "dead silence",
+        "meaningId": "keheningan total tanpa suara sedikit pun",
+        "exampleEn": "There was dead silence in the room after his joke flopped.",
+        "type": "chunk"
+      },
+      {
+        "term": "kick off",
+        "meaningId": "memulai suatu acara, lagu, atau kegiatan",
+        "exampleEn": "We'll kick off the workshop with a quick icebreaker.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "cheesy",
+        "meaningId": "terkesan norak, klise, atau terlalu manis tapi tetap menghibur",
+        "exampleEn": "I love watching cheesy holiday movies in December.",
+        "type": "slang"
+      },
+      {
+        "term": "doomscrolling",
+        "meaningId": "kebiasaan terus menggulir berita atau media sosial meski bikin stres",
+        "exampleEn": "I lost an hour of sleep doomscrolling in bed last night.",
+        "type": "slang"
+      },
+      {
+        "term": "hooked on",
+        "meaningId": "ketagihan atau sangat menyukai sesuatu",
+        "exampleEn": "Everyone in the office is hooked on that new mystery podcast.",
+        "type": "chunk"
+      },
+      {
+        "term": "queue up",
+        "meaningId": "memasukkan ke daftar putar atau antrean agar berjalan berikutnya",
+        "exampleEn": "I'll queue up a few energetic tracks for the drive.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "brain-dead",
+        "meaningId": "merasa otak sangat lelah hingga sulit berpikir jernih",
+        "exampleEn": "After four back-to-back Zoom calls, I'm completely brain-dead.",
+        "type": "slang"
+      },
+      {
+        "term": "crank through",
+        "meaningId": "mengerjakan dan menyelesaikan banyak pekerjaan dengan kecepatan tinggi",
+        "exampleEn": "With good coffee, I can crank through ten reports before noon.",
+        "type": "phrasal-verb"
+      }
+    ],
+    "retellPrompts": [
+      "Why did the narrator end up at Retro Beans, and what was their first reaction?",
+      "What kind of background noise or music helps you focus best when working or studying?",
+      "Summarize how the 90s pop music affected everyone inside the cafe."
+    ]
+  },
+  {
+    "id": "stories-04-6",
+    "title": "Saying No for the First Time Without Over-Explaining",
+    "subtitle": "Breaking the habit of writing a three-paragraph apology for having a boundary",
+    "genre": "Work & Modern Life",
+    "level": "Expressive",
+    "readTimeMin": 4,
+    "summary": "Selama bertahun-tahun aku selalu nulis alasan sepanjang esai tiap kali nolak permintaan kerja tambahan, sampai akhirnya aku nyoba bilang tidak dengan singkat dan jujur.",
+    "segments": [
+      {
+        "en": "For most of my twenties, my standard way of declining a favor was writing a miniature novel. I'd invent dentist appointments, blame imaginary family errands, and sprinkle in five 'so sorrys' just to soften the blow.",
+        "id": "Selama hampir sepanjang umur dua puluhanku, cara standarku buat nolak permintaan tolong adalah nulis novel mini. Aku ngarang janji dokter gigi, nyalahin urusan keluarga fiktif, dan nyisipin lima kata 'maaf banget' biar kedengaran nggak terlalu kasar.",
+        "highlight": ["miniature novel", "soften the blow"]
+      },
+      {
+        "en": "In my head, a simple 'no' sounded cold, selfish, and borderline rude. So I became the reliable office yes-person, quietly swallowing extra shifts and late-night edits until I was running on fumes.",
+        "id": "Di kepalaku, kata 'nggak bisa' yang simpel itu kedengaran dingin, egois, dan hampir kurang ajar. Jadi aku berubah jadi si tukang mengiyakan di kantor, diam-diam nelan shift tambahan dan revisi tengah malam sampai tenagaku habis tak bersisa.",
+        "highlight": ["borderline rude", "running on fumes"]
+      },
+      {
+        "en": "The pattern finally caught up with me on a Wednesday afternoon when a colleague from another team pinged me. She wanted me to rewrite a massive client deck by Thursday at nine—a project I wasn't even assigned to.",
+        "id": "Pola itu akhirnya makan korban di suatu Rabu siang pas rekan kerja dari tim lain nge-chat aku. Dia minta aku nulis ulang deck klien yang tebal banget sebelum Kamis jam sembilan—proyek yang bahkan bukan tanggung jawabku.",
+        "highlight": ["caught up with me", "wasn't even assigned to"]
+      },
+      {
+        "en": "Out of sheer muscle memory, I started typing a huge excuse about my grandma's cat and a looming software update. Halfway through the second paragraph, I stopped and stared at the blinking cursor.",
+        "id": "Karena udah jadi refleks otomatis, aku mulai ngetik alasan panjang soal kucing nenekku dan update software yang udah mepet. Pas nyampe tengah paragraf kedua, aku berhenti dan mandangin kursor yang kedap-kedip.",
+        "highlight": ["muscle memory", "blinking cursor"]
+      },
+      {
+        "en": "Why was I crafting an alibi like I'd robbed a bank, just to protect my own dinner plans and sleep? I already had three urgent deliverables on my plate, and that was reason enough.",
+        "id": "Kenapa juga aku nyusun alibi kayak habis ngerampok bank, cuma buat nyelamatin rencana makan malam dan jam tidurku sendiri? Aku udah punya tiga tugas mendesak di mejaku, dan itu aja udah lebih dari cukup jadi alasan.",
+        "highlight": ["crafting an alibi", "on my plate"]
+      },
+      {
+        "en": "Taking a deep breath, I selected the whole wall of text and hit backspace until the box was empty. My thumb hovered over the mouse for a full ten seconds as my heart raced.",
+        "id": "Sambil tarik napas dalam, aku blok seluruh tembok teks itu dan pencet hapus sampai kotaknya kosong melompong. Jempolku melayang di atas mouse selama sepuluh detik penuh sambil jantungku deg-degan kencang.",
+        "highlight": ["wall of text", "hovered over"]
+      },
+      {
+        "en": "Then I typed two plain sentences: 'Thanks for thinking of me, though I don't have the bandwidth to take this on this week. Hope you find someone who can jump in!'",
+        "id": "Lalu aku ketik dua kalimat polos: 'Makasih udah kepikiran aku, tapi minggu ini aku nggak punya kapasitas buat ngerjain ini. Semoga kamu dapet orang lain yang bisa bantuin ya!'",
+        "highlight": ["have the bandwidth", "take this on", "jump in"]
+      },
+      {
+        "en": "The moment I pressed enter, my stomach dropped like I'd just jumped off a diving board. I half expected an angry reply, a cold shoulder in the hallway, or an email CC'ing my boss.",
+        "id": "Begitu aku pencet enter, perutku langsung mules kayak habis lompat dari papan loncat kolam renang. Aku setengah siap nerima balasan ketus, tatapan dingin di lorong kantor, atau email yang nge-CC bosku.",
+        "highlight": ["my stomach dropped", "cold shoulder"]
+      },
+      {
+        "en": "Five minutes later, the typing bubble appeared, and I practically held my breath. Her response popped up: 'Totally get it, thanks for the quick heads-up! I'll ask Dan.'",
+        "id": "Lima menit kemudian, ikon 'sedang mengetik' muncul, dan aku beneran nahan napas. Balasannya nongol: 'Paham banget kok, makasih udah langsung kabarin! Aku coba tanya Dan deh.'",
+        "highlight": ["held my breath", "quick heads-up"]
+      },
+      {
+        "en": "That was it—no drama, no grudge, not even a weird follow-up question. Turns out, when you don't leave room for fake excuses, people can't argue with your calendar.",
+        "id": "Cuma segitu doang—nggak ada drama, nggak ada dendam, bahkan nggak ada pertanyaan lanjutan yang aneh-aneh. Ternyata, pas kamu nggak ngasih celah alasan palsu, orang lain juga nggak bisa mendebat jadwalmu.",
+        "highlight": ["leave room for", "argue with your calendar"]
+      },
+      {
+        "en": "Even better, I actually cooked dinner from scratch that night instead of ordering takeout at eleven. For the first time in months, my evening belonged to me instead of somebody else's emergency.",
+        "id": "Lebih asyiknya lagi, malam itu aku beneran masak makan malam dari awal alih-alih pesen makanan online jam sebelas malam. Untuk pertama kalinya dalam berbulan-bulan, malamku jadi milikku sendiri, bukan milik kondisi darurat orang lain.",
+        "highlight": ["from scratch", "somebody else's emergency"]
+      },
+      {
+        "en": "Setting boundaries still makes my pulse quicken a little bit, I won't lie. Now, though, I remember that a clean 'no' isn't a rejection of the person—it's just an honest look at my own clock.",
+        "id": "Ngasih batasan masih tetep bikin nadiku agak ngebut dikit sih, aku nggak bakal bohong. Tapi sekarang, aku inget kalau kata 'tidak' yang bersih itu bukan penolakan ke orangnya—itu cuma cara jujur ngelihat jam tanganku sendiri.",
+        "highlight": ["Setting boundaries", "clean 'no'"]
+      }
+    ],
+    "glossary": [
+      {
+        "term": "soften the blow",
+        "meaningId": "memperhalus penyampaian berita buruk agar tidak terlalu menyakitkan",
+        "exampleEn": "He brought donuts to soften the blow of announcing extra weekend work.",
+        "type": "idiom"
+      },
+      {
+        "term": "run on fumes",
+        "meaningId": "tetap bergerak atau bekerja padahal tenaga sudah nyaris habis",
+        "exampleEn": "After three nights of poor sleep, I'm basically running on fumes.",
+        "type": "idiom"
+      },
+      {
+        "term": "catch up with [someone]",
+        "meaningId": "akhirnya berdampak buruk atau menagih akibat setelah sekian lama",
+        "exampleEn": "Skipping breaks every day eventually catches up with your health.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "on my plate",
+        "meaningId": "menjadi tanggung jawab atau beban pekerjaan yang sedang ditangani",
+        "exampleEn": "I already have too much on my plate to join another committee.",
+        "type": "idiom"
+      },
+      {
+        "term": "bandwidth",
+        "meaningId": "kapasitas waktu, tenaga, atau fokus mental untuk menangani tugas",
+        "exampleEn": "I don't have the bandwidth to review another document today.",
+        "type": "slang"
+      },
+      {
+        "term": "take something on",
+        "meaningId": "menerima atau mengambil alih suatu tugas atau tanggung jawab",
+        "exampleEn": "Be careful not to take on more clients than you can handle.",
+        "type": "phrasal-verb"
+      },
+      {
+        "term": "cold shoulder",
+        "meaningId": "sikap dingin atau sengaja mengabaikan seseorang secara sosial",
+        "exampleEn": "Ever since the disagreement, he's been giving me the cold shoulder.",
+        "type": "idiom"
+      },
+      {
+        "term": "heads-up",
+        "meaningId": "pemberitahuan awal atau informasi singkat sebelum sesuatu terjadi",
+        "exampleEn": "Thanks for the heads-up about the schedule change!",
+        "type": "vocab"
+      },
+      {
+        "term": "from scratch",
+        "meaningId": "dari nol atau bahan dasar sepenuhnya tanpa jalan pintas",
+        "exampleEn": "We had to rebuild the entire presentation from scratch.",
+        "type": "idiom"
+      }
+    ],
+    "retellPrompts": [
+      "What did the narrator usually write when turning down a favor, and why did they stop?",
+      "How did the colleague react to the short, direct 'no'?",
+      "Is it hard for you to say no without over-explaining? Try practicing a polite, two-sentence 'no' aloud."
+    ]
+  }
+]

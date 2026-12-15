@@ -1,0 +1,656 @@
+[
+  {
+    "id": "quick-17-01",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Asking a roommate if they took the last of the milk",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, did you finish off the oat milk?", "id": "Eh, susu oat-nya kamu habisin ya?" },
+      { "speaker": "B", "en": "Oh shoot, yeah, I used the last splash in my coffee. My bad!", "id": "Wah iya, aku pakai sisanya buat kopi tadi. Maaf banget!" },
+      { "speaker": "A", "en": "No worries, I'm swinging by the store later anyway.", "id": "Santai aja, ntar aku juga sekalian mampir ke minimarket kok." }
+    ],
+    "keyPhrase": "finish off [something]",
+    "keyMeaningId": "menghabiskan sisa [sesuatu]"
+  },
+  {
+    "id": "quick-17-02",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Letting a roommate know the sink has been soaking for days",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, uh, that skillet's been 'soaking' since Tuesday.", "id": "Eh, itu teflonnya udah 'direndam' dari Selasa lho." },
+      { "speaker": "B", "en": "Ugh, I know, I got totally swamped with work. I'll knock it out right after dinner.", "id": "Duh iya, kerjaanku lagi numpuk banget. Ntar kelar makan malam langsung aku cuci deh." },
+      { "speaker": "A", "en": "Awesome, thanks—I just need the space to rinse veggies.", "id": "Sip, makasih ya—aku cuma butuh tempat buat nyuci sayur nih." }
+    ],
+    "keyPhrase": "knock [something] out",
+    "keyMeaningId": "membereskan / menyelesaikan sesuatu dengan cepat"
+  },
+  {
+    "id": "quick-17-03",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Checking with a roommate before adjusting the AC",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Is it just me or is it freezing in here?", "id": "Perasaanku aja atau di sini emang dingin banget sih?" },
+      { "speaker": "B", "en": "Yeah, the AC's been blasting all afternoon. Go ahead and bump it up.", "id": "Iya, AC-nya nyala kenceng dari siang. Naikin aja suhunya." },
+      { "speaker": "A", "en": "Cool, I'll set it to seventy-two.", "id": "Oke, aku setel ke dua puluh dua derajat ya." }
+    ],
+    "keyPhrase": "bump [something] up",
+    "keyMeaningId": "menaikkan sedikit (suhu, volume, angka)"
+  },
+  {
+    "id": "quick-17-04",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Asking a roommate to turn down music late at night",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, mind turning the bass down a notch? Gotta be up at six.", "id": "Eh, boleh kecilin dikit nggak bass-nya? Besok harus bangun jam enam soalnya." },
+      { "speaker": "B", "en": "Oh man, didn't realize it was carrying through the wall. Let me throw my headphones on.", "id": "Waduh, nggak ngeh suaranya tembus ke kamar sebelah. Bentar, aku pakai headphone aja." },
+      { "speaker": "A", "en": "You're a lifesaver. Night!", "id": "Makasih banget ya, penyelamat hidup. Duluan tidur!" }
+    ],
+    "keyPhrase": "turn [something] down a notch",
+    "keyMeaningId": "mengecilkan / menurunkan [sesuatu] sedikit"
+  },
+  {
+    "id": "quick-17-05",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Troubleshooting slow apartment Wi-Fi with a roommate",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Is the Wi-Fi acting up for you too?", "id": "Wi-Fi di kamu lagi lemot juga nggak?" },
+      { "speaker": "B", "en": "Yeah, my Zoom call just froze twice. Wanna reboot the router?", "id": "Iya nih, Zoom-ku barusan nge-freeze dua kali. Restart routernya yuk?" },
+      { "speaker": "A", "en": "Give me two secs, I'll unplug it now.", "id": "Tunggu dua detik, aku cabut kabelnya sekarang." },
+      { "speaker": "B", "en": "Fingers crossed that does the trick.", "id": "Semoga abis ini langsung lancar deh." }
+    ],
+    "keyPhrase": "acting up",
+    "keyMeaningId": "lagi bermasalah / rewel (alat atau koneksi)"
+  },
+  {
+    "id": "quick-17-06",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Coordinating morning bathroom time with a roommate",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, you about to hop in the shower?", "id": "Eh, kamu mau langsung mandi nih?" },
+      { "speaker": "B", "en": "Not for another twenty minutes—why, do you need it first?", "id": "Nggak kok, dua puluh menitan lagi baru mandi—kenapa, mau duluan?" },
+      { "speaker": "A", "en": "If you don't mind! I'm running super late for a dentist appointment.", "id": "Kalau boleh sih! Aku udah telat banget mau ke dokter gigi nih." },
+      { "speaker": "B", "en": "All yours, go for it.", "id": "Silakan, pakai aja duluan." }
+    ],
+    "keyPhrase": "hop in the shower",
+    "keyMeaningId": "masuk kamar mandi buat mandi cepat"
+  },
+  {
+    "id": "quick-17-07",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Clearing up whose leftovers are in the fridge",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, is that Thai takeout on the top shelf still fair game?", "id": "Eh, makanan Thai di rak atas itu masih boleh dimakan nggak?" },
+      { "speaker": "B", "en": "Actually I was saving that for lunch tomorrow—sorry!", "id": "Waduh, itu rencananya mau buat makan siang besok sih—maaf ya!" },
+      { "speaker": "A", "en": "Good thing I asked! I'll just scramble some eggs.", "id": "Untung nanya dulu! Ya udah aku bikin telur orak-arik aja." }
+    ],
+    "keyPhrase": "fair game",
+    "keyMeaningId": "boleh diambil/dimakan siapa saja"
+  },
+  {
+    "id": "quick-17-08",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Splitting the monthly electric bill via Venmo or bank transfer",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Just texted you the total for electric—came out a bit higher this month.", "id": "Barusan aku WA total tagihan listrik ya—bulan ini agak naik dikit nih." },
+      { "speaker": "B", "en": "Oof, probably from the space heater. Just sent my half over!", "id": "Duh, gara-gara pemanas ruangan kali ya. Barusan udah aku transfer setengahnya!" },
+      { "speaker": "A", "en": "Got it, thanks for being so quick about it.", "id": "Udah masuk, makasih ya gercep banget." }
+    ],
+    "keyPhrase": "came out [higher/lower]",
+    "keyMeaningId": "hasil akhirnya jadi [lebih tinggi/rendah]"
+  },
+  {
+    "id": "quick-17-09",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Swapping chore days with a roommate",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Any chance we can swap trash duty this week? I'm out of town Thursday.", "id": "Bisa tukeran jadwal buang sampah minggu ini nggak? Kamis aku lagi ke luar kota." },
+      { "speaker": "B", "en": "Sure, I can cover Thursday if you take next week.", "id": "Boleh, ntar Kamis aku yang buang, minggu depan giliran kamu ya." },
+      { "speaker": "A", "en": "Deal! Appreciate you.", "id": "Deal! Makasih banyak ya." }
+    ],
+    "keyPhrase": "cover [a chore/shift]",
+    "keyMeaningId": "menggantikan tugas/giliran seseorang"
+  },
+  {
+    "id": "quick-17-10",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Checking if a roommate is having friends over",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Heads up, a couple friends might swing by around eight.", "id": "Info aja nih, kayaknya dua temenku mau mampir jam delapanan." },
+      { "speaker": "B", "en": "Oh nice, thanks for the heads-up! Y'all ordering pizza or hanging out in the living room?", "id": "Oh asyik, makasih udah kabarin! Kalian mau pesen pizza atau nongkrong di ruang tamu?" },
+      { "speaker": "A", "en": "Probably just grabbing drinks on the balcony, nothing crazy.", "id": "Paling cuma minum-minum santai di balkon aja, nggak rame kok." }
+    ],
+    "keyPhrase": "heads up",
+    "keyMeaningId": "kasih info / pemberitahuan di awal"
+  },
+  {
+    "id": "quick-17-11",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Asking a neighbor to hold the elevator",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hold the door! Could you hit five for me?", "id": "Tahan pintunya! Tolong pencetin lantai lima dong." },
+      { "speaker": "B", "en": "Gotcha. Rough grocery haul today?", "id": "Udah ya. Abis belanja bulanan banyak banget nih?" },
+      { "speaker": "A", "en": "Tell me about it—my arms are about to fall off.", "id": "Jangan ditanya—tanganku rasanya udah mau copot." }
+    ],
+    "keyPhrase": "tell me about it",
+    "keyMeaningId": "banget! / setuju banget sama keluhannya"
+  },
+  {
+    "id": "quick-17-12",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Politely mentioning loud footsteps to an upstairs neighbor",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry to bother you—did you drop something heavy earlier? Our ceiling's been rattling.", "id": "Permisi, maaf ganggu—tadi ada barang berat jatuh ya? Langit-langit kamarku geter banget." },
+      { "speaker": "B", "en": "Oh gosh, that was me moving the dresser! I had no idea it was that loud.", "id": "Ya ampun, itu aku lagi geser lemari! Nggak nyangka kedengerannya sekenceng itu." },
+      { "speaker": "A", "en": "No big deal during the day, just wanted to make sure everything's okay up here.", "id": "Kalau siang nggak masalah kok, cuma mastiin aja di atas nggak ada apa-apa." }
+    ],
+    "keyPhrase": "no big deal",
+    "keyMeaningId": "nggak masalah / santai aja"
+  },
+  {
+    "id": "quick-17-13",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Complimenting a neighbor's cooking smell in the hallway",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, whatever you've got simmering in there smells unreal!", "id": "Wih, masak apa tuh di dalem? Wanginya enak banget gila!" },
+      { "speaker": "B", "en": "Haha, thanks! Just trying out my grandma's curry recipe.", "id": "Haha, makasih! Lagi nyobain resep kari nenekku nih." },
+      { "speaker": "A", "en": "Well, my microwave ramen is officially jealous.", "id": "Wah, mie instan microwave-ku langsung minder nih." }
+    ],
+    "keyPhrase": "smells unreal",
+    "keyMeaningId": "baunya harum / enak banget luar biasa"
+  },
+  {
+    "id": "quick-17-14",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Returning a neighbor's misdelivered mail",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, this electric bill ended up in my mailbox by mistake.", "id": "Mas/Mba, tagihan listrik ini nyasar ke kotak suratku tadi." },
+      { "speaker": "B", "en": "Oh! Thanks so much for bringing it over—I was wondering where it went.", "id": "Eh! Makasih banyak udah dianterin—dari kemarin aku nyariin nggak ketemu." },
+      { "speaker": "A", "en": "Anytime! Happens to me all the time too.", "id": "Sama-sama! Aku juga sering banget ketuker gitu kok." }
+    ],
+    "keyPhrase": "ended up [somewhere] by mistake",
+    "keyMeaningId": "nyasar / tidak sengaja masuk ke [suatu tempat]"
+  },
+  {
+    "id": "quick-17-15",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Reminding a neighbor about trash pickup day",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Just a heads-up, they're picking up recycling early tomorrow because of the holiday.", "id": "Kasih tahu aja, besok truk daur ulang ngangkutnya lebih pagi soalnya tanggal merah." },
+      { "speaker": "B", "en": "Oh seriously? Good catch, I would've totally missed it.", "id": "Seriusan? Untung dikasih tahu, hampir aja kelewat." },
+      { "speaker": "A", "en": "Yeah, I barely remembered myself—saw the notice on the lobby door.", "id": "Iya, aku sendiri hampir lupa—tadi kebetulan baca pengumuman di pintu lobi." }
+    ],
+    "keyPhrase": "good catch",
+    "keyMeaningId": "untung sadar / jeli banget"
+  },
+  {
+    "id": "quick-17-16",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Asking a neighbor if they accidentally parked in your spot",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, quick question—is that silver hatchback in spot 4B yours?", "id": "Eh, tanya bentar—mobil silver di parkiran 4B punya kamu bukan?" },
+      { "speaker": "B", "en": "Wait, 4B? Oh no, my friend just pulled in there for a sec. Let me have him move it.", "id": "Eh, 4B? Waduh, temenku barusan parkir di situ bentar. Aku suruh pindahin sekarang ya." },
+      { "speaker": "A", "en": "Thanks, I really appreciate it—I just got off work.", "id": "Makasih ya, kebetulan baru pulang kerja nih mau langsung masuk." }
+    ],
+    "keyPhrase": "pull in [somewhere]",
+    "keyMeaningId": "masuk / memarkirkan kendaraan sebentar"
+  },
+  {
+    "id": "quick-17-17",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Apologizing to a neighbor for a barking dog",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry if Milo was barking up a storm earlier—the delivery guy freaked him out.", "id": "Eh, maaf ya kalau tadi Milo gonggong terus—dia kaget pas ada kurir dateng." },
+      { "speaker": "B", "en": "Oh, I barely heard him! Honestly, I had my earbuds in all morning.", "id": "Oh, hampir nggak kedengeran kok! Lagian aku pakai earphone seharian." },
+      { "speaker": "A", "en": "Phew, okay, good to know! He's usually chill once he settles in.", "id": "Syukurlah kalau gitu! Dia biasanya anteng sih kalau udah tenang." }
+    ],
+    "keyPhrase": "barking up a storm",
+    "keyMeaningId": "menggonggong keras dan terus-terusan"
+  },
+  {
+    "id": "quick-17-18",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Borrowing a screwdriver from a neighbor",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey neighbor, random ask—do you happen to have a Phillips screwdriver I could borrow?", "id": "Halo tetangga, nanya random nih—punya obeng kembang nggak yang bisa dipinjem?" },
+      { "speaker": "B", "en": "Yeah, totally! Hang on, let me grab my toolbox.", "id": "Ada dong! Bentar ya, aku ambilin kotak perkakas dulu." },
+      { "speaker": "A", "en": "You're awesome. I'll drop it right back once this shelf is up.", "id": "Keren banget, makasih. Ntar kelar pasang rak langsung aku balikin." }
+    ],
+    "keyPhrase": "random ask",
+    "keyMeaningId": "permintaan mendadak / pertanyaan acak"
+  },
+  {
+    "id": "quick-17-19",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Asking a neighbor to water your plants over the weekend",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm heading out of town Friday to Sunday—could you possibly water my balcony plants once?", "id": "Eh, Jumat sampai Minggu aku mau ke luar kota—bisa tolong siramin tanaman di balkonku sekali aja nggak?" },
+      { "speaker": "B", "en": "Yeah, of course! Just Saturday morning, right?", "id": "Bisa dong! Sabtu pagi aja kan?" },
+      { "speaker": "A", "en": "Yep, just a quick splash. Let me bring you back some pastries!", "id": "Iya, siram dikit aja. Ntar pulangnya aku bawain kue oleh-oleh ya!" }
+    ],
+    "keyPhrase": "heading out of town",
+    "keyMeaningId": "pergi ke luar kota"
+  },
+  {
+    "id": "quick-17-20",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Checking with a neighbor about a building water shutoff",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Did you get that email about the water being shut off tomorrow?", "id": "Kamu dapet email soal air bakal dimatiin besok nggak?" },
+      { "speaker": "B", "en": "Wait, what? From what time to what time?", "id": "Hah, serius? Dari jam berapa sampai jam berapa?" },
+      { "speaker": "A", "en": "Nine to noon for pipe maintenance. I'm filling up a couple pitchers tonight.", "id": "Jam sembilan sampai dua belas siang buat perbaikan pipa. Aku mau nyetok air di teko malem ini." },
+      { "speaker": "B", "en": "Smart move—I'll do the same.", "id": "Ide bagus—aku ikut nyetok juga deh." }
+    ],
+    "keyPhrase": "smart move",
+    "keyMeaningId": "langkah pintar / keputusan tepat"
+  },
+  {
+    "id": "quick-17-21",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Telling a neighbor their package was left at your door",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, looks like the driver dropped your Amazon box by my mat instead.", "id": "Eh, kayaknya kurirnya salah naruh paket Amazon kamu di depan pintuku nih." },
+      { "speaker": "B", "en": "Oh man, again? That's the second time this month! Thanks for grabbing it.", "id": "Ya ampun, lagi? Udah kedua kalinya bulan ini lho! Makasih ya udah diamanin." },
+      { "speaker": "A", "en": "No problem—it was pouring outside, didn't want it getting soaked.", "id": "Santai aja—di luar tadi hujan deres, takutnya kebasahan." }
+    ],
+    "keyPhrase": "dropped [something] by [someone's] mat",
+    "keyMeaningId": "menaruh [paket] di depan pintu rumah orang"
+  },
+  {
+    "id": "quick-17-22",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Buzzing in a food delivery driver over the intercom",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, delivery for unit 3C?", "id": "Permisi, paket makanan buat unit 3C?" },
+      { "speaker": "B", "en": "Yep, that's me! Buzzing you in right now—just leave it by the elevator if you want.", "id": "Iya, saya! Saya bukain pintunya sekarang ya—taruh di deket lift aja nggak apa-apa." },
+      { "speaker": "A", "en": "Sounds good, I'll shoot you a photo once I drop it off.", "id": "Siap, nanti saya kirim fotonya kalau udah ditaruh ya." }
+    ],
+    "keyPhrase": "buzz [someone] in",
+    "keyMeaningId": "membukakan pintu gedung lewat interkom"
+  },
+  {
+    "id": "quick-17-23",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Thanking a neighbor for signing for your parcel",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey! The tracking said you signed for my parcel—thanks a ton!", "id": "Halo! Di resi tertulis kamu yang tanda tanganin paketku—makasih banyak ya!" },
+      { "speaker": "B", "en": "Yeah, the courier caught me right as I was walking in. Hang on, it's right by my shoe rack.", "id": "Iya, kurirnya pas banget ketemu aku waktu baru masuk. Bentar ya, ada di deket rak sepatu." },
+      { "speaker": "A", "en": "Seriously saved me a trip to the pickup locker.", "id": "Beneran ngebantu banget biar nggak usah ambil ke loker." }
+    ],
+    "keyPhrase": "thanks a ton",
+    "keyMeaningId": "makasih banyak banget"
+  },
+  {
+    "id": "quick-17-24",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Asking a roommate if they grabbed the delivery from the porch",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, did you bring in a brown box from the porch earlier?", "id": "Eh, tadi kamu masukin kardus cokelat dari teras nggak?" },
+      { "speaker": "B", "en": "Yep, shoved it behind the coat rack so you wouldn't trip over it.", "id": "Iya, aku geser ke belakang gantungan jaket biar nggak kesandung." },
+      { "speaker": "A", "en": "Oh, good looking out—I thought it got swiped!", "id": "Oh, sigap banget—kirain tadi ilang diambil orang!" }
+    ],
+    "keyPhrase": "good looking out",
+    "keyMeaningId": "bagus udah merhatiin / sigap bantu"
+  },
+  {
+    "id": "quick-17-25",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Laughing with a roommate about a weird grocery substitution",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Okay, you're not gonna believe what the shopper subbed for cilantro.", "id": "Oke, kamu nggak bakal percaya kurir belanjanya ganti daun ketumbar pakai apa." },
+      { "speaker": "B", "en": "Wait, let me guess—parsley? Spinach?", "id": "Bentar, tebak dulu—peterseli? Bayam?" },
+      { "speaker": "A", "en": "Nope. A whole head of iceberg lettuce. For tacos!", "id": "Bukan. Selada bulat satu bonggol gede. Padahal buat taco!" },
+      { "speaker": "B", "en": "Shut up, no way! At least we have salad for a week.", "id": "Seriusan?! Ya udah deh, minimal stok salad aman buat seminggu." }
+    ],
+    "keyPhrase": "shut up, no way",
+    "keyMeaningId": "masa sih?! / nggak mungkin ah! (ekspresi kaget bercanda)"
+  },
+  {
+    "id": "quick-17-26",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Helping a neighbor carry a heavy delivery up the stairs",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, that looks heavy—want a hand getting it up to the second floor?", "id": "Wih, kayaknya berat banget tuh—mau dibantuin bawa ke lantai dua?" },
+      { "speaker": "B", "en": "Oh man, if you don't mind! It's a flat-pack desk and my back's already screaming.", "id": "Wah, boleh banget kalau nggak ngerepotin! Ini meja rakitan, punggungku udah mulai encok." },
+      { "speaker": "A", "en": "Say no more, grab the other end.", "id": "Siap, pegang ujung satunya yuk." }
+    ],
+    "keyPhrase": "want a hand",
+    "keyMeaningId": "mau dibantu?"
+  },
+  {
+    "id": "quick-17-27",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Guiding a lost food delivery driver on the phone",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hi, I'm out front by the blue awning, but the gate's locked.", "id": "Halo, saya udah di depan kanopi biru, tapi gerbangnya dikunci nih." },
+      { "speaker": "B", "en": "Oh, you're at the side entrance! Walk down about twenty feet to the glass doors.", "id": "Oh, itu pintu samping! Jalan aja ke depan sekitar enam meter ke pintu kaca ya." },
+      { "speaker": "A", "en": "Got it, I see it now. Coming right up.", "id": "Oke, kelihatan kok. Saya naik sekarang ya." }
+    ],
+    "keyPhrase": "coming right up",
+    "keyMeaningId": "sebentar lagi sampai / langsung ke situ"
+  },
+  {
+    "id": "quick-17-28",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Asking a roommate if they want to pitch in on a takeout order",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I'm about to order dumplings—wanna jump in on it to hit free delivery?", "id": "Aku mau pesen dimsum nih—mau ikutan nggak biar dapet gratis ongkir?" },
+      { "speaker": "B", "en": "Oh, twist my arm! Get me an order of pork buns too.", "id": "Wah, nggak usah ditanya lagi! Sekalian pesenin bakpao satu porsi ya." },
+      { "speaker": "A", "en": "Done. Should be here in thirty.", "id": "Sip. Sekitar tiga puluh menitan lagi nyampe." }
+    ],
+    "keyPhrase": "twist my arm",
+    "keyMeaningId": "langsung mau dong (sarkas bercanda kalau gampang diajak)"
+  },
+  {
+    "id": "quick-17-29",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Noticing a delivery pile blocking the apartment lobby",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Have you seen the lobby today? It's an absolute wall of cardboard.", "id": "Udah lihat lobi hari ini belum? Penuh banget sama tumpukan kardus paket." },
+      { "speaker": "B", "en": "I know, I had to hurdle three chewy boxes just to check my mail.", "id": "Iya banget, aku sampai harus ngelangkahin tiga kardus gede cuma buat ngecek surat." },
+      { "speaker": "A", "en": "Everyone must be panic-buying before the holiday.", "id": "Semua orang kayaknya lagi kalap belanja sebelum liburan deh." }
+    ],
+    "keyPhrase": "an absolute wall of [something]",
+    "keyMeaningId": "tumpukan [sesuatu] yang numpuk tinggi banget"
+  },
+  {
+    "id": "quick-17-30",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Checking with a neighbor whose courier left groceries in the sun",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, just knocked because your grocery bags have been sitting out in the sun for a bit.", "id": "Permisi, aku ketok soalnya belanjaan kamu dari tadi kepanasan di depan pintu." },
+      { "speaker": "B", "en": "Oh shoot, the app never pinged me! Thank you so much!", "id": "Waduh, aplikasinya nggak ngasih notif sama sekali! Makasih banyak ya!" },
+      { "speaker": "A", "en": "Yeah, thought I'd save your ice cream before it turned to soup.", "id": "Iya, buru-buru ngasih tahu takut es krimnya keburu cair." }
+    ],
+    "keyPhrase": "never pinged me",
+    "keyMeaningId": "nggak ngasih notifikasi sama sekali"
+  },
+  {
+    "id": "quick-17-31",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Borrowing two eggs from a neighbor mid-baking",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, hate to be that neighbor, but could I bum two eggs off you?", "id": "Eh, maaf ngerepotin nih, boleh minta dua butir telur nggak?" },
+      { "speaker": "B", "en": "Haha, mid-recipe crisis? Come on in, I've got a fresh carton.", "id": "Haha, lagi di tengah-tengah masak ya? Masuk aja, baru beli satu rak nih." },
+      { "speaker": "A", "en": "Total lifesaver—I'll bring over some brownies once they cool.", "id": "Penyelamat banget—ntar kalau brownies-nya udah dingin aku anterin ke sini ya." }
+    ],
+    "keyPhrase": "bum [something] off someone",
+    "keyMeaningId": "minta / pinjam [sesuatu] secara santai ke orang"
+  },
+  {
+    "id": "quick-17-32",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Asking a roommate for a splash of soy sauce",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, okay if I steal a splash of your soy sauce for this stir-fry?", "id": "Eh, boleh minta kecap asin kamu dikit nggak buat tumisan ini?" },
+      { "speaker": "B", "en": "Knock yourself out—just don't use the fancy dark one in the back.", "id": "Ambil aja—asal jangan pakai kecap manis yang mahal di belakang ya." },
+      { "speaker": "A", "en": "Got it, sticking to the regular bottle.", "id": "Oke siap, aku pakai botol yang biasa aja." }
+    ],
+    "keyPhrase": "knock yourself out",
+    "keyMeaningId": "silakan aja / pakai sesukamu"
+  },
+  {
+    "id": "quick-17-33",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Borrowing a roommate's air fryer",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, you cool with me using your air fryer for some fries?", "id": "Eh, nggak apa-apa kan kalau aku pakai air fryer kamu buat goreng kentang?" },
+      { "speaker": "B", "en": "Yeah, totally! Just throw a sheet of foil in the basket so it's easier to wipe down.", "id": "Boleh banget! Tapi alasin pakai aluminium foil aja di dalemnya biar gampang dibersihin." },
+      { "speaker": "A", "en": "Good call, will do.", "id": "Siap, ide bagus." }
+    ],
+    "keyPhrase": "wipe [something] down",
+    "keyMeaningId": "mengelap bersih permukaan sesuatu"
+  },
+  {
+    "id": "quick-17-34",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Hunting for a missing Tupperware lid in the kitchen",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Seriously, where do all the Tupperware lids disappear to in this house?", "id": "Serius deh, tutup Tupperware di rumah ini pada ngilang ke mana sih?" },
+      { "speaker": "B", "en": "Same dimension as single socks, probably. Did you check the bottom drawer?", "id": "Masuk dimensi lain bareng kaus kaki sebelah kali. Udah cek laci paling bawah belum?" },
+      { "speaker": "A", "en": "Yeah, just five lids that fit literally nothing we own.", "id": "Udah, isinya cuma lima tutup yang nggak ada yang cocok sama wadah mana pun." }
+    ],
+    "keyPhrase": "fit literally nothing",
+    "keyMeaningId": "nggak cocok sama sekali sama yang ada"
+  },
+  {
+    "id": "quick-17-35",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Dealing with a slow-draining kitchen sink",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, heads up—the kitchen sink's draining super slow again.", "id": "Eh, ngasih tahu aja—wastafel dapur airnya turunnya lambat lagi nih." },
+      { "speaker": "B", "en": "Ugh, not again. Wanna try the baking soda and vinegar trick before calling maintenance?", "id": "Duh, kambuh lagi. Mau coba pakai soda kue sama cuka dulu nggak sebelum panggil tukang?" },
+      { "speaker": "A", "en": "Worth a shot. Where do we keep the vinegar?", "id": "Boleh dicoba tuh. Cukanya ditaruh mana ya?" }
+    ],
+    "keyPhrase": "worth a shot",
+    "keyMeaningId": "layak dicoba / nggak ada salahnya dicoba"
+  },
+  {
+    "id": "quick-17-36",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Realizing you're out of paper towels and dish soap",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Just so you know, we're completely out of paper towels.", "id": "Biar tahu aja, tisu dapur kita udah habis total ya." },
+      { "speaker": "B", "en": "And we're down to the last drop of dish soap too. I'll do a Target run after work.", "id": "Sabun cuci piring juga tinggal setetes doang. Ntar pulang kerja aku mampir belanja deh." },
+      { "speaker": "A", "en": "Nice, add trash bags to the list while you're at it!", "id": "Sip, sekalian masukin plastik sampah ke daftar ya!" }
+    ],
+    "keyPhrase": "while you're at it",
+    "keyMeaningId": "sekalian aja (mumpung lagi ngerjain itu)"
+  },
+  {
+    "id": "quick-17-37",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Offering a neighbor extra homemade cookies",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey! I accidentally made way too many chocolate chip cookies—want a plate?", "id": "Hai! Aku nggak sengaja bikin kue choco chip kebanyakan banget—mau sepiring nggak?" },
+      { "speaker": "B", "en": "Are you kidding? Yes please! They look bakery-level.", "id": "Nanya lagi? Mau banget lah! Kelihatannya kayak beli di toko kue mahal." },
+      { "speaker": "A", "en": "Enjoy! Just leave the plate on my welcome mat whenever.", "id": "Selamat makan! Ntar piringnya taruh aja di keset depanku kapan aja." }
+    ],
+    "keyPhrase": "are you kidding?",
+    "keyMeaningId": "ya jelas mau dong! / masa nolak?"
+  },
+  {
+    "id": "quick-17-38",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Setting off the smoke alarm while searing steak",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, everything okay in here? That alarm nearly gave me a heart attack!", "id": "Woi, aman nggak di dalem? Alarm asapnya bikin mau jantungan tau!" },
+      { "speaker": "B", "en": "Yeah, I'm fine! Just seared a steak a little too hot—can you crack that window?", "id": "Aman kok! Cuma tadi manggang steak kepanasan dikit—tolong bukain jendela itu dong?" },
+      { "speaker": "A", "en": "On it! Grab a dish towel and start fanning!", "id": "Siap! Ambil serbet sana terus kipasin!" }
+    ],
+    "keyPhrase": "crack [a window/door]",
+    "keyMeaningId": "membuka sedikit (jendela/pintu) biar ada udara"
+  },
+  {
+    "id": "quick-17-39",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Borrowing a clove of garlic and olive oil from a roommate",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, can I borrow a couple cloves of garlic? Thought I had some left.", "id": "Eh, boleh minta dua siung bawang putih nggak? Kirain punyaku masih ada." },
+      { "speaker": "B", "en": "Sure, grab whatever's in the basket on the counter.", "id": "Boleh, ambil aja yang di keranjang atas meja dapur." },
+      { "speaker": "A", "en": "Thanks! Oh, and I'm stealing a drizzle of olive oil too.", "id": "Makasih! Eh, aku minta minyak zaitunnya dikit juga ya." }
+    ],
+    "keyPhrase": "a drizzle of [something]",
+    "keyMeaningId": "sedikit tuangan (minyak, saus, madu)"
+  },
+  {
+    "id": "quick-17-40",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Reminding a roommate not to put grease down the drain",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, hold up—don't pour that bacon grease down the sink!", "id": "Eh, tahan dulu—jangan buang minyak bekas daging ke wastafel!" },
+      { "speaker": "B", "en": "Oh, right, totally slipped my mind. Where do we toss it?", "id": "Eh iya, lupa banget. Biasanya dibuang ke mana?" },
+      { "speaker": "A", "en": "Let it cool in that empty jar under the sink, then chuck it in the trash.", "id": "Dinginin dulu di toples bekas bawah wastafel, baru buang ke tempat sampah." }
+    ],
+    "keyPhrase": "slipped my mind",
+    "keyMeaningId": "lupa / nggak kepikiran sama sekali"
+  },
+  {
+    "id": "quick-17-41",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Calling a roommate because you locked yourself out",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Please tell me you're home—I just locked myself out in flip-flops.", "id": "Bilang dong kalau kamu di rumah—aku barusan kekunci di luar cuma pakai sandal jepit nih." },
+      { "speaker": "B", "en": "Haha, oh no! Lucky for you I'm working from home today. Coming down now.", "id": "Haha, ya ampun! Untung hari ini aku WFH. Bentar ya, aku turun bukain." },
+      { "speaker": "A", "en": "Bless you. Never taking out the trash without my keys again.", "id": "Makasih banget ya Allah. Kapok buang sampah nggak bawa kunci." }
+    ],
+    "keyPhrase": "locked myself out",
+    "keyMeaningId": "terkunci di luar rumah tanpa kunci"
+  },
+  {
+    "id": "quick-17-42",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Warning a roommate about a jammed front door lock",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Did the front deadbolt stick on you this morning too?", "id": "Kunci slot pintu depan tadi pagi macet juga nggak pas kamu buka?" },
+      { "speaker": "B", "en": "Yeah! You kinda have to pull the handle toward you while turning the key.", "id": "Iya! Harus sambil narik gagang pintunya ke arah kita pas muter kuncinya." },
+      { "speaker": "A", "en": "Okay, thought I was gonna snap the key in half. I'll text the landlord.", "id": "Oke deh, kirain tadi kuncinya bakal patah dua. Ntar aku chat pemilik rumah." }
+    ],
+    "keyPhrase": "stick on [someone]",
+    "keyMeaningId": "macet / nyangkut pas dipakai seseorang"
+  },
+  {
+    "id": "quick-17-43",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Giving a trusted neighbor your spare key",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, mind hanging onto our spare key while we're away next week?", "id": "Eh, boleh nitip kunci cadangan nggak selama kita pergi minggu depan?" },
+      { "speaker": "B", "en": "Not at all! I'll keep it in my key bowl by the door just in case.", "id": "Boleh banget! Ntar aku taruh di mangkok kunci deket pintu buat jaga-jaga." },
+      { "speaker": "A", "en": "Awesome, thanks—our cat sitter might swing by to grab it Wednesday.", "id": "Sip, makasih ya—penjaga kucingku mungkin mampir ngambil hari Rabu." }
+    ],
+    "keyPhrase": "hang onto [something]",
+    "keyMeaningId": "menyimpan / menjaga sementara [sesuatu]"
+  },
+  {
+    "id": "quick-17-44",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Noticing the smart lock keypad battery is dying",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, the front door keypad's flashing red—think the batteries are dying.", "id": "Eh, keypad pintu depan kedip-kedip merah nih—kayaknya baterainya mau habis." },
+      { "speaker": "B", "en": "Oh good catch, last thing we need is getting locked out at midnight.", "id": "Wah untung ngeh, jangan sampai kekunci di luar pas tengah malem deh." },
+      { "speaker": "A", "en": "Right? I'll pop some fresh AAs in right now.", "id": "Kan? Aku ganti baterai AA yang baru sekarang aja." }
+    ],
+    "keyPhrase": "last thing we need",
+    "keyMeaningId": "hal terakhir yang kita harapkan terjadi (jangan sampai kejadian)"
+  },
+  {
+    "id": "quick-17-45",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Asking a roommate to buzz open the garage",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, left my garage clicker on the kitchen island—can you hit the button?", "id": "Eh, remot garasiku ketinggalan di meja dapur—tolong pencetin tombolnya dong?" },
+      { "speaker": "B", "en": "On it! Give me five seconds to get down the hall.", "id": "Oke! Tunggu lima detik, aku jalan ke lorong dulu." },
+      { "speaker": "A", "en": "See it opening now, thanks!", "id": "Udah kebuka nih, makasih!" }
+    ],
+    "keyPhrase": "on it",
+    "keyMeaningId": "siap, langsung dikerjain"
+  },
+  {
+    "id": "quick-17-46",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Reminding a roommate to lock the bottom lock at night",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, did you lock up before heading to bed?", "id": "Eh, tadi udah ngunci pintu sebelum tidur belum?" },
+      { "speaker": "B", "en": "Wait—I turned the knob, did I forget the deadbolt again?", "id": "Bentar—aku udah muter kunci gagang, tapi kunci slotnya lupa lagi ya?" },
+      { "speaker": "A", "en": "Yep, all good though, I just flipped it shut.", "id": "Iya, tapi aman kok, barusan udah aku kunciin." }
+    ],
+    "keyPhrase": "lock up",
+    "keyMeaningId": "mengunci semua pintu rumah sebelum tidur/pergi"
+  },
+  {
+    "id": "quick-17-47",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Coming home late and bumping into a roommate in the kitchen",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, didn't mean to startle you—just sneaking in for some water.", "id": "Waduh, maaf nggak maksud bikin kaget—cuma nyelinap masuk mau minum doang." },
+      { "speaker": "B", "en": "All good! Thought you were already asleep, actually.", "id": "Santai! Kirain kamu malah udah tidur." },
+      { "speaker": "A", "en": "Nah, couldn't sleep. Anyway, night for real this time!", "id": "Belum, nggak bisa merem. Ya udah, tidur beneran nih sekarang!" }
+    ],
+    "keyPhrase": "for real this time",
+    "keyMeaningId": "beneran kali ini (nggak cuma wacana)"
+  },
+  {
+    "id": "quick-17-48",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Asking a neighbor how to open a sticky mailbox",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Am I doing this wrong, or does this mailbox key need a magic trick?", "id": "Aku yang salah cara bukanya, atau kunci kotak surat ini butuh trik khusus sih?" },
+      { "speaker": "B", "en": "Haha, yeah, the hinges are rusted. Push the door in a bit while you twist.", "id": "Haha, iya, engselnya karatan. Dorong pintunya ke dalem dikit sambil diputer kuncinya." },
+      { "speaker": "A", "en": "Aha! Popped right open. Thanks!", "id": "Aha! Langsung kebuka dong. Makasih!" }
+    ],
+    "keyPhrase": "popped right open",
+    "keyMeaningId": "langsung terbuka dengan mudah"
+  },
+  {
+    "id": "quick-17-49",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Checking if a roommate remembers where the spare key is hidden",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, did we move the spare key out from under the fake rock?", "id": "Eh, kunci cadangan udah kita pindahin dari bawah batu hias itu belum sih?" },
+      { "speaker": "B", "en": "Yeah, remember? We put it inside the lockbox behind the planter.", "id": "Udah, inget nggak? Kita taruh di kotak kunci belakang pot tanaman." },
+      { "speaker": "A", "en": "Right, right! Okay, I'll text the cleaner the code.", "id": "Oh iya bener! Oke, aku WA kodenya ke petugas bersih-bersih." }
+    ],
+    "keyPhrase": "right, right",
+    "keyMeaningId": "oh iya bener (baru inget)"
+  },
+  {
+    "id": "quick-17-50",
+    "category": "Home, Roommates & Neighbors",
+    "situation": "Double-checking the back door before leaving for the weekend",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait—did we check the back patio door before locking up?", "id": "Eh bentar—pintu teras belakang udah dicek sebelum ngunci pintu depan?" },
+      { "speaker": "B", "en": "Pretty sure I latched it, let me run back and double-check real quick.", "id": "Kayaknya udah aku grendel sih, bentar aku lari ke belakang buat mastiin lagi." },
+      { "speaker": "A", "en": "Better safe than sorry—I'll load the bags in the car.", "id": "Lebih baik aman daripada nyesel—aku masukin tas ke mobil dulu ya." }
+    ],
+    "keyPhrase": "better safe than sorry",
+    "keyMeaningId": "lebih baik jaga-jaga daripada menyesal nanti"
+  }
+]

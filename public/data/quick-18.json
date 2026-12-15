@@ -1,0 +1,658 @@
+[
+  {
+    "id": "quick-18-01",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling a friend while walking out the door 10 minutes behind schedule",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, just a heads-up, I'm running about ten minutes behind.", "id": "Hei, ngabarin aja nih, aku kayaknya telat sekitar sepuluh menitan." },
+      { "speaker": "B", "en": "No worries at all! Did you just head out?", "id": "Santai aja! Kamu baru berangkat ya?" },
+      { "speaker": "A", "en": "Yeah, literally locking the door right now. See you in a bit!", "id": "Iya, ini beneran lagi ngunci pintu. Ketemu bentar lagi ya!" }
+    ],
+    "keyPhrase": "running about [X] behind",
+    "keyMeaningId": "telat sekitar [X]"
+  },
+  {
+    "id": "quick-18-02",
+    "category": "Phone Calls & Running Late",
+    "situation": "Voice breaking up on a call while entering an underground parking garage",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, say that again? You're breaking up pretty bad.", "id": "Bentar, ngomong apa tadi? Suara kamu putus-putus parah." },
+      { "speaker": "B", "en": "Sorry, I just pulled into the parking garage! Can you hear me now?", "id": "Maaf, aku baru masuk parkiran basement! Sekarang kedengeran nggak?" },
+      { "speaker": "A", "en": "Barely. Just text me when you're upstairs!", "id": "Kedengeran dikit doang. Chat aja deh pas kamu udah di atas!" }
+    ],
+    "keyPhrase": "breaking up pretty bad",
+    "keyMeaningId": "suaranya putus-putus parah (sinyal jelek)"
+  },
+  {
+    "id": "quick-18-03",
+    "category": "Phone Calls & Running Late",
+    "situation": "Stuck at a red light and asking a friend to grab a table first",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm stuck behind a huge truck on 5th. Go ahead and grab us a booth.", "id": "Hei, aku kejebak di belakang truk gede di Jalan 5. Duluan aja cariin meja buat kita." },
+      { "speaker": "B", "en": "Gotcha. Want me to order you an iced latte while I'm up there?", "id": "Siap. Mau sekalian aku pesenin es latte pas aku antre?" },
+      { "speaker": "A", "en": "Oh, you're a lifesaver! Yes please, oat milk if they have it.", "id": "Waduh, penyelamat banget! Iya tolong ya, pakai oat milk kalau ada." }
+    ],
+    "keyPhrase": "you're a lifesaver",
+    "keyMeaningId": "kamu penyelamat banget / makasih banyak udah nolongin"
+  },
+  {
+    "id": "quick-18-04",
+    "category": "Phone Calls & Running Late",
+    "situation": "Waiting at two different entrances of the same mall",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, where are you? I'm standing right by the fountain.", "id": "Bentar, kamu di mana? Aku lagi berdiri persis di deket air mancur nih." },
+      { "speaker": "B", "en": "Uh, there's no fountain here... Are you at the North Entrance?", "id": "Eh, di sini nggak ada air mancur... Kamu di Pintu Utara ya?" },
+      { "speaker": "A", "en": "Oh shoot, I am! Stay put, I'll cut through the food court.", "id": "Yah, iya lagi! Tunggu situ aja, aku motong jalan lewat food court." }
+    ],
+    "keyPhrase": "stay put",
+    "keyMeaningId": "diem di situ aja / jangan pindah ke mana-mana"
+  },
+  {
+    "id": "quick-18-05",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling a coworker right before a client meeting because the train stalled",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Please tell me the meeting hasn't started yet—my train's been sitting between stations for ten minutes!", "id": "Tolong bilang meeting-nya belum mulai—kereta aku udah diem di tengah-tengah stasiun sepuluh menit!" },
+      { "speaker": "B", "en": "Deep breath, you're fine. Sarah's still setting up the projector.", "id": "Tarik napas dulu, aman kok. Sarah juga masih nyiapin proyektor." },
+      { "speaker": "A", "en": "Thank goodness! Cover for me for five more minutes, okay?", "id": "Syukurlah! Tolong back-up aku lima menit lagi ya, oke?" },
+      { "speaker": "B", "en": "On it. Just jog when you get off!", "id": "Siap. Begitu turun langsung lari kecil ya!" }
+    ],
+    "keyPhrase": "cover for me",
+    "keyMeaningId": "tolong back-up / handle dulu buat aku"
+  },
+  {
+    "id": "quick-18-06",
+    "category": "Phone Calls & Running Late",
+    "situation": "Phone battery about to die while coordinating a pickup",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Quick, my phone's at two percent—I'm outside the pharmacy in a blue jacket.", "id": "Cepet, HP-ku tinggal dua persen—aku di depan apotek pakai jaket biru." },
+      { "speaker": "B", "en": "Okay, I'm two blocks away! Don't move if your phone dies.", "id": "Oke, aku dua blok lagi! Jangan pindah ke mana-mana kalau HP kamu mati." },
+      { "speaker": "A", "en": "Deal, I'll just wave when I see your car!", "id": "Sip, nanti aku dadah-dadah pas lihat mobil kamu!" }
+    ],
+    "keyPhrase": "my phone's at [X] percent",
+    "keyMeaningId": "baterai HP-ku tinggal [X] persen"
+  },
+  {
+    "id": "quick-18-07",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling a friend who is still getting ready when you're already downstairs",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm pulling up out front. You good to go?", "id": "Hei, aku udah nyampe depan nih. Udah siap berangkat?" },
+      { "speaker": "B", "en": "Almost! Just gotta throw on my shoes and grab my bag.", "id": "Dikit lagi! Tinggal pakai sepatu sama ambil tas." },
+      { "speaker": "A", "en": "Ha, why do I feel like that means five more minutes?", "id": "Haha, kok feeling-ku bilang itu artinya masih lima menit lagi ya?" },
+      { "speaker": "B", "en": "Two minutes, tops! I swear!", "id": "Dua menit paling lama! Sumpah!" }
+    ],
+    "keyPhrase": "[X], tops",
+    "keyMeaningId": "paling lama [X] / maksimal [X]"
+  },
+  {
+    "id": "quick-18-08",
+    "category": "Phone Calls & Running Late",
+    "situation": "Driver took the wrong exit and added 15 minutes to the trip",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, my driver just blew right past the exit. GPS is saying another fifteen minutes.", "id": "Duh, driver-ku baru aja kelewatan pintu keluar tol. Di GPS nambah lima belas menit lagi." },
+      { "speaker": "B", "en": "No way, seriously? Want us to push the reservation back?", "id": "Masa sih, seriusan? Mau kita undur aja jam reservasinya?" },
+      { "speaker": "A", "en": "Yeah, if they'll let you. So sorry about this!", "id": "Iya deh kalau dibolehin. Maaf banget ya jadi begini!" }
+    ],
+    "keyPhrase": "blew right past [X]",
+    "keyMeaningId": "bablas ngelewatin [X] gitu aja"
+  },
+  {
+    "id": "quick-18-09",
+    "category": "Phone Calls & Running Late",
+    "situation": "Call drops right as someone goes into a subway tunnel",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry, you cut out right when you said the street name.", "id": "Hei, maaf, tadi suaramu kepotong pas nyebut nama jalannya." },
+      { "speaker": "B", "en": "Oh yeah, I hit a dead zone. It's on Pine Street, right next to the bakery.", "id": "Oh iya, aku masuk area nggak ada sinyal. Di Jalan Pine, persis sebelah toko roti." },
+      { "speaker": "A", "en": "Got it, Pine Street. Putting it in Maps now!", "id": "Oke dapet, Jalan Pine. Lagi aku masukin ke Maps sekarang!" }
+    ],
+    "keyPhrase": "hit a dead zone",
+    "keyMeaningId": "masuk area blank spot / nggak ada sinyal"
+  },
+  {
+    "id": "quick-18-10",
+    "category": "Phone Calls & Running Late",
+    "situation": "Heavy rain slowing down traffic on the way to dinner",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Traffic's crawling out here with this downpour. How's it looking on your end?", "id": "Macetnya merayap banget di sini gara-gara hujan deres. Di tempat kamu gimana?" },
+      { "speaker": "B", "en": "Same, everyone forgot how to drive the second it started raining.", "id": "Sama, semua orang mendadak lupa cara nyetir begitu mulai hujan." },
+      { "speaker": "A", "en": "Right?! Looks like we're both gonna be late then.", "id": "Kan?! Kayaknya kita berdua bakal sama-sama telat nih." }
+    ],
+    "keyPhrase": "traffic's crawling",
+    "keyMeaningId": "macetnya merayap banget"
+  },
+  {
+    "id": "quick-18-11",
+    "category": "Phone Calls & Running Late",
+    "situation": "Ringing a friend because you can't find parking near the restaurant",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I've been circling this block for ten minutes—there's zero parking!", "id": "Aku udah muterin blok ini sepuluh menit—nggak ada parkiran sama sekali!" },
+      { "speaker": "B", "en": "Oh, don't bother with street parking. There's a paid lot behind the bank.", "id": "Oh, nggak usah nyari parkir pinggir jalan. Di belakang bank ada parkiran berbayar tuh." },
+      { "speaker": "A", "en": "Thank you! Heading there right now, see you in five.", "id": "Makasih! Otw ke sana sekarang, ketemu lima menit lagi." }
+    ],
+    "keyPhrase": "circling the block",
+    "keyMeaningId": "muter-muter nyari jalan / parkiran di sekitar situ"
+  },
+  {
+    "id": "quick-18-12",
+    "category": "Phone Calls & Running Late",
+    "situation": "Checking if a friend already left before asking for a quick favor",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, did you leave yet or are you still at home?", "id": "Hei, kamu udah jalan belum apa masih di rumah?" },
+      { "speaker": "B", "en": "Just warming up the car. What's up, need a ride?", "id": "Baru manasin mobil nih. Kenapa, butuh tebengan?" },
+      { "speaker": "A", "en": "Wait, if you haven't pulled out yet, could you swing by mine?", "id": "Eh, kalau belum keluar rumah, bisa sekalian mampir jemput aku nggak?" },
+      { "speaker": "B", "en": "Sure, be ready by the curb in five!", "id": "Boleh, siap-siap di pinggir jalan lima menit lagi ya!" }
+    ],
+    "keyPhrase": "swing by [place]",
+    "keyMeaningId": "mampir sebentar ke [tempat]"
+  },
+  {
+    "id": "quick-18-13",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling from a noisy street and struggling to hear each other",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hold on, let me step inside a shop—it's way too loud out here.", "id": "Bentar ya, aku masuk ke dalem toko dulu—berisik banget di luar sini." },
+      { "speaker": "B", "en": "Yeah, all I could hear was sirens and wind!", "id": "Iya, yang kedengeran cuma suara sirene sama angin doang!" },
+      { "speaker": "A", "en": "Okay, much better. So where are we meeting again?", "id": "Oke, mendingan banget. Jadi kita ketemu di mana tadi?" }
+    ],
+    "keyPhrase": "step inside",
+    "keyMeaningId": "masuk ke dalem bentar"
+  },
+  {
+    "id": "quick-18-14",
+    "category": "Phone Calls & Running Late",
+    "situation": "Asking someone to order your food while you're rushing over",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, are you guys ordering yet? I'm about eight minutes out.", "id": "Hei, kalian udah pada pesen belum? Aku sekitar delapan menit lagi nyampe." },
+      { "speaker": "B", "en": "Waiter's actually coming over now. Want your usual?", "id": "Pelayannya pas banget lagi jalan ke sini. Mau pesen menu langganan kamu?" },
+      { "speaker": "A", "en": "Yes, spicy chicken bowl and a water! Appreciate you.", "id": "Iya, spicy chicken bowl sama air putih aja! Makasih banget ya." }
+    ],
+    "keyPhrase": "I'm about [X] out",
+    "keyMeaningId": "aku kira-kira [X] lagi nyampe"
+  },
+  {
+    "id": "quick-18-15",
+    "category": "Phone Calls & Running Late",
+    "situation": "Accidentally oversleeping before a weekend brunch",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Oh man, please don't hate me—I literally just woke up.", "id": "Aduh, tolong jangan marah ya—aku beneran baru banget bangun." },
+      { "speaker": "B", "en": "Haha, I figured! You didn't answer my text twenty minutes ago.", "id": "Haha, udah kuduga! Chat-ku dua puluh menit lalu aja nggak dibales." },
+      { "speaker": "A", "en": "I'm throwing on clothes right now. Give me fifteen, I'll sprint!", "id": "Ini langsung pakai baju sekarang. Kasih aku lima belas menit, aku ngebut!" }
+    ],
+    "keyPhrase": "throwing on clothes",
+    "keyMeaningId": "buru-buru pakai baju asal cepet"
+  },
+  {
+    "id": "quick-18-16",
+    "category": "Phone Calls & Running Late",
+    "situation": "Coordinating a ride pickup at a busy airport terminal",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Okay, I just walked out of baggage claim. Which pillar are you by?", "id": "Oke, aku baru keluar dari pengambilan bagasi. Kamu di tiang nomor berapa?" },
+      { "speaker": "B", "en": "I'm looping back around—airport security wouldn't let me wait at pillar 4.", "id": "Aku lagi muter balik—petugas bandara nggak ngebolehin nunggu di tiang 4." },
+      { "speaker": "A", "en": "Got it, I'll walk down toward pillar 6 so you can just scoop me up.", "id": "Oke, aku jalan ke arah tiang 6 ya biar kamu bisa langsung angkut." }
+    ],
+    "keyPhrase": "scoop me up",
+    "keyMeaningId": "jemput/angkut aku cepet (tanpa berhenti lama)"
+  },
+  {
+    "id": "quick-18-17",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling back after accidentally declining or missing a call in a pocket",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, sorry I missed you—my phone was buried at the bottom of my backpack.", "id": "Hei, maaf kelewat—HP-ku ketimbun di dasar tas ransel tadi." },
+      { "speaker": "B", "en": "All good! Just wanted to make sure you knew we moved to the patio.", "id": "Santai! Cuma mau mastiin kamu tau kita pindah ke area luar." },
+      { "speaker": "A", "en": "Oh nice, thanks for the update. Turning the corner now!", "id": "Oh asik, makasih infonya. Ini aku lagi belok di tikungan!" }
+    ],
+    "keyPhrase": "thanks for the update",
+    "keyMeaningId": "makasih kabarnya / infonya"
+  },
+  {
+    "id": "quick-18-18",
+    "category": "Phone Calls & Running Late",
+    "situation": "Getting stuck in a slow elevator right before a 1-on-1 meeting",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm in the building, just waiting on this super slow elevator.", "id": "Hei, aku udah di gedungnya nih, cuma lagi nunggu lift yang lemot banget ini." },
+      { "speaker": "B", "en": "No rush, I'm still grabbing water from the kitchen anyway.", "id": "Santai aja, aku juga masih ngambil minum di dapur kok." },
+      { "speaker": "A", "en": "Cool, I'll meet you at Conference Room B in two.", "id": "Sip, ketemu di Ruang Meeting B dua menit lagi ya." }
+    ],
+    "keyPhrase": "no rush",
+    "keyMeaningId": "nggak usah buru-buru / santai aja"
+  },
+  {
+    "id": "quick-18-19",
+    "category": "Phone Calls & Running Late",
+    "situation": "Echoing audio on speakerphone while someone is driving",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, I can hear myself echoing like crazy. Am I on speaker?", "id": "Waduh, suaraku mantul parah banget. Ini lagi di-speaker ya?" },
+      { "speaker": "B", "en": "Oops, yeah, you're on my car Bluetooth. Let me turn the volume down.", "id": "Ups, iya, nyambung ke Bluetooth mobil. Bentar aku kecilin volumenya." },
+      { "speaker": "A", "en": "Better now! Anyway, where did you say to park?", "id": "Udah mendingan sekarang! Omong-omong, tadi kamu bilang parkir di mana?" }
+    ],
+    "keyPhrase": "echoing like crazy",
+    "keyMeaningId": "suaranya mantul / bergema parah"
+  },
+  {
+    "id": "quick-18-20",
+    "category": "Phone Calls & Running Late",
+    "situation": "Having to turn back home because you forgot your wallet",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "You are not gonna believe this—I got halfway there and realized I left my wallet on the counter.", "id": "Kamu pasti nggak percaya—aku udah setengah jalan baru sadar dompetku ketinggalan di meja dapur." },
+      { "speaker": "B", "en": "Wait, do you even need it? I can spot you tonight if you don't wanna turn back.", "id": "Eh, emang perlu banget? Aku bisa talangin dulu malam ini kalau kamu males balik lagi." },
+      { "speaker": "A", "en": "I wish, but my ID's in there and the bar checks at the door. Gonna be twenty minutes late!", "id": "Pengennya sih gitu, tapi KTP-ku di dalem dan barnya ngecek di pintu masuk. Bakal telat dua puluh menit nih!" }
+    ],
+    "keyPhrase": "spot [someone]",
+    "keyMeaningId": "nalangin / bayarin dulu buat [seseorang]"
+  },
+  {
+    "id": "quick-18-21",
+    "category": "Phone Calls & Running Late",
+    "situation": "Checking in because a friend said '5 minutes' fifteen minutes ago",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "So... is this a real five minutes or an 'I haven't left yet' five minutes?", "id": "Jadi... ini lima menit beneran apa lima menit versi 'aku belum berangkat'?" },
+      { "speaker": "B", "en": "Okay, busted—I'm actually walking down the stairs right now though!", "id": "Oke, ketahuan deh—tapi ini aku beneran lagi jalan turun tangga sekarang!" },
+      { "speaker": "A", "en": "Haha, alright, I'll hold the line on the coffee order till you're closer.", "id": "Haha, yaudah, aku tahan dulu deh pesen kopinya sampai kamu udah deket." }
+    ],
+    "keyPhrase": "busted",
+    "keyMeaningId": "ketahuan deh / keciduk"
+  },
+  {
+    "id": "quick-18-22",
+    "category": "Phone Calls & Running Late",
+    "situation": "Bad reception inside a grocery store while picking up snacks for a meetup",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm in the chip aisle and my signal's super spotty—did you say kettle chips or regular?", "id": "Hei, aku di lorong keripik dan sinyalku timbul tenggelam—tadi kamu bilang kettle chips atau yang biasa?" },
+      { "speaker": "B", "en": "Kettle! Salt and vinegar if they have 'em.", "id": "Kettle! Yang rasa salt and vinegar kalau ada." },
+      { "speaker": "A", "en": "Wait, you cut out at 'salt and'—just text it to me before I hit checkout!", "id": "Bentar, suaramu kepotong pas 'salt and'—chat aja deh sebelum aku ke kasir!" }
+    ],
+    "keyPhrase": "my signal's super spotty",
+    "keyMeaningId": "sinyalku timbul tenggelam / nggak stabil"
+  },
+  {
+    "id": "quick-18-23",
+    "category": "Phone Calls & Running Late",
+    "situation": "Road construction forcing a detour on the way to a movie",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Heads-up, Main Street's completely blocked off for roadwork. I'm taking a detour.", "id": "Info nih, Jalan Main ditutup total ada perbaikan jalan. Aku lagi muter cari jalan lain." },
+      { "speaker": "B", "en": "Oh yikes. Trailers start at 7:15, so you've still got a little buffer.", "id": "Waduh. Trailer-nya mulai jam 7:15 kok, jadi kamu masih punya waktu cadangan dikit." },
+      { "speaker": "A", "en": "Phew, okay. Hold onto my ticket, I'll meet you right at the theater doors!", "id": "Fiuh, oke. Pegangin tiketku dulu ya, aku langsung nyusul ke pintu teater!" }
+    ],
+    "keyPhrase": "got a little buffer",
+    "keyMeaningId": "masih ada waktu cadangan / kelonggaran dikit"
+  },
+  {
+    "id": "quick-18-24",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling a friend who is walking the wrong direction based on the map pin",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, I'm looking at your live location and you're walking away from the park.", "id": "Bentar, aku lagi lihat live location kamu dan kamu malah jalan ngejauhin taman." },
+      { "speaker": "B", "en": "Am I?! Oh man, my blue dot's spinning in circles, I hate this app.", "id": "Masa sih?! Aduh, titik biruku muter-muter mulu, sebel banget sama aplikasi ini." },
+      { "speaker": "A", "en": "Just turn around and walk toward the big clock tower. You'll see me on the bench!", "id": "Balik badan aja terus jalan ke arah menara jam gede. Nanti kelihatan aku duduk di bangku!" }
+    ],
+    "keyPhrase": "turn around",
+    "keyMeaningId": "putar balik / balik badan"
+  },
+  {
+    "id": "quick-18-25",
+    "category": "Phone Calls & Running Late",
+    "situation": "Getting held up at building security without a visitor badge",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm downstairs in the lobby, but security says I need someone to sign me in.", "id": "Hei, aku udah di lobi bawah nih, tapi satpamnya bilang harus ada yang daftarin aku dulu." },
+      { "speaker": "B", "en": "Oh shoot, my bad! I totally forgot to put your name on the list.", "id": "Waduh, salahku! Aku lupa banget masukin namamu ke daftar tamu." },
+      { "speaker": "A", "en": "No worries, just let the front desk know or come grab me when you have a sec.", "id": "Santai, kabarin resepsionis aja atau turun jemput aku pas kamu sempet." }
+    ],
+    "keyPhrase": "my bad",
+    "keyMeaningId": "salahku / maaf kelupaan"
+  },
+  {
+    "id": "quick-18-26",
+    "category": "Phone Calls & Running Late",
+    "situation": "Letting a friend know you stopped for gas and will be 10 minutes late",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I had to make a quick pit stop for gas, so I'll be there around 6:10.", "id": "Hei, aku harus mampir isi bensin bentar nih, jadi nyampe sana sekitar jam 6:10 ya." },
+      { "speaker": "B", "en": "That works! Actually, I'm running a couple minutes behind myself.", "id": "Pas banget! Sebenernya aku juga lagi agak telat beberapa menit nih." },
+      { "speaker": "A", "en": "Oh, perfect—zero guilt then! See you at 6:10.", "id": "Oh, mantap—berarti nggak usah merasa bersalah! Ketemu jam 6:10." }
+    ],
+    "keyPhrase": "make a quick pit stop",
+    "keyMeaningId": "mampir sebentar di jalan (buat isi bensin/ke toilet/dll)"
+  },
+  {
+    "id": "quick-18-27",
+    "category": "Phone Calls & Running Late",
+    "situation": "Trying to find each other in a packed concert crowd",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Can you hear me?! It's so loud! Where are you guys standing?", "id": "Kedengeran nggak?! Berisik banget! Kalian berdiri di sebelah mana?" },
+      { "speaker": "B", "en": "Barely! Look toward the left speaker stack—we're right by the merch tent!", "id": "Dikit banget! Lihat ke arah tumpukan speaker kiri—kita persis di deket tenda merch!" },
+      { "speaker": "A", "en": "Okay, I see the tent! Put your phone flashlight up so I can spot you!", "id": "Oke, kelihatan tendanya! Nyalain senter HP kamu biar aku bisa nemuin kalian!" }
+    ],
+    "keyPhrase": "spot you",
+    "keyMeaningId": "nemuin / ngelihat posisi kamu"
+  },
+  {
+    "id": "quick-18-28",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling while still in pajamas because you lost track of time",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Please tell me we said 2:30 and not 2:00...", "id": "Tolong bilang kita janjiannya jam 2:30 bukan jam 2:00..." },
+      { "speaker": "B", "en": "Uh, definitely 2:00. Where are you right now?", "id": "Ehm, jelas-jelas jam 2:00. Kamu di mana sekarang?" },
+      { "speaker": "A", "en": "Okay don't laugh, I totally lost track of time—give me twenty minutes, coffee's on me!", "id": "Oke jangan ketawa, aku beneran lupa waktu—kasih aku dua puluh menit, kopinya aku yang traktir!" }
+    ],
+    "keyPhrase": "lost track of time",
+    "keyMeaningId": "lupa waktu / keasyikan sampai nggak sadar jam"
+  },
+  {
+    "id": "quick-18-29",
+    "category": "Phone Calls & Running Late",
+    "situation": "Rideshare driver cancelled at the last minute",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, my Uber driver just cancelled on me after making me wait eight minutes!", "id": "Ih, driver Uber-ku baru aja nge-cancel padahal udah bikin aku nunggu delapan menit!" },
+      { "speaker": "B", "en": "Are you serious? That's the worst! Ordering another one now?", "id": "Seriusan? Ngeselin banget sih! Lagi pesen yang baru sekarang?" },
+      { "speaker": "A", "en": "Yeah, says five minutes away. Go ahead and start without me if you're starving!", "id": "Iya, tulisannya lima menit lagi dateng. Duluan makan aja kalau kalian udah kelaperan!" }
+    ],
+    "keyPhrase": "cancelled on me",
+    "keyMeaningId": "nge-cancel aku / ngebatalin sepihak"
+  },
+  {
+    "id": "quick-18-30",
+    "category": "Phone Calls & Running Late",
+    "situation": "Hearing wind blowing directly into the mic while someone bikes over",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, all I hear is hurricane winds—are you biking right now?", "id": "Waduh, yang kedengeran cuma suara angin topan—kamu lagi naik sepeda ya?" },
+      { "speaker": "B", "en": "Haha yeah, sorry! Let me pull over for two seconds.", "id": "Haha iya, maaf! Bentar aku minggir dulu dua detik." },
+      { "speaker": "A", "en": "Better! Just tell me your ETA and keep both hands on the bars.", "id": "Mendingan! Kasih tau aja perkiraan nyampenya terus pegang stangnya pake dua tangan." }
+    ],
+    "keyPhrase": "pull over",
+    "keyMeaningId": "minggir dulu sebentar"
+  },
+  {
+    "id": "quick-18-31",
+    "category": "Phone Calls & Running Late",
+    "situation": "Checking if the café is crowded before the other person arrives",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm two blocks away. Is it packed in there?", "id": "Hei, aku dua blok lagi nyampe. Di dalem penuh banget nggak?" },
+      { "speaker": "B", "en": "Yeah, pretty slammed, but I snagged a small table near the window.", "id": "Iya, rame banget sih, tapi aku berhasil dapet meja kecil di deket jendela." },
+      { "speaker": "A", "en": "Nice! Coming through the side door in like sixty seconds.", "id": "Mantap! Aku masuk lewat pintu samping sekitar enam puluh detik lagi." }
+    ],
+    "keyPhrase": "snagged a [X]",
+    "keyMeaningId": "berhasil dapet / ngamanin [X]"
+  },
+  {
+    "id": "quick-18-32",
+    "category": "Phone Calls & Running Late",
+    "situation": "Warning a friend to switch to WhatsApp call because regular cellular is dropping",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, this call keeps dropping. Do you have Wi-Fi where you are?", "id": "Duh, teleponnya putus mulu. Di tempatmu ada Wi-Fi nggak?" },
+      { "speaker": "B", "en": "Yeah, I'm on café Wi-Fi right now. Why?", "id": "Ada, aku lagi pakai Wi-Fi kafe nih. Kenapa?" },
+      { "speaker": "A", "en": "Let me hang up and call you on WhatsApp—cell reception here is dead.", "id": "Aku tutup dulu ya terus telepon lewat WhatsApp—sinyal seluler di sini mati total." }
+    ],
+    "keyPhrase": "keeps dropping",
+    "keyMeaningId": "putus-putus terus / mati terus sambungannya"
+  },
+  {
+    "id": "quick-18-33",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling from the drive-thru to ask if anyone wants anything before heading over",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm running a tiny bit late—just swung through the drive-thru. Need anything?", "id": "Hei, aku agak telat dikit—barusan mampir ke drive-thru. Mau nitip sesuatu?" },
+      { "speaker": "B", "en": "Ooh, could you grab me some fries if you haven't ordered yet?", "id": "Wah, boleh tolong beliin kentang goreng nggak kalau belum pesen?" },
+      { "speaker": "A", "en": "Just pulled up to the speaker, so you're in luck! Large okay?", "id": "Pas banget baru nyampe di speaker pesenannya, hoki kamu! Yang large oke?" },
+      { "speaker": "B", "en": "You're the best, thank you!", "id": "Kamu emang paling top, makasih ya!" }
+    ],
+    "keyPhrase": "you're in luck",
+    "keyMeaningId": "kamu lagi hoki / kebetulan pas banget"
+  },
+  {
+    "id": "quick-18-34",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling a colleague who didn't show up to the Zoom waiting room",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, we're all on the Zoom call—having trouble getting in?", "id": "Hei, kita semua udah di Zoom nih—lagi susah masuk ya?" },
+      { "speaker": "B", "en": "Oh shoot, my laptop decided to run a forced update five minutes ago!", "id": "Waduh, laptopku mendadak update paksa lima menit lalu!" },
+      { "speaker": "A", "en": "Classic! Just hop on from your phone for now so we can kick things off.", "id": "Klasik banget! Masuk dari HP dulu aja sementara biar kita bisa mulai." }
+    ],
+    "keyPhrase": "kick things off",
+    "keyMeaningId": "mulai acaranya / mulai meeting-nya"
+  },
+  {
+    "id": "quick-18-35",
+    "category": "Phone Calls & Running Late",
+    "situation": "Arriving at a friend's apartment complex and needing the gate code",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm at the call box outside your building. What's the gate code again?", "id": "Hei, aku di interkom depan gedungmu nih. Kode gerbangnya berapa tadi?" },
+      { "speaker": "B", "en": "Try pound 4-8-2-1. Sometimes you gotta press it twice.", "id": "Coba pager 4-8-2-1. Kadang harus dipencet dua kali sih." },
+      { "speaker": "A", "en": "Got a buzz! Heading up to the third floor now.", "id": "Udah bunyi kebuka! Lagi naik ke lantai tiga sekarang." }
+    ],
+    "keyPhrase": "got a buzz",
+    "keyMeaningId": "pintunya udah dibukain (bunyi buzz dari interkom)"
+  },
+  {
+    "id": "quick-18-36",
+    "category": "Phone Calls & Running Late",
+    "situation": "Getting off at the wrong bus stop and walking back",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Okay, don't laugh—I zoned out and got off one stop too early.", "id": "Oke, jangan ketawa—aku ngelamun terus turun kecepetan satu halte." },
+      { "speaker": "B", "en": "Haha, classic you. How far of a walk is it from there?", "id": "Haha, kamu banget. Jalan kaki dari situ jauh nggak?" },
+      { "speaker": "A", "en": "Like twelve minutes? I'm power-walking right now, promise!", "id": "Sekitar dua belas menit sih. Ini aku lagi jalan cepet banget sekarang, janji!" }
+    ],
+    "keyPhrase": "zoned out",
+    "keyMeaningId": "ngelamun / nggak fokus sebentar"
+  },
+  {
+    "id": "quick-18-37",
+    "category": "Phone Calls & Running Late",
+    "situation": "Someone calling you while you're in a quiet train car",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey—whispering because I'm in the quiet car. What's up?", "id": "Hei—bisik-bisik soalnya aku lagi di gerbong tenang. Kenapa?" },
+      { "speaker": "B", "en": "Oh sorry! Just checking if your train's on time.", "id": "Eh maaf! Cuma mau ngecek keretamu tepat waktu nggak." },
+      { "speaker": "A", "en": "Yep, right on schedule. Text me the spot and I'll meet you at 5:30!", "id": "Iya, sesuai jadwal kok. Chat aja tempatnya, nanti ketemu jam 5:30!" }
+    ],
+    "keyPhrase": "right on schedule",
+    "keyMeaningId": "tepat waktu / sesuai jadwal"
+  },
+  {
+    "id": "quick-18-38",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling to warn a group you're stuck behind a slow parade or street event",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Guys, there's some random street fair blocking Oak Avenue—cars aren't moving at all.", "id": "Guys, ada acara jalanan entah apa nutupin Jalan Oak—mobil nggak gerak sama sekali." },
+      { "speaker": "B", "en": "Oh seriously? Can you just hop out and walk the rest of the way?", "id": "Seriusan? Bisa turun terus jalan kaki aja nggak sisa jalannya?" },
+      { "speaker": "A", "en": "Good call, I'm only four blocks away anyway. Paying the cab now!", "id": "Ide bagus, lagian cuma empat blok lagi kok. Bayar taksinya dulu!" }
+    ],
+    "keyPhrase": "good call",
+    "keyMeaningId": "ide bagus / keputusan yang tepat"
+  },
+  {
+    "id": "quick-18-39",
+    "category": "Phone Calls & Running Late",
+    "situation": "Double-checking if a friend wants to push back the meetup by half an hour",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, work ran over a little bit. Mind if we push dinner back to 7:30?", "id": "Hei, kerjaanku molor dikit nih. Keberatan nggak kalau makan malemnya kita undur ke 7:30?" },
+      { "speaker": "B", "en": "Honestly, that helps me out too—I'm still wrapping up an email.", "id": "Jujur itu ngebantu aku juga sih—aku juga masih nyelesain email." },
+      { "speaker": "A", "en": "Awesome, 7:30 it is then. Don't rush!", "id": "Mantap, jadi jam 7:30 ya. Nggak usah buru-buru!" }
+    ],
+    "keyPhrase": "ran over",
+    "keyMeaningId": "molor / lewat dari jam yang dijadwalkan"
+  },
+  {
+    "id": "quick-18-40",
+    "category": "Phone Calls & Running Late",
+    "situation": "Trying to describe where your car is parked outside a crowded station",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Okay, I'm out front with my hazards blinking—do you see a grey hatchback?", "id": "Oke, aku di depan lampu hazard-nya nyala—kelihatan hatchback abu-abu nggak?" },
+      { "speaker": "B", "en": "There are like four grey cars here! Are you closer to the coffee stand or the crosswalk?", "id": "Ada sekitar empat mobil abu-abu di sini! Kamu lebih deket ke stand kopi atau zebra cross?" },
+      { "speaker": "A", "en": "Crosswalk! I'm rolling down the passenger window and waving right now.", "id": "Zebra cross! Ini aku turunin kaca penumpang sambil dadah-dadah sekarang." },
+      { "speaker": "B", "en": "Aha, gotcha! Coming right over.", "id": "Aha, kelihatan! Jalan ke situ sekarang." }
+    ],
+    "keyPhrase": "with my hazards blinking",
+    "keyMeaningId": "lampu hazard-nya nyala kedip-kedip"
+  },
+  {
+    "id": "quick-18-41",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling while breathless from running up the subway stairs",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Hey—*huff*—sorry I'm out of breath, I just sprinted up three flights of stairs!", "id": "Hei—*ngos-ngosan*—maaf ngos-ngosan, aku barusan lari naik tiga tingkat tangga!" },
+      { "speaker": "B", "en": "Whoa, take a second! We're still waiting on two other people anyway.", "id": "Waduh, istirahat bentar! Lagian kita juga masih nunggu dua orang lagi kok." },
+      { "speaker": "A", "en": "Wait, really? Man, I could've walked! Give me two minutes to catch my breath.", "id": "Seriusan? Yah, tau gitu tadi jalan santai! Kasih aku dua menit buat narik napas." }
+    ],
+    "keyPhrase": "catch my breath",
+    "keyMeaningId": "narik napas dulu / ngatur napas abis ngos-ngosan"
+  },
+  {
+    "id": "quick-18-42",
+    "category": "Phone Calls & Running Late",
+    "situation": "Finding out the place you were supposed to meet is closed",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Uh, bad news—I just got here and the café's closed for a private event.", "id": "Eh, kabar buruk—aku baru nyampe dan kafenya tutup buat acara privat." },
+      { "speaker": "B", "en": "Wait, what?! Good thing I'm still ten minutes out! Where should we pivot to?", "id": "Hah, serius?! Untung aku masih sepuluh menit lagi! Kita pindah ke mana nih?" },
+      { "speaker": "A", "en": "There's a nice ramen spot two doors down. Let me check if they have room!", "id": "Ada tempat ramen enak selang dua ruko. Bentar aku cek ada tempat kosong nggak!" }
+    ],
+    "keyPhrase": "pivot to [place]",
+    "keyMeaningId": "pindah haluan / ganti rencana ke [tempat]"
+  },
+  {
+    "id": "quick-18-43",
+    "category": "Phone Calls & Running Late",
+    "situation": "Asking someone to unlock the front door because your hands are full",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm outside on the porch, but my hands are completely full with groceries.", "id": "Hei, aku udah di teras depan nih, tapi tanganku penuh banget bawa belanjaan." },
+      { "speaker": "B", "en": "Coming! Give me ten seconds to get downstairs.", "id": "Dateng! Kasih sepuluh detik buat turun tangga." },
+      { "speaker": "A", "en": "Thanks, I'm balancing a watermelon on my knee right now!", "id": "Makasih, ini aku lagi nyeimbangin semangka di lutut sekarang!" }
+    ],
+    "keyPhrase": "my hands are completely full",
+    "keyMeaningId": "tanganku penuh banget / lagi bawa banyak barang"
+  },
+  {
+    "id": "quick-18-44",
+    "category": "Phone Calls & Running Late",
+    "situation": "Voice cutting in and out due to bad Wi-Fi calling at home",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, you sound super robotic right now—let me turn off Wi-Fi calling.", "id": "Hei, suaramu kayak robot banget sekarang—bentar aku matiin Wi-Fi calling dulu." },
+      { "speaker": "B", "en": "Yeah, every third word was getting clipped. How about now?", "id": "Iya, tiap tiga kata pasti kepotong. Sekarang gimana?" },
+      { "speaker": "A", "en": "Crystal clear! Okay, so what time are you swinging by?", "id": "Jernih banget! Oke, jadi jam berapa kamu mampir ke sini?" }
+    ],
+    "keyPhrase": "crystal clear",
+    "keyMeaningId": "jernih banget / jelas banget kedengerannya"
+  },
+  {
+    "id": "quick-18-45",
+    "category": "Phone Calls & Running Late",
+    "situation": "Checking if your friend wants to carpool since you're running late too",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, are you still in the neighborhood? My bus just got delayed fifteen minutes.", "id": "Eh, kamu masih di sekitar sini nggak? Busku barusan telat lima belas menit." },
+      { "speaker": "B", "en": "I'm actually just pulling onto Oak Street! Want me to grab you?", "id": "Aku kebetulan baru belok ke Jalan Oak! Mau aku jemput sekalian?" },
+      { "speaker": "A", "en": "Yes!! I'm standing right outside the convenience store!", "id": "Mau!! Aku lagi berdiri persis di depan minimarket!" }
+    ],
+    "keyPhrase": "pulling onto [street]",
+    "keyMeaningId": "baru belok masuk ke [jalan]"
+  },
+  {
+    "id": "quick-18-46",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling a friend to make sure they didn't leave without you",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Tell me you didn't get on the ferry without me! I'm sprinting down the pier!", "id": "Bilang kalau kamu belum naik kapal tanpa aku! Aku lagi lari ngebut di dermaga!" },
+      { "speaker": "B", "en": "Haha, relax, they haven't even started boarding yet. I'm right by the ticket booth.", "id": "Haha, santai, belum mulai boarding juga kok. Aku persis di deket loket tiket." },
+      { "speaker": "A", "en": "Oh thank god! Slowing down to a normal human walk now.", "id": "Ya ampun syukurlah! Jalan normal kayak manusia biasa lagi deh sekarang." }
+    ],
+    "keyPhrase": "slowing down",
+    "keyMeaningId": "melambat / jalan pelan lagi"
+  },
+  {
+    "id": "quick-18-47",
+    "category": "Phone Calls & Running Late",
+    "situation": "Quick call to explain why you're still sitting in the driveway",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I meant to leave ten minutes ago, but I couldn't find my car keys anywhere.", "id": "Hei, niatnya mau jalan sepuluh menit lalu, tapi kunci mobilku nggak ketemu di mana-mana." },
+      { "speaker": "B", "en": "Where'd they end up being?", "id": "Akhirnya ketemu di mana?" },
+      { "speaker": "A", "en": "Inside my coat pocket from yesterday. On the road now, ETA 12 minutes!", "id": "Di dalem saku mantel yang kupakai kemarin. Udah di jalan nih, nyampe 12 menit lagi!" }
+    ],
+    "keyPhrase": "on the road now",
+    "keyMeaningId": "udah di jalan sekarang"
+  },
+  {
+    "id": "quick-18-48",
+    "category": "Phone Calls & Running Late",
+    "situation": "Coordinating who pays the valet/meter while walking up late",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm pulling into the lot—do I need coins for the meter or does it take card?", "id": "Hei, aku baru masuk parkiran nih—butuh koin buat meterannya apa bisa pakai kartu?" },
+      { "speaker": "B", "en": "It's app-only now, super annoying. Just walk in, I'll pay for yours on my phone.", "id": "Sekarang cuma bisa lewat aplikasi, ribet banget. Masuk aja langsung, punyamu aku bayarin lewat HP-ku." },
+      { "speaker": "A", "en": "Seriously? You're a gem. My plate ends in 4-9-B!", "id": "Serius? Baik banget sih. Platku belakangnya 4-9-B ya!" }
+    ],
+    "keyPhrase": "you're a gem",
+    "keyMeaningId": "kamu baik banget / perhatian banget"
+  },
+  {
+    "id": "quick-18-49",
+    "category": "Phone Calls & Running Late",
+    "situation": "Checking if the other person can hear you through AirPods on a windy walk",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, can you hear me okay? My AirPods are acting up in this wind.", "id": "Hei, suaraku kedengeran aman nggak? AirPods-ku lagi rewel kena angin gini." },
+      { "speaker": "B", "en": "It's a little muffled, yeah. Sounds like you're underwater.", "id": "Agak mendem sih suaranya, iya. Kedengeran kayak di dalem air." },
+      { "speaker": "A", "en": "Ugh, hold on, switching back to the phone mic. Better?", "id": "Duh, bentar, aku balikin ke mic HP dulu. Udah mendingan?" },
+      { "speaker": "B", "en": "Way better! Okay, where are you at?", "id": "Jauh lebih jelas! Oke, kamu udah di mana?" }
+    ],
+    "keyPhrase": "acting up",
+    "keyMeaningId": "lagi rewel / error / bermasalah"
+  },
+  {
+    "id": "quick-18-50",
+    "category": "Phone Calls & Running Late",
+    "situation": "Calling right as you spot each other across the street",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait—are you wearing a green beanie across the street by the crosswalk?", "id": "Bentar—itu kamu yang pakai kupluk ijo di seberang jalan deket zebra cross?" },
+      { "speaker": "B", "en": "Yep! Wait, look up—I'm waving at you right now!", "id": "Iya! Eh, lihat ke depan—aku lagi dadah-dadah ke kamu nih!" },
+      { "speaker": "A", "en": "Haha, see you! Hang up, I'm crossing over right now.", "id": "Haha, kelihatan! Tutup ya teleponnya, aku nyebrang sekarang." }
+    ],
+    "keyPhrase": "crossing over",
+    "keyMeaningId": "nyebrang ke sana"
+  }
+]

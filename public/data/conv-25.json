@@ -1,0 +1,987 @@
+[
+  {
+    "id": "conv-25-1",
+    "title": "Somewhere With Better Weather",
+    "subtitle": "Two friends daydream about packing up and moving somewhere completely different",
+    "category": "Late-Night Deep Talks",
+    "level": "Everyday",
+    "setting": "Sitting on a fire escape at midnight with leftover takeout",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Chloe", "role": "Graphic designer", "voiceGender": "female" },
+      { "id": "B", "name": "Noah", "role": "Podcast editor", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, random midnight question — if you could pick up and move anywhere tomorrow, where are you going?",
+        "id": "Oke, pertanyaan random tengah malem — kalau besok kamu bisa langsung angkat kaki dan pindah ke mana aja, kamu bakal ke mana?",
+        "note": "'Pick up and move' artinya langsung berkemas dan pindah tanpa ribet.",
+        "chunks": ["random midnight question", "pick up and move"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, don't tempt me. Honestly, I've had my eye on Lisbon for like two years now.",
+        "id": "Wah, jangan mancing-mancing dong. Jujur ya, aku udah ngincer Lisbon sekitar dua tahunan ini.",
+        "note": "'Had my eye on...' artinya udah lama melirik atau tertarik sama sesuatu/suatu tempat.",
+        "chunks": ["don't tempt me", "had my eye on"]
+      },
+      {
+        "speaker": "A",
+        "en": "Lisbon? Wait, I can totally see that for you. Good light, ocean air, zero rush.",
+        "id": "Lisbon? Eh, cocok banget sih buat kamu. Cahayanya bagus, angin laut, nggak ada yang buru-buru.",
+        "note": "'I can totally see that for you' dipakai pas pilihan seseorang terasa pas banget sama kepribadiannya.",
+        "chunks": ["totally see that for you", "zero rush"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right? Plus, my job's completely remote anyway, so I wouldn't even have to start from scratch.",
+        "id": "Iya kan? Lagian kerjaanku udah full remote juga, jadi aku nggak perlu mulai dari nol.",
+        "note": "'Start from scratch' berarti mengulang semuanya dari awal banget.",
+        "chunks": ["completely remote", "start from scratch"]
+      },
+      {
+        "speaker": "A",
+        "en": "Must be nice. Meanwhile, I'm over here dreaming about a tiny place in Kyoto with a quiet little garden.",
+        "id": "Enak banget ya. Sementara aku di sini cuma bisa ngimpi punya rumah mungil di Kyoto yang ada taman kecilnya yang tenang.",
+        "note": "'Must be nice' sering dipakai dengan nada iri bercanda yang hangat ke teman.",
+        "chunks": ["Must be nice", "a tiny place"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, really? I always pictured you in somewhere loud and artsy, like Melbourne or Berlin.",
+        "id": "Eh, seriusan? Aku tuh selalu ngebayangin kamu di kota yang rame dan artsy gitu, kayak Melbourne atau Berlin.",
+        "note": "'Pictured you in...' artinya membayangkan kamu berada di situasi/tempat tertentu.",
+        "chunks": ["pictured you in", "loud and artsy"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, maybe five years ago. Lately I just crave slow mornings and walking everywhere instead of sitting in traffic.",
+        "id": "Iya sih, mungkin lima tahun lalu. Akhir-akhir ini aku cuma pengen pagi yang santai dan jalan kaki ke mana-mana daripada macet-macetan.",
+        "note": "'Crave' di sini bukan cuma ngidam makanan, tapi kangen/butuh banget sama suasana tertentu.",
+        "chunks": ["Lately I just crave", "sitting in traffic"]
+      },
+      {
+        "speaker": "B",
+        "en": "Fair enough. Traffic here definitely chips away at your soul a little bit every day.",
+        "id": "Masuk akal sih. Macet di sini emang pelan-pelan nguras jiwa tiap hari.",
+        "note": "'Chips away at your soul' adalah hiperbola lucu untuk sesuatu yang bikin capek mental pelan-pelan.",
+        "chunks": ["Fair enough", "chips away at your soul"]
+      },
+      {
+        "speaker": "A",
+        "en": "Literally! Do you ever worry you'd get lonely if you actually pulled the trigger and moved abroad though?",
+        "id": "Bener banget! Tapi kamu pernah kepikiran nggak bakal kesepian kalau beneran nekat pindah ke luar negeri?",
+        "note": "'Pulled the trigger' artinya akhirnya mengambil keputusan besar yang udah lama dipikirkan.",
+        "chunks": ["pulled the trigger", "moved abroad"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, for sure. Starting over socially sounds exhausting, not gonna lie.",
+        "id": "Oh, pasti lah. Mulai cari temen lagi dari awal kedengerannya capek banget, jujur aja.",
+        "note": "'Not gonna lie' (sering disingkat NGL) dipakai buat ngaku jujur sebelum ngomong hal yang agak rentan.",
+        "chunks": ["Starting over socially", "not gonna lie"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, you can't just overnight replace the friends who know all your weird lore.",
+        "id": "Iya, nggak bisa semudah itu gantiin temen-temen yang udah tau semua cerita aneh hidup kamu.",
+        "note": "'Weird lore' slang modern yang artinya sejarah/cerita masa lalu hidup seseorang.",
+        "chunks": ["replace the friends", "weird lore"]
+      },
+      {
+        "speaker": "B",
+        "en": "Exactly. Maybe the move isn't forever — maybe it's just like a six-month trial run.",
+        "id": "Persis. Mungkin pindahnya nggak usah selamanya — mungkin kayak uji coba enam bulan dulu aja.",
+        "note": "'Trial run' artinya nyoba dulu sementara buat lihat cocok atau nggak.",
+        "chunks": ["isn't forever", "trial run"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, I actually love that. Low stakes, no dramatic goodbye party needed.",
+        "id": "Eh, aku suka banget ide itu. Nggak terlalu berisiko, nggak perlu acara perpisahan yang lebay.",
+        "note": "'Low stakes' berarti risikonya kecil dan nggak bikin tertekan.",
+        "chunks": ["I actually love that", "Low stakes"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, right? Just casually disappear for half a year and see what sticks.",
+        "id": "Haha, kan? Menghilang santai aja setengah tahun terus lihat mana yang betah.",
+        "note": "'See what sticks' berarti lihat mana yang berhasil atau cocok setelah dicoba.",
+        "chunks": ["casually disappear", "see what sticks"]
+      },
+      {
+        "speaker": "A",
+        "en": "Deal. If you go to Lisbon, I'm definitely crashing on your couch for at least two weeks.",
+        "id": "Sepakat. Kalau kamu jadi ke Lisbon, aku pasti numpang tidur di sofa kamu minimal dua minggu.",
+        "note": "'Crashing on your couch' adalah ungkapan santai untuk numpang menginap di rumah teman.",
+        "chunks": ["Deal", "crashing on your couch"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "pick up and move",
+        "meaningId": "langsung berkemas dan pindah",
+        "textbookAlt": "relocate spontaneously",
+        "tip": "Dipakai pas ngobrolin pindah kota atau negara secara tiba-tiba atau penuh semangat."
+      },
+      {
+        "phrase": "had my eye on",
+        "meaningId": "udah lama ngincer / tertarik sama",
+        "textbookAlt": "have been considering",
+        "tip": "Bisa dipakai buat barang belanjaan, pekerjaan, atau tempat tinggal impian."
+      },
+      {
+        "phrase": "start from scratch",
+        "meaningId": "mulai dari nol",
+        "textbookAlt": "begin from the very beginning",
+        "tip": "Sangat umum di percakapan sehari-hari maupun kerjaan."
+      },
+      {
+        "phrase": "not gonna lie",
+        "meaningId": "jujur aja ya / nggak bohong nih",
+        "textbookAlt": "to be completely honest",
+        "tip": "Filler natural buat ngungkapin perasaan jujur tanpa terkesan terlalu serius."
+      },
+      {
+        "phrase": "pull the trigger",
+        "meaningId": "akhirnya mutusin buat jalanin / nekat eksekusi",
+        "textbookAlt": "make the final decision to act",
+        "tip": "Dipakai saat seseorang akhirnya berani ambil keputusan besar setelah lama mikir."
+      },
+      {
+        "phrase": "trial run",
+        "meaningId": "uji coba sementara",
+        "textbookAlt": "temporary test period",
+        "tip": "Bikin ide besar terdengar lebih ringan dan realistis."
+      },
+      {
+        "phrase": "crash on someone's couch",
+        "meaningId": "numpang nginep di tempat teman",
+        "textbookAlt": "stay overnight at someone's home",
+        "tip": "Sangat kasual dan akrab, cocok dipakai antar sahabat."
+      }
+    ],
+    "culturalNote": "Orang-orang di percakapan santai sering memakai frasa seperti 'don't tempt me' atau 'must be nice' bukan untuk serius mengeluh, tapi untuk membangun keakraban dan humor ringan saat membahas impian yang terdengar jauh dari kenyataan."
+  },
+  {
+    "id": "conv-25-2",
+    "title": "Who Even Was That Person?",
+    "subtitle": "Looking back at old photos sparks an honest talk about growing up",
+    "category": "Late-Night Deep Talks",
+    "level": "Casual",
+    "setting": "Lounging on the living room rug at 1 a.m. scrolling through old camera rolls",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Tessa", "role": "High school teacher", "voiceGender": "female" },
+      { "id": "B", "name": "Jordan", "role": "Physical therapist", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Oh no. I just scrolled way too far back in my photos and found a pic from five years ago.",
+        "id": "Waduh. Aku baru aja kelewatan jauh nge-scroll galeri dan nemu foto dari lima tahun lalu.",
+        "note": "'Scrolled way too far back' artinya keasyikan scroll foto lama sampai ke tahun-tahun dulu.",
+        "chunks": ["scrolled way too far back", "five years ago"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, let me see! Don't hide the evidence, come on.",
+        "id": "Eh, liat dong! Jangan disembunyiin buktinya, ayolah.",
+        "note": "'Don't hide the evidence' candaan umum pas liat foto atau chat memalukan dari masa lalu.",
+        "chunks": ["let me see", "hide the evidence"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ugh, fine, look at this haircut. Who let me walk around like that?",
+        "id": "Duh, oke deh, liat potongan rambut ini. Siapa sih yang ngebiarin aku keluyuran kayak gitu?",
+        "note": "'Who let me...' pertanyaan retoris lucu buat nyeselin gaya atau keputusan masa lalu.",
+        "chunks": ["Who let me", "walk around like that"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, it wasn't that bad! Honestly though, it's wild how different you look — not even the hair, just your whole vibe.",
+        "id": "Eh, nggak separah itu kok! Tapi jujur, gila sih bedanya kamu sekarang — bukan cuma rambutnya, tapi seluruh aura kamu.",
+        "note": "'Your whole vibe' merujuk ke pembawaan, ekspresi, dan energi seseorang secara keseluruhan.",
+        "chunks": ["it's wild how", "your whole vibe"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right? Back then I was trying so hard to prove myself to everyone. Like, I couldn't sit still for five minutes.",
+        "id": "Iya kan? Dulu tuh aku ngoyo banget pengen ngebuktiin diri ke semua orang. Kayak nggak bisa diem lima menit aja.",
+        "note": "'Trying so hard to prove myself' artinya terlalu memaksakan diri demi pengakuan orang lain.",
+        "chunks": ["trying so hard to prove myself", "sit still"]
+      },
+      {
+        "speaker": "B",
+        "en": "Dude, same. Five years ago I said yes to every single invite because I had massive FOMO.",
+        "id": "Sama banget, bro. Lima tahun lalu aku iyain semua ajakan karena FOMO parah.",
+        "note": "'Dude, same' cara ekspresif dan singkat buat bilang aku juga persis gitu dulu.",
+        "chunks": ["Dude, same", "massive FOMO"]
+      },
+      {
+        "speaker": "A",
+        "en": "And look at us now — turning down plans at 9 p.m. to stare at old pictures on a rug.",
+        "id": "Dan liat kita sekarang — nolak acara jam 9 malem cuma buat melototin foto lama di atas karpet.",
+        "note": "'Turning down plans' artinya menolak ajakan hangout dengan sopan atau santai.",
+        "chunks": ["look at us now", "turning down plans"]
+      },
+      {
+        "speaker": "B",
+        "en": "Hey, no regrets. What's the biggest thing you think actually shifted for you?",
+        "id": "Eh, nggak nyesel lah. Menurut kamu, hal terbesar apa sih yang beneran berubah dari diri kamu?",
+        "note": "'What actually shifted' terdengar lebih halus dan reflektif daripada 'what changed'.",
+        "chunks": ["no regrets", "shifted for you"]
+      },
+      {
+        "speaker": "A",
+        "en": "I think I finally stopped taking everything so personally. Like, if someone's in a bad mood, it's usually not about me.",
+        "id": "Kayaknya aku akhirnya berhenti masukin semuanya ke hati. Kayak, kalau orang lagi bad mood, biasanya bukan gara-gara aku.",
+        "note": "'Taking everything so personally' berarti gampang baper atau merasa jadi penyebab masalah orang lain.",
+        "chunks": ["taking everything so personally", "in a bad mood"]
+      },
+      {
+        "speaker": "B",
+        "en": "Man, that's such a huge weight off your shoulders once you figure that out.",
+        "id": "Wah, itu beban yang ilang gede banget sih begitu kamu nyadar hal itu.",
+        "note": "'Weight off your shoulders' ungkapan lega saat beban pikiran berkurang.",
+        "chunks": ["weight off your shoulders", "figure that out"]
+      },
+      {
+        "speaker": "A",
+        "en": "Seriously. What about you? You seem way more grounded than you were in college.",
+        "id": "Serius. Kalau kamu gimana? Kamu keliatan jauh lebih tenang dan stabil dibanding pas kuliah dulu.",
+        "note": "'Grounded' artinya pembawaannya tenang, realistis, dan nggak gampang panik.",
+        "chunks": ["What about you", "way more grounded"]
+      },
+      {
+        "speaker": "B",
+        "en": "I'd hope so! Honestly, losing that first job humbled me fast, and in weird way I'm grateful for it.",
+        "id": "Semoga aja sih! Jujur, kehilangan kerjaan pertama dulu bikin aku cepet sadar diri, dan anehnya aku malah bersyukur soal itu.",
+        "note": "'Humbled me' berarti bikin sadar dan nggak sombong/gegabah lagi lewat pengalaman pahit.",
+        "chunks": ["I'd hope so", "humbled me fast"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oof, I remember how stressed you were that summer. You bounced back way stronger though.",
+        "id": "Duh, aku inget banget betapa stresnya kamu musim panas itu. Tapi kamu bangkit lagi jauh lebih kuat sih.",
+        "note": "'Bounced back' artinya pulih dan bangkit kembali setelah jatuh atau gagal.",
+        "chunks": ["bounced back", "way stronger"]
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks. Kinda makes you wonder what we'll cringe at five years from now, huh?",
+        "id": "Makasih ya. Jadi kepikiran nggak sih lima tahun lagi kita bakal ngerasa malu sama hal apa yang kita lakuin sekarang?",
+        "note": "'Cringe at' artinya merasa malu atau geli sendiri pas ingat kelakuan di masa lalu.",
+        "chunks": ["makes you wonder", "cringe at"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, probably this exact conversation — sitting here acting like we've got life all figured out.",
+        "id": "Oh, mungkin obrolan ini nih — duduk di sini sok-sokan kayak udah paham semua soal hidup.",
+        "note": "'Got life all figured out' ungkapan sarkas tipis buat merasa sudah tahu segalanya tentang hidup.",
+        "chunks": ["this exact conversation", "got life all figured out"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "your whole vibe",
+        "meaningId": "seluruh pembawaan / aura kamu",
+        "textbookAlt": "your overall demeanor",
+        "tip": "Kata 'vibe' sangat natural untuk menggambarkan kesan atau energi seseorang."
+      },
+      {
+        "phrase": "turn down plans",
+        "meaningId": "nolak ajakan / rencana hangout",
+        "textbookAlt": "decline an invitation",
+        "tip": "Lebih santai dan spesifik ke acara sosial dibanding 'refuse'."
+      },
+      {
+        "phrase": "take things personally",
+        "meaningId": "masukin ke hati / baper",
+        "textbookAlt": "be overly sensitive to others' behavior",
+        "tip": "Sering dipakai dalam obrolan refleksi diri dan kesehatan mental."
+      },
+      {
+        "phrase": "weight off your shoulders",
+        "meaningId": "beban yang terangkat / rasa lega banget",
+        "textbookAlt": "a great sense of relief",
+        "tip": "Idiom klasik yang tetap dipakai anak muda sampai sekarang."
+      },
+      {
+        "phrase": "bounce back",
+        "meaningId": "bangkit lagi / pulih dari keterpurukan",
+        "textbookAlt": "recover quickly from a setback",
+        "tip": "Cocok buat ngomongin karier, patah hati, atau kegagalan."
+      },
+      {
+        "phrase": "cringe at",
+        "meaningId": "malu / geli sendiri pas inget",
+        "textbookAlt": "feel embarrassed remembering",
+        "tip": "Sangat populer dipakai buat mengenang fase lama di media sosial atau masa remaja."
+      }
+    ],
+    "culturalNote": "Dalam bahasa Inggris kasual, kata 'dude' atau 'man' sering dipakai sebagai tanda empati atau keterkejutan antar teman dekat, bahkan ke teman perempuan sekalipun dalam konteks sangat santai."
+  },
+  {
+    "id": "conv-25-3",
+    "title": "If Bills Didn't Exist",
+    "subtitle": "Two exhausted friends imagine what their days would look like without needing a paycheck",
+    "category": "Late-Night Deep Talks",
+    "level": "Everyday",
+    "setting": "A quiet 24-hour diner booth after a late movie",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Priya", "role": "Data analyst", "voiceGender": "female" },
+      { "id": "B", "name": "Owen", "role": "Architecture intern", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, be completely honest — if money wasn't a factor at all, would you still be doing architecture?",
+        "id": "Oke, jujur banget nih — kalau duit bukan masalah sama sekali, kamu bakal tetep ngambil arsitektur nggak?",
+        "note": "'If money wasn't a factor' adalah cara paling natural buat bilang kalau uang nggak perlu dipikirin.",
+        "chunks": ["be completely honest", "wasn't a factor"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ooh, tough one. I'd probably still design stuff, just without the crazy client deadlines.",
+        "id": "Wah, pertanyaan berat tuh. Kayaknya aku bakal tetep ngedesain sih, cuma tanpa deadline klien yang gila-gilaan.",
+        "note": "'Tough one' adalah respons cepat buat pertanyaan yang butuh mikir dulu.",
+        "chunks": ["tough one", "without the crazy client deadlines"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, it's never the actual craft that burns people out, it's the endless emails.",
+        "id": "Iya sih, yang bikin orang burnout tuh sebenernya bukan kerjaan intinya, tapi email yang nggak ada abisnya.",
+        "note": "'Burns people out' berarti bikin capek mental dan kehilangan semangat.",
+        "chunks": ["actual craft", "burns people out"]
+      },
+      {
+        "speaker": "B",
+        "en": "Amen to that. What about you? No spreadsheets ever again, right?",
+        "id": "Setuju banget sama itu. Kalau kamu gimana? Nggak bakal nyentuh spreadsheet lagi selamanya, kan?",
+        "note": "'Amen to that' dipakai buat setuju 100% dengan nada santai.",
+        "chunks": ["Amen to that", "ever again"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, I'm deleting Excel off the face of the earth. I think I'd open a super cozy neighborhood bakery.",
+        "id": "Oh, aku bakal hapus Excel dari muka bumi. Kayaknya aku bakal buka toko roti kecil yang hangat di komplek.",
+        "note": "'Off the face of the earth' gaya lebay yang lucu buat nunjukin benci banget sama sesuatu.",
+        "chunks": ["off the face of the earth", "cozy neighborhood bakery"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, really? Since when do you like waking up at four in the morning to bake bread?",
+        "id": "Eh, seriusan? Sejak kapan kamu doyan bangun jam empat pagi buat manggang roti?",
+        "note": "'Since when do you...' buat ngegoda teman yang ngomong sesuatu di luar kebiasaannya.",
+        "chunks": ["Since when do you", "bake bread"]
+      },
+      {
+        "speaker": "A",
+        "en": "Haha, okay, fair point. In my fantasy version, I hire a morning baker and I just show up at ten to do quality control.",
+        "id": "Haha, oke, poin bagus. Di versi khayalanku, aku gaji tukang roti pagi dan aku baru dateng jam sepuluh buat cicip-cicip.",
+        "note": "'Fair point' tanda kamu ngakuin argumen temanmu bener.",
+        "chunks": ["fair point", "show up at ten"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ah, so you just wanna eat pastries for free all day. Got it.",
+        "id": "Oh, jadi kamu cuma mau makan kue gratis seharian. Paham deh.",
+        "note": "'Got it' di akhir kalimat bercanda artinya 'oh, ngerti maksudmu sebenernya'.",
+        "chunks": ["all day", "Got it"]
+      },
+      {
+        "speaker": "A",
+        "en": "Don't judge me! Wait, what's the weirdest random thing you'd spend time on if you had unlimited free time?",
+        "id": "Jangan nge-judge dong! Eh, hal random paling aneh apa yang bakal kamu tekunin kalau punya waktu luang tak terbatas?",
+        "note": "'Don't judge me' pembelaan lucu pas ketahuan niat aslinya.",
+        "chunks": ["Don't judge me", "unlimited free time"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly? I'd probably learn how to restore old vintage bicycles and just give them away.",
+        "id": "Jujur ya? Kayaknya aku bakal belajar ngerestorasi sepeda jadul terus aku bagi-bagiin aja gratis.",
+        "note": "'Give them away' berarti ngasih barang ke orang lain tanpa jual beli.",
+        "chunks": ["restore old vintage bicycles", "give them away"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, that's actually so wholesome. Why do all our dream lives end up way simpler than what we're stressing over now?",
+        "id": "Eh, itu sweet dan positif banget sih. Kenapa ya hidup impian kita ujung-ujungnya selalu jauh lebih sederhana dari yang kita stresin sekarang?",
+        "note": "'Wholesome' dipakai buat sesuatu yang tulus, hangat, dan bikin hati adem.",
+        "chunks": ["so wholesome", "end up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Because half the stuff we chase is just to afford things we don't even have time to enjoy.",
+        "id": "Soalnya setengah dari hal yang kita kejar tuh cuma buat beli barang yang bahkan nggak sempet kita nikmatin.",
+        "note": "'Half the stuff' ungkapan perkiraan santai yang artinya sebagian besar.",
+        "chunks": ["half the stuff we chase", "afford things"]
+      },
+      {
+        "speaker": "A",
+        "en": "Ouch, that hit a little too close to home. Can we go back to talking about free pastries?",
+        "id": "Aduh, itu agak terlalu ngena ya. Bisa balik ngomongin kue gratis lagi nggak?",
+        "note": "'Hit a little too close to home' artinya nyentil kenyataan hidup sendiri sampai kerasa banget.",
+        "chunks": ["hit a little too close to home", "go back to"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, my bad. Speaking of pastries, do they still have cinnamon rolls here or is the kitchen closed?",
+        "id": "Haha, maaf deh. Ngomong-ngomong soal kue, di sini masih ada cinnamon roll nggak ya atau dapurnya udah tutup?",
+        "note": "'Speaking of...' transisi klasik buat belokin topik nyambung dari kata terakhir.",
+        "chunks": ["my bad", "Speaking of pastries"]
+      },
+      {
+        "speaker": "A",
+        "en": "No idea, let's flag down the waiter. Tonight definitely calls for sugar.",
+        "id": "Nggak tau deh, yuk panggil pelayannya. Malem ini fix butuh yang manis-manis.",
+        "note": "'Calls for...' artinya situasi sekarang cocok atau butuh banget sesuatu.",
+        "chunks": ["flag down the waiter", "calls for sugar"]
+      },
+      {
+        "speaker": "B",
+        "en": "One hundred percent. Put it on my tab — pretending we're rich starts tonight.",
+        "id": "Seratus persen setuju. Masukin bon aku aja — pura-pura jadi orang kaya kita mulai malem ini.",
+        "note": "'Put it on my tab' cara keren bilang 'biar aku yang bayar'.",
+        "chunks": ["One hundred percent", "Put it on my tab"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "tough one",
+        "meaningId": "pertanyaan / pilihan yang susah nih",
+        "textbookAlt": "that is a difficult question",
+        "tip": "Dipakai cepat sebagai reaksi pertama sebelum mulai menjawab."
+      },
+      {
+        "phrase": "burn someone out",
+        "meaningId": "bikin capek mental / burnout",
+        "textbookAlt": "cause extreme exhaustion",
+        "tip": "Bentuk phrasal verb dari kata benda populer 'burnout'."
+      },
+      {
+        "phrase": "fair point",
+        "meaningId": "bener juga / masuk akal",
+        "textbookAlt": "you make a valid argument",
+        "tip": "Sopannya ngaku kalah argumen tapi tetap santai."
+      },
+      {
+        "phrase": "wholesome",
+        "meaningId": "tulus, hangat, dan bikin adem hati",
+        "textbookAlt": "heartwarming and positive",
+        "tip": "Salah satu kata pujian paling sering dipakai penutur asli masa kini."
+      },
+      {
+        "phrase": "hit too close to home",
+        "meaningId": "terlalu ngena / nyentil realita pribadi",
+        "textbookAlt": "feel uncomfortably true personally",
+        "tip": "Dipakai pas obrolan santai tiba-tiba terasa terlalu relate sampai bikin nyesek dikit."
+      },
+      {
+        "phrase": "flag down",
+        "meaningId": "melambaikan tangan buat manggil (pelayan/taksi)",
+        "textbookAlt": "signal someone to stop or come over",
+        "tip": "Natural banget dipakai di restoran atau pinggir jalan."
+      },
+      {
+        "phrase": "calls for",
+        "meaningId": "cocoknya / pantesnya pake (sesuatu)",
+        "textbookAlt": "requires or deserves",
+        "tip": "Misalnya 'This weather calls for hot soup' atau 'Tonight calls for ice cream'."
+      }
+    ],
+    "culturalNote": "Di percakapan larut malam, topik filosofis sering diselipkan humor atau 'self-deprecation' (nyindir diri sendiri). Frasa seperti 'that hit too close to home' membantu menjaga obrolan tetap hangat tanpa berubah jadi terlalu muram."
+  },
+  {
+    "id": "conv-25-4",
+    "title": "The Friends Who Stayed",
+    "subtitle": "Unpacking why some friendships quietly drift while others survive zero texting",
+    "category": "Late-Night Deep Talks",
+    "level": "Expressive",
+    "setting": "Parked in a car overlooking city lights after dropping another friend off",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Hannah", "role": "Copywriter", "voiceGender": "female" },
+      { "id": "B", "name": "Marcus", "role": "Music producer", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Man, seeing Nina tonight was so good. It's crazy how we hadn't hung out in eight months and picked right back up.",
+        "id": "Gila, ketemu Nina malem ini enak banget rasanya. Aneh juga ya kita nggak ketemu delapan bulan tapi langsung nyambung lagi.",
+        "note": "'Picked right back up' artinya langsung lanjut akrab seolah nggak pernah ada jarak waktu.",
+        "chunks": ["so good", "picked right back up"]
+      },
+      {
+        "speaker": "B",
+        "en": "Right? No weird small talk, no awkward catching-up phase — just straight into the chaos.",
+        "id": "Iya kan? Nggak ada basa-basi aneh, nggak ada fase canggung nanya kabar — langsung masuk ke obrolan heboh.",
+        "note": "'No weird small talk' menekankan kedekatan yang nggak perlu pemanasan lagi.",
+        "chunks": ["weird small talk", "straight into the chaos"]
+      },
+      {
+        "speaker": "A",
+        "en": "Meanwhile, there are people I used to text every single day who now feel like total strangers.",
+        "id": "Sementara itu, ada orang-orang yang dulu aku chat tiap hari tapi sekarang rasanya kayak orang asing banget.",
+        "note": "'Total strangers' penekanan kalau jaraknya udah terasa kayak nggak saling kenal.",
+        "chunks": ["every single day", "total strangers"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, yeah. That always stings a little, even when there wasn't any big fallout or drama.",
+        "id": "Duh, iya. Itu selalu agak nyakitin sih, meskipun nggak pernah ada berantem gede atau drama.",
+        "note": "'Stings a little' berarti terasa perih atau sedih sedikit di hati.",
+        "chunks": ["stings a little", "big fallout"]
+      },
+      {
+        "speaker": "A",
+        "en": "That's the weird part! Like, nobody did anything wrong — you just kinda outgrow the same routines.",
+        "id": "Justru itu bagian anehnya! Kayak, nggak ada yang salah — cuma pelan-pelan udah beda rutinitas aja.",
+        "note": "'Outgrow' di sini bukan berarti sombong, tapi berkembang ke arah atau fase hidup yang berbeda.",
+        "chunks": ["nobody did anything wrong", "outgrow the same routines"]
+      },
+      {
+        "speaker": "B",
+        "en": "Totally. A lot of friendships are basically held together by proximity — same dorm, same job, whatever.",
+        "id": "Setuju banget. Banyak pertemanan tuh sebenernya nyambung karena faktor deket tempat aja — satu asrama, satu kantor, gitulah.",
+        "note": "'Held together by proximity' artinya bertahan karena kebetulan sering ketemu di satu tempat.",
+        "chunks": ["held together by proximity", "whatever"]
+      },
+      {
+        "speaker": "A",
+        "en": "Once that disappears, you find out pretty fast who actually wants you in their corner.",
+        "id": "Begitu itu ilang, kamu cepet banget tau siapa yang beneran pengen ada di pihak kamu.",
+        "note": "'In their corner' idiom dari tinju yang artinya selalu mendukung dan ada buat kamu.",
+        "chunks": ["find out pretty fast", "in their corner"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oof, facts. Though I'll admit, sometimes I'm the one who drops the ball on texting back.",
+        "id": "Aduh, fakta banget. Tapi aku akuin sih, kadang aku juga yang lalai bales chat.",
+        "note": "'Drops the ball' berarti ceroboh atau lupa ngelakuin bagian yang seharusnya dilakukan.",
+        "chunks": ["Oof, facts", "drops the ball"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, everybody does! Adult friendships basically run on 'sorry for the three-week delay, anyway here's a meme.'",
+        "id": "Oh, semua orang juga gitu! Pertemanan orang dewasa tuh dasarnya 'maaf telat bales tiga minggu, btw ini ada meme'.",
+        "note": "'Run on...' di sini artinya berjalan atau bertahan dengan pola tertentu.",
+        "chunks": ["basically run on", "three-week delay"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, literally! And the real ones don't keep score about who texted last.",
+        "id": "Haha, persis! Dan temen yang beneran tuh nggak ngitung-ngitung siapa yang terakhir nge-chat.",
+        "note": "'Keep score' artinya ngitung untung-rugi atau siapa yang lebih dulu usaha.",
+        "chunks": ["the real ones", "keep score"]
+      },
+      {
+        "speaker": "A",
+        "en": "Exactly. There's zero guilt attached when you're both just trying to survive the week.",
+        "id": "Persis. Nggak ada rasa bersalah sama sekali pas kalian berdua cuma lagi berusaha survive ngelewatin minggu yang berat.",
+        "note": "'Zero guilt attached' artinya nggak dibebani rasa bersalah.",
+        "chunks": ["zero guilt attached", "survive the week"]
+      },
+      {
+        "speaker": "B",
+        "en": "Still, it makes me wanna be way more intentional with the people who actually stuck around.",
+        "id": "Tetep aja, itu bikin aku pengen lebih niat ngejaga hubungan sama orang-orang yang beneran bertahan.",
+        "note": "'More intentional' berarti lebih sadar dan niat meluangkan usaha/waktu.",
+        "chunks": ["more intentional", "stuck around"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, same. Less 'we should totally hang soon' and actually putting a date on the calendar.",
+        "id": "Iya, sama. Kurangin wacana 'kapan-kapan nongkrong yuk' dan beneran nentuin tanggal di kalender.",
+        "note": "'Putting a date on the calendar' merujuk ke bikin rencana beneran, bukan sekadar wacana.",
+        "chunks": ["hang soon", "putting a date on the calendar"]
+      },
+      {
+        "speaker": "B",
+        "en": "Well, look at us — three hours in a parked car counts as quality time in my book.",
+        "id": "Yah, liat kita — tiga jam di dalem mobil yang parkir udah kehitung quality time sih menurutku.",
+        "note": "'In my book' berarti 'menurut pandanganku/penilaianku'.",
+        "chunks": ["counts as", "in my book"]
+      },
+      {
+        "speaker": "A",
+        "en": "The best kind, honestly. Alright, I should probably let you go before my battery dies and the car won't start.",
+        "id": "Yang paling enak malah, jujur. Oke deh, kayaknya aku harus biarin kamu pulang sebelum aki mobilku soak dan nggak mau nyala.",
+        "note": "'Let you go' cara sopan buat nutup obrolan panjang pas udah waktunya pisah.",
+        "chunks": ["The best kind", "let you go"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "pick right back up",
+        "meaningId": "langsung nyambung lagi kayak nggak pernah pisah lama",
+        "textbookAlt": "resume effortlessly",
+        "tip": "Biasa dilengkapi jadi 'pick up right where we left off' atau disingkat 'pick right back up'."
+      },
+      {
+        "phrase": "outgrow",
+        "meaningId": "udah nggak sejalan lagi karena fase hidup berubah",
+        "textbookAlt": "mature beyond a shared phase",
+        "tip": "Bisa dipakai untuk pertemanan, kebiasaan, atau pekerjaan lama tanpa nada menyalahkan."
+      },
+      {
+        "phrase": "in someone's corner",
+        "meaningId": "ada di pihak seseorang / selalu mendukung",
+        "textbookAlt": "genuinely supportive of someone",
+        "tip": "Memberi kesan loyalitas dan dukungan emosional yang kuat."
+      },
+      {
+        "phrase": "drop the ball",
+        "meaningId": "kelupaan / lalai ngelakuin bagiannya",
+        "textbookAlt": "fail to follow through",
+        "tip": "Sering dipakai untuk ngaku salah soal telat balas pesan atau lupa janjian."
+      },
+      {
+        "phrase": "keep score",
+        "meaningId": "ngitung-ngitung siapa yang lebih effort",
+        "textbookAlt": "track favors or effort reciprocally",
+        "tip": "Umum dipakai saat membahas dinamika pertemanan atau hubungan yang sehat."
+      },
+      {
+        "phrase": "stick around",
+        "meaningId": "tetep bertahan / nggak pergi",
+        "textbookAlt": "remain present over time",
+        "tip": "Sangat hangat saat membicarakan teman lama yang selalu ada."
+      },
+      {
+        "phrase": "in my book",
+        "meaningId": "menurutku / dalam penilaianku",
+        "textbookAlt": "in my opinion",
+        "tip": "Variasi yang lebih berkarakter daripada sekadar 'I think'."
+      }
+    ],
+    "culturalNote": "Di budaya Amerika dan Inggris modern, kalimat 'we should totally hang out soon!' sering kali cuma jadi basa-basi penutup ('social pleasantry'), bukan ajakan serius — sampai salah satu pihak benar-benar nyebut tanggal dan jam."
+  },
+  {
+    "id": "conv-25-5",
+    "title": "The Moment Everything Clicked",
+    "subtitle": "Trading stories about random experiences that permanently rewired how they see life",
+    "category": "Late-Night Deep Talks",
+    "level": "Expressive",
+    "setting": "On a quiet back porch wrapped in blankets around 2 a.m.",
+    "durationMin": 4,
+    "speakers": [
+      { "id": "A", "name": "Elena", "role": "Nurse practitioner", "voiceGender": "female" },
+      { "id": "B", "name": "Devon", "role": "Bookstore manager", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Have you ever had one super random moment that just completely rewired how you look at everything?",
+        "id": "Kamu pernah nggak sih ngalamin satu momen yang random banget tapi langsung ngubah total cara pandang kamu soal hidup?",
+        "note": "'Rewired how you look at everything' metafora modern yang artinya ngubah pola pikir secara mendalam.",
+        "chunks": ["super random moment", "rewired how you look at"]
+      },
+      {
+        "speaker": "B",
+        "en": "Whoa, okay, we're getting deep at two a.m. Let me think — like a big dramatic movie moment, or something small?",
+        "id": "Waduh, oke, kita masuk mode dalem nih jam dua pagi. Bentar mikir — maksudnya momen dramatis kayak di film, atau hal kecil aja?",
+        "note": "'Getting deep' artinya obrolan mulai masuk ke topik emosional atau filosofis.",
+        "chunks": ["getting deep", "Let me think"]
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, mine was tiny. I was stuck at an airport in Chicago for nine hours after a brutal shift week.",
+        "id": "Jujur, punyaku tuh sepele banget. Aku pernah kejebak di bandara Chicago sembilan jam habis minggu shift kerja yang parah.",
+        "note": "'Brutal' sering dipakai secara kasual buat menggambarkan sesuatu yang super berat atau melelahkan.",
+        "chunks": ["stuck at an airport", "brutal shift week"]
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, sounds like a nightmare. How did that turn into a life-changing epiphany?",
+        "id": "Duh, kedengerannya kayak mimpi buruk. Kok itu bisa berubah jadi pencerahan hidup?",
+        "note": "'Epiphany' artinya momen tiba-tiba sadar atau dapat pencerahan mendalam.",
+        "chunks": ["sounds like a nightmare", "life-changing epiphany"]
+      },
+      {
+        "speaker": "A",
+        "en": "Well, I was spiraling about missing a family dinner, and this old guy next to me asked if I wanted half his crossword puzzle.",
+        "id": "Nah, aku tuh udah panik kepikiran telat makan malem keluarga, terus kakek-kakek di sebelahku nawarin setengah teka-teki silangnya.",
+        "note": "'Spiraling' menggambarkan pikiran yang muter-muter panik dan makin ke mana-mana.",
+        "chunks": ["was spiraling", "half his crossword puzzle"]
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, no way. Did you actually do it with him?",
+        "id": "Eh, seriusan? Kamu beneran ngerjain bareng dia?",
+        "note": "'No way' di sini bukan nggak percaya beneran, tapi ekspresi antusias pengen denger kelanjutannya.",
+        "chunks": ["no way", "do it with him"]
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah! We talked for three hours straight. He told me he used to panic over every delay until his wife reminded him delays aren't the end of the story.",
+        "id": "Iya! Kita ngobrol tiga jam nonstop. Dia cerita dulu juga suka panik tiap ada keterlambatan sampai istrinya ngingetin kalau penundaan tuh bukan akhir cerita.",
+        "note": "'Three hours straight' artinya tiga jam penuh tanpa jeda.",
+        "chunks": ["for three hours straight", "end of the story"]
+      },
+      {
+        "speaker": "B",
+        "en": "Man, why do random strangers at airports always drop the hardest wisdom?",
+        "id": "Gila ya, kenapa orang asing di bandara selalu ngasih petuah paling dalem sih?",
+        "note": "'Drop the hardest wisdom' gaya slang hangat untuk bilang seseorang ngasih nasihat yang ngena banget.",
+        "chunks": ["random strangers", "drop the hardest wisdom"]
+      },
+      {
+        "speaker": "A",
+        "en": "I don't know, something about that night just flipped a switch in me. I stopped treating detours like failures.",
+        "id": "Nggak tau deh, entah kenapa malem itu kayak ada tombol yang kepencet di diriku. Aku berhenti nganggep jalan memutar itu kegagalan.",
+        "note": "'Flipped a switch' artinya perubahan cara pikir terjadi secara instan sejak momen itu.",
+        "chunks": ["flipped a switch", "treating detours like failures"]
+      },
+      {
+        "speaker": "B",
+        "en": "That's actually beautiful. For me, it wasn't even a good moment — it was watching my dad retire and look completely lost.",
+        "id": "Itu bagus banget sih. Kalau buatku, bahkan bukan momen bahagia — tapi pas liat ayahku pensiun dan keliatan bingung banget mau ngapain.",
+        "note": "'Look completely lost' artinya terlihat bingung arah atau kehilangan pegangan.",
+        "chunks": ["That's actually beautiful", "look completely lost"]
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, man. Because his whole identity was tied up in his job?",
+        "id": "Aduh. Karena seluruh jati dirinya selama ini nempel di pekerjaannya ya?",
+        "note": "'Tied up in...' berarti terikat erat atau bergantung penuh pada sesuatu.",
+        "chunks": ["whole identity", "tied up in"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah. It hit me like a ton of bricks that if I don't build a life outside of work now, I'm gonna wake up at sixty with nothing else.",
+        "id": "Iya. Aku langsung kesentak banget nyadar kalau aku nggak ngebangun hidup di luar kerjaan dari sekarang, aku bakal bangun umur enam puluh tanpa punya apa-apa lagi.",
+        "note": "'Hit me like a ton of bricks' idiom kuat buat kesadaran yang datang menghantam mendadak.",
+        "chunks": ["hit me like a ton of bricks", "outside of work"]
+      },
+      {
+        "speaker": "A",
+        "en": "Whew, okay, you definitely win the deep-talk award tonight. That's real though.",
+        "id": "Wuh, oke, kamu fix menang penghargaan obrolan paling dalem malem ini. Tapi itu bener banget sih.",
+        "note": "'That's real though' dipakai buat ngakuin kebenaran pahit yang baru diucapin teman.",
+        "chunks": ["deep-talk award", "That's real though"]
+      },
+      {
+        "speaker": "B",
+        "en": "Sorry to bring the mood down! Look at it this way — at least we're figuring it out early.",
+        "id": "Maaf jadi bikin suasananya agak sendu! Liat dari sisi ini aja — setidaknya kita nyadarnya lebih cepet.",
+        "note": "'Bring the mood down' artinya bikin suasana jadi sedih atau berat.",
+        "chunks": ["bring the mood down", "Look at it this way"]
+      },
+      {
+        "speaker": "A",
+        "en": "No apology needed. Honestly, I'd take real talks like this over surface-level chatter any day.",
+        "id": "Nggak usah minta maaf kali. Jujur, aku jauh lebih milih obrolan jujur kayak gini daripada basa-basi receh kapan pun juga.",
+        "note": "'I'd take X over Y any day' artinya jauh lebih memilih X dibandingkan Y dalam kondisi apa pun.",
+        "chunks": ["No apology needed", "surface-level chatter"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "spiral",
+        "meaningId": "pikiran muter panik / makin overthinking",
+        "textbookAlt": "experience escalating anxiety",
+        "tip": "Sangat sering dipakai dalam bentuk continuous ('I was spiraling') saat cerita momen panik."
+      },
+      {
+        "phrase": "flip a switch",
+        "meaningId": "langsung berubah drastis seketika (kayak nyalain saklar)",
+        "textbookAlt": "cause a sudden internal shift",
+        "tip": "Cocok buat ngegambarin perubahan mindset atau mood yang cepat."
+      },
+      {
+        "phrase": "tied up in",
+        "meaningId": "terikat erat / bergantung banget sama",
+        "textbookAlt": "closely connected with",
+        "tip": "Sering dipakai untuk membahas identitas, uang, atau waktu yang tersita."
+      },
+      {
+        "phrase": "hit like a ton of bricks",
+        "meaningId": "nyentak keras banget / kesadaran yang langsung ngehantam",
+        "textbookAlt": "realize something with sudden force",
+        "tip": "Ekspresi dramatis yang sangat natural untuk momen kesadaran mendadak."
+      },
+      {
+        "phrase": "bring the mood down",
+        "meaningId": "bikin suasana jadi murung / berat",
+        "textbookAlt": "dampen the atmosphere",
+        "tip": "Sering diucapin buat minta maaf pas cerita sesuatu yang agak sedih di tengah tongkrongan."
+      },
+      {
+        "phrase": "take X over Y any day",
+        "meaningId": "jauh lebih milih X daripada Y",
+        "textbookAlt": "strongly prefer X to Y",
+        "tip": "Menunjukkan preferensi yang mantap dengan gaya bicara santai."
+      }
+    ],
+    "culturalNote": "Penutur asli sering menyelipkan humor kecil (seperti 'you win the deep-talk award') tepat setelah pengakuan emosional yang berat untuk mencairkan ketegangan tanpa meremehkan cerita temannya."
+  },
+  {
+    "id": "conv-25-6",
+    "title": "Winging It Since Twenty-Three",
+    "subtitle": "Laughing over how nobody actually feels like a real adult behind the scenes",
+    "category": "Late-Night Deep Talks",
+    "level": "Casual",
+    "setting": "Eating cereal at the kitchen island past midnight",
+    "durationMin": 3,
+    "speakers": [
+      { "id": "A", "name": "Zoe", "role": "UX researcher", "voiceGender": "female" },
+      { "id": "B", "name": "Ethan", "role": "Operations coordinator", "voiceGender": "male" }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Tell me why I just spent twenty minutes Googling how long cooked rice lasts in the fridge. I'm almost thirty.",
+        "id": "Jelasin kenapa aku barusan abis dua puluh menit nge-Google nasi mateng tahan berapa lama di kulkas. Umurku udah mau tiga puluh loh.",
+        "note": "'Tell me why...' di sini bukan nanya serius, tapi ngetawain kelakuan sendiri yang konyol.",
+        "chunks": ["Tell me why", "almost thirty"]
+      },
+      {
+        "speaker": "B",
+        "en": "Haha, wait, what did Google say? Asking for a friend who definitely has rice from Tuesday in there.",
+        "id": "Haha, bentar, kata Google gimana? Nanya buat temen yang jelas-jelas punya nasi sisa hari Selasa di kulkas.",
+        "note": "'Asking for a friend' lelucon klasik pas sebenarnya nanya buat diri sendiri.",
+        "chunks": ["Asking for a friend", "from Tuesday"]
+      },
+      {
+        "speaker": "A",
+        "en": "Throw it out, Ethan! Seriously though, when does the 'I actually know what I'm doing' update finally download?",
+        "id": "Buang aja, Ethan! Tapi serius deh, kapan sih update 'aku beneran ngerti apa yang aku lakuin' akhirnya ke-download?",
+        "note": "'Throw it out' artinya buang ke tempat sampah; lelucon 'update download' sangat relevan dengan humor modern.",
+        "chunks": ["Throw it out", "know what I'm doing"]
+      },
+      {
+        "speaker": "B",
+        "en": "Spoiler alert — I don't think it ever does. Everyone's just winging it and hoping nobody notices.",
+        "id": "Spoiler nih — kayaknya nggak bakal pernah ada deh. Semua orang cuma asal jalanin sambil berharap nggak ada yang nyadar.",
+        "note": "'Winging it' artinya melakukan sesuatu tanpa persiapan atau rencana matang, cuma modal nekat/improvisasi.",
+        "chunks": ["Spoiler alert", "winging it"]
+      },
+      {
+        "speaker": "A",
+        "en": "I swear! When we were kids, twenty-eight-year-olds looked like they had taxes, mortgages, and matching Tupperware.",
+        "id": "Sumpah deh! Pas kita kecil dulu, orang umur dua puluh delapan tuh keliatan kayak udah ngerti pajak, KPR, sama punya Tupperware yang tutupnya lengkap.",
+        "note": "'I swear!' dipakai di awal kalimat buat negesin perasaan gemes atau setuju banget.",
+        "chunks": ["I swear", "matching Tupperware"]
+      },
+      {
+        "speaker": "B",
+        "en": "Matching Tupperware? Slow down there, billionaire. Half my bowls don't even have lids.",
+        "id": "Tupperware yang sepasang? Pelan-pelan dulu dong, miliarder. Setengah mangkokku aja tutupnya ilang semua.",
+        "note": "'Slow down there, billionaire' sarkasme bercanda buat hal sepele yang kesannya mewah banget.",
+        "chunks": ["Slow down there", "don't even have lids"]
+      },
+      {
+        "speaker": "A",
+        "en": "Right? Like, earlier today I led a huge meeting with executives, and an hour later I locked my keys inside my apartment.",
+        "id": "Kan?! Kayak, tadi siang aku mimpin meeting gede sama jajaran direksi, eh sejam kemudian aku ngunci kunci apartemen di dalem rumah sendiri.",
+        "note": "Kontras antara momen profesional dan ceroboh bikin cerita terdengar sangat relatable.",
+        "chunks": ["earlier today", "locked my keys inside"]
+      },
+      {
+        "speaker": "B",
+        "en": "Oh no, how did you get back in? Don't tell me you climbed through a window.",
+        "id": "Aduh, terus masuknya gimana? Jangan bilang kamu manjat lewat jendela.",
+        "note": "'Don't tell me...' reaksi kaget sekaligus nebak kejadian konyol.",
+        "chunks": ["get back in", "Don't tell me"]
+      },
+      {
+        "speaker": "A",
+        "en": "Worse. Had to call maintenance in my blazer and pretend it was totally normal.",
+        "id": "Lebih parah. Harus manggil teknisi gedung masih pake blazer dan pura-pura itu kejadian biasa aja.",
+        "note": "'Worse' di awal respons cepat banget buat nunjukin ceritanya lebih memalukan dari tebakan.",
+        "chunks": ["Worse", "pretend it was totally normal"]
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, faking confidence while panicking inside is pretty much the official definition of adulting.",
+        "id": "Jujur, pura-pura pede padahal dalemnya panik tuh kayaknya udah jadi definisi resmi jadi orang dewasa.",
+        "note": "'Pretty much' artinya 'kurang lebih / hampir bisa dibilang begitu'.",
+        "chunks": ["faking confidence", "pretty much"]
+      },
+      {
+        "speaker": "A",
+        "en": "Wait, do you think our parents felt like this too and just hid it way better?",
+        "id": "Eh, menurutmu orang tua kita dulu ngerasain gini juga nggak sih, cuma mereka nyembunyiinnya jauh lebih jago?",
+        "note": "Pertanyaan reflektif santai yang sering muncul di obrolan soal kedewasaan.",
+        "chunks": ["felt like this too", "hid it way better"]
+      },
+      {
+        "speaker": "B",
+        "en": "A hundred percent. There was no social media back then, so nobody saw the behind-the-scenes mess.",
+        "id": "Seratus persen yakin. Dulu kan belum ada medsos, jadi nggak ada yang liat kekacauan di balik layarnya.",
+        "note": "'Behind-the-scenes mess' artinya kekacauan nyata yang nggak kelihatan dari luar.",
+        "chunks": ["A hundred percent", "behind-the-scenes mess"]
+      },
+      {
+        "speaker": "A",
+        "en": "That's weirdly comforting. Like, okay, maybe I'm not actually failing — it's just messy for everyone.",
+        "id": "Anehnya itu bikin lega sih. Kayak, oke, mungkin aku sebenernya nggak gagal — emang hidup semua orang berantakan aja.",
+        "note": "'Weirdly comforting' artinya bikin lega dengan cara yang nggak terduga.",
+        "chunks": ["weirdly comforting", "messy for everyone"]
+      },
+      {
+        "speaker": "B",
+        "en": "Yep. As long as the rent gets paid and nobody gets food poisoning from Tuesday's rice, we're doing great.",
+        "id": "Betul. Selama uang sewa kebayar dan nggak ada yang keracunan nasi hari Selasa, berarti kita udah oke banget.",
+        "note": "'As long as...' dipakai buat bikin standar minimal yang kocak tapi realistis.",
+        "chunks": ["As long as", "we're doing great"]
+      },
+      {
+        "speaker": "A",
+        "en": "Cheers to that. Now pass the milk before my cereal turns to mush.",
+        "id": "Bener banget. Sekarang oper susunya sebelum sereal aku jadi bubur.",
+        "note": "'Cheers to that' ajakan bersulang secara kiasan buat merayakan kesepakatan.",
+        "chunks": ["Cheers to that", "turns to mush"]
+      }
+    ],
+    "keyChunks": [
+      {
+        "phrase": "wing it",
+        "meaningId": "asal jalanin / improvisasi tanpa rencana matang",
+        "textbookAlt": "improvise without preparation",
+        "tip": "Salah satu ungkapan paling sering dipakai soal kerjaan, presentasi, atau menjalani hidup."
+      },
+      {
+        "phrase": "Asking for a friend",
+        "meaningId": "nanya buat temen (candaan pas sebenernya buat diri sendiri)",
+        "textbookAlt": "asking on behalf of someone else (jokingly)",
+        "tip": "Dipakai saat nanya hal agak memalukan dengan nada bercanda."
+      },
+      {
+        "phrase": "pretty much",
+        "meaningId": "kurang lebih / hampir bisa dibilang",
+        "textbookAlt": "essentially / almost completely",
+        "tip": "Filler super fleksibel buat ngelunakin pernyataan biar nggak terlalu kaku."
+      },
+      {
+        "phrase": "weirdly comforting",
+        "meaningId": "anehnya malah bikin lega",
+        "textbookAlt": "strangely reassuring",
+        "tip": "Pas banget dipakai saat fakta yang agak pahit ternyata bikin perasaan lebih tenang."
+      },
+      {
+        "phrase": "adulting",
+        "meaningId": "menjalani tugas-tugas orang dewasa (sering bernada keluhan lucu)",
+        "textbookAlt": "performing adult responsibilities",
+        "tip": "Istilah populer milenial/Gen Z saat ngurus tagihan, cucian, pajak, atau masak."
+      },
+      {
+        "phrase": "Cheers to that",
+        "meaningId": "setuju banget sama itu!",
+        "textbookAlt": "I completely agree with that sentiment",
+        "tip": "Bisa diucapkan meski lagi pegang mangkok sereal atau gelas air putih, nggak harus minuman keras."
+      },
+      {
+        "phrase": "turn to mush",
+        "meaningId": "jadi lembek / hancur kayak bubur",
+        "textbookAlt": "become overly soft and soggy",
+        "tip": "Sering dipakai untuk makanan seperti sereal, sayur terlalu matang, atau buah."
+      }
+    ],
+    "culturalNote": "Istilah 'adulting' muncul dari budaya internet anak muda yang merasa kaget betapa nggak siapnya mereka menghadapi hal-hal rutin orang dewasa. Mengaku kalau kamu cuma 'winging it' bukan tanda nggak kompeten di obrolan santai, tapi justru cara nunjukin kejujuran yang bikin orang lain ikut lega."
+  }
+]

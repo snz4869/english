@@ -1,0 +1,317 @@
+{
+  "conversationPacks": [
+    {
+      "file": "conv-01.json",
+      "category": "Daily Life & Hangouts",
+      "count": 6
+    },
+    {
+      "file": "conv-02.json",
+      "category": "Work, Remote & Tech",
+      "count": 6
+    },
+    {
+      "file": "conv-03.json",
+      "category": "Food, Dining & Cooking",
+      "count": 6
+    },
+    {
+      "file": "conv-04.json",
+      "category": "Travel & Getting Around",
+      "count": 6
+    },
+    {
+      "file": "conv-05.json",
+      "category": "Friends, Culture & Hobbies",
+      "count": 6
+    },
+    {
+      "file": "conv-06.json",
+      "category": "Social, Feelings & Tact",
+      "count": 6
+    },
+    {
+      "file": "conv-07.json",
+      "category": "Shopping, Money & Adulting",
+      "count": 6
+    },
+    {
+      "file": "conv-08.json",
+      "category": "Opinions & Deep Talks",
+      "count": 6
+    },
+    {
+      "file": "conv-09.json",
+      "category": "Coffee, Cafes & Coworking",
+      "count": 6
+    },
+    {
+      "file": "conv-10.json",
+      "category": "Tech, Coding & Startup Banter",
+      "count": 6
+    },
+    {
+      "file": "conv-11.json",
+      "category": "Dating, Crushes & Romance",
+      "count": 6
+    },
+    {
+      "file": "conv-12.json",
+      "category": "Family, Parents & Siblings",
+      "count": 6
+    },
+    {
+      "file": "conv-13.json",
+      "category": "Fitness, Sports & Wellness",
+      "count": 6
+    },
+    {
+      "file": "conv-14.json",
+      "category": "Movies, Music & Gaming",
+      "count": 6
+    },
+    {
+      "file": "conv-15.json",
+      "category": "Airports, Flights & Customs",
+      "count": 6
+    },
+    {
+      "file": "conv-16.json",
+      "category": "Restaurants, Bars & Street Food",
+      "count": 6
+    },
+    {
+      "file": "conv-17.json",
+      "category": "Job Interviews & Career Moves",
+      "count": 6
+    },
+    {
+      "file": "conv-18.json",
+      "category": "Neighbors, Roommates & Home",
+      "count": 6
+    },
+    {
+      "file": "conv-19.json",
+      "category": "Customer Service & Fixes",
+      "count": 6
+    },
+    {
+      "file": "conv-20.json",
+      "category": "Parties, Meetups & New Friends",
+      "count": 6
+    },
+    {
+      "file": "conv-21.json",
+      "category": "Phone Calls & Voice Notes",
+      "count": 6
+    },
+    {
+      "file": "conv-22.json",
+      "category": "Health, Doctors & Pharmacies",
+      "count": 6
+    },
+    {
+      "file": "conv-23.json",
+      "category": "Shopping, Deals & Errands",
+      "count": 6
+    },
+    {
+      "file": "conv-24.json",
+      "category": "Productivity, Habits & Growth",
+      "count": 6
+    },
+    {
+      "file": "conv-25.json",
+      "category": "Late-Night Deep Talks",
+      "count": 6
+    }
+  ],
+  "storyPacks": [
+    {
+      "file": "stories-01.json",
+      "genreGroup": "Slice of Life",
+      "count": 6
+    },
+    {
+      "file": "stories-02.json",
+      "genreGroup": "Funny Mishaps",
+      "count": 6
+    },
+    {
+      "file": "stories-03.json",
+      "genreGroup": "Travel & Places",
+      "count": 6
+    },
+    {
+      "file": "stories-04.json",
+      "genreGroup": "Work & Modern Life",
+      "count": 6
+    }
+  ],
+  "phrasePacks": [
+    {
+      "file": "phrases-01.json",
+      "category": "Small Talk & Openers",
+      "count": 100
+    },
+    {
+      "file": "phrases-02.json",
+      "category": "Reactions & Fillers",
+      "count": 100
+    },
+    {
+      "file": "phrases-03.json",
+      "category": "Phrasal Verbs 1",
+      "count": 100
+    },
+    {
+      "file": "phrases-04.json",
+      "category": "Phrasal Verbs 2",
+      "count": 100
+    },
+    {
+      "file": "phrases-05.json",
+      "category": "Casual Slang & Real Talk",
+      "count": 100
+    },
+    {
+      "file": "phrases-06.json",
+      "category": "Work & Tech Casual",
+      "count": 100
+    },
+    {
+      "file": "phrases-07.json",
+      "category": "Opinions & Disagreeing",
+      "count": 100
+    },
+    {
+      "file": "phrases-08.json",
+      "category": "Emotions & Empathy",
+      "count": 100
+    },
+    {
+      "file": "phrases-09.json",
+      "category": "Storytelling & Flow",
+      "count": 100
+    },
+    {
+      "file": "phrases-10.json",
+      "category": "Food, Plans & Social",
+      "count": 100
+    },
+    {
+      "file": "phrases-11.json",
+      "category": "Travel, Money & Adulting",
+      "count": 100
+    },
+    {
+      "file": "phrases-12.json",
+      "category": "Expressive Idioms & Vocab",
+      "count": 100
+    }
+  ],
+  "grammarFile": "grammar.json",
+  "promptsFile": "prompts.json",
+  "quickPacks": [
+    {
+      "file": "quick-01.json",
+      "category": "Everyday Greetings & Check-Ins",
+      "count": 50
+    },
+    {
+      "file": "quick-02.json",
+      "category": "Coffee, Cafes & Ordering",
+      "count": 50
+    },
+    {
+      "file": "quick-03.json",
+      "category": "Restaurants & Food Talk",
+      "count": 50
+    },
+    {
+      "file": "quick-04.json",
+      "category": "Making & Canceling Plans",
+      "count": 50
+    },
+    {
+      "file": "quick-05.json",
+      "category": "Work & Office Small Talk",
+      "count": 50
+    },
+    {
+      "file": "quick-06.json",
+      "category": "Asking Favors & Polite Pushback",
+      "count": 50
+    },
+    {
+      "file": "quick-07.json",
+      "category": "Reactions, Shock & Humor",
+      "count": 50
+    },
+    {
+      "file": "quick-08.json",
+      "category": "Agreeing & Disagreeing Smoothly",
+      "count": 50
+    },
+    {
+      "file": "quick-09.json",
+      "category": "Travel, Airports & Hotels",
+      "count": 50
+    },
+    {
+      "file": "quick-10.json",
+      "category": "Rideshares, Transit & Directions",
+      "count": 50
+    },
+    {
+      "file": "quick-11.json",
+      "category": "Shopping, Returns & Money",
+      "count": 50
+    },
+    {
+      "file": "quick-12.json",
+      "category": "Tech, Apps & Troubleshooting",
+      "count": 50
+    },
+    {
+      "file": "quick-13.json",
+      "category": "Movies, Shows, Music & Hobbies",
+      "count": 50
+    },
+    {
+      "file": "quick-14.json",
+      "category": "Gym, Health & Energy",
+      "count": 50
+    },
+    {
+      "file": "quick-15.json",
+      "category": "Emotions, Venting & Comforting",
+      "count": 50
+    },
+    {
+      "file": "quick-16.json",
+      "category": "Dating, Compliments & Social Icebreakers",
+      "count": 50
+    },
+    {
+      "file": "quick-17.json",
+      "category": "Home, Roommates & Neighbors",
+      "count": 50
+    },
+    {
+      "file": "quick-18.json",
+      "category": "Phone Calls & Running Late",
+      "count": 50
+    },
+    {
+      "file": "quick-19.json",
+      "category": "Clarifying, Misunderstandings & Apologies",
+      "count": 50
+    },
+    {
+      "file": "quick-20.json",
+      "category": "Wrapping Up & Goodbyes",
+      "count": 50
+    }
+  ]
+}

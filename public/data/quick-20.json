@@ -1,0 +1,659 @@
+[
+  {
+    "id": "quick-20-01",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Leaving a friend's house party early on a weeknight",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Alright, I hate to be that person, but I really gotta head out.", "id": "Oke, nggak enak sih jadi yang pulang duluan, tapi aku beneran harus cabut nih." },
+      { "speaker": "B", "en": "Wait, already? You didn't even get a slice of cake yet.", "id": "Loh, udah mau pulang? Kamu bahkan belum kebagian kue loh." },
+      { "speaker": "A", "en": "I know, I'm bummed! Got an 8 a.m. call tomorrow, so I'm gonna play it smart tonight.", "id": "Iya, sayang banget! Besok pagi jam 8 udah ada call, jadi malem ini cari aman aja deh." },
+      { "speaker": "B", "en": "Fair enough. Text me when you get home safe, okay?", "id": "Masuk akal sih. Kabarin kalau udah nyampe rumah dengan selamat ya." }
+    ],
+    "keyPhrase": "hate to be that person",
+    "keyMeaningId": "nggak enak sih jadi orang yang begitu (misalnya pulang duluan)"
+  },
+  {
+    "id": "quick-20-02",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending a coffee catch-up when time runs out",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh shoot, look at the time—I've gotta run to grab my dry cleaning before they close.", "id": "Waduh, lihat jam deh—aku harus buru-buru ambil laundry sebelum tutup." },
+      { "speaker": "B", "en": "No worries at all! I should probably get going too anyway.", "id": "Santai aja! Lagian aku juga kayaknya udah harus jalan sih." },
+      { "speaker": "A", "en": "Let's not wait another six months to do this again, yeah?", "id": "Jangan nunggu enam bulan lagi baru ketemuan lagi ya?" },
+      { "speaker": "B", "en": "Seriously. I'll shoot you a text next week and we'll lock something in.", "id": "Serius. Minggu depan aku chat deh biar kita tentuin jadwalnya." }
+    ],
+    "keyPhrase": "lock something in",
+    "keyMeaningId": "memastikan atau menetapkan jadwal/rencana"
+  },
+  {
+    "id": "quick-20-03",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Hanging up a phone call as you arrive at a store",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm just pulling into the Trader Joe's parking lot, so I'm gonna let you go.", "id": "Eh, aku baru aja masuk parkiran Trader Joe's nih, jadi kita udahan dulu ya." },
+      { "speaker": "B", "en": "Gotcha. Go grab those snacks before they sell out.", "id": "Sip. Sana buruan ambil camilannya sebelum kehabisan." },
+      { "speaker": "A", "en": "Haha, on it. Talk to you later!", "id": "Haha, siap. Nanti ngobrol lagi ya!" }
+    ],
+    "keyPhrase": "let you go",
+    "keyMeaningId": "menyudahi telepon agar lawan bicara bisa lanjut beraktivitas"
+  },
+  {
+    "id": "quick-20-04",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Wrapping up a Friday afternoon video meeting at work",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Unless anyone has anything else, I'll give you all fifteen minutes back.", "id": "Kalau nggak ada tambahan lagi, aku balikin lima belas menit sisa waktunya buat kalian ya." },
+      { "speaker": "B", "en": "Music to my ears. Thanks for putting this together, Sam.", "id": "Asyik banget dengernya. Makasih udah nyiapin meeting ini ya, Sam." },
+      { "speaker": "A", "en": "Anytime! Have a good weekend, everyone—don't work too hard.", "id": "Sama-sama! Selamat akhir pekan semuanya—jangan kerja terlalu keras ya." }
+    ],
+    "keyPhrase": "give you [time] back",
+    "keyMeaningId": "mengakhiri rapat lebih awal supaya peserta punya waktu luang"
+  },
+  {
+    "id": "quick-20-05",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending a chat with a neighbor while holding heavy groceries",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Anyway, I better get these bags inside before my ice cream melts.", "id": "Ya udah deh, aku masukin belanjaan ini dulu ya sebelum es krimnya meleleh." },
+      { "speaker": "B", "en": "Oh, go for it! Sorry for keeping you out here.", "id": "Oh, silakan! Maaf ya jadi nahan kamu di luar." },
+      { "speaker": "A", "en": "Not at all, always good seeing you. Catch you around!", "id": "Nggak kok, selalu seneng ketemu kamu. Sampai ketemu lagi ya!" }
+    ],
+    "keyPhrase": "catch you around",
+    "keyMeaningId": "sampai ketemu lagi nanti-nanti"
+  },
+  {
+    "id": "quick-20-06",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Leaving the office while a coworker is still at their desk",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Alright, I'm clocking out for the day. Need anything before I bounce?", "id": "Oke, aku cabut duluan ya hari ini. Ada yang perlu dibantu sebelum aku pulang?" },
+      { "speaker": "B", "en": "Nope, I'm just finishing up this last email and then I'm out too.", "id": "Nggak ada kok, aku cuma kelarin satu email terakhir ini terus langsung pulang juga." },
+      { "speaker": "A", "en": "Nice. Don't stay too late—see you tomorrow!", "id": "Sip. Jangan kemaleman ya—sampai besok!" }
+    ],
+    "keyPhrase": "before I bounce",
+    "keyMeaningId": "sebelum aku pergi / pulang"
+  },
+  {
+    "id": "quick-20-07",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Parting ways with a friend at a subway fork",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Welp, this is my stop—my train's on the other platform.", "id": "Nah, aku turun sini nih—keretaku di peron sebelah." },
+      { "speaker": "B", "en": "Same, gotta catch the uptown line. Tonight was super fun though!", "id": "Sama, aku harus naik jalur arah utara. Malam ini seru banget sih!" },
+      { "speaker": "A", "en": "Right? Next time we're definitely trying that taco place.", "id": "Iya kan? Lain kali kita wajib cobain tempat taco itu." },
+      { "speaker": "B", "en": "Done deal. Have a good night!", "id": "Deal! Selamat malam ya!" }
+    ],
+    "keyPhrase": "done deal",
+    "keyMeaningId": "sepakat / jadi ya!"
+  },
+  {
+    "id": "quick-20-08",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending a long phone call with your mom",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Okay Mom, I've gotta hop off and start making dinner.", "id": "Oke Ma, aku tutup dulu ya, mau mulai masak makan malam." },
+      { "speaker": "B", "en": "Alright, sweetie. Don't forget to eat some vegetables, okay?", "id": "Iya, Sayang. Jangan lupa makan sayur ya." },
+      { "speaker": "A", "en": "Haha, yes Mom, I promise. Love you, talk soon!", "id": "Haha, iya Ma, janji deh. Sayang Mama, nanti ngobrol lagi!" }
+    ],
+    "keyPhrase": "hop off",
+    "keyMeaningId": "keluar dari panggilan telepon atau rapat"
+  },
+  {
+    "id": "quick-20-09",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Getting caught doing an Irish goodbye near the exit of a party",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Whoa, hold on—were you seriously trying to sneak out without saying bye?", "id": "Weh, tunggu—kamu beneran mau nyelinap pulang tanpa pamit nih?" },
+      { "speaker": "B", "en": "Guilty! Look, I'm totally wiped and didn't wanna kill the vibe.", "id": "Ketahuan deh! Soalnya aku udah capek banget dan nggak mau ngerusak suasana." },
+      { "speaker": "A", "en": "Haha, fair, I respect the hustle. Get some sleep, man!", "id": "Haha, masuk akal sih, salut sama usahanya. Istirahat yang cukup ya, Bro!" }
+    ],
+    "keyPhrase": "kill the vibe",
+    "keyMeaningId": "bikin suasana jadi turun atau nggak asyik lagi"
+  },
+  {
+    "id": "quick-20-10",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Wrapping up a casual chat with a barista when the line gets busy",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oops, looks like a rush just walked in—I'll get out of your hair!", "id": "Ups, kayaknya mulai rame nih yang antre—aku nggak ganggu lagi deh!" },
+      { "speaker": "B", "en": "Haha, appreciate you! Enjoy that oat latte.", "id": "Haha, makasih pengertiannya ya! Selamat menikmati oat latte-nya." },
+      { "speaker": "A", "en": "Always do. Have a great rest of your shift!", "id": "Pasti dong. Semangat lanjut kerjanya ya!" }
+    ],
+    "keyPhrase": "get out of your hair",
+    "keyMeaningId": "berhenti mengganggu atau bikin repot seseorang"
+  },
+  {
+    "id": "quick-20-11",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Signing off a late-night call with a partner before sleeping",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Okay, I can barely keep my eyes open—I think I'm gonna crash.", "id": "Oke, mataku udah susah banget melek nih—kayaknya aku mau langsung tidur." },
+      { "speaker": "B", "en": "Go pass out, babe. You've had a crazy long day.", "id": "Tidur aja sana, Yang. Hari kamu udah panjang dan capek banget." },
+      { "speaker": "A", "en": "Night, love. Text me in the morning when you're up.", "id": "Met tidur, Sayang. Chat aku besok pagi pas udah bangun ya." }
+    ],
+    "keyPhrase": "crash",
+    "keyMeaningId": "langsung tidur pulas karena lelah"
+  },
+  {
+    "id": "quick-20-12",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Saying goodbye after a workout at the gym",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Man, my legs are officially jelly. I'm calling it a day.", "id": "Gila, kakiku udah lemes banget kayak jeli. Udahan dulu deh hari ini." },
+      { "speaker": "B", "en": "Same, that last set wrecked me. Hit me up if you're going Thursday.", "id": "Sama, set terakhir tadi bikin tepar. Kabarin aja kalau Kamis nanti mau nge-gym." },
+      { "speaker": "A", "en": "For sure, I'll let you know. Stay hydrated!", "id": "Pasti, nanti aku kabarin. Jangan lupa banyak minum!" }
+    ],
+    "keyPhrase": "calling it a day",
+    "keyMeaningId": "menyudahi aktivitas atau kerjaan hari ini"
+  },
+  {
+    "id": "quick-20-13",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending a quick impromptu chat with your manager in the hallway",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Anyway, I'll let you get back to your afternoon—thanks for the quick heads-up!", "id": "Ya udah, biar kamu bisa lanjut kerja lagi—makasih ya info singkatnya!" },
+      { "speaker": "B", "en": "Of course, anytime. Just ping me on Slack if anything looks weird.", "id": "Santai, kapan aja. Chat aja di Slack kalau ada yang kelihatan aneh ya." },
+      { "speaker": "A", "en": "Will do, thanks again!", "id": "Siap, makasih lagi ya!" }
+    ],
+    "keyPhrase": "ping me",
+    "keyMeaningId": "kirim pesan singkat ke aku"
+  },
+  {
+    "id": "quick-20-14",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Leaving a big family dinner",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Well, we should probably hit the road before traffic gets weird.", "id": "Kayaknya kita udah harus jalan nih sebelum jalanan macet nggak jelas." },
+      { "speaker": "B", "en": "Wait, take some leftovers! There's way too much lasagna here.", "id": "Eh, bawa pulang sisa makanannya dong! Lasagnanya masih banyak banget ini." },
+      { "speaker": "A", "en": "Ooh, say less. Thanks for having us—everything was amazing!", "id": "Wah, nggak usah ditawarin dua kali. Makasih udah ngundang kita—semuanya enak banget!" }
+    ],
+    "keyPhrase": "hit the road",
+    "keyMeaningId": "mulai berangkat / pulang naik kendaraan"
+  },
+  {
+    "id": "quick-20-15",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Seeing a visiting friend off to the airport",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, I hate goodbyes. Are you sure you have your passport and charger?", "id": "Duh, paling nggak suka momen pamitan gini. Yakin paspor sama charger udah kebawa?" },
+      { "speaker": "B", "en": "Checked three times! Seriously, thanks for letting me crash all weekend.", "id": "Udah dicek tiga kali! Serius, makasih banyak udah bolehin aku nginep seharian pas weekend." },
+      { "speaker": "A", "en": "Mi casa es su casa. Text me once you land, okay? Safe flight!", "id": "Santai, anggap rumah sendiri. Kabarin pas udah mendarat ya! Hati-hati di jalan!" }
+    ],
+    "keyPhrase": "let [someone] crash",
+    "keyMeaningId": "mengizinkan seseorang menumpang menginap"
+  },
+  {
+    "id": "quick-20-16",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Gracefully exiting a conversation at a networking event",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "It was so great chatting with you! I'm gonna go mingle a bit and grab a drink.", "id": "Seneng banget bisa ngobrol sama kamu! Aku mau keliling kenalan sama yang lain dan ambil minum dulu ya." },
+      { "speaker": "B", "en": "Totally! Let's connect on LinkedIn before we forget.", "id": "Boleh banget! Yuk connect di LinkedIn dulu sebelum lupa." },
+      { "speaker": "A", "en": "Smart. Enjoy the rest of the mixer!", "id": "Ide bagus. Selamat menikmati sisa acaranya ya!" }
+    ],
+    "keyPhrase": "mingle a bit",
+    "keyMeaningId": "berbaur dan ngobrol dengan orang lain di acara"
+  },
+  {
+    "id": "quick-20-17",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending a phone call because your battery is at 2%",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Oh snap, my phone's literally on two percent—I'm gonna lose you any second.", "id": "Waduh, baterai HP-ku tinggal dua persen nih—bentar lagi bakal mati." },
+      { "speaker": "B", "en": "Haha, go plug it in! We can finish this later.", "id": "Haha, buruan cas sana! Nanti kita lanjutin lagi." },
+      { "speaker": "A", "en": "Okay, I'll call you back once I'm charged up. Bye!", "id": "Oke, nanti aku telepon balik pas udah keisi. Dadah!" }
+    ],
+    "keyPhrase": "lose you",
+    "keyMeaningId": "kehilangan sambungan telepon (karena baterai habis atau sinyal putus)"
+  },
+  {
+    "id": "quick-20-18",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Getting dropped off by a friend after carpooling",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Right here by the mailbox is perfect. Thanks so much for the ride!", "id": "Di depan kotak pos ini aja pas banget. Makasih banyak ya tumpangan­nya!" },
+      { "speaker": "B", "en": "No problem at all, it's right on my way. Don't forget your coffee cup!", "id": "Santai aja, searah juga kok. Eh, gelas kopimu jangan ketinggalan!" },
+      { "speaker": "A", "en": "Whoa, good catch! Drive safe—see you Monday!", "id": "Wah, untung diingetin! Hati-hati nyetirnya—sampai ketemu Senin!" }
+    ],
+    "keyPhrase": "good catch",
+    "keyMeaningId": "untung sadar atau sempat menyadari sesuatu"
+  },
+  {
+    "id": "quick-20-19",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Wrapping up a long study session at a cafe",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "My brain is officially fried. Wanna pack it in for tonight?", "id": "Otakku udah beneran ngebul nih. Udahan aja yuk malem ini?" },
+      { "speaker": "B", "en": "Yeah, I'm just rereading the same sentence at this point. Let's bounce.", "id": "Iya, aku juga dari tadi cuma baca ulang kalimat yang sama terus. Yuk pulang." },
+      { "speaker": "A", "en": "Awesome. Same time Sunday for the final review?", "id": "Mantap. Minggu jam segini lagi ya buat review terakhir?" },
+      { "speaker": "B", "en": "You bet. Let's grab bagels beforehand too.", "id": "Pasti dong. Sebelumnya kita beli bagel dulu ya." }
+    ],
+    "keyPhrase": "pack it in",
+    "keyMeaningId": "berhenti mengerjakan sesuatu karena sudah cukup atau lelah"
+  },
+  {
+    "id": "quick-20-20",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending a surprise run-in with an old friend at the grocery store",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Well, I better go find the rest of my list before I forget why I came in here!", "id": "Ya udah, aku cari sisa belanjaanku dulu deh sebelum lupa ke sini mau beli apa!" },
+      { "speaker": "B", "en": "Haha, totally get that. It was seriously so good bumping into you!", "id": "Haha, paham banget sih. Seneng banget beneran bisa ketemu nggak sengaja gini!" },
+      { "speaker": "A", "en": "Same! Let's actually grab lunch sometime soon, not just say we will.", "id": "Sama! Kapan-kapan beneran makan siang bareng yuk, jangan wacana doang." },
+      { "speaker": "B", "en": "Yes! Text me this week!", "id": "Yuk! Chat aku minggu ini ya!" }
+    ],
+    "keyPhrase": "bumping into you",
+    "keyMeaningId": "ketemu kamu secara nggak sengaja"
+  },
+  {
+    "id": "quick-20-21",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Logging off a late-night gaming session on Discord",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Alright boys, that's my last match—I'm logging off before I tank my rank.", "id": "Oke guys, ini match terakhirku—aku log off dulu sebelum rank-ku anjlok." },
+      { "speaker": "B", "en": "Aww, come on, one more! We can't end on a loss.", "id": "Yah, ayolah satu lagi! Masa udahan pas lagi kalah." },
+      { "speaker": "A", "en": "Nah, I'm washed tonight. Catch y'all tomorrow!", "id": "Nggak ah, lagi ampas mainku malem ini. Besok lagi ya semuanya!" }
+    ],
+    "keyPhrase": "end on a loss",
+    "keyMeaningId": "berhenti bermain dalam kondisi baru saja kalah"
+  },
+  {
+    "id": "quick-20-22",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Saying goodbye to the bride and groom before leaving a wedding reception",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "We're gonna take off, guys, but thank you for the best night ever!", "id": "Kita pamit duluan ya, tapi makasih banget buat malam yang seru banget ini!" },
+      { "speaker": "B", "en": "Thank you so much for coming! Did you grab a late-night donut on the way out?", "id": "Makasih banyak udah dateng! Udah ambil donat camilan malem pas mau keluar belum?" },
+      { "speaker": "A", "en": "Oh, way ahead of you—already in my bag. Have an amazing honeymoon!", "id": "Oh, udah aman banget—udah masuk tas nih. Selamat bulan madu ya kalian!" }
+    ],
+    "keyPhrase": "way ahead of you",
+    "keyMeaningId": "sudah melakukan hal itu duluan sebelum disarankan"
+  },
+  {
+    "id": "quick-20-23",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending a quick phone call with a sibling",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Cool, so I'll bring the drinks on Saturday and you've got the snacks?", "id": "Sip, jadi Sabtu aku bawa minuman terus kamu bawa camilan ya?" },
+      { "speaker": "B", "en": "Yep, all set. Anything else, or are we good?", "id": "Iya, beres. Ada lagi nggak, atau udah cukup?" },
+      { "speaker": "A", "en": "Nah, we're good. See you Saturday—don't be late!", "id": "Udah sih, aman. Sampai ketemu Sabtu—jangan telat ya!" }
+    ],
+    "keyPhrase": "we're good",
+    "keyMeaningId": "sudah beres / nggak ada hal lain lagi"
+  },
+  {
+    "id": "quick-20-24",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Wrapping up a lunch break with a coworker to head back to work",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Welp, back to the grind—I've got a 1:30 client call.", "id": "Nah, balik kerja lagi nih—jam setengah dua ada call sama klien." },
+      { "speaker": "B", "en": "Ugh, don't remind me. Good luck with that one!", "id": "Duh, jangan diingetin deh. Semangat ya buat call yang itu!" },
+      { "speaker": "A", "en": "Thanks, I'll need it. Catch you later!", "id": "Makasih, kayaknya bakal butuh banget sih. Nanti ketemu lagi ya!" }
+    ],
+    "keyPhrase": "back to the grind",
+    "keyMeaningId": "kembali ke rutinitas kerja yang sibuk"
+  },
+  {
+    "id": "quick-20-25",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Saying bye to another dog owner after chatting at the park",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Looks like Milo's ready for his nap—we're gonna head back.", "id": "Kayaknya Milo udah siap tidur siang nih—kami balik duluan ya." },
+      { "speaker": "B", "en": "Haha, yeah, he's looking pretty pooped. Good seeing you two!", "id": "Haha, iya, tampangnya udah capek banget tuh. Seneng ketemu kalian!" },
+      { "speaker": "A", "en": "You too! Probably see you out here tomorrow morning.", "id": "Kamu juga! Paling besok pagi ketemu lagi di sini." }
+    ],
+    "keyPhrase": "pretty pooped",
+    "keyMeaningId": "kelihatan capek / lelah banget"
+  },
+  {
+    "id": "quick-20-26",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending a first casual hangout that went really well",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Honestly, I had such a blast tonight—thanks for dragging me out!", "id": "Jujur, malam ini seru banget—makasih udah maksa aku keluar rumah!" },
+      { "speaker": "B", "en": "Right? I knew you'd love that trivia spot. We definitely have to do a rematch.", "id": "Iya kan? Udah kutebak kamu bakal suka tempat kuis itu. Kapan-kapan wajib tanding ulang nih." },
+      { "speaker": "A", "en": "I'm so down. Text me when you're home!", "id": "Gas banget. Kabarin ya kalau udah nyampe rumah!" }
+    ],
+    "keyPhrase": "had such a blast",
+    "keyMeaningId": "senang atau seru banget"
+  },
+  {
+    "id": "quick-20-27",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Politely wrapping up awkward small talk with an acquaintance",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Well, it was really nice running into you! I'm gonna go catch up with my friend over there.", "id": "Wah, seneng banget bisa ketemu kamu lagi! Aku nyamperin temenku di sebelah sana dulu ya." },
+      { "speaker": "B", "en": "Oh, sure thing! Tell her I said hi.", "id": "Oh, silakan! Salam buat dia dari aku ya." },
+      { "speaker": "A", "en": "Will do. Take care!", "id": "Siap, nanti disampein. Jaga diri ya!" }
+    ],
+    "keyPhrase": "tell [someone] I said hi",
+    "keyMeaningId": "titip salam buat seseorang"
+  },
+  {
+    "id": "quick-20-28",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Leaving a friend's apartment after watching movies",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Okay, if I don't leave now I'm literally gonna fall asleep on your couch.", "id": "Oke, kalau aku nggak pulang sekarang, aku beneran bakal ketiduran di sofa kamu." },
+      { "speaker": "B", "en": "Haha, get outta here then. Watch your step on the stairs, the light's out.", "id": "Haha, ya udah sana pulang. Hati-hati di tangga, lampunya lagi mati." },
+      { "speaker": "A", "en": "Got it, thanks for the heads-up. Later!", "id": "Siap, makasih udah diingetin. Duluan ya!" }
+    ],
+    "keyPhrase": "get outta here",
+    "keyMeaningId": "ungkapan bercanda/santai untuk bilang 'sana pulang'"
+  },
+  {
+    "id": "quick-20-29",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Signing off a work call with a client smoothly",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Alright, I'll send over that updated deck by EOD and we'll touch base Thursday.", "id": "Baik, saya kirimkan presentasi terbarunya sebelum jam kerja berakhir dan kita koordinasi lagi Kamis ya." },
+      { "speaker": "B", "en": "Sounds like a plan. Thanks for walking us through everything!", "id": "Oke, sip. Makasih udah jelasin semuanya ke kami!" },
+      { "speaker": "A", "en": "My pleasure! Have a great rest of your week.", "id": "Sama-sama! Semoga sisa minggunya lancar ya." }
+    ],
+    "keyPhrase": "touch base",
+    "keyMeaningId": "menghubungi kembali atau mengecek perkembangan"
+  },
+  {
+    "id": "quick-20-30",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Saying goodbye to a friend leaving for a two-week vacation",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Have the absolute best time in Japan! Eat some ramen for me.", "id": "Selamat bersenang-senang di Jepang ya! Makanin ramen buat aku juga." },
+      { "speaker": "B", "en": "Oh, trust me, I'm planning on eating my weight in ramen.", "id": "Oh, percaya deh, aku udah niat makan ramen sebanyak-banyaknya." },
+      { "speaker": "A", "en": "Haha, send tons of pics. Safe travels, see you in two weeks!", "id": "Haha, kirim foto yang banyak ya. Hati-hati di jalan, ketemu lagi dua minggu lagi!" }
+    ],
+    "keyPhrase": "eat my weight in [food]",
+    "keyMeaningId": "makan suatu makanan dalam jumlah yang sangat banyak"
+  },
+  {
+    "id": "quick-20-31",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending a phone call abruptly because food delivery arrived",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait—hold on, that's my DoorDash guy at the door. Can I call you right back?", "id": "Eh—bentar, abang pengantar makananku udah di depan pintu nih. Aku telepon balik bentar lagi ya?" },
+      { "speaker": "B", "en": "Go eat! We don't even have to talk right now, just text me tomorrow.", "id": "Makan aja sana! Nggak usah telepon balik sekarang juga nggak apa-apa, chat besok aja." },
+      { "speaker": "A", "en": "You're the best. Talk tomorrow, bye!", "id": "Kamu emang paling ngertiin deh. Ngobrol besok ya, dadah!" }
+    ],
+    "keyPhrase": "call you right back",
+    "keyMeaningId": "langsung menelepon kembali sebentar lagi"
+  },
+  {
+    "id": "quick-20-32",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Leaving a happy hour after just one drink",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "I'm a one-and-done tonight, guys—gotta go walk my dog.", "id": "Malem ini aku cukup satu gelas aja ya guys—harus pulang buat ngajak anjingku jalan." },
+      { "speaker": "B", "en": "Aw, don't keep the pup waiting! Thanks for stopping by though.", "id": "Yah, jangan bikin anabul nunggu! Tapi makasih udah sempetin mampir ya." },
+      { "speaker": "A", "en": "Wouldn't miss it. Have one for me—see y'all tomorrow!", "id": "Masa nggak dateng sih. Minum satu lagi buat aku ya—sampai besok semuanya!" }
+    ],
+    "keyPhrase": "one-and-done",
+    "keyMeaningId": "cukup satu kali/satu gelas saja lalu selesai"
+  },
+  {
+    "id": "quick-20-33",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Parting ways outside a movie theater after watching a film",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Okay, my car's over in the north garage, so I'm heading this way.", "id": "Oke, mobilku parkir di gedung utara, jadi aku lewat sini ya." },
+      { "speaker": "B", "en": "Got it, I'm parked down the street. We're gonna have to unpack that ending over coffee!", "id": "Sip, aku parkir di ujung jalan. Kita wajib bahas ending film tadi sambil ngopi kapan-kapan!" },
+      { "speaker": "A", "en": "One hundred percent. Get home safe!", "id": "Setuju banget. Hati-hati pulangnya ya!" }
+    ],
+    "keyPhrase": "unpack that",
+    "keyMeaningId": "membahas dan mengupas tuntas suatu topik/kejadian"
+  },
+  {
+    "id": "quick-20-34",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending a FaceTime call with a friend in another time zone",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Wait, isn't it like midnight over there? I shouldn't keep you up!", "id": "Eh bentar, di tempatmu bukannya udah tengah malem ya? Aku jangan bikin kamu begadang dong!" },
+      { "speaker": "B", "en": "It's 11:45, yeah, haha. Worth it though—missed catching up with you.", "id": "Jam 11.45 malem sih, haha. Tapi nggak apa-apa—kangen juga ngobrol lama sama kamu." },
+      { "speaker": "A", "en": "Same here! Go get some sleep, and let's do this again next Sunday.", "id": "Aku juga! Sana tidur gih, Minggu depan kita video call lagi ya." },
+      { "speaker": "B", "en": "Sounds good. Bye!", "id": "Oke sip. Dadah!" }
+    ],
+    "keyPhrase": "keep you up",
+    "keyMeaningId": "membuat seseorang terjaga/begadang lebih lama"
+  },
+  {
+    "id": "quick-20-35",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Saying goodbye to a roommate heading out for the weekend",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Alright, I'm out! Don't throw any wild parties while I'm gone.", "id": "Oke, aku berangkat ya! Jangan bikin pesta gila-gilaan pas aku nggak ada." },
+      { "speaker": "B", "en": "No promises! Have fun at your cousin's place—when are you back?", "id": "Nggak janji ya! Bersenang-senang di rumah sepupumu—pulang kapan?" },
+      { "speaker": "A", "en": "Sunday night, probably around nine. See ya!", "id": "Minggu malem, paling sekitar jam sembilan. Dadah!" }
+    ],
+    "keyPhrase": "no promises",
+    "keyMeaningId": "nggak janji ya (biasanya diucapkan sambil bercanda)"
+  },
+  {
+    "id": "quick-20-36",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Leaving a barbershop after paying for a haircut",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Looks super clean, man—thanks again for squeezing me in!", "id": "Rapi banget hasilnya, Mas—makasih banget udah nyempetin motongin ya!" },
+      { "speaker": "B", "en": "Anytime, bro! Just book a couple days ahead next time so you're not waiting.", "id": "Santai aja, Bro! Lain kali booking beberapa hari sebelumnya ya biar nggak kelamaan nunggu." },
+      { "speaker": "A", "en": "Good call, I'll definitely do that. Take it easy!", "id": "Bener juga, pasti nanti gitu. Sampai ketemu lagi!" }
+    ],
+    "keyPhrase": "squeezing me in",
+    "keyMeaningId": "menyelipkan waktu di tengah jadwal yang padat"
+  },
+  {
+    "id": "quick-20-37",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Wrapping up a backyard barbecue as mosquitoes come out",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Alright, the mosquitoes are eating me alive—I think that's my cue to go.", "id": "Oke, nyamuknya udah mulai ganas nih—kayaknya itu tanda aku harus pulang." },
+      { "speaker": "B", "en": "Yeah, we're all getting bit out here. Thanks for bringing the potato salad!", "id": "Iya, kita semua juga pada digigit di luar. Makasih udah bawa salad kentangnya ya!" },
+      { "speaker": "A", "en": "Of course! Thanks for grilling—goodnight, everyone!", "id": "Sama-sama! Makasih udah bakar-bakar—duluan ya semuanya!" }
+    ],
+    "keyPhrase": "that's my cue to go",
+    "keyMeaningId": "itu tanda bagiku untuk segera pulang"
+  },
+  {
+    "id": "quick-20-38",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Hanging up a phone call while walking into a noisy train station",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I'm about to go underground so I might cut out—shoot me the address!", "id": "Eh, aku mau masuk stasiun bawah tanah nih, takutnya sinyalnya putus—kirim alamatnya lewat chat aja ya!" },
+      { "speaker": "B", "en": "Just texted it to you! See you in twenty.", "id": "Barusan udah aku chat ya! Ketemu dua puluh menit lagi." },
+      { "speaker": "A", "en": "Awesome, see you in a bit!", "id": "Sip, ketemu bentar lagi!" }
+    ],
+    "keyPhrase": "cut out",
+    "keyMeaningId": "suara atau sinyal terputus saat menelepon"
+  },
+  {
+    "id": "quick-20-39",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Saying goodbye to a coworker right before their two-week PTO",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Last check before I log off—you sure you're good with the Q3 handoff?", "id": "Cek terakhir sebelum aku tutup laptop—yakin udah aman soal operan kerjaan Q3?" },
+      { "speaker": "B", "en": "Totally covered, don't even think about work! Turn off Slack and go enjoy Greece.", "id": "Aman banget, nggak usah mikirin kerjaan sama sekali! Matiin Slack terus nikmatin liburan di Yunani." },
+      { "speaker": "A", "en": "You don't have to tell me twice. Thanks for holding down the fort!", "id": "Nggak perlu dibilang dua kali itu sih. Makasih udah jagain kerjaan selama aku pergi!" }
+    ],
+    "keyPhrase": "holding down the fort",
+    "keyMeaningId": "mengurus dan menjaga pekerjaan saat orang lain tidak ada"
+  },
+  {
+    "id": "quick-20-40",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Parting ways after a morning jog together",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Alright, I'm turning left up here—thanks for keeping me on pace today!", "id": "Oke, aku belok kiri di depan sini—makasih udah bantu jaga pace lari hari ini!" },
+      { "speaker": "B", "en": "Hey, you pushed me too! Same loop next Saturday?", "id": "Eh, kamu juga bikin aku semangat kok! Rute yang sama Sabtu depan?" },
+      { "speaker": "A", "en": "Count me in. Have a good rest of your morning!", "id": "Ikut banget. Selamat lanjut pagi ya!" }
+    ],
+    "keyPhrase": "count me in",
+    "keyMeaningId": "aku ikut / masukkan aku ke rencana itu"
+  },
+  {
+    "id": "quick-20-41",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Doing the classic group Zoom wave at the end of a call",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Okay everyone, great catching up—I'm gonna hit the red button before we stare at each other awkwardly.", "id": "Oke semuanya, seru banget ngobrolnya—aku pencet tombol merah dulu ya sebelum kita tatap-tatapan canggung." },
+      { "speaker": "B", "en": "Haha, classic Zoom exit. Bye everybody!", "id": "Haha, khas banget cara keluar Zoom-nya. Dadah semuanya!" },
+      { "speaker": "A", "en": "Bye guys, have a good one!", "id": "Dadah guys, sehat-sehat ya!" }
+    ],
+    "keyPhrase": "have a good one",
+    "keyMeaningId": "semoga harimu menyenangkan (salam perpisahan santai)"
+  },
+  {
+    "id": "quick-20-42",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending board game night at a friend's place",
+    "level": "Casual",
+    "turns": [
+      { "speaker": "A", "en": "Wait, I can't believe it's already 11:30—I really gotta get moving.", "id": "Eh, nggak nyangka udah jam setengah dua belas malem—aku beneran harus pulang nih." },
+      { "speaker": "B", "en": "Yeah, Catan always eats up the whole night. Thanks for coming over!", "id": "Iya, main Catan tuh emang selalu nggak kerasa waktunya. Makasih udah main ke sini ya!" },
+      { "speaker": "A", "en": "Of course, next time it's at my place. Night!", "id": "Sama-sama, lain kali gantian di tempatku ya. Malem!" }
+    ],
+    "keyPhrase": "get moving",
+    "keyMeaningId": "segera berangkat atau beranjak pergi"
+  },
+  {
+    "id": "quick-20-43",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Hanging up when your friend pulls into their driveway",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Alright, I just pulled into my driveway, so I'm gonna hop out and grab my stuff.", "id": "Oke, aku baru aja masuk garasi rumah nih, jadi aku matiin dulu ya mau turun bawa barang." },
+      { "speaker": "B", "en": "Perfect timing. Thanks for keeping me company on the drive!", "id": "Pas banget waktunya. Makasih udah nemenin ngobrol selama nyetir ya!" },
+      { "speaker": "A", "en": "Anytime! Go unwind and we'll talk later.", "id": "Sama-sama! Istirahat sana, nanti kita ngobrol lagi." }
+    ],
+    "keyPhrase": "keep [someone] company",
+    "keyMeaningId": "menemani seseorang supaya nggak kesepian/bosan"
+  },
+  {
+    "id": "quick-20-44",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Wrapping up a chat while waiting for your Uber at the curb",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh, there's my Uber—white Prius right across the street.", "id": "Eh, itu Uber-ku udah dateng—Prius putih di seberang jalan." },
+      { "speaker": "B", "en": "Cool, go hop in before he drives off! Let's hang again soon.", "id": "Sip, buruan naik sebelum jalan duluan! Kapan-kapan main lagi ya." },
+      { "speaker": "A", "en": "Definitely! I'll text you when I'm back. Bye!", "id": "Pasti! Nanti aku kabarin pas udah nyampe. Dadah!" }
+    ],
+    "keyPhrase": "drives off",
+    "keyMeaningId": "melaju pergi meninggalkan tempat"
+  },
+  {
+    "id": "quick-20-45",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Leaving a coworking space right before they lock up",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Looks like they're dimming the lights—guess that's our sign to wrap up.", "id": "Kayaknya lampunya mulai diredupin nih—tandanya kita udah harus beres-beres." },
+      { "speaker": "B", "en": "Ugh, I was just getting in the zone too. Wanna walk down to the train together?", "id": "Yah, padahal lagi fokus-fokusnya nih. Mau jalan bareng ke stasiun nggak?" },
+      { "speaker": "A", "en": "Sure, give me two seconds to zip up my bag.", "id": "Boleh, tunggu bentar ya aku tutup resleting tas dulu." }
+    ],
+    "keyPhrase": "getting in the zone",
+    "keyMeaningId": "mulai masuk kondisi fokus banget"
+  },
+  {
+    "id": "quick-20-46",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending a catch-up by making concrete plans for next week",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Before I forget, are you free next Wednesday for dinner?", "id": "Sebelum lupa, Rabu depan kamu kosong nggak buat makan malem?" },
+      { "speaker": "B", "en": "Let me double-check, yeah, Wednesday's wide open! Wanna try that Thai spot?", "id": "Bentar aku cek ya—iya, Rabu kosong banget! Mau cobain resto Thailand itu?" },
+      { "speaker": "A", "en": "Yes! I'll pencil you in for seven. Gotta run now—see you then!", "id": "Gas! Aku catet dulu jam tujuh ya. Aku harus cabut sekarang—ketemu nanti!" }
+    ],
+    "keyPhrase": "pencil you in",
+    "keyMeaningId": "mencatat janji/jadwal sementara bersama seseorang"
+  },
+  {
+    "id": "quick-20-47",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Saying goodbye after saying goodbye, then walking the same way awkwardly",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Wait—are you walking toward Main Street too? Haha, I just did a whole dramatic goodbye!", "id": "Eh tunggu—kamu juga jalan ke arah Jalan Utama? Haha, padahal aku barusan udah pamit heboh banget!" },
+      { "speaker": "B", "en": "Haha, yep, my bus stop is down that way! Guess we're stuck together for two more blocks.", "id": "Haha, iya, halte busku di arah situ! Berarti masih bareng dua blok lagi nih." },
+      { "speaker": "A", "en": "Okay, I promise I won't say bye again until the corner.", "id": "Oke, janji nggak bakal bilang dadah lagi sampai di perempatan depan." }
+    ],
+    "keyPhrase": "stuck together",
+    "keyMeaningId": "terpaksa atau kebetulan masih barengan terus"
+  },
+  {
+    "id": "quick-20-48",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Canceling a follow-up hang politely with a rain check while parting",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Hey, I know we talked about grabbing drinks Friday, but can I take a rain check? Crazy week ahead.", "id": "Eh, aku tahu kita sempat bahas mau nongkrong Jumat nanti, tapi boleh tunda lain kali nggak? Mingguku lagi padet banget." },
+      { "speaker": "B", "en": "Oh, totally! Zero pressure—I've been swamped myself honestly.", "id": "Oh, boleh banget! Santai aja—jujur aku juga lagi keteteran banget." },
+      { "speaker": "A", "en": "Phew, thanks for understanding. Catch up next week when life calms down!", "id": "Syukurlah, makasih pengertiannya ya. Ketemu minggu depan pas kerjaan udah agak selo!" }
+    ],
+    "keyPhrase": "take a rain check",
+    "keyMeaningId": "menunda ajakan ke lain waktu saat lebih sempat"
+  },
+  {
+    "id": "quick-20-49",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Ending a quick chat at school pickup with another parent",
+    "level": "Everyday",
+    "turns": [
+      { "speaker": "A", "en": "Oh, there's the bell! I better go grab Leo before he wanders off.", "id": "Eh, belnya udah bunyi! Aku jemput Leo dulu ya sebelum dia jalan ke mana-mana." },
+      { "speaker": "B", "en": "Same, gotta round up Maya too. Let's set up that playdate soon!", "id": "Sama, harus nyari Maya juga. Kapan-kapan atur jadwal main bareng mereka yuk!" },
+      { "speaker": "A", "en": "Definitely, I'll text you later this week. Have a good one!", "id": "Siap, minggu ini aku chat ya. Sampai ketemu lagi!" }
+    ],
+    "keyPhrase": "round up",
+    "keyMeaningId": "mengumpulkan atau menjemput (anak-anak/orang)"
+  },
+  {
+    "id": "quick-20-50",
+    "category": "Wrapping Up & Goodbyes",
+    "situation": "Saying a heartfelt goodbye at the train station after a weekend visit",
+    "level": "Expressive",
+    "turns": [
+      { "speaker": "A", "en": "Ugh, boarding's starting—I feel like we barely scratched the surface this weekend.", "id": "Duh, udah mulai boarding nih—rasanya weekend ini obrolan kita masih kurang banget." },
+      { "speaker": "B", "en": "I know, two days flies by way too fast. Next time you're staying at least four.", "id": "Iya, dua hari tuh cepet banget berlalunya. Lain kali kamu wajib nginep minimal empat hari." },
+      { "speaker": "A", "en": "Deal. Miss you already—text me later!", "id": "Deal. Udah kangen aja nih—nanti chat ya!" },
+      { "speaker": "B", "en": "Miss you too! Have a smooth ride home!", "id": "Kangen juga! Hati-hati di kereta pulangnya ya!" }
+    ],
+    "keyPhrase": "barely scratched the surface",
+    "keyMeaningId": "baru sedikit sekali membahas atau melakukan sesuatu"
+  }
+]
