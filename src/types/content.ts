@@ -143,6 +143,8 @@ export interface SrsCard {
   dueAt: number;
 }
 
+export type AppTheme = 'arcade' | 'midnight' | 'sunset' | 'ocean';
+
 export interface UserProgress {
   completedConversations: string[];
   completedQuickExchanges: string[];
@@ -160,7 +162,8 @@ export interface UserProgress {
   srsCards: SrsCard[];
   customPhrases: PhraseItem[];
   preferences: {
-    theme: 'light' | 'dark';
+    theme: AppTheme;
+    soundEffects: boolean;
     speechRate: number;
     shadowPauseMultiplier: number;
     voiceNameA: string;

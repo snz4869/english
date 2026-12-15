@@ -500,16 +500,14 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   <button
                     type="button"
                     onClick={() => void runSequence('listen')}
-                    className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold text-white cursor-pointer"
-                    style={{ backgroundColor: 'var(--accent)' }}
+                    className="btn-3d btn-3d-sky px-3.5 py-2 text-xs"
                   >
                     <Play className="h-3.5 w-3.5 fill-current" /> Listen All
                   </button>
                   <button
                     type="button"
                     onClick={() => void runSequence('shadow')}
-                    className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold text-white cursor-pointer"
-                    style={{ backgroundColor: 'var(--amber-bright)' }}
+                    className="btn-3d btn-3d-amber px-3.5 py-2 text-xs"
                     title="Plays each line, then pauses so you repeat aloud"
                   >
                     <Repeat className="h-3.5 w-3.5" /> Shadowing Mode
@@ -517,11 +515,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   <button
                     type="button"
                     onClick={() => void runSequence('roleplay')}
-                    className="inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-bold cursor-pointer"
-                    style={{
-                      backgroundColor: 'var(--bg-subtle)',
-                      borderColor: 'var(--border-strong)',
-                    }}
+                    className="btn-3d btn-3d-violet px-3.5 py-2 text-xs"
                   >
                     <Users className="h-3.5 w-3.5" /> Roleplay as {speakerMap[roleplayUserSpeaker].name}
                   </button>
@@ -540,8 +534,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                 <button
                   type="button"
                   onClick={stopPlayback}
-                  className="inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold text-white cursor-pointer"
-                  style={{ backgroundColor: 'var(--rose)' }}
+                  className="btn-3d btn-3d-rose px-4 py-2 text-xs"
                 >
                   <Square className="h-3.5 w-3.5 fill-current" /> Stop ({playMode})
                 </button>
@@ -1265,8 +1258,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   <button
                     type="button"
                     onClick={() => void startQuickCruise()}
-                    className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold text-white cursor-pointer"
-                    style={{ backgroundColor: 'var(--accent)' }}
+                    className="btn-3d btn-3d-sky px-3.5 py-2 text-xs"
                   >
                     <Headphones className="h-3.5 w-3.5" /> Hands-Free Play Page
                   </button>
@@ -1274,8 +1266,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   <button
                     type="button"
                     onClick={stopPlayback}
-                    className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold text-white cursor-pointer"
-                    style={{ backgroundColor: 'var(--rose)' }}
+                    className="btn-3d btn-3d-rose px-3.5 py-2 text-xs"
                   >
                     <Square className="h-3.5 w-3.5 fill-current" /> Stop Cruise
                   </button>

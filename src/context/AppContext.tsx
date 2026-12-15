@@ -1,14 +1,16 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { getTodayKey } from '../lib/dataLoader';
+import { playPop, playSuccessChime } from '../lib/sfx';
 import { getEnglishVoices, type RankedVoice } from '../lib/speech';
 import { applySrsReview, createSrsCard, type ReviewRating } from '../lib/srs';
 import { loadProgress, saveProgress } from '../lib/storage';
-import type { PhraseItem, SrsCard, UserProgress } from '../types/content';
+import type { AppTheme, PhraseItem, SrsCard, UserProgress } from '../types/content';
 
 interface AppContextValue {
   progress: UserProgress;
   voices: RankedVoice[];
-  toggleTheme: () => void;
+  setTheme: (theme: AppTheme) => void;
+  cycleTheme: () => void;
   updatePreferences: (patch: Partial<UserProgress['preferences']>) => void;
   addXp: (amount: number) => void;
   toggleConversationDone: (id: string) => void;
@@ -30,6 +32,8 @@ interface AppContextValue {
 }
 
 const AppContext = createContext<AppContextValue | null>(null);
+
+const THEME_ORDER: AppTheme[] = ['arcade', 'midnight', 'sunset', 'ocean'];
 
 function toggleInList(list: string[], id: string): string[] {
   return list.includes(id) ? list.filter((x) => x !== id) : [...list, id];
@@ -74,23 +78,35 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     () => ({
       progress,
       voices,
-      toggleTheme: () =>
+      setTheme: (theme) =>
         setProgress((prev) => ({
           ...prev,
-          preferences: {
-            ...prev.preferences,
-            theme: prev.preferences.theme === 'light' ? 'dark' : 'light',
-          },
+          preferences: { ...prev.preferences, theme },
         })),
+      cycleTheme: () =>
+        setProgress((prev) => {
+          const idx = THEME_ORDER.indexOf(prev.preferences.theme);
+          const next = THEME_ORDER[(idx + 1) % THEME_ORDER.length];
+          return {
+            ...prev,
+            preferences: { ...prev.preferences, theme: next },
+          };
+        }),
       updatePreferences: (patch) =>
         setProgress((prev) => ({
           ...prev,
           preferences: { ...prev.preferences, ...patch },
         })),
-      addXp: (amount) => setProgress((prev) => withXp(prev, amount)),
+      addXp: (amount) =>
+        setProgress((prev) => {
+          if (amount >= 10) playSuccessChime(prev.preferences.soundEffects);
+          else playPop(prev.preferences.soundEffects);
+          return withXp(prev, amount);
+        }),
       toggleConversationDone: (id) =>
         setProgress((prev) => {
           const adding = !prev.completedConversations.includes(id);
+          if (adding) playSuccessChime(prev.preferences.soundEffects);
           const next = {
             ...prev,
             completedConversations: toggleInList(prev.completedConversations, id),
@@ -100,6 +116,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       toggleQuickExchangeDone: (id) =>
         setProgress((prev) => {
           const adding = !prev.completedQuickExchanges.includes(id);
+          if (adding) playPop(prev.preferences.soundEffects);
           const next = {
             ...prev,
             completedQuickExchanges: toggleInList(prev.completedQuickExchanges, id),
@@ -109,6 +126,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       toggleStoryDone: (id) =>
         setProgress((prev) => {
           const adding = !prev.completedStories.includes(id);
+          if (adding) playSuccessChime(prev.preferences.soundEffects);
           const next = {
             ...prev,
             completedStories: toggleInList(prev.completedStories, id),
@@ -118,6 +136,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       toggleGrammarDone: (id) =>
         setProgress((prev) => {
           const adding = !prev.completedGrammar.includes(id);
+          if (adding) playSuccessChime(prev.preferences.soundEffects);
           const next = {
             ...prev,
             completedGrammar: toggleInList(prev.completedGrammar, id),
@@ -127,6 +146,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       togglePromptDone: (id) =>
         setProgress((prev) => {
           const adding = !prev.completedPrompts.includes(id);
+          if (adding) playSuccessChime(prev.preferences.soundEffects);
           const next = {
             ...prev,
             completedPrompts: toggleInList(prev.completedPrompts, id),
@@ -136,6 +156,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       togglePhraseMastered: (id) =>
         setProgress((prev) => {
           const adding = !prev.masteredPhrases.includes(id);
+          if (adding) playPop(prev.preferences.soundEffects);
           const next = {
             ...prev,
             masteredPhrases: toggleInList(prev.masteredPhrases, id),
@@ -143,18 +164,20 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           return adding ? withXp(next, 4) : next;
         }),
       incrementShadowing: () =>
-        setProgress((prev) =>
-          withXp(
+        setProgress((prev) => {
+          playSuccessChime(prev.preferences.soundEffects);
+          return withXp(
             {
               ...prev,
               shadowingSessions: prev.shadowingSessions + 1,
             },
             25
-          )
-        ),
+          );
+        }),
       addSrsCard: (input) =>
         setProgress((prev) => {
           if (prev.srsCards.some((c) => c.id === input.id)) return prev;
+          playPop(prev.preferences.soundEffects);
           return {
             ...prev,
             srsCards: [createSrsCard(input), ...prev.srsCards],
@@ -166,8 +189,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           srsCards: prev.srsCards.filter((c) => c.id !== id),
         })),
       reviewSrsCard: (id, rating) =>
-        setProgress((prev) =>
-          withXp(
+        setProgress((prev) => {
+          if (rating !== 'again') playPop(prev.preferences.soundEffects);
+          return withXp(
             {
               ...prev,
               srsCards: prev.srsCards.map((c) =>
@@ -175,11 +199,12 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
               ),
             },
             5
-          )
-        ),
+          );
+        }),
       isCardInDeck: (id) => progress.srsCards.some((c) => c.id === id),
       addCustomPhrase: (phrase) =>
         setProgress((prev) => {
+          playSuccessChime(prev.preferences.soundEffects);
           const item: PhraseItem = {
             ...phrase,
             id: `custom-${Date.now()}`,

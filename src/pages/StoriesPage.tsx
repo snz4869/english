@@ -176,8 +176,7 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
               <button
                 type="button"
                 onClick={() => void playFullStory(0)}
-                className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold text-white cursor-pointer"
-                style={{ backgroundColor: 'var(--accent)' }}
+                className="btn-3d btn-3d-violet px-4 py-2 text-xs"
               >
                 <Play className="h-3.5 w-3.5 fill-current" /> Listen to Story
               </button>
@@ -185,8 +184,7 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
               <button
                 type="button"
                 onClick={stopReading}
-                className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold text-white cursor-pointer"
-                style={{ backgroundColor: 'var(--rose)' }}
+                className="btn-3d btn-3d-rose px-4 py-2 text-xs"
               >
                 <Square className="h-3.5 w-3.5 fill-current" /> Stop Reading
               </button>

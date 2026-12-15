@@ -1,17 +1,54 @@
 import React, { useRef, useState } from 'react';
-import { Download, Upload, Volume2, X } from 'lucide-react';
+import { Check, Download, Palette, Upload, Volume2, X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { speakText } from '../lib/speech';
 import { exportProgressFile } from '../lib/storage';
-import type { UserProgress } from '../types/content';
+import type { AppTheme, UserProgress } from '../types/content';
 
 interface SettingsModalProps {
   open: boolean;
   onClose: () => void;
 }
 
+const THEME_OPTIONS: {
+  id: AppTheme;
+  name: string;
+  desc: string;
+  swatches: [string, string, string, string];
+  bg: string;
+}[] = [
+  {
+    id: 'arcade',
+    name: 'Arcade Pop',
+    desc: 'Duolingo × Speak vibrant light',
+    swatches: ['#58CC02', '#1CB0F6', '#7C3AED', '#FF9600'],
+    bg: '#F4F7FC',
+  },
+  {
+    id: 'midnight',
+    name: 'Midnight Arcade',
+    desc: 'Deep navy dark mode that pops',
+    swatches: ['#58CC02', '#38BDF8', '#A78BFA', '#FFB020'],
+    bg: '#131F24',
+  },
+  {
+    id: 'sunset',
+    name: 'Brilliant Sunset',
+    desc: 'Energetic coral, indigo & gold',
+    swatches: ['#FF5A36', '#4F46E5', '#9333EA', '#F59E0B'],
+    bg: '#FFF8F3',
+  },
+  {
+    id: 'ocean',
+    name: 'Ocean Electric',
+    desc: 'Fresh mint, cobalt & electric blue',
+    swatches: ['#00B894', '#2563EB', '#6366F1', '#F59E0B'],
+    bg: '#EEF6FF',
+  },
+];
+
 export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) => {
-  const { progress, voices, updatePreferences, replaceProgress } = useApp();
+  const { progress, voices, setTheme, updatePreferences, replaceProgress } = useApp();
   const fileRef = useRef<HTMLInputElement | null>(null);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
 
@@ -35,35 +72,110 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/55 backdrop-blur-xs"
       onClick={onClose}
     >
       <div
-        className="surface-card w-full max-w-lg rounded-2xl p-6 max-h-[90vh] overflow-y-auto space-y-5"
+        className="surface-card w-full max-w-lg rounded-3xl p-6 max-h-[90vh] overflow-y-auto space-y-5 animate-pop"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between">
           <div>
-            <h2 className="text-lg font-bold">Audio, Shadowing & Backup</h2>
+            <h2 className="text-xl font-black">Theme, Audio &amp; Backup</h2>
             <p className="text-xs mt-0.5" style={{ color: 'var(--text-muted)' }}>
-              Tip: Microsoft Edge & Chrome offer the most natural English voices.
+              Customize your learning vibe, English voices &amp; shadowing pace.
             </p>
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="p-2 rounded-lg hover:opacity-75 cursor-pointer"
-            style={{ color: 'var(--text-muted)' }}
+            className="p-2 rounded-xl hover:opacity-75 cursor-pointer"
+            style={{ backgroundColor: 'var(--bg-subtle)', color: 'var(--text-secondary)' }}
           >
             <X className="h-5 w-5" />
           </button>
         </div>
 
+        {/* Visual Color Themes */}
+        <div className="space-y-2.5">
+          <label className="text-sm font-extrabold flex items-center gap-1.5">
+            <Palette className="h-4 w-4" style={{ color: 'var(--violet)' }} />
+            Color Theme
+          </label>
+          <div className="grid grid-cols-2 gap-2.5">
+            {THEME_OPTIONS.map((t) => {
+              const active = progress.preferences.theme === t.id;
+              return (
+                <button
+                  key={t.id}
+                  type="button"
+                  onClick={() => setTheme(t.id)}
+                  className="rounded-2xl p-3 text-left border-2 transition-all cursor-pointer relative"
+                  style={{
+                    backgroundColor: 'var(--bg-subtle)',
+                    borderColor: active ? 'var(--sky)' : 'var(--border-subtle)',
+                  }}
+                >
+                  <div className="flex items-center justify-between mb-2">
+                    <div className="flex items-center gap-1">
+                      <span
+                        className="h-4 w-4 rounded-full border border-black/15"
+                        style={{ backgroundColor: t.bg }}
+                      />
+                      {t.swatches.map((hex, i) => (
+                        <span
+                          key={i}
+                          className="h-4 w-4 rounded-full"
+                          style={{ backgroundColor: hex }}
+                        />
+                      ))}
+                    </div>
+                    {active && (
+                      <span
+                        className="h-5 w-5 rounded-full flex items-center justify-center text-white"
+                        style={{ backgroundColor: 'var(--sky)' }}
+                      >
+                        <Check className="h-3 w-3" />
+                      </span>
+                    )}
+                  </div>
+                  <div className="text-xs font-extrabold">{t.name}</div>
+                  <div className="text-[11px]" style={{ color: 'var(--text-muted)' }}>
+                    {t.desc}
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Sound Effects toggle */}
+        <label
+          className="flex items-center justify-between rounded-2xl p-3.5 border-2 cursor-pointer"
+          style={{
+            backgroundColor: 'var(--bg-subtle)',
+            borderColor: 'var(--border-subtle)',
+          }}
+        >
+          <div>
+            <div className="text-xs font-extrabold">Interactive Sound Effects</div>
+            <div className="text-[11px]" style={{ color: 'var(--text-muted)' }}>
+              Play joyful chime &amp; pop sounds when earning XP or completing drills.
+            </div>
+          </div>
+          <input
+            type="checkbox"
+            checked={progress.preferences.soundEffects ?? true}
+            onChange={(e) => updatePreferences({ soundEffects: e.target.checked })}
+            className="h-5 w-5 accent-emerald-500"
+          />
+        </label>
+
         {/* Speech speed */}
         <div className="space-y-2">
           <div className="flex items-center justify-between text-sm">
-            <label className="font-semibold">Default Speaking Speed</label>
-            <span className="font-mono text-xs font-semibold" style={{ color: 'var(--accent)' }}>
+            <label className="font-extrabold">Default Speaking Speed</label>
+            <span className="font-mono text-xs font-bold" style={{ color: 'var(--sky)' }}>
               {progress.preferences.speechRate.toFixed(2)}x
             </span>
           </div>
@@ -76,7 +188,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
             onChange={(e) =>
               updatePreferences({ speechRate: parseFloat(e.target.value) })
             }
-            className="w-full accent-teal-600"
+            className="w-full accent-sky-500"
           />
           <div className="flex justify-between text-[11px]" style={{ color: 'var(--text-muted)' }}>
             <span>0.70x (Clear shadowing)</span>
@@ -88,8 +200,8 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
         {/* Shadowing pause gap */}
         <div className="space-y-2">
           <div className="flex items-center justify-between text-sm">
-            <label className="font-semibold">Shadowing Repeat Gap</label>
-            <span className="font-mono text-xs font-semibold" style={{ color: 'var(--accent)' }}>
+            <label className="font-extrabold">Shadowing Repeat Gap</label>
+            <span className="font-mono text-xs font-bold" style={{ color: 'var(--sky)' }}>
               {progress.preferences.shadowPauseMultiplier.toFixed(2)}x
             </span>
           </div>
@@ -102,21 +214,18 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
             onChange={(e) =>
               updatePreferences({ shadowPauseMultiplier: parseFloat(e.target.value) })
             }
-            className="w-full accent-teal-600"
+            className="w-full accent-sky-500"
           />
-          <p className="text-[11px]" style={{ color: 'var(--text-muted)' }}>
-            Higher value gives you more breathing room to repeat each sentence aloud.
-          </p>
         </div>
 
         {/* Voices */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div className="space-y-1.5">
-            <label className="text-xs font-semibold block">Speaker A Voice</label>
+            <label className="text-xs font-extrabold block">Speaker A Voice</label>
             <select
               value={progress.preferences.voiceNameA}
               onChange={(e) => updatePreferences({ voiceNameA: e.target.value })}
-              className="w-full rounded-lg border px-2.5 py-2 text-xs"
+              className="w-full rounded-xl border-2 px-2.5 py-2 text-xs"
               style={{
                 backgroundColor: 'var(--bg-subtle)',
                 borderColor: 'var(--border-subtle)',
@@ -139,19 +248,19 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
                   rate: progress.preferences.speechRate,
                 })
               }
-              className="inline-flex items-center gap-1.5 text-xs font-semibold cursor-pointer"
-              style={{ color: 'var(--accent)' }}
+              className="inline-flex items-center gap-1.5 text-xs font-bold cursor-pointer"
+              style={{ color: 'var(--sky)' }}
             >
               <Volume2 className="h-3.5 w-3.5" /> Test Speaker A
             </button>
           </div>
 
           <div className="space-y-1.5">
-            <label className="text-xs font-semibold block">Speaker B Voice</label>
+            <label className="text-xs font-extrabold block">Speaker B Voice</label>
             <select
               value={progress.preferences.voiceNameB}
               onChange={(e) => updatePreferences({ voiceNameB: e.target.value })}
-              className="w-full rounded-lg border px-2.5 py-2 text-xs"
+              className="w-full rounded-xl border-2 px-2.5 py-2 text-xs"
               style={{
                 backgroundColor: 'var(--bg-subtle)',
                 borderColor: 'var(--border-subtle)',
@@ -175,8 +284,8 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
                   rate: progress.preferences.speechRate,
                 })
               }
-              className="inline-flex items-center gap-1.5 text-xs font-semibold cursor-pointer"
-              style={{ color: 'var(--accent)' }}
+              className="inline-flex items-center gap-1.5 text-xs font-bold cursor-pointer"
+              style={{ color: 'var(--amber)' }}
             >
               <Volume2 className="h-3.5 w-3.5" /> Test Speaker B
             </button>
@@ -185,35 +294,30 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
 
         {/* Backup */}
         <div
-          className="rounded-xl border p-4 space-y-3"
+          className="rounded-2xl border-2 p-4 space-y-3"
           style={{
             backgroundColor: 'var(--bg-subtle)',
             borderColor: 'var(--border-subtle)',
           }}
         >
           <div>
-            <h3 className="text-sm font-bold">Progress & Custom Deck Backup</h3>
+            <h3 className="text-sm font-extrabold">Progress &amp; Custom Deck Backup</h3>
             <p className="text-xs mt-0.5" style={{ color: 'var(--text-muted)' }}>
-              All your streaks, saved flashcards, mastered phrases, and custom notes stay locally in your browser. Export anytime to move across devices.
+              Export your streaks, XP, saved flashcards &amp; custom phrases anytime.
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
             <button
               type="button"
               onClick={() => exportProgressFile(progress)}
-              className="inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold text-white cursor-pointer"
-              style={{ backgroundColor: 'var(--accent)' }}
+              className="btn-3d btn-3d-green px-3.5 py-2 text-xs"
             >
               <Download className="h-3.5 w-3.5" /> Export Backup JSON
             </button>
             <button
               type="button"
               onClick={() => fileRef.current?.click()}
-              className="inline-flex items-center gap-2 rounded-lg border px-3.5 py-2 text-xs font-semibold cursor-pointer"
-              style={{
-                backgroundColor: 'var(--bg-surface)',
-                borderColor: 'var(--border-strong)',
-              }}
+              className="btn-3d btn-3d-surface px-3.5 py-2 text-xs"
             >
               <Upload className="h-3.5 w-3.5" /> Import Backup JSON
             </button>
@@ -226,7 +330,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
             />
           </div>
           {statusMsg && (
-            <p className="text-xs font-semibold" style={{ color: 'var(--accent)' }}>
+            <p className="text-xs font-bold" style={{ color: 'var(--accent-dark)' }}>
               {statusMsg}
             </p>
           )}

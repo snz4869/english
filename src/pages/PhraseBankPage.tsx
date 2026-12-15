@@ -136,8 +136,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
           <button
             type="button"
             onClick={() => setShowAdd(true)}
-            className="inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold text-white cursor-pointer"
-            style={{ backgroundColor: 'var(--accent)' }}
+            className="btn-3d btn-3d-green px-3.5 py-2 text-xs"
           >
             <Plus className="h-4 w-4" /> Add My Phrase
           </button>

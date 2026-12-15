@@ -90,8 +90,7 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
             <button
               type="button"
               onClick={startRecording}
-              className="inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-90 cursor-pointer"
-              style={{ backgroundColor: 'var(--rose)' }}
+              className="btn-3d btn-3d-rose px-3.5 py-2 text-xs"
             >
               <Mic className="h-4 w-4" />
               {audioUrl ? 'Record Again' : 'Record Voice'}
@@ -100,8 +99,7 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
             <button
               type="button"
               onClick={stopRecording}
-              className="inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-sm font-semibold text-white animate-pulse cursor-pointer"
-              style={{ backgroundColor: 'var(--rose)' }}
+              className="btn-3d btn-3d-rose px-3.5 py-2 text-xs animate-pulse"
             >
               <Square className="h-4 w-4 fill-current" />
               Stop ({fmt(seconds)})

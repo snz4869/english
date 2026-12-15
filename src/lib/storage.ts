@@ -1,7 +1,18 @@
-import type { UserProgress } from '../types/content';
+import type { AppTheme, UserProgress } from '../types/content';
 import { getTodayKey } from './dataLoader';
 
 const STORAGE_KEY = 'speakflow_progress_v1';
+
+const VALID_THEMES: AppTheme[] = ['arcade', 'midnight', 'sunset', 'ocean'];
+
+function normalizeTheme(raw: unknown): AppTheme {
+  if (raw === 'dark') return 'midnight';
+  if (raw === 'light') return 'arcade';
+  if (typeof raw === 'string' && VALID_THEMES.includes(raw as AppTheme)) {
+    return raw as AppTheme;
+  }
+  return 'arcade';
+}
 
 export function getDefaultProgress(): UserProgress {
   const today = getTodayKey();
@@ -22,7 +33,8 @@ export function getDefaultProgress(): UserProgress {
     srsCards: [],
     customPhrases: [],
     preferences: {
-      theme: 'light',
+      theme: 'arcade',
+      soundEffects: true,
       speechRate: 0.96,
       shadowPauseMultiplier: 1.15,
       voiceNameA: '',
@@ -52,6 +64,7 @@ export function loadProgress(): UserProgress {
       preferences: {
         ...defaults.preferences,
         ...(parsed.preferences ?? {}),
+        theme: normalizeTheme(parsed.preferences?.theme),
       },
     };
 

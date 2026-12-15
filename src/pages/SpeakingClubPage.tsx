@@ -488,8 +488,7 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
                 <button
                   type="button"
                   onClick={() => void runReflexLoop(reflexIdx)}
-                  className="inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold text-white cursor-pointer"
-                  style={{ backgroundColor: 'var(--accent)' }}
+                  className="btn-3d btn-3d-green px-4 py-2 text-xs"
                 >
                   <Play className="h-3.5 w-3.5 fill-current" /> Start Hands-Free Reflex
                 </button>
@@ -497,8 +496,7 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
                 <button
                   type="button"
                   onClick={stopReflex}
-                  className="inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold text-white cursor-pointer"
-                  style={{ backgroundColor: 'var(--rose)' }}
+                  className="btn-3d btn-3d-rose px-4 py-2 text-xs"
                 >
                   <Square className="h-3.5 w-3.5 fill-current" /> Stop Session
                 </button>
@@ -915,11 +913,7 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
                     setPickedIndices((prev) => prev.filter((_, i) => i !== pos));
                     setBuilderStatus('playing');
                   }}
-                  className="px-3 py-1.5 rounded-xl text-sm font-bold shadow-xs cursor-pointer"
-                  style={{
-                    backgroundColor: 'var(--bg-surface)',
-                    border: '1px solid var(--border-strong)',
-                  }}
+                  className="btn-3d btn-3d-sky px-3 py-1.5 text-sm animate-pop"
                 >
                   {builderQ.shuffled[idx]}
                 </button>
@@ -940,11 +934,7 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
                     setPickedIndices((prev) => [...prev, idx]);
                     setBuilderStatus('playing');
                   }}
-                  className="px-3.5 py-2 rounded-xl text-sm font-semibold border transition-all cursor-pointer disabled:opacity-25"
-                  style={{
-                    backgroundColor: 'var(--bg-surface)',
-                    borderColor: 'var(--border-strong)',
-                  }}
+                  className="btn-3d btn-3d-surface px-3.5 py-2 text-sm disabled:opacity-25"
                 >
                   {tok}
                 </button>
@@ -1007,8 +997,7 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
                   type="button"
                   disabled={pickedIndices.length !== builderQ.tokens.length}
                   onClick={checkBuilderAnswer}
-                  className="rounded-xl px-5 py-2.5 text-xs font-bold text-white cursor-pointer disabled:opacity-40"
-                  style={{ backgroundColor: 'var(--accent)' }}
+                  className="btn-3d btn-3d-green px-5 py-2.5 text-xs"
                 >
                   Check Sentence
                 </button>
@@ -1016,8 +1005,7 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
                 <button
                   type="button"
                   onClick={nextBuilderQuestion}
-                  className="rounded-xl px-5 py-2.5 text-xs font-bold text-white cursor-pointer"
-                  style={{ backgroundColor: 'var(--accent)' }}
+                  className="btn-3d btn-3d-sky px-5 py-2.5 text-xs"
                 >
                   Next Challenge →
                 </button>
@@ -1158,8 +1146,7 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
                       rate: progress.preferences.speechRate,
                     });
                   }}
-                  className="w-full sm:w-auto rounded-2xl px-8 py-3.5 text-sm font-bold text-white cursor-pointer"
-                  style={{ backgroundColor: 'var(--accent)' }}
+                  className="btn-3d btn-3d-green w-full sm:w-auto px-8 py-3.5 text-sm"
                 >
                   Show Answer &amp; Listen
                 </button>
