@@ -161,8 +161,8 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
     );
 
     return (
-      <div className="space-y-6 max-w-4xl mx-auto">
-        <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="space-y-4 sm:space-y-5 max-w-3xl mx-auto">
+        <div className="flex flex-wrap items-center justify-between gap-2.5">
           <button
             type="button"
             onClick={() => {
@@ -170,7 +170,7 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
               setSelectedId(null);
               setRevealedSegs({});
             }}
-            className="inline-flex items-center gap-2 text-sm font-semibold cursor-pointer hover:opacity-75"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold cursor-pointer hover:opacity-75"
             style={{ color: 'var(--text-secondary)' }}
           >
             <ArrowLeft className="h-4 w-4" /> Back to Short Stories
@@ -179,28 +179,28 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
           <button
             type="button"
             onClick={() => toggleStoryDone(activeStory.id)}
-            className="inline-flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-semibold cursor-pointer"
+            className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors"
             style={{
               backgroundColor: done ? 'var(--accent)' : 'var(--bg-subtle)',
               color: done ? '#fff' : 'var(--text-primary)',
             }}
           >
-            <CheckCircle2 className="h-4 w-4" />
+            <CheckCircle2 className="h-3.5 w-3.5" />
             {done ? 'Finished Reading' : 'Mark Story Read'}
           </button>
         </div>
 
         {/* Story Title Header */}
-        <article className="surface-card rounded-3xl p-6 sm:p-8 space-y-4">
-          <div className="flex flex-wrap items-center gap-2 text-xs">
+        <article className="surface-card rounded-xl p-4 sm:p-5 space-y-2">
+          <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
             <span
-              className="font-semibold px-2.5 py-0.5 rounded-full"
+              className="font-semibold px-2 py-0.5 rounded-md"
               style={{ backgroundColor: 'var(--bg-amber-soft)', color: 'var(--amber)' }}
             >
               {activeStory.genre}
             </span>
             <span
-              className="font-semibold px-2.5 py-0.5 rounded-full"
+              className="font-semibold px-2 py-0.5 rounded-md"
               style={{ backgroundColor: 'var(--bg-accent-soft)', color: 'var(--accent)' }}
             >
               {activeStory.level}
@@ -210,10 +210,10 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
             </span>
           </div>
 
-          <h1 className="font-story text-3xl sm:text-4xl font-semibold leading-tight">
+          <h1 className="font-story text-xl sm:text-2xl font-semibold leading-snug">
             {activeStory.title}
           </h1>
-          <p className="text-sm sm:text-base" style={{ color: 'var(--text-secondary)' }}>
+          <p className="text-xs sm:text-sm" style={{ color: 'var(--text-secondary)' }}>
             {activeStory.subtitle}
           </p>
         </article>
@@ -221,16 +221,16 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
         {/* Reader Controls */}
         <div
           ref={toolbarRef}
-          className={`surface-card rounded-2xl p-3 sm:p-3.5 z-20 flex flex-wrap items-center justify-between gap-2.5 sm:gap-3 ${
-            readingIdx !== null ? 'sticky top-16' : 'sm:sticky sm:top-16'
+          className={`surface-card rounded-xl p-2.5 sm:p-3 z-20 flex flex-wrap items-center justify-between gap-2 ${
+            readingIdx !== null ? 'sticky top-14' : 'sm:sticky sm:top-14'
           }`}
         >
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5">
             {readingIdx === null ? (
               <button
                 type="button"
                 onClick={() => void playFullStory(0)}
-                className="btn-3d btn-3d-violet px-4 py-2 text-xs"
+                className="btn-3d btn-3d-violet px-3 py-1.5 text-xs"
               >
                 <Play className="h-3.5 w-3.5 fill-current" /> Listen to Story
               </button>
@@ -238,14 +238,14 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
               <button
                 type="button"
                 onClick={stopReading}
-                className="btn-3d btn-3d-rose px-4 py-2 text-xs"
+                className="btn-3d btn-3d-rose px-3 py-1.5 text-xs"
               >
                 <Square className="h-3.5 w-3.5 fill-current" /> Stop Reading
               </button>
             )}
 
             <div
-              className="inline-flex rounded-xl p-0.5 text-xs"
+              className="inline-flex rounded-lg p-0.5 text-[11px]"
               style={{ backgroundColor: 'var(--bg-subtle)' }}
             >
               {[0.8, 0.94, 1.08].map((r) => (
@@ -253,7 +253,7 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
                   key={r}
                   type="button"
                   onClick={() => setSpeed(r)}
-                  className="px-2 py-1 rounded-lg font-mono font-semibold cursor-pointer"
+                  className="px-2 py-1 rounded-md font-mono font-semibold cursor-pointer transition-colors"
                   style={{
                     backgroundColor: speed === r ? 'var(--bg-surface)' : 'transparent',
                     color: speed === r ? 'var(--accent)' : 'var(--text-muted)',
@@ -268,10 +268,10 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
           <div
             className={`${
               readingIdx !== null ? 'hidden sm:flex' : 'flex'
-            } items-center gap-2`}
+            } items-center gap-1.5`}
           >
             <div
-              className="inline-flex rounded-xl p-0.5 text-xs"
+              className="inline-flex rounded-lg p-0.5 text-[11px]"
               style={{ backgroundColor: 'var(--bg-subtle)' }}
             >
               {(
@@ -288,7 +288,7 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
                     setDisplay(k);
                     setRevealedSegs({});
                   }}
-                  className="px-2.5 py-1 rounded-lg font-semibold cursor-pointer"
+                  className="px-2 py-1 rounded-md font-semibold cursor-pointer transition-colors"
                   style={{
                     backgroundColor: display === k ? 'var(--bg-surface)' : 'transparent',
                     color: display === k ? 'var(--accent)' : 'var(--text-muted)',
@@ -302,7 +302,7 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
             <button
               type="button"
               onClick={() => setLargeFont((v) => !v)}
-              className="px-2.5 py-1.5 rounded-xl border text-xs font-semibold cursor-pointer"
+              className="px-2.5 py-1 rounded-lg border text-[11px] font-semibold cursor-pointer"
               style={{
                 borderColor: 'var(--border-subtle)',
                 color: 'var(--text-secondary)',
@@ -314,7 +314,7 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
         </div>
 
         {/* Story Segments */}
-        <div className="surface-card rounded-3xl p-6 sm:p-9 space-y-7">
+        <div className="surface-card rounded-xl p-4 sm:p-6 space-y-5">
           {activeStory.segments.map((seg, idx) => {
             const isReading = readingIdx === idx;
             const revealed = Boolean(revealedSegs[idx]);
@@ -324,16 +324,16 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
                 ref={(el) => {
                   segRefs.current[idx] = el;
                 }}
-                className="rounded-2xl p-3 -mx-3 transition-colors space-y-2.5"
+                className="rounded-lg p-2.5 -mx-2.5 transition-colors space-y-2"
                 style={{
                   backgroundColor: isReading ? 'var(--bg-accent-soft)' : 'transparent',
                 }}
               >
-                <div className="flex items-start gap-3">
+                <div className="flex items-start gap-2.5">
                   <button
                     type="button"
                     onClick={() => void playFullStory(idx)}
-                    className="mt-1.5 p-1.5 rounded-lg shrink-0 opacity-70 hover:opacity-100 cursor-pointer"
+                    className="mt-1 p-1.5 rounded-lg shrink-0 opacity-70 hover:opacity-100 cursor-pointer transition-opacity"
                     style={{
                       backgroundColor: 'var(--bg-subtle)',
                       color: 'var(--accent)',
@@ -342,10 +342,10 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
                   >
                     <Volume2 className="h-3.5 w-3.5" />
                   </button>
-                  <div className="space-y-2 flex-1">
+                  <div className="space-y-1.5 flex-1 min-w-0">
                     <p
-                      className={`font-story leading-relaxed ${
-                        largeFont ? 'text-xl sm:text-2xl' : 'text-lg sm:text-[19px]'
+                      className={`font-story leading-[1.7] ${
+                        largeFont ? 'text-lg sm:text-xl' : 'text-base sm:text-[18px]'
                       }`}
                     >
                       <HighlightText
@@ -360,7 +360,7 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
                         onClick={() =>
                           setRevealedSegs((prev) => ({ ...prev, [idx]: !prev[idx] }))
                         }
-                        className={`text-sm leading-relaxed ${
+                        className={`text-xs sm:text-[13px] leading-relaxed ${
                           display === 'tap-id' && !revealed ? 'blur-reveal' : ''
                         }`}
                         style={{ color: 'var(--text-secondary)' }}
@@ -376,19 +376,19 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
         </div>
 
         {/* Story Glossary */}
-        <section className="surface-card rounded-2xl p-6 space-y-4">
-          <h2 className="text-base font-bold flex items-center gap-2">
+        <section className="surface-card rounded-xl p-4 sm:p-5 space-y-3">
+          <h2 className="text-sm font-bold flex items-center gap-1.5">
             <Sparkles className="h-4 w-4" style={{ color: 'var(--amber)' }} />
             Natural Phrases &amp; Vocab in This Story
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             {activeStory.glossary.map((g, i) => {
               const cardId = `story:${activeStory.id}:${i}`;
               const saved = isCardInDeck(cardId);
               return (
                 <div
                   key={i}
-                  className="rounded-xl p-4 border space-y-1.5"
+                  className="rounded-lg p-3 border space-y-1"
                   style={{
                     backgroundColor: 'var(--bg-subtle)',
                     borderColor: 'var(--border-subtle)',
@@ -396,9 +396,9 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
                 >
                   <div className="flex items-start justify-between gap-2">
                     <div>
-                      <span className="font-bold text-sm">{g.term}</span>
+                      <span className="font-semibold text-sm">{g.term}</span>
                       <span
-                        className="ml-2 text-[10px] uppercase font-mono px-1.5 py-0.5 rounded"
+                        className="ml-1.5 text-[10px] uppercase font-mono px-1.5 py-0.5 rounded-md"
                         style={{
                           backgroundColor: 'var(--bg-surface)',
                           color: 'var(--text-muted)',
@@ -410,7 +410,7 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
                     <button
                       type="button"
                       onClick={() => void speakText(g.term, { rate: speed })}
-                      className="p-1 rounded cursor-pointer"
+                      className="p-1 rounded-md cursor-pointer shrink-0 hover:opacity-75"
                       style={{ color: 'var(--accent)' }}
                     >
                       <Volume2 className="h-3.5 w-3.5" />
@@ -419,7 +419,7 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
                   <p className="text-xs font-medium" style={{ color: 'var(--amber)' }}>
                     {g.meaningId}
                   </p>
-                  <p className="text-xs italic" style={{ color: 'var(--text-secondary)' }}>
+                  <p className="text-[11px] italic leading-snug" style={{ color: 'var(--text-secondary)' }}>
                     &ldquo;{g.exampleEn}&rdquo;
                   </p>
                   <button
@@ -434,16 +434,16 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
                         source: 'story',
                       })
                     }
-                    className="inline-flex items-center gap-1 text-[11px] font-semibold pt-1 cursor-pointer disabled:opacity-50"
+                    className="inline-flex items-center gap-1 text-[11px] font-semibold pt-0.5 cursor-pointer disabled:opacity-50"
                     style={{ color: 'var(--accent)' }}
                   >
                     {saved ? (
                       <>
-                        <CheckCircle2 className="h-3.5 w-3.5" /> In Deck
+                        <CheckCircle2 className="h-3 w-3" /> In Deck
                       </>
                     ) : (
                       <>
-                        <Plus className="h-3.5 w-3.5" /> Save to Deck
+                        <Plus className="h-3 w-3" /> Save to Deck
                       </>
                     )}
                   </button>
@@ -454,9 +454,9 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
         </section>
 
         {/* Retell Aloud Speaking Practice */}
-        <section className="surface-card rounded-2xl p-6 space-y-4">
-          <div className="space-y-1">
-            <h2 className="text-base font-bold flex items-center gap-2">
+        <section className="surface-card rounded-xl p-4 sm:p-5 space-y-3">
+          <div className="space-y-0.5">
+            <h2 className="text-sm font-bold flex items-center gap-1.5">
               <Mic className="h-4 w-4" style={{ color: 'var(--rose)' }} />
               Speak &amp; Retell Aloud
             </h2>
@@ -464,11 +464,11 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
               Reading becomes speaking when you summarize the story in your own casual words! Pick one prompt and talk for 45 seconds.
             </p>
           </div>
-          <ul className="space-y-2">
+          <ul className="space-y-1.5">
             {activeStory.retellPrompts.map((rp, i) => (
               <li
                 key={i}
-                className="rounded-xl px-4 py-2.5 text-sm font-medium"
+                className="rounded-lg px-3 py-2 text-xs sm:text-[13px] font-medium"
                 style={{ backgroundColor: 'var(--bg-subtle)' }}
               >
                 {i + 1}. {rp}
@@ -483,16 +483,16 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
 
   // Library View
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+    <div className="space-y-4 sm:space-y-5">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
         <div>
-          <h1 className="text-2xl font-extrabold">Short Stories</h1>
-          <p className="text-sm mt-1" style={{ color: 'var(--text-secondary)' }}>
+          <h1 className="text-lg sm:text-xl font-bold leading-tight">Short Stories</h1>
+          <p className="text-xs mt-0.5" style={{ color: 'var(--text-secondary)' }}>
             {stories.length} modern, relatable short stories written in natural conversational English with paragraph-by-paragraph Indonesian translation.
           </p>
         </div>
         <span
-          className="text-xs font-semibold px-3 py-1.5 rounded-full self-start sm:self-auto"
+          className="text-[11px] font-semibold px-2.5 py-1 rounded-lg self-start sm:self-auto shrink-0"
           style={{ backgroundColor: 'var(--bg-amber-soft)', color: 'var(--amber)' }}
         >
           {progress.completedStories.length} / {stories.length} stories read
@@ -500,11 +500,11 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
       </div>
 
       {/* Filters */}
-      <div className="surface-card rounded-2xl p-4 space-y-3">
-        <div className="flex flex-col sm:flex-row gap-3">
+      <div className="surface-card rounded-xl p-3 space-y-2.5">
+        <div className="flex flex-col sm:flex-row gap-2">
           <div className="relative flex-1">
             <Search
-              className="h-4 w-4 absolute left-3 top-1/2 -translate-y-1/2"
+              className="h-3.5 w-3.5 absolute left-2.5 top-1/2 -translate-y-1/2"
               style={{ color: 'var(--text-muted)' }}
             />
             <input
@@ -512,7 +512,7 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search story title, summary, or vocabulary..."
-              className="w-full rounded-xl border pl-9 pr-3 py-2 text-sm outline-none"
+              className="w-full rounded-lg border pl-8 pr-3 py-1.5 text-xs sm:text-[13px] outline-none"
               style={{
                 backgroundColor: 'var(--bg-subtle)',
                 borderColor: 'var(--border-subtle)',
@@ -520,13 +520,13 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
               }}
             />
           </div>
-          <div className="flex items-center gap-1.5">
+          <div className="flex items-center gap-1 overflow-x-auto no-scrollbar shrink-0">
             {(['All', 'Everyday', 'Casual', 'Expressive'] as const).map((lv) => (
               <button
                 key={lv}
                 type="button"
                 onClick={() => setLevelFilter(lv)}
-                className="px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer"
+                className="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold cursor-pointer shrink-0 transition-colors"
                 style={{
                   backgroundColor:
                     levelFilter === lv ? 'var(--accent)' : 'var(--bg-subtle)',
@@ -539,13 +539,13 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
           </div>
         </div>
 
-        <div className="flex flex-wrap gap-1.5">
+        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
           {genres.map((g) => (
             <button
               key={g}
               type="button"
               onClick={() => setGenre(g)}
-              className="px-3 py-1.5 rounded-full text-xs font-semibold cursor-pointer"
+              className="shrink-0 whitespace-nowrap px-2.5 py-1 rounded-lg text-[11px] font-semibold cursor-pointer transition-colors"
               style={{
                 backgroundColor:
                   genre === g ? 'var(--bg-amber-soft)' : 'var(--bg-subtle)',
@@ -561,32 +561,32 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
       </div>
 
       {/* Story Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
         {filtered.map((st) => {
           const done = progress.completedStories.includes(st.id);
           return (
             <div
               key={st.id}
               onClick={() => setSelectedId(st.id)}
-              className="surface-card rounded-2xl p-5 flex flex-col justify-between gap-4 hover:-translate-y-0.5 transition-all cursor-pointer group"
+              className="surface-card surface-card-interactive rounded-xl p-4 flex flex-col justify-between gap-3 cursor-pointer group"
             >
-              <div className="space-y-2.5">
-                <div className="flex items-center justify-between gap-2">
+              <div className="space-y-2">
+                <div className="flex items-center justify-between gap-2 text-[11px]">
                   <span
-                    className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full"
+                    className="font-semibold px-2 py-0.5 rounded-md truncate max-w-[68%]"
                     style={{ backgroundColor: 'var(--bg-amber-soft)', color: 'var(--amber)' }}
                   >
                     {st.genre}
                   </span>
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-[11px] font-semibold" style={{ color: 'var(--accent)' }}>
+                  <div className="flex items-center gap-1 shrink-0">
+                    <span className="font-medium" style={{ color: 'var(--text-muted)' }}>
                       {st.level}
                     </span>
-                    {done && <CheckCircle2 className="h-4 w-4 text-emerald-500" />}
+                    {done && <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500" />}
                   </div>
                 </div>
 
-                <h3 className="font-story text-xl font-semibold leading-snug group-hover:underline">
+                <h3 className="font-story text-base font-semibold leading-snug group-hover:underline">
                   {st.title}
                 </h3>
                 <p
@@ -598,7 +598,7 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
               </div>
 
               <div
-                className="flex items-center justify-between pt-3 border-t text-xs"
+                className="flex items-center justify-between pt-2.5 border-t text-[11px]"
                 style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-muted)' }}
               >
                 <span className="inline-flex items-center gap-1">

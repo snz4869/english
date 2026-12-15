@@ -544,8 +544,8 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
     };
 
     return (
-      <div className="space-y-6">
-        <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="space-y-4 sm:space-y-5">
+        <div className="flex flex-wrap items-center justify-between gap-2.5">
           <button
             type="button"
             onClick={() => {
@@ -554,7 +554,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
               setSelectedId(null);
               setRevealedLines({});
             }}
-            className="inline-flex items-center gap-2 text-sm font-semibold cursor-pointer hover:opacity-75"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold cursor-pointer hover:opacity-75"
             style={{ color: 'var(--text-secondary)' }}
           >
             <ArrowLeft className="h-4 w-4" /> Back to Conversations
@@ -563,63 +563,63 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
           <button
             type="button"
             onClick={() => toggleConversationDone(activeConv.id)}
-            className="inline-flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-semibold cursor-pointer transition-colors"
+            className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors"
             style={{
               backgroundColor: isDone ? 'var(--accent)' : 'var(--bg-subtle)',
               color: isDone ? '#ffffff' : 'var(--text-primary)',
             }}
           >
-            <CheckCircle2 className="h-4 w-4" />
+            <CheckCircle2 className="h-3.5 w-3.5" />
             {isDone ? 'Completed (+25 XP)' : 'Mark as Practiced (+25 XP)'}
           </button>
         </div>
 
         {/* Header Card */}
-        <div className="surface-card rounded-2xl p-5 sm:p-6 space-y-4">
-          <div className="flex flex-wrap items-center gap-2">
+        <div className="surface-card rounded-xl p-4 sm:p-5 space-y-2.5">
+          <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
             <span
-              className="text-xs font-semibold px-2.5 py-0.5 rounded-full"
+              className="font-semibold px-2 py-0.5 rounded-md"
               style={{ backgroundColor: 'var(--bg-accent-soft)', color: 'var(--accent)' }}
             >
               {activeConv.category}
             </span>
             <span
-              className="text-xs font-semibold px-2.5 py-0.5 rounded-full"
-              style={{ backgroundColor: 'var(--bg-amber-soft)', color: 'var(--amber)' }}
+              className="font-semibold px-2 py-0.5 rounded-md"
+              style={{ backgroundColor: 'var(--bg-subtle)', color: 'var(--text-secondary)' }}
             >
               {activeConv.level}
             </span>
-            <span className="text-xs" style={{ color: 'var(--text-muted)' }}>
+            <span style={{ color: 'var(--text-muted)' }}>
               {activeConv.lines.length} lines • ~{activeConv.durationMin} min
             </span>
           </div>
 
           <div>
-            <h1 className="text-xl sm:text-2xl font-extrabold">{activeConv.title}</h1>
-            <p className="text-sm mt-1" style={{ color: 'var(--text-secondary)' }}>
+            <h1 className="text-lg sm:text-xl font-bold leading-snug">{activeConv.title}</h1>
+            <p className="text-xs sm:text-[13px] mt-0.5" style={{ color: 'var(--text-secondary)' }}>
               {activeConv.subtitle}
             </p>
-            <p className="text-xs mt-2 italic" style={{ color: 'var(--text-muted)' }}>
+            <p className="text-[11px] mt-1 italic" style={{ color: 'var(--text-muted)' }}>
               Setting: {activeConv.setting}
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-3 pt-1">
+          <div className="flex flex-wrap gap-2 pt-0.5">
             {activeConv.speakers.map((sp) => (
               <div
                 key={sp.id}
-                className="inline-flex items-center gap-2 rounded-xl px-3 py-1.5 text-xs"
+                className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-[11px]"
                 style={{ backgroundColor: 'var(--bg-subtle)' }}
               >
                 <span
-                  className="h-5 w-5 rounded-full flex items-center justify-center font-bold text-[11px] text-white"
+                  className="h-4 w-4 rounded-full flex items-center justify-center font-bold text-[10px] text-white shrink-0"
                   style={{
                     backgroundColor: sp.id === 'A' ? 'var(--accent)' : 'var(--amber-bright)',
                   }}
                 >
                   {sp.id}
                 </span>
-                <span className="font-bold">{sp.name}</span>
+                <span className="font-semibold">{sp.name}</span>
                 <span style={{ color: 'var(--text-muted)' }}>({sp.role})</span>
               </div>
             ))}
@@ -629,25 +629,25 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
         {/* Sticky Practice Toolbar (compact on mobile while playing so active line is never covered) */}
         <div
           ref={toolbarRef}
-          className={`surface-card rounded-2xl p-3 sm:p-4 z-20 space-y-2.5 sm:space-y-3 ${
-            playMode !== 'idle' ? 'sticky top-16' : 'sm:sticky sm:top-16'
+          className={`surface-card rounded-xl p-2.5 sm:p-3 z-20 space-y-2 ${
+            playMode !== 'idle' ? 'sticky top-14' : 'sm:sticky sm:top-14'
           }`}
         >
-          <div className="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
-            <div className="flex flex-wrap items-center gap-2">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center gap-1.5">
               {playMode === 'idle' ? (
                 <>
                   <button
                     type="button"
                     onClick={() => void runSequence('listen')}
-                    className="btn-3d btn-3d-sky px-3.5 py-2 text-xs"
+                    className="btn-3d btn-3d-sky px-3 py-1.5 text-xs"
                   >
                     <Play className="h-3.5 w-3.5 fill-current" /> Listen All
                   </button>
                   <button
                     type="button"
                     onClick={() => void runSequence('shadow')}
-                    className="btn-3d btn-3d-amber px-3.5 py-2 text-xs"
+                    className="btn-3d btn-3d-amber px-3 py-1.5 text-xs"
                     title="Plays each line, then pauses so you repeat aloud"
                   >
                     <Repeat className="h-3.5 w-3.5" /> Shadowing Mode
@@ -655,7 +655,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   <button
                     type="button"
                     onClick={() => void runSequence('roleplay')}
-                    className="btn-3d btn-3d-violet px-3.5 py-2 text-xs"
+                    className="btn-3d btn-3d-violet px-3 py-1.5 text-xs"
                   >
                     <Users className="h-3.5 w-3.5" /> Roleplay as {speakerMap[roleplayUserSpeaker].name}
                   </button>
@@ -664,7 +664,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                     onClick={() =>
                       setRoleplayUserSpeaker((prev) => (prev === 'A' ? 'B' : 'A'))
                     }
-                    className="text-[11px] font-semibold px-2 py-1.5 rounded-lg cursor-pointer hover:underline"
+                    className="text-[11px] font-semibold px-2 py-1 rounded-lg cursor-pointer hover:underline"
                     style={{ color: 'var(--text-muted)' }}
                   >
                     Swap Role (A/B)
@@ -674,7 +674,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                 <button
                   type="button"
                   onClick={stopPlayback}
-                  className="btn-3d btn-3d-rose px-3.5 py-1.5 sm:px-4 sm:py-2 text-xs"
+                  className="btn-3d btn-3d-rose px-3 py-1.5 text-xs"
                 >
                   <Square className="h-3.5 w-3.5 fill-current" /> Stop ({playMode})
                 </button>
@@ -684,10 +684,10 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
             <div
               className={`${
                 playMode !== 'idle' ? 'hidden sm:flex' : 'flex'
-              } flex-wrap items-center gap-2`}
+              } flex-wrap items-center gap-1.5`}
             >
               <div
-                className="inline-flex rounded-xl p-0.5 text-xs"
+                className="inline-flex rounded-lg p-0.5 text-[11px]"
                 style={{ backgroundColor: 'var(--bg-subtle)' }}
               >
                 {[0.78, 0.94, 1.08].map((r) => (
@@ -695,7 +695,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                     key={r}
                     type="button"
                     onClick={() => setSpeed(r)}
-                    className="px-2 py-1 rounded-lg font-mono font-semibold cursor-pointer"
+                    className="px-2 py-1 rounded-md font-mono font-semibold cursor-pointer transition-colors"
                     style={{
                       backgroundColor: speed === r ? 'var(--bg-surface)' : 'transparent',
                       color: speed === r ? 'var(--accent)' : 'var(--text-muted)',
@@ -707,7 +707,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
               </div>
 
               <div
-                className="inline-flex rounded-xl p-0.5 text-xs"
+                className="inline-flex rounded-lg p-0.5 text-[11px]"
                 style={{ backgroundColor: 'var(--bg-subtle)' }}
               >
                 {(
@@ -724,7 +724,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       setDisplayMode(modeKey);
                       setRevealedLines({});
                     }}
-                    className="px-2.5 py-1 rounded-lg font-semibold cursor-pointer"
+                    className="px-2 py-1 rounded-md font-semibold cursor-pointer transition-colors"
                     style={{
                       backgroundColor:
                         displayMode === modeKey ? 'var(--bg-surface)' : 'transparent',
@@ -740,7 +740,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
               <button
                 type="button"
                 onClick={() => setShowRecorder((v) => !v)}
-                className="inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-xs font-semibold cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-[11px] font-semibold cursor-pointer transition-colors"
                 style={{
                   backgroundColor: showRecorder ? 'var(--bg-amber-soft)' : 'transparent',
                   borderColor: 'var(--border-subtle)',
@@ -753,8 +753,8 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
           </div>
 
           {shadowState && activeLineIdx !== null && (
-            <div className="space-y-1.5 pt-1">
-              <div className="flex items-center justify-between text-xs font-semibold">
+            <div className="space-y-1 pt-0.5">
+              <div className="flex items-center justify-between text-[11px] font-semibold">
                 <span
                   style={{
                     color:
@@ -775,7 +775,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
               </div>
               {shadowState.phase === 'repeating' && (
                 <div
-                  className="h-2 w-full rounded-full overflow-hidden"
+                  className="h-1.5 w-full rounded-full overflow-hidden"
                   style={{ backgroundColor: 'var(--bg-subtle)' }}
                 >
                   <div
@@ -794,7 +794,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
         </div>
 
         {/* Dialogue Lines */}
-        <div className="space-y-3">
+        <div className="space-y-2.5">
           {activeConv.lines.map((line, idx) => {
             const sp = speakerMap[line.speaker];
             const isActive = activeLineIdx === idx;
@@ -810,7 +810,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                 ref={(el) => {
                   lineRefs.current[idx] = el;
                 }}
-                className="surface-card rounded-2xl p-4 sm:p-5 transition-all"
+                className="surface-card rounded-xl p-3.5 sm:p-4 space-y-2.5 transition-all"
                 style={{
                   borderColor: isActive
                     ? isRoleUser
@@ -818,14 +818,16 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       : 'var(--accent)'
                     : 'var(--border-subtle)',
                   boxShadow: isActive
-                    ? '0 0 0 2px rgba(15, 118, 110, 0.22)'
+                    ? isRoleUser
+                      ? '0 0 0 2px rgba(217, 119, 6, 0.16)'
+                      : '0 0 0 2px rgba(15, 118, 110, 0.14)'
                     : undefined,
                 }}
               >
-                <div className="flex items-start justify-between gap-3">
-                  <div className="flex items-center gap-2">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-2 min-w-0">
                     <span
-                      className="h-6 w-6 rounded-full flex items-center justify-center text-xs font-bold text-white shrink-0"
+                      className="h-5 w-5 rounded-full flex items-center justify-center text-[10px] font-bold text-white shrink-0"
                       style={{
                         backgroundColor:
                           line.speaker === 'A' ? 'var(--accent)' : 'var(--amber-bright)',
@@ -833,10 +835,10 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                     >
                       {line.speaker}
                     </span>
-                    <span className="text-xs font-bold">{sp.name}</span>
+                    <span className="text-xs font-semibold truncate">{sp.name}</span>
                     {isRoleUser && (
                       <span
-                        className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full"
+                        className="text-[10px] font-semibold uppercase px-1.5 py-0.5 rounded-md shrink-0"
                         style={{
                           backgroundColor: 'var(--bg-amber-soft)',
                           color: 'var(--amber)',
@@ -847,23 +849,23 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                     )}
                   </div>
 
-                  <div className="flex items-center gap-1">
+                  <div className="flex items-center gap-1 shrink-0">
                     <button
                       type="button"
                       onClick={() => void speakSingleLine(activeConv, idx)}
-                      className="p-1.5 rounded-lg cursor-pointer hover:opacity-80"
+                      className="p-1.5 rounded-lg cursor-pointer hover:opacity-80 transition-opacity"
                       style={{
                         backgroundColor: 'var(--bg-accent-soft)',
                         color: 'var(--accent)',
                       }}
                       title="Play line"
                     >
-                      <Volume2 className="h-4 w-4" />
+                      <Volume2 className="h-3.5 w-3.5" />
                     </button>
                     <button
                       type="button"
                       onClick={() => void speakSingleLine(activeConv, idx, 0.74)}
-                      className="px-2 py-1 rounded-lg text-[11px] font-mono font-semibold cursor-pointer hover:opacity-80"
+                      className="px-2 py-1 rounded-lg text-[11px] font-mono font-semibold cursor-pointer hover:opacity-80 transition-opacity"
                       style={{
                         backgroundColor: 'var(--bg-subtle)',
                         color: 'var(--text-secondary)',
@@ -876,7 +878,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       <button
                         type="button"
                         onClick={() => toggleLineMic(idx, line.en)}
-                        className={`p-1.5 rounded-lg cursor-pointer ${
+                        className={`p-1.5 rounded-lg cursor-pointer transition-colors ${
                           micLineIdx === idx && micListening ? 'animate-pulse' : ''
                         }`}
                         style={{
@@ -895,7 +897,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                             : 'ELSA-style word-by-word speaking check'
                         }
                       >
-                        <Mic className="h-4 w-4" />
+                        <Mic className="h-3.5 w-3.5" />
                       </button>
                     )}
                     <button
@@ -917,23 +919,23 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       }}
                     >
                       {inDeck ? (
-                        <CheckCircle2 className="h-3.5 w-3.5" />
+                        <CheckCircle2 className="h-3 w-3" />
                       ) : (
-                        <Plus className="h-3.5 w-3.5" />
+                        <Plus className="h-3 w-3" />
                       )}
                       Deck
                     </button>
                   </div>
                 </div>
 
-                <div className="mt-3 space-y-2">
+                <div className="space-y-1.5">
                   {displayMode === 'hide-en' && !isRevealed ? (
                     <button
                       type="button"
                       onClick={() =>
                         setRevealedLines((prev) => ({ ...prev, [idx]: true }))
                       }
-                      className="inline-flex items-center gap-2 rounded-xl border border-dashed px-3.5 py-2 text-xs font-semibold cursor-pointer"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-dashed px-3 py-1.5 text-xs font-semibold cursor-pointer"
                       style={{
                         borderColor: 'var(--border-strong)',
                         color: 'var(--accent)',
@@ -942,7 +944,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       <Eye className="h-3.5 w-3.5" /> Say it in English first — tap to reveal
                     </button>
                   ) : (
-                    <div className="text-base sm:text-[17px] font-medium leading-relaxed">
+                    <div className="text-[15px] font-medium leading-relaxed">
                       <HighlightText
                         text={line.en}
                         highlights={line.chunks}
@@ -955,7 +957,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                     onClick={() =>
                       setRevealedLines((prev) => ({ ...prev, [idx]: !prev[idx] }))
                     }
-                    className={`text-sm leading-relaxed ${
+                    className={`text-xs sm:text-[13px] leading-relaxed ${
                       displayMode === 'blur-id' && !isRevealed
                         ? 'blur-reveal'
                         : ''
@@ -967,7 +969,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
 
                   {line.note && (
                     <div
-                      className="flex items-start gap-2 rounded-xl px-3 py-2 text-xs mt-2"
+                      className="flex items-start gap-1.5 rounded-lg px-2.5 py-1.5 text-[11px] mt-1.5"
                       style={{
                         backgroundColor: 'var(--bg-subtle)',
                         color: 'var(--text-secondary)',
@@ -984,13 +986,13 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   {/* ELSA-style Word-by-Word Pronunciation Feedback */}
                   {micLineIdx === idx && (
                     <div
-                      className="rounded-xl p-3.5 text-xs space-y-2 mt-2"
+                      className="rounded-lg p-2.5 sm:p-3 text-xs space-y-2 mt-1.5"
                       style={{
                         backgroundColor: 'var(--bg-accent-soft)',
                         border: '1px solid var(--border-subtle)',
                       }}
                     >
-                      <div className="flex flex-wrap items-center justify-between gap-2 font-bold">
+                      <div className="flex flex-wrap items-center justify-between gap-2 font-semibold text-[11px]">
                         <span
                           className="inline-flex items-center gap-1.5"
                           style={{ color: micListening ? 'var(--rose)' : 'var(--accent)' }}
@@ -1013,7 +1015,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                         <div className="flex items-center gap-1.5">
                           {micEval && (
                             <span
-                              className="font-mono px-2 py-0.5 rounded-full text-white"
+                              className="font-mono px-2 py-0.5 rounded-md text-white text-[11px]"
                               style={{
                                 backgroundColor:
                                   micEval.score >= 80
@@ -1030,7 +1032,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                             <button
                               type="button"
                               onClick={() => toggleLineMic(idx, line.en)}
-                              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[11px] font-semibold text-white cursor-pointer"
+                              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold text-white cursor-pointer"
                               style={{ backgroundColor: 'var(--rose)' }}
                             >
                               <Square className="h-2.5 w-2.5 fill-current" /> Stop
@@ -1040,7 +1042,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                               <button
                                 type="button"
                                 onClick={() => toggleLineMic(idx, line.en)}
-                                className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[11px] font-semibold cursor-pointer"
+                                className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold cursor-pointer"
                                 style={{
                                   backgroundColor: 'var(--bg-surface)',
                                   color: 'var(--accent)',
@@ -1062,7 +1064,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                         </div>
                       </div>
                       {micError && (
-                        <p className="font-medium" style={{ color: 'var(--rose)' }}>
+                        <p className="text-[11px] font-medium" style={{ color: 'var(--rose)' }}>
                           {micError}
                         </p>
                       )}
@@ -1071,11 +1073,11 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                           {micEval.words.map((w, wi) => (
                             <span
                               key={wi}
-                              className="px-1.5 py-0.5 rounded font-semibold"
+                              className="px-1.5 py-0.5 rounded-md text-[11px] font-semibold"
                               style={{
                                 backgroundColor: w.matched
-                                  ? 'rgba(16, 185, 129, 0.18)'
-                                  : 'rgba(225, 29, 72, 0.16)',
+                                  ? 'rgba(16, 185, 129, 0.16)'
+                                  : 'rgba(225, 29, 72, 0.14)',
                                 color: w.matched ? '#047857' : '#be123c',
                               }}
                             >
@@ -1085,7 +1087,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                         </div>
                       )}
                       {micTranscript && (
-                        <p className="italic opacity-80">
+                        <p className="text-[11px] italic opacity-80">
                           Heard: &ldquo;{micTranscript}&rdquo;
                         </p>
                       )}
@@ -1098,31 +1100,31 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
         </div>
 
         {/* Key Native Chunks & Cultural Note */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
-          <div className="surface-card rounded-2xl p-5 lg:col-span-2 space-y-3">
-            <h2 className="text-base font-bold flex items-center gap-2">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-3">
+          <div className="surface-card rounded-xl p-4 lg:col-span-2 space-y-3">
+            <h2 className="text-sm font-bold flex items-center gap-1.5">
               <Sparkles className="h-4 w-4" style={{ color: 'var(--amber)' }} />
               Key Native Chunks from This Dialogue
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               {activeConv.keyChunks.map((chunk, idx) => {
                 const cid = `chunk:${activeConv.id}:${idx}`;
                 const saved = isCardInDeck(cid);
                 return (
                   <div
                     key={idx}
-                    className="rounded-xl p-3.5 border space-y-1.5"
+                    className="rounded-lg p-3 border space-y-1"
                     style={{
                       backgroundColor: 'var(--bg-subtle)',
                       borderColor: 'var(--border-subtle)',
                     }}
                   >
                     <div className="flex items-start justify-between gap-2">
-                      <span className="font-bold text-sm">{chunk.phrase}</span>
+                      <span className="font-semibold text-sm leading-snug">{chunk.phrase}</span>
                       <button
                         type="button"
                         onClick={() => void speakText(chunk.phrase, { rate: speed })}
-                        className="p-1 rounded-md cursor-pointer"
+                        className="p-1 rounded-md cursor-pointer shrink-0 hover:opacity-75"
                         style={{ color: 'var(--accent)' }}
                       >
                         <Volume2 className="h-3.5 w-3.5" />
@@ -1137,7 +1139,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       </p>
                     )}
                     {chunk.tip && (
-                      <p className="text-[11px]" style={{ color: 'var(--text-secondary)' }}>
+                      <p className="text-[11px] leading-snug" style={{ color: 'var(--text-secondary)' }}>
                         {chunk.tip}
                       </p>
                     )}
@@ -1153,7 +1155,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                           source: 'conversation',
                         })
                       }
-                      className="text-[11px] font-semibold inline-flex items-center gap-1 pt-1 cursor-pointer disabled:opacity-50"
+                      className="text-[11px] font-semibold inline-flex items-center gap-1 pt-0.5 cursor-pointer disabled:opacity-50"
                       style={{ color: 'var(--accent)' }}
                     >
                       {saved ? 'Saved in Deck' : '+ Save to Deck'}
@@ -1164,19 +1166,19 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
             </div>
           </div>
 
-          <div className="surface-card rounded-2xl p-5 space-y-3 h-fit">
-            <h2 className="text-base font-bold flex items-center gap-2">
+          <div className="surface-card rounded-xl p-4 space-y-2.5 h-fit">
+            <h2 className="text-sm font-bold flex items-center gap-1.5">
               <Headphones className="h-4 w-4" style={{ color: 'var(--accent)' }} />
               Natural Speaking Vibe
             </h2>
-            <p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+            <p className="text-xs sm:text-[13px] leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
               {activeConv.culturalNote}
             </p>
             <div
-              className="rounded-xl p-3 text-xs space-y-1"
+              className="rounded-lg p-2.5 text-[11px] space-y-0.5"
               style={{ backgroundColor: 'var(--bg-amber-soft)', color: 'var(--amber)' }}
             >
-              <div className="font-bold">Pro Speaking Loop (Speak Method):</div>
+              <div className="font-semibold">Pro Speaking Loop (Speak Method):</div>
               <div>1. Listen once with EN + ID</div>
               <div>2. Shadow at Natural speed</div>
               <div>3. Switch to &ldquo;Speak from ID&rdquo; or Roleplay!</div>
@@ -1189,25 +1191,28 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
 
   // Library View (Full Dialogues + 1,000 Quick Exchanges Switcher)
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-        <div>
-          <h1 className="text-2xl font-extrabold">
+    <div className="space-y-4 sm:space-y-5">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+        <div className="min-w-0">
+          <h1 className="text-lg sm:text-xl font-bold leading-tight">
             Natural Conversations ({(conversations.length + quickExchanges.length).toLocaleString()})
           </h1>
-          <p className="text-sm mt-1" style={{ color: 'var(--text-secondary)' }}>
+          <p className="text-xs mt-0.5" style={{ color: 'var(--text-secondary)' }}>
             {conversations.length} deep multi-turn dialogues + {quickExchanges.length.toLocaleString()} rapid real-life exchanges with Indonesian translations, shadowing &amp; roleplay.
           </p>
         </div>
 
         <div
-          className="inline-flex rounded-xl p-1 self-start sm:self-auto"
-          style={{ backgroundColor: 'var(--bg-subtle)' }}
+          className="inline-flex rounded-lg p-0.5 border self-start sm:self-auto shrink-0"
+          style={{
+            backgroundColor: 'var(--bg-subtle)',
+            borderColor: 'var(--border-subtle)',
+          }}
         >
           <button
             type="button"
             onClick={() => setSubTab('full')}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-bold cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-semibold cursor-pointer transition-colors"
             style={{
               backgroundColor: subTab === 'full' ? 'var(--bg-surface)' : 'transparent',
               color: subTab === 'full' ? 'var(--accent)' : 'var(--text-secondary)',
@@ -1219,7 +1224,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
           <button
             type="button"
             onClick={() => setSubTab('quick')}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-bold cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-semibold cursor-pointer transition-colors"
             style={{
               backgroundColor: subTab === 'quick' ? 'var(--bg-surface)' : 'transparent',
               color: subTab === 'quick' ? 'var(--accent)' : 'var(--text-secondary)',
@@ -1234,11 +1239,11 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
       {/* SUBTAB 1: FULL DIALOGUES */}
       {subTab === 'full' && (
         <>
-          <div className="surface-card rounded-2xl p-4 space-y-3">
-            <div className="flex flex-col sm:flex-row gap-3">
+          <div className="surface-card rounded-xl p-3 space-y-2.5">
+            <div className="flex flex-col sm:flex-row gap-2">
               <div className="relative flex-1">
                 <Search
-                  className="h-4 w-4 absolute left-3 top-1/2 -translate-y-1/2"
+                  className="h-3.5 w-3.5 absolute left-2.5 top-1/2 -translate-y-1/2"
                   style={{ color: 'var(--text-muted)' }}
                 />
                 <input
@@ -1249,7 +1254,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                     setFullPage(1);
                   }}
                   placeholder="Search topic, situation, or native phrase..."
-                  className="w-full rounded-xl border pl-9 pr-3 py-2 text-sm outline-none"
+                  className="w-full rounded-lg border pl-8 pr-3 py-1.5 text-xs sm:text-[13px] outline-none"
                   style={{
                     backgroundColor: 'var(--bg-subtle)',
                     borderColor: 'var(--border-subtle)',
@@ -1258,7 +1263,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                 />
               </div>
 
-              <div className="flex items-center gap-1.5">
+              <div className="flex items-center gap-1 overflow-x-auto no-scrollbar shrink-0">
                 {(['All', 'Everyday', 'Casual', 'Expressive'] as const).map((lv) => (
                   <button
                     key={lv}
@@ -1267,7 +1272,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       setLevelFilter(lv);
                       setFullPage(1);
                     }}
-                    className="px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer"
+                    className="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold cursor-pointer shrink-0 transition-colors"
                     style={{
                       backgroundColor:
                         levelFilter === lv ? 'var(--accent)' : 'var(--bg-subtle)',
@@ -1280,7 +1285,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto pr-1">
+            <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
               {categories.map((cat) => (
                 <button
                   key={cat}
@@ -1289,7 +1294,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                     setCategory(cat);
                     setFullPage(1);
                   }}
-                  className="px-3 py-1 rounded-full text-xs font-semibold cursor-pointer transition-colors"
+                  className="shrink-0 whitespace-nowrap px-2.5 py-1 rounded-lg text-[11px] font-semibold cursor-pointer transition-colors"
                   style={{
                     backgroundColor:
                       category === cat ? 'var(--bg-accent-soft)' : 'var(--bg-subtle)',
@@ -1305,7 +1310,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
               ))}
             </div>
 
-            <div className="text-xs flex items-center justify-between" style={{ color: 'var(--text-muted)' }}>
+            <div className="text-[11px] flex items-center justify-between" style={{ color: 'var(--text-muted)' }}>
               <span>
                 Showing <strong>{filtered.length}</strong> dialogues (page {safeFullPage} of {fullTotalPages})
               </span>
@@ -1315,19 +1320,19 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3">
             {fullPageItems.map((conv) => {
               const done = progress.completedConversations.includes(conv.id);
               return (
                 <div
                   key={conv.id}
                   onClick={() => setSelectedId(conv.id)}
-                  className="surface-card rounded-2xl p-5 flex flex-col justify-between gap-4 hover:-translate-y-0.5 transition-all cursor-pointer group"
+                  className="surface-card surface-card-interactive rounded-xl p-3.5 sm:p-4 flex flex-col justify-between gap-3 cursor-pointer group"
                 >
-                  <div className="space-y-2.5">
-                    <div className="flex items-center justify-between gap-2">
+                  <div className="space-y-2">
+                    <div className="flex items-center justify-between gap-2 text-[11px]">
                       <span
-                        className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full truncate max-w-[70%]"
+                        className="font-semibold px-2 py-0.5 rounded-md truncate max-w-[68%]"
                         style={{
                           backgroundColor: 'var(--bg-accent-soft)',
                           color: 'var(--accent)',
@@ -1335,18 +1340,18 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       >
                         {conv.category}
                       </span>
-                      <div className="flex items-center gap-1.5">
+                      <div className="flex items-center gap-1 shrink-0">
                         <span
-                          className="text-[11px] font-semibold"
-                          style={{ color: 'var(--amber)' }}
+                          className="font-medium"
+                          style={{ color: 'var(--text-muted)' }}
                         >
                           {conv.level}
                         </span>
-                        {done && <CheckCircle2 className="h-4 w-4 text-emerald-500" />}
+                        {done && <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500" />}
                       </div>
                     </div>
 
-                    <h3 className="text-base font-bold group-hover:underline">
+                    <h3 className="text-sm font-semibold leading-snug line-clamp-2 group-hover:underline">
                       {conv.title}
                     </h3>
                     <p
@@ -1356,11 +1361,11 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       {conv.subtitle}
                     </p>
 
-                    <div className="flex flex-wrap gap-1 pt-1">
+                    <div className="flex flex-wrap gap-1 pt-0.5">
                       {conv.keyChunks.slice(0, 3).map((k, i) => (
                         <span
                           key={i}
-                          className="text-[10px] px-2 py-0.5 rounded-md font-medium"
+                          className="text-[10px] px-1.5 py-0.5 rounded-md font-medium"
                           style={{
                             backgroundColor: 'var(--bg-subtle)',
                             color: 'var(--text-secondary)',
@@ -1373,13 +1378,13 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   </div>
 
                   <div
-                    className="flex items-center justify-between pt-3 border-t text-xs"
+                    className="flex items-center justify-between pt-2.5 border-t text-[11px]"
                     style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-muted)' }}
                   >
-                    <span>
+                    <span className="truncate">
                       {conv.speakers[0].name} &amp; {conv.speakers[1].name} • {conv.lines.length} lines
                     </span>
-                    <span className="font-semibold" style={{ color: 'var(--accent)' }}>
+                    <span className="font-semibold shrink-0 ml-2" style={{ color: 'var(--accent)' }}>
                       Practice →
                     </span>
                   </div>
@@ -1389,7 +1394,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
           </div>
 
           {fullTotalPages > 1 && (
-            <div className="flex items-center justify-center gap-3 pt-2">
+            <div className="flex items-center justify-center gap-2.5 pt-1">
               <button
                 type="button"
                 disabled={safeFullPage <= 1}
@@ -1397,15 +1402,15 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   setFullPage((p) => Math.max(1, p - 1));
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                className="inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer disabled:opacity-40"
+                className="inline-flex items-center gap-1 rounded-lg border px-3 py-1.5 text-xs font-semibold cursor-pointer disabled:opacity-40"
                 style={{
                   backgroundColor: 'var(--bg-surface)',
                   borderColor: 'var(--border-strong)',
                 }}
               >
-                <ChevronLeft className="h-4 w-4" /> Prev
+                <ChevronLeft className="h-3.5 w-3.5" /> Prev
               </button>
-              <span className="text-xs font-mono font-semibold">
+              <span className="text-xs font-mono font-semibold" style={{ color: 'var(--text-secondary)' }}>
                 {safeFullPage} / {fullTotalPages}
               </span>
               <button
@@ -1415,20 +1420,20 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   setFullPage((p) => Math.min(fullTotalPages, p + 1));
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                className="inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer disabled:opacity-40"
+                className="inline-flex items-center gap-1 rounded-lg border px-3 py-1.5 text-xs font-semibold cursor-pointer disabled:opacity-40"
                 style={{
                   backgroundColor: 'var(--bg-surface)',
                   borderColor: 'var(--border-strong)',
                 }}
               >
-                Next <ChevronRight className="h-4 w-4" />
+                Next <ChevronRight className="h-3.5 w-3.5" />
               </button>
             </div>
           )}
 
           {filtered.length === 0 && (
-            <div className="surface-card rounded-2xl p-10 text-center space-y-2">
-              <EyeOff className="h-6 w-6 mx-auto" style={{ color: 'var(--text-muted)' }} />
+            <div className="surface-card rounded-xl p-8 text-center space-y-1.5">
+              <EyeOff className="h-5 w-5 mx-auto" style={{ color: 'var(--text-muted)' }} />
               <p className="text-sm font-semibold">No conversations matched your filter.</p>
             </div>
           )}
@@ -1438,11 +1443,11 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
       {/* SUBTAB 2: 1,000+ QUICK REAL-LIFE CONVERSATIONS */}
       {subTab === 'quick' && (
         <>
-          <div className="surface-card rounded-2xl p-4 space-y-3">
-            <div className="flex flex-col md:flex-row gap-3">
+          <div className="surface-card rounded-xl p-3 space-y-2.5">
+            <div className="flex flex-col md:flex-row gap-2">
               <div className="relative flex-1">
                 <Search
-                  className="h-4 w-4 absolute left-3 top-1/2 -translate-y-1/2"
+                  className="h-3.5 w-3.5 absolute left-2.5 top-1/2 -translate-y-1/2"
                   style={{ color: 'var(--text-muted)' }}
                 />
                 <input
@@ -1453,7 +1458,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                     setQuickPage(1);
                   }}
                   placeholder="Search 1,000+ quick exchanges (English, Indonesian, or situation)..."
-                  className="w-full rounded-xl border pl-9 pr-3 py-2 text-sm outline-none"
+                  className="w-full rounded-lg border pl-8 pr-3 py-1.5 text-xs sm:text-[13px] outline-none"
                   style={{
                     backgroundColor: 'var(--bg-subtle)',
                     borderColor: 'var(--border-subtle)',
@@ -1462,12 +1467,12 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                 />
               </div>
 
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="flex flex-wrap items-center gap-1.5">
                 {!quickCruiseActive ? (
                   <button
                     type="button"
                     onClick={() => void startQuickCruise()}
-                    className="btn-3d btn-3d-sky px-3.5 py-2 text-xs"
+                    className="btn-3d btn-3d-sky px-3 py-1.5 text-xs"
                   >
                     <Headphones className="h-3.5 w-3.5" /> Hands-Free Play Page
                   </button>
@@ -1475,13 +1480,16 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   <button
                     type="button"
                     onClick={stopPlayback}
-                    className="btn-3d btn-3d-rose px-3.5 py-2 text-xs"
+                    className="btn-3d btn-3d-rose px-3 py-1.5 text-xs"
                   >
                     <Square className="h-3.5 w-3.5 fill-current" /> Stop Cruise
                   </button>
                 )}
 
-                <label className="inline-flex items-center gap-1.5 text-xs font-semibold cursor-pointer px-2.5 py-2 rounded-xl" style={{ backgroundColor: 'var(--bg-subtle)' }}>
+                <label
+                  className="inline-flex items-center gap-1.5 text-[11px] font-semibold cursor-pointer px-2.5 py-1.5 rounded-lg"
+                  style={{ backgroundColor: 'var(--bg-subtle)' }}
+                >
                   <input
                     type="checkbox"
                     checked={quickShadowGap}
@@ -1492,7 +1500,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                 </label>
 
                 <div
-                  className="inline-flex rounded-xl p-0.5 text-xs"
+                  className="inline-flex rounded-lg p-0.5 text-[11px]"
                   style={{ backgroundColor: 'var(--bg-subtle)' }}
                 >
                   {(
@@ -1509,7 +1517,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                         setQuickDisplay(k);
                         setQuickRevealed({});
                       }}
-                      className="px-2 py-1 rounded-lg font-semibold cursor-pointer"
+                      className="px-2 py-1 rounded-md font-semibold cursor-pointer transition-colors"
                       style={{
                         backgroundColor:
                           quickDisplay === k ? 'var(--bg-surface)' : 'transparent',
@@ -1523,7 +1531,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto pr-1">
+            <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
               {quickCategories.map((cat) => (
                 <button
                   key={cat}
@@ -1532,14 +1540,14 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                     setQuickCat(cat);
                     setQuickPage(1);
                   }}
-                  className="px-3 py-1 rounded-full text-xs font-semibold cursor-pointer"
+                  className="shrink-0 whitespace-nowrap px-2.5 py-1 rounded-lg text-[11px] font-semibold cursor-pointer transition-colors"
                   style={{
                     backgroundColor:
-                      quickCat === cat ? 'var(--bg-amber-soft)' : 'var(--bg-subtle)',
-                    color: quickCat === cat ? 'var(--amber)' : 'var(--text-secondary)',
+                      quickCat === cat ? 'var(--bg-accent-soft)' : 'var(--bg-subtle)',
+                    color: quickCat === cat ? 'var(--accent)' : 'var(--text-secondary)',
                     border:
                       quickCat === cat
-                        ? '1px solid var(--amber-bright)'
+                        ? '1px solid var(--accent)'
                         : '1px solid transparent',
                   }}
                 >
@@ -1548,11 +1556,11 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
               ))}
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-2 text-xs" style={{ color: 'var(--text-muted)' }}>
+            <div className="flex flex-wrap items-center justify-between gap-2 text-[11px]" style={{ color: 'var(--text-muted)' }}>
               <span>
                 Showing <strong>{filteredQuick.length.toLocaleString()}</strong> quick conversations (page {safeQuickPage} of {quickTotalPages})
               </span>
-              <div className="flex items-center gap-1.5">
+              <div className="flex items-center gap-1">
                 {(['All', 'Everyday', 'Casual', 'Expressive'] as const).map((lv) => (
                   <button
                     key={lv}
@@ -1561,7 +1569,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       setQuickLevel(lv);
                       setQuickPage(1);
                     }}
-                    className="px-2 py-0.5 rounded-lg text-[11px] font-semibold cursor-pointer"
+                    className="px-2 py-0.5 rounded-md text-[11px] font-semibold cursor-pointer transition-colors"
                     style={{
                       backgroundColor:
                         quickLevel === lv ? 'var(--accent)' : 'var(--bg-subtle)',
@@ -1576,7 +1584,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
           </div>
 
           {/* Quick Exchange Cards */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
             {quickPageItems.map((item) => {
               const isPlayingCard = activeQuickId === item.id;
               const isDone = progress.completedQuickExchanges.includes(item.id);
@@ -1587,23 +1595,23 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
               return (
                 <div
                   key={item.id}
-                  className="surface-card rounded-2xl p-4 sm:p-5 space-y-3 transition-all"
+                  className="surface-card rounded-xl p-3.5 space-y-2.5 transition-all"
                   style={{
                     borderColor: isPlayingCard
                       ? 'var(--accent)'
                       : isDone
-                      ? 'rgba(16, 185, 129, 0.45)'
+                      ? 'rgba(16, 185, 129, 0.4)'
                       : 'var(--border-subtle)',
                     boxShadow: isPlayingCard
-                      ? '0 0 0 2px rgba(15, 118, 110, 0.22)'
+                      ? '0 0 0 2px rgba(15, 118, 110, 0.14)'
                       : undefined,
                   }}
                 >
                   <div className="flex items-start justify-between gap-2">
-                    <div className="space-y-1">
-                      <div className="flex flex-wrap items-center gap-1.5">
+                    <div className="space-y-1 min-w-0">
+                      <div className="flex flex-wrap items-center gap-1.5 text-[10px]">
                         <span
-                          className="text-[10px] font-semibold px-2 py-0.5 rounded-full"
+                          className="font-semibold px-2 py-0.5 rounded-md"
                           style={{
                             backgroundColor: 'var(--bg-accent-soft)',
                             color: 'var(--accent)',
@@ -1612,20 +1620,20 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                           {item.category}
                         </span>
                         <span
-                          className="text-[10px] font-semibold"
-                          style={{ color: 'var(--amber)' }}
+                          className="font-medium"
+                          style={{ color: 'var(--text-muted)' }}
                         >
                           {item.level}
                         </span>
                       </div>
-                      <h3 className="text-sm font-bold leading-snug">{item.situation}</h3>
+                      <h3 className="text-sm font-semibold leading-snug">{item.situation}</h3>
                     </div>
 
                     <div className="flex items-center gap-1 shrink-0">
                       <button
                         type="button"
                         onClick={() => void playQuickExchange(item, false)}
-                        className="p-2 rounded-xl cursor-pointer hover:opacity-80"
+                        className="p-1.5 rounded-lg cursor-pointer hover:opacity-80 transition-opacity"
                         style={{
                           backgroundColor: 'var(--bg-accent-soft)',
                           color: 'var(--accent)',
@@ -1637,7 +1645,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       <button
                         type="button"
                         onClick={() => void playQuickExchange(item, true)}
-                        className="p-2 rounded-xl cursor-pointer hover:opacity-80"
+                        className="p-1.5 rounded-lg cursor-pointer hover:opacity-80 transition-opacity"
                         style={{
                           backgroundColor: 'var(--bg-amber-soft)',
                           color: 'var(--amber)',
@@ -1650,13 +1658,13 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   </div>
 
                   {/* Turns */}
-                  <div className="space-y-2">
+                  <div className="space-y-1.5">
                     {item.turns.map((turn, ti) => {
                       const activeT = isPlayingCard && activeQuickTurn === ti;
                       return (
                         <div
                           key={ti}
-                          className="rounded-xl px-3 py-2 text-xs space-y-0.5 transition-colors"
+                          className="rounded-lg px-2.5 py-1.5 text-xs space-y-0.5 transition-colors"
                           style={{
                             backgroundColor: activeT
                               ? 'var(--bg-accent-soft)'
@@ -1665,7 +1673,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                         >
                           <div className="flex items-start gap-2">
                             <span
-                              className="h-4 w-4 rounded-full flex items-center justify-center text-[10px] font-bold text-white shrink-0 mt-0.5"
+                              className="h-4 w-4 rounded-full flex items-center justify-center text-[9px] font-bold text-white shrink-0 mt-0.5"
                               style={{
                                 backgroundColor:
                                   turn.speaker === 'A'
@@ -1675,7 +1683,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                             >
                               {turn.speaker}
                             </span>
-                            <div className="flex-1 space-y-0.5">
+                            <div className="flex-1 space-y-0.5 min-w-0">
                               {quickDisplay === 'hide-en' && !revealed ? (
                                 <button
                                   type="button"
@@ -1691,7 +1699,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                                   Tap to reveal English
                                 </button>
                               ) : (
-                                <p className="text-[13px] font-semibold leading-snug">
+                                <p className="text-[13px] font-medium leading-snug">
                                   {turn.en}
                                 </p>
                               )}
@@ -1702,11 +1710,11 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                                     [item.id]: !prev[item.id],
                                   }))
                                 }
-                                className={
+                                className={`text-[11px] leading-snug ${
                                   quickDisplay === 'blur-id' && !revealed
                                     ? 'blur-reveal'
                                     : ''
-                                }
+                                }`}
                                 style={{ color: 'var(--text-secondary)' }}
                               >
                                 {turn.id}
@@ -1724,7 +1732,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                     style={{ borderColor: 'var(--border-subtle)' }}
                   >
                     <div className="truncate max-w-[65%]">
-                      <span className="font-bold" style={{ color: 'var(--amber)' }}>
+                      <span className="font-semibold" style={{ color: 'var(--amber)' }}>
                         ★ {item.keyPhrase}
                       </span>{' '}
                       <span style={{ color: 'var(--text-muted)' }}>
@@ -1732,7 +1740,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       </span>
                     </div>
 
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-2 shrink-0">
                       <button
                         type="button"
                         onClick={() => toggleQuickExchangeDone(item.id)}
@@ -1771,7 +1779,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
           </div>
 
           {quickTotalPages > 1 && (
-            <div className="flex items-center justify-center gap-3 pt-2">
+            <div className="flex items-center justify-center gap-2.5 pt-1">
               <button
                 type="button"
                 disabled={safeQuickPage <= 1}
@@ -1780,15 +1788,15 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   setQuickPage((p) => Math.max(1, p - 1));
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                className="inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer disabled:opacity-40"
+                className="inline-flex items-center gap-1 rounded-lg border px-3 py-1.5 text-xs font-semibold cursor-pointer disabled:opacity-40"
                 style={{
                   backgroundColor: 'var(--bg-surface)',
                   borderColor: 'var(--border-strong)',
                 }}
               >
-                <ChevronLeft className="h-4 w-4" /> Prev
+                <ChevronLeft className="h-3.5 w-3.5" /> Prev
               </button>
-              <span className="text-xs font-mono font-semibold">
+              <span className="text-xs font-mono font-semibold" style={{ color: 'var(--text-secondary)' }}>
                 {safeQuickPage} / {quickTotalPages}
               </span>
               <button
@@ -1799,13 +1807,13 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                   setQuickPage((p) => Math.min(quickTotalPages, p + 1));
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                className="inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer disabled:opacity-40"
+                className="inline-flex items-center gap-1 rounded-lg border px-3 py-1.5 text-xs font-semibold cursor-pointer disabled:opacity-40"
                 style={{
                   backgroundColor: 'var(--bg-surface)',
                   borderColor: 'var(--border-strong)',
                 }}
               >
-                Next <ChevronRight className="h-4 w-4" />
+                Next <ChevronRight className="h-3.5 w-3.5" />
               </button>
             </div>
           )}

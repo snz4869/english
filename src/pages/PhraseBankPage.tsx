@@ -116,62 +116,69 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
   };
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-4 sm:space-y-5">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
         <div>
-          <h1 className="text-2xl font-extrabold">Natural Phrase &amp; Chunk Bank</h1>
-          <p className="text-sm mt-1" style={{ color: 'var(--text-secondary)' }}>
-            {allPhrases.length.toLocaleString()} real spoken expressions, phrasal verbs, idioms, fillers &amp; slang — searchable and ready to shadow.
+          <h1 className="text-lg sm:text-xl font-bold tracking-tight">
+            Natural Phrase &amp; Chunk Bank
+          </h1>
+          <p className="text-xs mt-0.5" style={{ color: 'var(--text-secondary)' }}>
+            {allPhrases.length.toLocaleString()} spoken expressions, phrasal verbs, idioms &amp; slang — ready to shadow.
           </p>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 shrink-0">
           <span
-            className="text-xs font-semibold px-3 py-2 rounded-xl"
-            style={{ backgroundColor: 'var(--bg-accent-soft)', color: 'var(--accent)' }}
+            className="text-[11px] font-semibold px-2.5 py-1.5 rounded-lg border"
+            style={{
+              backgroundColor: 'var(--bg-accent-soft)',
+              color: 'var(--accent)',
+              borderColor: 'var(--border-subtle)',
+            }}
           >
             {progress.masteredPhrases.length} mastered
           </span>
           <button
             type="button"
             onClick={() => setShowAdd(true)}
-            className="btn-3d btn-3d-green px-3.5 py-2 text-xs"
+            className="btn-3d btn-3d-green px-3 py-1.5 text-xs"
           >
-            <Plus className="h-4 w-4" /> Add My Phrase
+            <Plus className="h-3.5 w-3.5" /> Add Phrase
           </button>
         </div>
       </div>
 
-      {/* Add Custom Phrase Drawer */}
+      {/* Add Custom Phrase Panel */}
       {showAdd && (
         <form
           onSubmit={handleAddCustom}
-          className="surface-card rounded-2xl p-5 space-y-4 border-2"
+          className="surface-card rounded-xl p-4 space-y-3 animate-pop"
           style={{ borderColor: 'var(--accent)' }}
         >
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-between gap-2">
             <h2 className="text-sm font-bold flex items-center gap-1.5">
-              <Sparkles className="h-4 w-4" style={{ color: 'var(--accent)' }} />
-              Add Your Own Phrase (Heard in a movie, podcast, or chat)
+              <Sparkles className="h-3.5 w-3.5 shrink-0" style={{ color: 'var(--accent)' }} />
+              Add Your Own Phrase
             </h2>
             <button
               type="button"
               onClick={() => setShowAdd(false)}
-              className="p-1 cursor-pointer"
+              className="p-1 rounded-lg cursor-pointer hover:opacity-75"
               style={{ color: 'var(--text-muted)' }}
+              aria-label="Close custom phrase form"
             >
               <X className="h-4 w-4" />
             </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             <input
               required
               value={newEn}
               onChange={(e) => setNewEn(e.target.value)}
               placeholder="English phrase (e.g., I'm down for whatever)"
-              className="rounded-xl border px-3 py-2 text-sm"
+              className="rounded-lg border px-2.5 py-1.5 text-xs sm:text-[13px] outline-none"
               style={{
                 backgroundColor: 'var(--bg-subtle)',
                 borderColor: 'var(--border-subtle)',
@@ -183,7 +190,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
               value={newId}
               onChange={(e) => setNewId(e.target.value)}
               placeholder="Arti natural (e.g., Aku ikut aja deh, terserah)"
-              className="rounded-xl border px-3 py-2 text-sm"
+              className="rounded-lg border px-2.5 py-1.5 text-xs sm:text-[13px] outline-none"
               style={{
                 backgroundColor: 'var(--bg-subtle)',
                 borderColor: 'var(--border-subtle)',
@@ -194,7 +201,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
               value={newExampleEn}
               onChange={(e) => setNewExampleEn(e.target.value)}
               placeholder="Example sentence in English (optional)"
-              className="rounded-xl border px-3 py-2 text-sm"
+              className="rounded-lg border px-2.5 py-1.5 text-xs sm:text-[13px] outline-none"
               style={{
                 backgroundColor: 'var(--bg-subtle)',
                 borderColor: 'var(--border-subtle)',
@@ -205,7 +212,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
               value={newExampleId}
               onChange={(e) => setNewExampleId(e.target.value)}
               placeholder="Terjemahan contoh kalimat (opsional)"
-              className="rounded-xl border px-3 py-2 text-sm"
+              className="rounded-lg border px-2.5 py-1.5 text-xs sm:text-[13px] outline-none"
               style={{
                 backgroundColor: 'var(--bg-subtle)',
                 borderColor: 'var(--border-subtle)',
@@ -214,12 +221,12 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
             />
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center justify-between gap-2.5">
             <div className="flex flex-wrap items-center gap-2 flex-1">
               <select
                 value={newType}
                 onChange={(e) => setNewType(e.target.value as PhraseType)}
-                className="rounded-xl border px-3 py-2 text-xs font-semibold"
+                className="rounded-lg border px-2.5 py-1.5 text-xs font-medium outline-none"
                 style={{
                   backgroundColor: 'var(--bg-subtle)',
                   borderColor: 'var(--border-subtle)',
@@ -237,7 +244,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
                 value={newTip}
                 onChange={(e) => setNewTip(e.target.value)}
                 placeholder="Spoken nuance / note (optional)"
-                className="flex-1 min-w-[200px] rounded-xl border px-3 py-2 text-xs"
+                className="flex-1 min-w-[180px] rounded-lg border px-2.5 py-1.5 text-xs outline-none"
                 style={{
                   backgroundColor: 'var(--bg-subtle)',
                   borderColor: 'var(--border-subtle)',
@@ -248,8 +255,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
 
             <button
               type="submit"
-              className="rounded-xl px-4 py-2 text-xs font-bold text-white cursor-pointer"
-              style={{ backgroundColor: 'var(--accent)' }}
+              className="btn-3d btn-3d-green px-3.5 py-1.5 text-xs"
             >
               Save Phrase
             </button>
@@ -258,11 +264,11 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
       )}
 
       {/* Search & Filters */}
-      <div className="surface-card rounded-2xl p-4 space-y-3">
-        <div className="flex flex-col md:flex-row gap-3">
+      <div className="surface-card rounded-xl p-3 space-y-2.5">
+        <div className="flex flex-col md:flex-row gap-2">
           <div className="relative flex-1">
             <Search
-              className="h-4 w-4 absolute left-3 top-1/2 -translate-y-1/2"
+              className="h-3.5 w-3.5 absolute left-2.5 top-1/2 -translate-y-1/2"
               style={{ color: 'var(--text-muted)' }}
             />
             <input
@@ -273,7 +279,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
                 setPage(1);
               }}
               placeholder="Search English phrase, Indonesian meaning, or example..."
-              className="w-full rounded-xl border pl-9 pr-3 py-2 text-sm outline-none"
+              className="w-full rounded-lg border pl-8 pr-3 py-1.5 text-xs sm:text-[13px] outline-none"
               style={{
                 backgroundColor: 'var(--bg-subtle)',
                 borderColor: 'var(--border-subtle)',
@@ -282,14 +288,14 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
             />
           </div>
 
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap gap-1.5">
             <select
               value={typeFilter}
               onChange={(e) => {
                 setTypeFilter(e.target.value as 'All' | PhraseType);
                 setPage(1);
               }}
-              className="rounded-xl border px-3 py-2 text-xs font-semibold"
+              className="rounded-lg border px-2.5 py-1.5 text-xs font-medium outline-none"
               style={{
                 backgroundColor: 'var(--bg-subtle)',
                 borderColor: 'var(--border-subtle)',
@@ -311,7 +317,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
                 setRegisterFilter(e.target.value as 'All' | Level);
                 setPage(1);
               }}
-              className="rounded-xl border px-3 py-2 text-xs font-semibold"
+              className="rounded-lg border px-2.5 py-1.5 text-xs font-medium outline-none"
               style={{
                 backgroundColor: 'var(--bg-subtle)',
                 borderColor: 'var(--border-subtle)',
@@ -330,7 +336,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
                 setStatusFilter(e.target.value as 'All' | 'New' | 'Mastered');
                 setPage(1);
               }}
-              className="rounded-xl border px-3 py-2 text-xs font-semibold"
+              className="rounded-lg border px-2.5 py-1.5 text-xs font-medium outline-none"
               style={{
                 backgroundColor: 'var(--bg-subtle)',
                 borderColor: 'var(--border-subtle)',
@@ -344,7 +350,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
           </div>
         </div>
 
-        <div className="flex flex-wrap gap-1.5">
+        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
           {categories.map((cat) => (
             <button
               key={cat}
@@ -353,7 +359,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
                 setCategory(cat);
                 setPage(1);
               }}
-              className="px-3 py-1 rounded-full text-xs font-semibold cursor-pointer"
+              className="shrink-0 whitespace-nowrap px-2.5 py-1 rounded-lg text-[11px] font-semibold cursor-pointer transition-colors"
               style={{
                 backgroundColor:
                   category === cat ? 'var(--bg-accent-soft)' : 'var(--bg-subtle)',
@@ -369,15 +375,15 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
           ))}
         </div>
 
-        <div className="flex items-center justify-between text-xs" style={{ color: 'var(--text-muted)' }}>
+        <div className="flex items-center justify-between text-[11px]" style={{ color: 'var(--text-muted)' }}>
           <span>
-            Showing <strong>{filtered.length.toLocaleString()}</strong> expressions (page {safePage} of {totalPages})
+            Showing <strong style={{ color: 'var(--text-secondary)' }}>{filtered.length.toLocaleString()}</strong> expressions (page {safePage} of {totalPages})
           </span>
         </div>
       </div>
 
       {/* Phrase Cards Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
         {pageItems.map((p) => {
           const isMastered = masteredSet.has(p.id);
           const cardId = `phrase:${p.id}`;
@@ -387,15 +393,15 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
           return (
             <div
               key={p.id}
-              className="surface-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between gap-3"
+              className="surface-card rounded-xl p-3.5 flex flex-col justify-between gap-2.5"
               style={{
                 borderColor: isMastered ? 'var(--accent)' : 'var(--border-subtle)',
               }}
             >
               <div className="space-y-2">
                 <div className="flex items-start justify-between gap-2">
-                  <div className="space-y-1">
-                    <div className="flex flex-wrap items-center gap-1.5">
+                  <div className="min-w-0 space-y-1">
+                    <div className="flex flex-wrap items-center gap-1">
                       <span
                         className="text-[10px] font-mono uppercase px-1.5 py-0.5 rounded font-semibold"
                         style={{
@@ -406,16 +412,16 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
                         {p.type}
                       </span>
                       <span
-                        className="text-[10px] font-semibold px-1.5 py-0.5 rounded"
+                        className="text-[10px] font-medium px-1.5 py-0.5 rounded"
                         style={{
-                          backgroundColor: 'var(--bg-amber-soft)',
-                          color: 'var(--amber)',
+                          backgroundColor: 'var(--bg-subtle)',
+                          color: 'var(--text-secondary)',
                         }}
                       >
                         {p.register}
                       </span>
                     </div>
-                    <h3 className="text-base font-extrabold leading-snug">{p.en}</h3>
+                    <h3 className="text-[15px] font-bold leading-snug">{p.en}</h3>
                   </div>
 
                   <button
@@ -423,33 +429,36 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
                     onClick={() =>
                       void speakText(p.en, { rate: progress.preferences.speechRate })
                     }
-                    className="p-2 rounded-xl shrink-0 cursor-pointer hover:opacity-80"
+                    className="p-1.5 rounded-lg shrink-0 cursor-pointer hover:opacity-80 transition-opacity"
                     style={{
                       backgroundColor: 'var(--bg-accent-soft)',
                       color: 'var(--accent)',
                     }}
                     title="Pronounce phrase"
                   >
-                    <Volume2 className="h-4 w-4" />
+                    <Volume2 className="h-3.5 w-3.5" />
                   </button>
                 </div>
 
-                <p className="text-sm font-semibold" style={{ color: 'var(--amber)' }}>
+                <p className="text-xs font-medium leading-snug" style={{ color: 'var(--text-secondary)' }}>
                   {p.idText}
                 </p>
 
                 {p.textbookAlt && (
                   <p className="text-[11px]" style={{ color: 'var(--text-muted)' }}>
-                    Instead of textbook:{' '}
+                    Instead of:{' '}
                     <span className="line-through">{p.textbookAlt}</span>
                   </p>
                 )}
 
                 <div
-                  className="rounded-xl p-3 space-y-1 text-xs"
-                  style={{ backgroundColor: 'var(--bg-subtle)' }}
+                  className="rounded-lg p-2.5 space-y-0.5 text-xs border"
+                  style={{
+                    backgroundColor: 'var(--bg-subtle)',
+                    borderColor: 'var(--border-subtle)',
+                  }}
                 >
-                  <div className="flex items-start justify-between gap-2">
+                  <div className="flex items-start justify-between gap-1.5">
                     <p className="font-medium leading-relaxed">&ldquo;{p.exampleEn}&rdquo;</p>
                     <button
                       type="button"
@@ -462,10 +471,12 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
                       style={{ color: 'var(--accent)' }}
                       title="Listen to example sentence"
                     >
-                      <Volume2 className="h-3.5 w-3.5" />
+                      <Volume2 className="h-3 w-3" />
                     </button>
                   </div>
-                  <p style={{ color: 'var(--text-secondary)' }}>{p.exampleId}</p>
+                  <p className="text-[11px] leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                    {p.exampleId}
+                  </p>
                 </div>
 
                 {p.spokenTip && (
@@ -476,13 +487,13 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
               </div>
 
               <div
-                className="flex items-center justify-between pt-2.5 border-t text-xs"
+                className="flex items-center justify-between pt-2 border-t text-[11px]"
                 style={{ borderColor: 'var(--border-subtle)' }}
               >
                 <button
                   type="button"
                   onClick={() => togglePhraseMastered(p.id)}
-                  className="inline-flex items-center gap-1 font-semibold cursor-pointer"
+                  className="inline-flex items-center gap-1 font-semibold cursor-pointer hover:opacity-80"
                   style={{
                     color: isMastered ? 'var(--accent)' : 'var(--text-muted)',
                   }}
@@ -496,7 +507,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
                     <button
                       type="button"
                       onClick={() => deleteCustomPhrase(p.id)}
-                      className="p-1 cursor-pointer hover:opacity-75"
+                      className="p-1 rounded cursor-pointer hover:opacity-75"
                       style={{ color: 'var(--rose)' }}
                       title="Delete custom phrase"
                     >
@@ -517,10 +528,10 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
                         source: isCustom ? 'custom' : 'phrase',
                       })
                     }
-                    className="inline-flex items-center gap-1 font-semibold cursor-pointer disabled:opacity-50"
+                    className="inline-flex items-center gap-1 font-semibold cursor-pointer disabled:opacity-45 hover:opacity-80"
                     style={{ color: 'var(--accent)' }}
                   >
-                    {inDeck ? 'In Deck' : '+ SRS Deck'}
+                    {inDeck ? 'In Deck' : '+ Deck'}
                   </button>
                 </div>
               </div>
@@ -531,7 +542,7 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
 
       {/* Pagination */}
       {totalPages > 1 && (
-        <div className="flex items-center justify-center gap-3 pt-2">
+        <div className="flex items-center justify-center gap-2.5 pt-1">
           <button
             type="button"
             disabled={safePage <= 1}
@@ -539,15 +550,15 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
               setPage((p) => Math.max(1, p - 1));
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
-            className="inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer disabled:opacity-40"
+            className="inline-flex items-center gap-1 rounded-lg border px-3 py-1.5 text-xs font-semibold cursor-pointer disabled:opacity-40"
             style={{
               backgroundColor: 'var(--bg-surface)',
-              borderColor: 'var(--border-strong)',
+              borderColor: 'var(--border-subtle)',
             }}
           >
-            <ChevronLeft className="h-4 w-4" /> Prev
+            <ChevronLeft className="h-3.5 w-3.5" /> Prev
           </button>
-          <span className="text-xs font-mono font-semibold">
+          <span className="text-xs font-mono font-medium" style={{ color: 'var(--text-secondary)' }}>
             {safePage} / {totalPages}
           </span>
           <button
@@ -557,13 +568,13 @@ export const PhraseBankPage: React.FC<PhraseBankPageProps> = ({ phrases }) => {
               setPage((p) => Math.min(totalPages, p + 1));
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
-            className="inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer disabled:opacity-40"
+            className="inline-flex items-center gap-1 rounded-lg border px-3 py-1.5 text-xs font-semibold cursor-pointer disabled:opacity-40"
             style={{
               backgroundColor: 'var(--bg-surface)',
-              borderColor: 'var(--border-strong)',
+              borderColor: 'var(--border-subtle)',
             }}
           >
-            Next <ChevronRight className="h-4 w-4" />
+            Next <ChevronRight className="h-3.5 w-3.5" />
           </button>
         </div>
       )}

@@ -14,36 +14,36 @@ const THEME_OPTIONS: {
   id: AppTheme;
   name: string;
   desc: string;
-  swatches: [string, string, string, string];
+  swatches: [string, string, string];
   bg: string;
 }[] = [
   {
     id: 'arcade',
-    name: 'Arcade Pop',
-    desc: 'Duolingo × Speak vibrant light',
-    swatches: ['#58CC02', '#1CB0F6', '#7C3AED', '#FF9600'],
-    bg: '#F4F7FC',
+    name: 'Studio Light',
+    desc: 'Crisp editorial slate & teal',
+    swatches: ['#0f766e', '#0284c7', '#d97706'],
+    bg: '#f8fafc',
   },
   {
     id: 'midnight',
-    name: 'Midnight Arcade',
-    desc: 'Deep navy dark mode that pops',
-    swatches: ['#58CC02', '#38BDF8', '#A78BFA', '#FFB020'],
-    bg: '#131F24',
+    name: 'Obsidian Dark',
+    desc: 'Deep OLED slate & emerald',
+    swatches: ['#10b981', '#38bdf8', '#f59e0b'],
+    bg: '#0b0f14',
   },
   {
     id: 'sunset',
-    name: 'Brilliant Sunset',
-    desc: 'Energetic coral, indigo & gold',
-    swatches: ['#FF5A36', '#4F46E5', '#9333EA', '#F59E0B'],
-    bg: '#FFF8F3',
+    name: 'Warm Paper',
+    desc: 'Warm paper & terracotta',
+    swatches: ['#c2410c', '#4338ca', '#d97706'],
+    bg: '#faf8f5',
   },
   {
     id: 'ocean',
-    name: 'Ocean Electric',
-    desc: 'Fresh mint, cobalt & electric blue',
-    swatches: ['#00B894', '#2563EB', '#6366F1', '#F59E0B'],
-    bg: '#EEF6FF',
+    name: 'Nordic Blue',
+    desc: 'Cool mist & cobalt blue',
+    swatches: ['#2563eb', '#0284c7', '#4f46e5'],
+    bg: '#f5f8fc',
   },
 ];
 
@@ -77,23 +77,23 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
       onClick={onClose}
     >
       <div
-        className="surface-card w-full max-w-lg rounded-3xl p-6 max-h-[90vh] overflow-y-auto space-y-5 animate-pop"
+        className="surface-card w-full max-w-md rounded-2xl p-5 max-h-[88vh] overflow-y-auto space-y-4 animate-pop"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between">
           <div>
-            <h2 className="text-xl font-black">Theme, Audio &amp; Backup</h2>
-            <p className="text-xs mt-0.5" style={{ color: 'var(--text-muted)' }}>
-              Customize your learning vibe, English voices &amp; shadowing pace.
+            <h2 className="text-base font-bold">Settings</h2>
+            <p className="text-xs" style={{ color: 'var(--text-muted)' }}>
+              Theme, narrator voice, pace &amp; backup
             </p>
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="p-2 rounded-xl hover:opacity-75 cursor-pointer"
+            className="p-1.5 rounded-lg hover:opacity-75 cursor-pointer"
             style={{ backgroundColor: 'var(--bg-subtle)', color: 'var(--text-secondary)' }}
           >
-            <X className="h-5 w-5" />
+            <X className="h-4 w-4" />
           </button>
         </div>
 
@@ -111,10 +111,10 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
                   key={t.id}
                   type="button"
                   onClick={() => setTheme(t.id)}
-                  className="rounded-2xl p-3 text-left border-2 transition-all cursor-pointer relative"
+                  className="rounded-xl p-2.5 text-left border transition-all cursor-pointer relative"
                   style={{
-                    backgroundColor: 'var(--bg-subtle)',
-                    borderColor: active ? 'var(--sky)' : 'var(--border-subtle)',
+                    backgroundColor: active ? 'var(--bg-accent-soft)' : 'var(--bg-subtle)',
+                    borderColor: active ? 'var(--accent)' : 'var(--border-subtle)',
                   }}
                 >
                   <div className="flex items-center justify-between mb-2">

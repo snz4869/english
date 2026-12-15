@@ -110,52 +110,52 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
 
   return (
     <div
-      className={`rounded-xl border p-3 ${compact ? 'flex flex-wrap items-center gap-3' : 'space-y-3'}`}
+      className={`rounded-lg border p-2.5 ${compact ? 'flex flex-wrap items-center gap-2.5' : 'space-y-2.5'}`}
       style={{
         backgroundColor: 'var(--bg-subtle)',
         borderColor: 'var(--border-subtle)',
       }}
     >
-      <div className="flex items-center justify-between gap-3 flex-wrap">
-        <div className="flex items-center gap-2.5">
+      <div className="flex items-center justify-between gap-2.5 flex-wrap">
+        <div className="flex items-center gap-2">
           {!recording ? (
             <button
               type="button"
               onClick={startRecording}
-              className="btn-3d btn-3d-rose px-3.5 py-2 text-xs"
+              className="btn-3d btn-3d-rose px-3 py-1.5 text-xs"
             >
-              <Mic className="h-4 w-4" />
+              <Mic className="h-3.5 w-3.5" />
               {audioUrl ? 'Record Again' : 'Record Voice'}
             </button>
           ) : (
             <button
               type="button"
               onClick={stopRecording}
-              className="btn-3d btn-3d-rose px-3.5 py-2 text-xs animate-pulse"
+              className="btn-3d btn-3d-rose px-3 py-1.5 text-xs animate-pulse"
             >
-              <Square className="h-4 w-4 fill-current" />
+              <Square className="h-3.5 w-3.5 fill-current" />
               Stop ({fmt(seconds)})
             </button>
           )}
           {!compact && !recording && !audioUrl && (
             <span className="text-xs" style={{ color: 'var(--text-muted)' }}>
-              {label} (100% local in browser)
+              {label} (local in browser)
             </span>
           )}
         </div>
 
         {audioUrl && !recording && (
-          <div className="flex items-center gap-2 flex-1 min-w-[220px]">
-            <Play className="h-4 w-4 shrink-0" style={{ color: 'var(--accent)' }} />
-            <audio src={audioUrl} controls className="h-8 w-full max-w-xs" />
+          <div className="flex items-center gap-2 flex-1 min-w-[200px]">
+            <Play className="h-3.5 w-3.5 shrink-0" style={{ color: 'var(--accent)' }} />
+            <audio src={audioUrl} controls className="h-7 w-full max-w-xs" />
             <button
               type="button"
               onClick={clearRecording}
               title="Delete recording"
-              className="p-1.5 rounded-lg hover:opacity-75 cursor-pointer"
+              className="p-1 rounded-md hover:opacity-75 cursor-pointer"
               style={{ color: 'var(--text-muted)' }}
             >
-              <Trash2 className="h-4 w-4" />
+              <Trash2 className="h-3.5 w-3.5" />
             </button>
           </div>
         )}

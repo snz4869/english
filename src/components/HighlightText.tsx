@@ -50,11 +50,11 @@ export const HighlightText: React.FC<HighlightTextProps> = ({
               void speakText(part, { rate: speechRate });
             }}
             title="Click to hear this natural chunk"
-            className="inline rounded px-1 py-0.5 mx-0.5 font-medium transition-colors cursor-pointer"
+            className="inline rounded px-1 py-0.5 mx-0.5 font-medium transition-colors cursor-pointer hover:opacity-85"
             style={{
-              backgroundColor: 'var(--bg-amber-soft)',
-              color: 'var(--amber)',
-              borderBottom: '1.5px dashed var(--amber-bright)',
+              backgroundColor: 'var(--bg-accent-soft)',
+              color: 'var(--accent)',
+              borderBottom: '1px solid var(--accent)',
             }}
           >
             {part}

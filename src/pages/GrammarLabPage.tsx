@@ -52,7 +52,7 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
     const done = progress.completedGrammar.includes(active.id);
 
     return (
-      <div className="space-y-6 max-w-4xl mx-auto">
+      <div className="space-y-4 sm:space-y-5 max-w-3xl mx-auto">
         <div className="flex items-center justify-between gap-3">
           <button
             type="button"
@@ -60,73 +60,92 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
               setSelectedId(null);
               setRevealedTry({});
             }}
-            className="inline-flex items-center gap-2 text-sm font-semibold cursor-pointer hover:opacity-75"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold cursor-pointer hover:opacity-75"
             style={{ color: 'var(--text-secondary)' }}
           >
-            <ArrowLeft className="h-4 w-4" /> Back to Spoken Grammar Lab
+            <ArrowLeft className="h-3.5 w-3.5" /> Back to Grammar Lab
           </button>
 
           <button
             type="button"
             onClick={() => toggleGrammarDone(active.id)}
-            className="inline-flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-semibold cursor-pointer"
+            className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold cursor-pointer border transition-colors"
             style={{
-              backgroundColor: done ? 'var(--accent)' : 'var(--bg-subtle)',
+              backgroundColor: done ? 'var(--accent)' : 'var(--bg-surface)',
+              borderColor: done ? 'var(--accent)' : 'var(--border-subtle)',
               color: done ? '#fff' : 'var(--text-primary)',
             }}
           >
-            <CheckCircle2 className="h-4 w-4" />
+            <CheckCircle2 className="h-3.5 w-3.5" />
             {done ? 'Completed' : 'Mark Understood'}
           </button>
         </div>
 
-        {/* Header */}
-        <div className="surface-card rounded-3xl p-6 sm:p-7 space-y-3">
+        {/* Compact Header Card */}
+        <div className="surface-card rounded-xl p-4 sm:p-5 space-y-2">
           <span
-            className="text-xs font-semibold px-2.5 py-0.5 rounded-full inline-block"
+            className="text-[11px] font-semibold px-2 py-0.5 rounded-md inline-block"
             style={{ backgroundColor: 'var(--bg-accent-soft)', color: 'var(--accent)' }}
           >
             {active.category}
           </span>
-          <h1 className="text-2xl sm:text-3xl font-extrabold">{active.title}</h1>
-          <p className="text-sm font-semibold" style={{ color: 'var(--amber)' }}>
+          <h1 className="text-lg sm:text-xl font-bold tracking-tight">{active.title}</h1>
+          <p className="text-xs font-semibold" style={{ color: 'var(--amber)' }}>
             {active.tagline}
           </p>
-          <p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+          <p className="text-xs sm:text-[13px] leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
             {active.whyItMatters}
           </p>
         </div>
 
         {/* Textbook vs Native */}
         {active.textbookVsNative.length > 0 && (
-          <section className="surface-card rounded-2xl p-6 space-y-4">
-            <h2 className="text-base font-bold flex items-center gap-2">
-              <Zap className="h-4 w-4" style={{ color: 'var(--amber)' }} />
+          <section className="surface-card rounded-xl p-4 sm:p-5 space-y-3">
+            <h2 className="text-sm font-bold flex items-center gap-1.5">
+              <Zap className="h-3.5 w-3.5" style={{ color: 'var(--amber)' }} />
               Textbook English vs. Real Native Speech
             </h2>
-            <div className="space-y-3">
+            <div className="space-y-2.5">
               {active.textbookVsNative.map((item, idx) => (
                 <div
                   key={idx}
-                  className="rounded-xl p-4 border space-y-2"
+                  className="rounded-lg p-3.5 border space-y-2.5"
                   style={{
                     backgroundColor: 'var(--bg-subtle)',
                     borderColor: 'var(--border-subtle)',
                   }}
                 >
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    <div>
-                      <div className="text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--text-muted)' }}>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <div
+                      className="rounded-lg p-2.5 border"
+                      style={{
+                        backgroundColor: 'var(--bg-surface)',
+                        borderColor: 'var(--border-subtle)',
+                      }}
+                    >
+                      <div
+                        className="text-[11px] font-semibold uppercase tracking-wide"
+                        style={{ color: 'var(--text-muted)' }}
+                      >
                         Stiff / Textbook
                       </div>
-                      <p className="text-sm line-through opacity-75 mt-0.5">
+                      <p
+                        className="text-[13px] leading-relaxed line-through mt-1"
+                        style={{ color: 'var(--text-muted)' }}
+                      >
                         {item.textbook}
                       </p>
                     </div>
-                    <div>
-                      <div className="flex items-center justify-between">
+                    <div
+                      className="rounded-lg p-2.5 border"
+                      style={{
+                        backgroundColor: 'var(--bg-accent-soft)',
+                        borderColor: 'var(--accent)',
+                      }}
+                    >
+                      <div className="flex items-center justify-between gap-2">
                         <span
-                          className="text-[11px] font-bold uppercase tracking-wider"
+                          className="text-[11px] font-semibold uppercase tracking-wide"
                           style={{ color: 'var(--accent)' }}
                         >
                           Natural Spoken
@@ -138,21 +157,29 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
                               rate: progress.preferences.speechRate,
                             })
                           }
-                          className="p-1 rounded cursor-pointer"
-                          style={{ color: 'var(--accent)' }}
+                          className="h-6 w-6 rounded-md flex items-center justify-center cursor-pointer"
+                          style={{
+                            backgroundColor: 'var(--bg-surface)',
+                            color: 'var(--accent)',
+                          }}
+                          title="Listen"
                         >
-                          <Volume2 className="h-4 w-4" />
+                          <Volume2 className="h-3.5 w-3.5" />
                         </button>
                       </div>
-                      <p className="text-sm font-bold mt-0.5">{item.native}</p>
+                      <p className="text-[15px] font-semibold leading-relaxed mt-0.5">
+                        {item.native}
+                      </p>
                     </div>
                   </div>
-                  <p className="text-xs font-medium" style={{ color: 'var(--amber)' }}>
-                    Arti: {item.meaningId}
-                  </p>
-                  <p className="text-xs" style={{ color: 'var(--text-secondary)' }}>
-                    {item.why}
-                  </p>
+                  <div className="space-y-0.5">
+                    <p className="text-xs font-medium" style={{ color: 'var(--amber)' }}>
+                      Arti: {item.meaningId}
+                    </p>
+                    <p className="text-xs leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                      {item.why}
+                    </p>
+                  </div>
                 </div>
               ))}
             </div>
@@ -161,28 +188,37 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
 
         {/* Indoglish Fixes */}
         {active.indoglishFixes && active.indoglishFixes.length > 0 && (
-          <section className="surface-card rounded-2xl p-6 space-y-4">
-            <h2 className="text-base font-bold flex items-center gap-2">
-              <Sparkles className="h-4 w-4" style={{ color: 'var(--rose)' }} />
+          <section className="surface-card rounded-xl p-4 sm:p-5 space-y-3">
+            <h2 className="text-sm font-bold flex items-center gap-1.5">
+              <Sparkles className="h-3.5 w-3.5" style={{ color: 'var(--rose)' }} />
               Indoglish Trap → Native Fix
             </h2>
-            <div className="space-y-3">
+            <div className="space-y-2.5">
               {active.indoglishFixes.map((fix, i) => (
                 <div
                   key={i}
-                  className="rounded-xl p-4 border space-y-1.5"
+                  className="rounded-lg p-3.5 border space-y-1.5"
                   style={{
                     backgroundColor: 'var(--bg-subtle)',
                     borderColor: 'var(--border-subtle)',
                   }}
                 >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div className="flex flex-wrap items-center gap-2 text-sm">
-                      <span className="line-through font-medium" style={{ color: 'var(--rose)' }}>
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                      <span
+                        className="text-xs sm:text-[13px] line-through font-medium"
+                        style={{ color: 'var(--rose)' }}
+                      >
                         &ldquo;{fix.indoglish}&rdquo;
                       </span>
-                      <ArrowRight className="h-3.5 w-3.5" style={{ color: 'var(--text-muted)' }} />
-                      <span className="font-bold" style={{ color: 'var(--accent)' }}>
+                      <ArrowRight
+                        className="h-3.5 w-3.5 shrink-0"
+                        style={{ color: 'var(--text-muted)' }}
+                      />
+                      <span
+                        className="text-[15px] font-semibold leading-relaxed"
+                        style={{ color: 'var(--accent)' }}
+                      >
                         &ldquo;{fix.natural}&rdquo;
                       </span>
                     </div>
@@ -193,11 +229,12 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
                           rate: progress.preferences.speechRate,
                         })
                       }
-                      className="p-1.5 rounded-lg cursor-pointer"
+                      className="h-7 w-7 rounded-lg shrink-0 flex items-center justify-center cursor-pointer"
                       style={{
-                        backgroundColor: 'var(--bg-accent-soft)',
+                        backgroundColor: 'var(--bg-surface)',
                         color: 'var(--accent)',
                       }}
+                      title="Listen"
                     >
                       <Volume2 className="h-3.5 w-3.5" />
                     </button>
@@ -213,21 +250,21 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
 
         {/* Reusable Speaking Patterns */}
         {active.patterns.length > 0 && (
-          <section className="surface-card rounded-2xl p-6 space-y-4">
-            <h2 className="text-base font-bold">Plug-and-Play Speaking Patterns</h2>
-            <div className="space-y-4">
+          <section className="surface-card rounded-xl p-4 sm:p-5 space-y-3">
+            <h2 className="text-sm font-bold">Plug-and-Play Speaking Patterns</h2>
+            <div className="space-y-2.5">
               {active.patterns.map((pat, idx) => (
                 <div
                   key={idx}
-                  className="rounded-xl p-4 border space-y-3"
+                  className="rounded-lg p-3.5 border space-y-2.5"
                   style={{
                     backgroundColor: 'var(--bg-subtle)',
                     borderColor: 'var(--border-subtle)',
                   }}
                 >
-                  <div>
+                  <div className="space-y-1">
                     <div
-                      className="inline-block font-mono text-xs font-bold px-2.5 py-1 rounded-lg"
+                      className="inline-block font-mono text-xs font-semibold px-2 py-0.5 rounded-md"
                       style={{
                         backgroundColor: 'var(--bg-accent-soft)',
                         color: 'var(--accent)',
@@ -235,19 +272,22 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
                     >
                       {pat.formula}
                     </div>
-                    <p className="text-xs mt-2" style={{ color: 'var(--text-secondary)' }}>
+                    <p className="text-xs leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
                       {pat.explanationId}
                     </p>
                   </div>
-                  <div className="space-y-2">
+                  <div className="space-y-1.5">
                     {pat.examples.map((ex, j) => (
                       <div
                         key={j}
-                        className="rounded-lg p-3 flex items-start justify-between gap-2"
-                        style={{ backgroundColor: 'var(--bg-surface)' }}
+                        className="rounded-lg px-3 py-2.5 border flex items-start justify-between gap-2"
+                        style={{
+                          backgroundColor: 'var(--bg-surface)',
+                          borderColor: 'var(--border-subtle)',
+                        }}
                       >
-                        <div>
-                          <p className="text-sm font-semibold">{ex.en}</p>
+                        <div className="min-w-0">
+                          <p className="text-[15px] font-medium leading-relaxed">{ex.en}</p>
                           <p className="text-xs mt-0.5" style={{ color: 'var(--text-secondary)' }}>
                             {ex.id}
                           </p>
@@ -259,10 +299,14 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
                               rate: progress.preferences.speechRate,
                             })
                           }
-                          className="p-1.5 rounded-lg shrink-0 cursor-pointer"
-                          style={{ color: 'var(--accent)' }}
+                          className="h-7 w-7 rounded-lg shrink-0 flex items-center justify-center cursor-pointer"
+                          style={{
+                            backgroundColor: 'var(--bg-subtle)',
+                            color: 'var(--accent)',
+                          }}
+                          title="Listen"
                         >
-                          <Volume2 className="h-4 w-4" />
+                          <Volume2 className="h-3.5 w-3.5" />
                         </button>
                       </div>
                     ))}
@@ -275,26 +319,26 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
 
         {/* Quick Try Out-Loud Drill */}
         {active.quickTry.length > 0 && (
-          <section className="surface-card rounded-2xl p-6 space-y-4">
-            <div>
-              <h2 className="text-base font-bold">Quick Out-Loud Drill</h2>
-              <p className="text-xs mt-0.5" style={{ color: 'var(--text-muted)' }}>
-                Say the natural English version out loud first, then tap Reveal &amp; Listen!
+          <section className="surface-card rounded-xl p-4 sm:p-5 space-y-3">
+            <div className="space-y-0.5">
+              <h2 className="text-sm font-bold">Quick Out-Loud Drill</h2>
+              <p className="text-xs" style={{ color: 'var(--text-muted)' }}>
+                Say the natural English version out loud first, then tap Reveal &amp; Listen.
               </p>
             </div>
-            <div className="space-y-3">
+            <div className="space-y-2">
               {active.quickTry.map((q, i) => {
                 const shown = Boolean(revealedTry[i]);
                 return (
                   <div
                     key={i}
-                    className="rounded-xl p-4 border space-y-2"
+                    className="rounded-lg p-3.5 border space-y-2"
                     style={{
                       backgroundColor: 'var(--bg-subtle)',
                       borderColor: 'var(--border-subtle)',
                     }}
                   >
-                    <p className="text-sm font-semibold">
+                    <p className="text-xs sm:text-[13px] font-semibold leading-snug">
                       {i + 1}. {q.promptId}
                     </p>
                     {!shown ? (
@@ -306,14 +350,16 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
                             rate: progress.preferences.speechRate,
                           });
                         }}
-                        className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-bold text-white cursor-pointer"
-                        style={{ backgroundColor: 'var(--accent)' }}
+                        className="btn-3d btn-3d-green rounded-lg px-3 py-1.5 text-xs"
                       >
                         <Eye className="h-3.5 w-3.5" /> Reveal &amp; Listen
                       </button>
                     ) : (
-                      <div className="flex items-center justify-between gap-2 pt-1">
-                        <p className="text-sm font-bold" style={{ color: 'var(--accent)' }}>
+                      <div className="flex items-center justify-between gap-2 pt-0.5">
+                        <p
+                          className="text-[15px] font-semibold leading-relaxed"
+                          style={{ color: 'var(--accent)' }}
+                        >
                           → {q.answerEn}
                         </p>
                         <button
@@ -323,13 +369,14 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
                               rate: progress.preferences.speechRate,
                             })
                           }
-                          className="p-1.5 rounded-lg cursor-pointer"
+                          className="h-7 w-7 rounded-lg shrink-0 flex items-center justify-center cursor-pointer"
                           style={{
-                            backgroundColor: 'var(--bg-accent-soft)',
+                            backgroundColor: 'var(--bg-surface)',
                             color: 'var(--accent)',
                           }}
+                          title="Listen"
                         >
-                          <Volume2 className="h-4 w-4" />
+                          <Volume2 className="h-3.5 w-3.5" />
                         </button>
                       </div>
                     )}
@@ -345,54 +392,58 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
 
   // Index View
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-        <div>
-          <h1 className="text-2xl font-extrabold">Spoken Grammar &amp; Native Patterns</h1>
-          <p className="text-sm mt-1" style={{ color: 'var(--text-secondary)' }}>
-            {lessons.length} bite-sized guides on how native speakers actually bend grammar, shorten phrases, and sound warm — plus Indonesian-to-English trap fixes.
+    <div className="space-y-4 sm:space-y-5">
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div className="space-y-0.5">
+          <h1 className="text-lg sm:text-xl font-bold tracking-tight">
+            Spoken Grammar &amp; Native Patterns
+          </h1>
+          <p className="text-xs leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+            {lessons.length} bite-sized guides on how natives bend grammar, shorten phrases, and fix Indoglish habits.
           </p>
         </div>
         <span
-          className="text-xs font-semibold px-3 py-1.5 rounded-full self-start sm:self-auto"
+          className="text-[11px] font-semibold px-2.5 py-1 rounded-lg self-start sm:self-auto shrink-0 tabular-nums"
           style={{ backgroundColor: 'var(--bg-accent-soft)', color: 'var(--accent)' }}
         >
           {progress.completedGrammar.length} / {lessons.length} completed
         </span>
       </div>
 
-      <div className="flex flex-wrap gap-2">
-        {categories.map((cat) => (
-          <button
-            key={cat}
-            type="button"
-            onClick={() => setCategory(cat)}
-            className="px-3.5 py-1.5 rounded-full text-xs font-semibold cursor-pointer"
-            style={{
-              backgroundColor:
-                category === cat ? 'var(--accent)' : 'var(--bg-surface)',
-              color: category === cat ? '#fff' : 'var(--text-secondary)',
-              border: '1px solid var(--border-subtle)',
-            }}
-          >
-            {cat}
-          </button>
-        ))}
+      <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+        {categories.map((cat) => {
+          const isActive = category === cat;
+          return (
+            <button
+              key={cat}
+              type="button"
+              onClick={() => setCategory(cat)}
+              className="shrink-0 px-3 py-1.5 rounded-lg text-xs font-medium cursor-pointer border transition-colors"
+              style={{
+                backgroundColor: isActive ? 'var(--accent)' : 'var(--bg-surface)',
+                borderColor: isActive ? 'var(--accent)' : 'var(--border-subtle)',
+                color: isActive ? '#fff' : 'var(--text-secondary)',
+              }}
+            >
+              {cat}
+            </button>
+          );
+        })}
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3">
         {filtered.map((lesson) => {
           const done = progress.completedGrammar.includes(lesson.id);
           return (
             <div
               key={lesson.id}
               onClick={() => setSelectedId(lesson.id)}
-              className="surface-card rounded-2xl p-5 flex flex-col justify-between gap-4 hover:-translate-y-0.5 transition-all cursor-pointer group"
+              className="surface-card surface-card-interactive rounded-xl p-3.5 sm:p-4 flex flex-col justify-between gap-3 cursor-pointer group"
             >
-              <div className="space-y-2">
+              <div className="space-y-1.5">
                 <div className="flex items-center justify-between gap-2">
                   <span
-                    className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full"
+                    className="text-[11px] font-semibold px-2 py-0.5 rounded-md"
                     style={{
                       backgroundColor:
                         lesson.category === 'Indoglish Fixes'
@@ -406,24 +457,35 @@ export const GrammarLabPage: React.FC<GrammarLabPageProps> = ({
                   >
                     {lesson.category}
                   </span>
-                  {done && <CheckCircle2 className="h-4 w-4 text-emerald-500" />}
+                  {done && (
+                    <CheckCircle2
+                      className="h-3.5 w-3.5 shrink-0"
+                      style={{ color: 'var(--accent)' }}
+                    />
+                  )}
                 </div>
-                <h3 className="text-base font-bold group-hover:underline">
+                <h3 className="text-sm font-semibold leading-snug group-hover:underline">
                   {lesson.title}
                 </h3>
-                <p className="text-xs leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                <p
+                  className="text-xs leading-relaxed line-clamp-2"
+                  style={{ color: 'var(--text-secondary)' }}
+                >
                   {lesson.tagline}
                 </p>
               </div>
               <div
-                className="flex items-center justify-between pt-3 border-t text-xs"
+                className="flex items-center justify-between pt-2.5 border-t text-[11px]"
                 style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-muted)' }}
               >
                 <span>
-                  {lesson.textbookVsNative.length} upgrades • {lesson.quickTry.length} drills
+                  {lesson.textbookVsNative.length} upgrades · {lesson.quickTry.length} drills
                 </span>
-                <span className="font-semibold" style={{ color: 'var(--accent)' }}>
-                  Open →
+                <span
+                  className="inline-flex items-center gap-1 font-semibold"
+                  style={{ color: 'var(--accent)' }}
+                >
+                  Open <ArrowRight className="h-3 w-3" />
                 </span>
               </div>
             </div>

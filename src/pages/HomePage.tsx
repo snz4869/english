@@ -10,7 +10,6 @@ import {
   Mic,
   Plus,
   Puzzle,
-  Sparkles,
   Trophy,
   Volume2,
   Zap,
@@ -83,161 +82,159 @@ export const HomePage: React.FC<HomePageProps> = ({
     Math.round(((progress.dailyXp || 0) / Math.max(1, progress.dailyXpGoal || 100)) * 100)
   );
   const rank = getSpeakerRank(progress.totalXp || 0);
+  const xpLeft = Math.max(0, (progress.dailyXpGoal || 100) - (progress.dailyXp || 0));
 
   return (
-    <div className="space-y-8">
-      {/* Vibrant Interactive Hero Banner (Duolingo x Speak x Brilliant energy) */}
-      <section
-        className="rounded-3xl p-6 sm:p-8 text-white relative overflow-hidden shadow-lg"
-        style={{
-          background: 'var(--hero-gradient)',
-          borderBottom: '5px solid rgba(0, 0, 0, 0.18)',
-        }}
-      >
-        {/* Decorative playful geometric shapes */}
-        <div
-          className="pointer-events-none absolute -top-12 -right-12 h-48 w-48 rounded-full opacity-20"
-          style={{ backgroundColor: '#ffffff' }}
-        />
-        <div
-          className="pointer-events-none absolute -bottom-16 left-1/3 h-44 w-44 rounded-full opacity-10"
-          style={{ backgroundColor: '#FFC800' }}
-        />
-
-        <div className="relative grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
-          <div className="lg:col-span-2 space-y-4">
-            <div className="inline-flex items-center gap-2 rounded-full px-3.5 py-1 text-xs font-extrabold bg-white/20 backdrop-blur-xs border border-white/30">
-              <Sparkles className="h-3.5 w-3.5 text-amber-300" />
-              Real-World Spoken English — Speak Naturally, Not Like a Textbook
-            </div>
-
-            <h1 className="text-3xl sm:text-4xl font-black tracking-tight leading-tight">
-              Train your speaking reflex with real casual English every day.
+    <div className="space-y-4 sm:space-y-5">
+      {/* Compact Studio Dashboard Header */}
+      <section className="surface-card rounded-xl p-4 sm:p-5 space-y-4">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div className="space-y-1 min-w-0">
+            <h1 className="text-lg sm:text-xl font-bold tracking-tight">
+              Daily Spoken English Studio
             </h1>
-
-            <p className="text-sm sm:text-base text-white/90 leading-relaxed max-w-2xl">
-              <strong>{totalConversations.toLocaleString()}</strong> natural dialogues ({conversations.length} full + {quickExchanges.length.toLocaleString()} quick exchanges),{' '}
-              <strong>{stories.length}</strong> bilingual short stories,{' '}
-              <strong>{phrases.length.toLocaleString()}+</strong> everyday chunks, and hands-free reflex drills — ready to speak out loud!
+            <p
+              className="text-xs leading-relaxed line-clamp-2"
+              style={{ color: 'var(--text-secondary)' }}
+            >
+              {totalConversations.toLocaleString()} dialogues, {stories.length} bilingual stories, and{' '}
+              {phrases.length.toLocaleString()}+ everyday chunks ready for out-loud practice.
             </p>
-
-            <div className="flex flex-wrap gap-3 pt-1">
-              {todayConv && (
-                <button
-                  type="button"
-                  onClick={() => onNavigate('conversations', todayConv.id, 'full')}
-                  className="btn-3d btn-3d-green px-5 py-3 text-sm"
-                >
-                  <Headphones className="h-4 w-4" />
-                  Start Today&apos;s Shadowing
-                  <ArrowRight className="h-4 w-4" />
-                </button>
-              )}
-              <button
-                type="button"
-                onClick={() => onNavigate('speaking', undefined, 'reflex')}
-                className="btn-3d btn-3d-amber px-4 py-3 text-sm"
-              >
-                <Zap className="h-4 w-4 fill-current" />
-                Hands-Free Reflex
-              </button>
-              <button
-                type="button"
-                onClick={() => onNavigate('conversations', undefined, 'quick')}
-                className="btn-3d px-4 py-3 text-sm bg-white text-slate-900"
-                style={{ borderBottomColor: '#cbd5e1' }}
-              >
-                <MessageCircle className="h-4 w-4 text-sky-500" />
-                {quickExchanges.length.toLocaleString()} Quick Dialogues
-              </button>
-            </div>
           </div>
 
-          {/* Gamified Daily Quest XP Card */}
-          <div className="rounded-2xl p-5 bg-white/15 backdrop-blur-md border-2 border-white/25 space-y-4">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2.5">
-                <div className="h-10 w-10 rounded-xl bg-amber-400 text-amber-950 flex items-center justify-center shadow-xs">
-                  <Trophy className="h-5 w-5" />
-                </div>
-                <div>
-                  <div className="text-sm font-black">{rank}</div>
-                  <div className="text-xs text-white/80 font-semibold">
-                    {(progress.totalXp || 0).toLocaleString()} Total XP
-                  </div>
-                </div>
-              </div>
-              <div className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-black bg-amber-400 text-amber-950">
-                <Flame className="h-3.5 w-3.5 fill-current" /> {progress.streakDays}d
-              </div>
-            </div>
-
-            <div className="space-y-1.5">
-              <div className="flex items-center justify-between text-xs font-bold">
-                <span>Daily XP Quest</span>
-                <span className="font-mono">
-                  {progress.dailyXp || 0} / {progress.dailyXpGoal || 100} XP
+          {/* Inline Rank, Streak & Daily XP Progress */}
+          <div
+            className="rounded-lg p-3 border lg:w-80 shrink-0 space-y-2"
+            style={{
+              backgroundColor: 'var(--bg-subtle)',
+              borderColor: 'var(--border-subtle)',
+            }}
+          >
+            <div className="flex items-center justify-between gap-2 text-[11px]">
+              <div className="flex items-center gap-1.5 min-w-0">
+                <Trophy className="h-3.5 w-3.5 shrink-0" style={{ color: 'var(--amber)' }} />
+                <span className="font-semibold truncate">{rank}</span>
+                <span className="font-mono" style={{ color: 'var(--text-muted)' }}>
+                  · {(progress.totalXp || 0).toLocaleString()} XP
                 </span>
               </div>
-              <div className="h-3.5 w-full rounded-full overflow-hidden bg-black/25 p-0.5">
+              <span
+                className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md font-semibold shrink-0"
+                style={{
+                  backgroundColor: 'var(--bg-amber-soft)',
+                  color: 'var(--amber)',
+                }}
+              >
+                <Flame className="h-3 w-3" /> {progress.streakDays}d
+              </span>
+            </div>
+
+            <div className="space-y-1">
+              <div className="flex items-center justify-between text-[11px]">
+                <span style={{ color: 'var(--text-secondary)' }}>
+                  {dailyXpPct >= 100 ? 'Daily goal reached' : `${xpLeft} XP to daily goal`}
+                </span>
+                <span className="font-mono font-semibold">
+                  {progress.dailyXp || 0}/{progress.dailyXpGoal || 100}
+                </span>
+              </div>
+              <div
+                className="h-1.5 w-full rounded-full overflow-hidden"
+                style={{ backgroundColor: 'var(--border-subtle)' }}
+              >
                 <div
                   className="h-full rounded-full transition-all duration-300"
                   style={{
-                    width: `${Math.max(6, dailyXpPct)}%`,
-                    background:
-                      dailyXpPct >= 100
-                        ? 'linear-gradient(90deg, #58CC02, #89E219)'
-                        : 'linear-gradient(90deg, #FFC800, #FF9600)',
+                    width: `${Math.max(dailyXpPct > 0 ? 4 : 0, dailyXpPct)}%`,
+                    backgroundColor: dailyXpPct >= 100 ? 'var(--accent)' : 'var(--amber-bright)',
                   }}
                 />
               </div>
-              <p className="text-[11px] text-white/85 font-medium">
-                {dailyXpPct >= 100
-                  ? 'Quest complete! You crushed your speaking goal today!'
-                  : `${Math.max(0, (progress.dailyXpGoal || 100) - (progress.dailyXp || 0))} XP left to complete today's quest.`}
-              </p>
             </div>
+          </div>
+        </div>
 
-            <div className="grid grid-cols-2 gap-2">
+        {/* Compact Action Row */}
+        <div
+          className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t"
+          style={{ borderColor: 'var(--border-subtle)' }}
+        >
+          <div className="flex flex-wrap items-center gap-2">
+            {todayConv && (
               <button
                 type="button"
-                onClick={() => onNavigate('speaking', undefined, 'builder')}
-                className="rounded-xl p-2.5 text-left text-xs font-extrabold bg-white/15 hover:bg-white/25 transition-colors cursor-pointer border border-white/20"
+                onClick={() => onNavigate('conversations', todayConv.id, 'full')}
+                className="btn-3d btn-3d-green py-2 px-3.5 text-xs rounded-lg"
               >
-                <Puzzle className="h-4 w-4 mb-1 text-lime-300" />
-                Chunk Builder
+                <Headphones className="h-3.5 w-3.5" />
+                Start Today&apos;s Shadowing
+                <ArrowRight className="h-3.5 w-3.5" />
               </button>
-              <button
-                type="button"
-                onClick={() => onNavigate('speaking', undefined, 'srs')}
-                className="rounded-xl p-2.5 text-left text-xs font-extrabold bg-white/15 hover:bg-white/25 transition-colors cursor-pointer border border-white/20"
-              >
-                <Layers className="h-4 w-4 mb-1 text-amber-300" />
-                {dueCount > 0 ? `${dueCount} Cards Due` : 'SRS Flashcards'}
-              </button>
-            </div>
+            )}
+            <button
+              type="button"
+              onClick={() => onNavigate('speaking', undefined, 'reflex')}
+              className="btn-3d btn-3d-surface py-2 px-3.5 text-xs rounded-lg"
+            >
+              <Zap className="h-3.5 w-3.5" style={{ color: 'var(--amber-bright)' }} />
+              Hands-Free Reflex
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate('conversations', undefined, 'quick')}
+              className="btn-3d btn-3d-surface py-2 px-3.5 text-xs rounded-lg"
+            >
+              <MessageCircle className="h-3.5 w-3.5" style={{ color: 'var(--sky)' }} />
+              {quickExchanges.length.toLocaleString()} Quick Dialogues
+            </button>
+          </div>
+
+          <div className="flex items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => onNavigate('speaking', undefined, 'builder')}
+              className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-[11px] font-semibold cursor-pointer transition-colors"
+              style={{
+                backgroundColor: 'var(--bg-subtle)',
+                color: 'var(--text-secondary)',
+              }}
+            >
+              <Puzzle className="h-3.5 w-3.5" style={{ color: 'var(--accent)' }} />
+              Chunk Builder
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate('speaking', undefined, 'srs')}
+              className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-[11px] font-semibold cursor-pointer transition-colors"
+              style={{
+                backgroundColor: dueCount > 0 ? 'var(--bg-amber-soft)' : 'var(--bg-subtle)',
+                color: dueCount > 0 ? 'var(--amber)' : 'var(--text-secondary)',
+              }}
+            >
+              <Layers className="h-3.5 w-3.5" />
+              {dueCount > 0 ? `${dueCount} Due` : 'SRS Deck'}
+            </button>
           </div>
         </div>
       </section>
 
-      {/* Vibrant Color-Coded Stat Tiles */}
-      <section className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      {/* Compact Studio Modules Grid */}
+      <section className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
         <div
           onClick={() => onNavigate('conversations', undefined, 'full')}
-          className="surface-card surface-card-interactive rounded-2xl p-4 flex items-center gap-3.5 cursor-pointer"
-          style={{ borderBottomWidth: '4px', borderBottomColor: 'var(--sky)' }}
+          className="surface-card surface-card-interactive rounded-xl p-3.5 flex items-center gap-3 cursor-pointer"
         >
           <div
-            className="h-12 w-12 rounded-2xl flex items-center justify-center shrink-0 text-white"
-            style={{ backgroundColor: 'var(--sky)', borderBottom: '3px solid var(--sky-dark)' }}
+            className="h-9 w-9 rounded-lg flex items-center justify-center shrink-0"
+            style={{ backgroundColor: 'var(--bg-sky-soft)', color: 'var(--sky)' }}
           >
-            <MessageCircle className="h-6 w-6" />
+            <MessageCircle className="h-4 w-4" />
           </div>
-          <div>
-            <div className="text-2xl font-display font-black leading-none">
+          <div className="min-w-0">
+            <div className="text-base font-bold leading-tight tabular-nums">
               {totalConversations.toLocaleString()}
             </div>
-            <div className="text-xs font-bold mt-1" style={{ color: 'var(--text-muted)' }}>
+            <div className="text-[11px] font-medium truncate" style={{ color: 'var(--text-muted)' }}>
               Conversations
             </div>
           </div>
@@ -245,20 +242,19 @@ export const HomePage: React.FC<HomePageProps> = ({
 
         <div
           onClick={() => onNavigate('stories')}
-          className="surface-card surface-card-interactive rounded-2xl p-4 flex items-center gap-3.5 cursor-pointer"
-          style={{ borderBottomWidth: '4px', borderBottomColor: 'var(--violet)' }}
+          className="surface-card surface-card-interactive rounded-xl p-3.5 flex items-center gap-3 cursor-pointer"
         >
           <div
-            className="h-12 w-12 rounded-2xl flex items-center justify-center shrink-0 text-white"
-            style={{ backgroundColor: 'var(--violet)', borderBottom: '3px solid var(--violet-dark)' }}
+            className="h-9 w-9 rounded-lg flex items-center justify-center shrink-0"
+            style={{ backgroundColor: 'var(--bg-violet-soft)', color: 'var(--violet)' }}
           >
-            <BookOpen className="h-6 w-6" />
+            <BookOpen className="h-4 w-4" />
           </div>
-          <div>
-            <div className="text-2xl font-display font-black leading-none">
+          <div className="min-w-0">
+            <div className="text-base font-bold leading-tight tabular-nums">
               {progress.completedStories.length}/{stories.length}
             </div>
-            <div className="text-xs font-bold mt-1" style={{ color: 'var(--text-muted)' }}>
+            <div className="text-[11px] font-medium truncate" style={{ color: 'var(--text-muted)' }}>
               Short Stories
             </div>
           </div>
@@ -266,97 +262,97 @@ export const HomePage: React.FC<HomePageProps> = ({
 
         <div
           onClick={() => onNavigate('phrases')}
-          className="surface-card surface-card-interactive rounded-2xl p-4 flex items-center gap-3.5 cursor-pointer"
-          style={{ borderBottomWidth: '4px', borderBottomColor: 'var(--accent)' }}
+          className="surface-card surface-card-interactive rounded-xl p-3.5 flex items-center gap-3 cursor-pointer"
         >
           <div
-            className="h-12 w-12 rounded-2xl flex items-center justify-center shrink-0 text-white"
-            style={{ backgroundColor: 'var(--accent)', borderBottom: '3px solid var(--accent-dark)' }}
+            className="h-9 w-9 rounded-lg flex items-center justify-center shrink-0"
+            style={{ backgroundColor: 'var(--bg-accent-soft)', color: 'var(--accent)' }}
           >
-            <Layers className="h-6 w-6" />
+            <Layers className="h-4 w-4" />
           </div>
-          <div>
-            <div className="text-2xl font-display font-black leading-none">
+          <div className="min-w-0">
+            <div className="text-base font-bold leading-tight tabular-nums">
               {progress.masteredPhrases.length}/{phrases.length}
             </div>
-            <div className="text-xs font-bold mt-1" style={{ color: 'var(--text-muted)' }}>
-              Chunks Mastered
+            <div className="text-[11px] font-medium truncate" style={{ color: 'var(--text-muted)' }}>
+              Phrases
             </div>
           </div>
         </div>
 
         <div
           onClick={() => onNavigate('speaking', undefined, 'monologue')}
-          className="surface-card surface-card-interactive rounded-2xl p-4 flex items-center gap-3.5 cursor-pointer"
-          style={{ borderBottomWidth: '4px', borderBottomColor: 'var(--amber-bright)' }}
+          className="surface-card surface-card-interactive rounded-xl p-3.5 flex items-center gap-3 cursor-pointer"
         >
           <div
-            className="h-12 w-12 rounded-2xl flex items-center justify-center shrink-0 text-white"
-            style={{
-              backgroundColor: 'var(--amber-bright)',
-              borderBottom: '3px solid var(--amber-dark)',
-            }}
+            className="h-9 w-9 rounded-lg flex items-center justify-center shrink-0"
+            style={{ backgroundColor: 'var(--bg-amber-soft)', color: 'var(--amber)' }}
           >
-            <Mic className="h-6 w-6" />
+            <Mic className="h-4 w-4" />
           </div>
-          <div>
-            <div className="text-2xl font-display font-black leading-none">
+          <div className="min-w-0">
+            <div className="text-base font-bold leading-tight tabular-nums">
               {progress.shadowingSessions}
             </div>
-            <div className="text-xs font-bold mt-1" style={{ color: 'var(--text-muted)' }}>
+            <div className="text-[11px] font-medium truncate" style={{ color: 'var(--text-muted)' }}>
               Shadowing Runs
             </div>
           </div>
         </div>
       </section>
 
-      {/* Color-Coded 4-Step Daily Quest Routine */}
-      <section className="space-y-4">
-        <div className="flex items-end justify-between gap-2">
-          <div>
-            <h2 className="text-xl sm:text-2xl font-black">Today&apos;s 15-Minute Speaking Quest</h2>
-            <p className="text-xs sm:text-sm" style={{ color: 'var(--text-muted)' }}>
-              Complete all 4 bite-sized quests to hit 80+ XP with fresh material every day.
-            </p>
-          </div>
+      {/* Today's Plan (4-Step Daily Routine) */}
+      <section className="space-y-2.5">
+        <div className="flex items-baseline justify-between gap-2">
+          <h2 className="text-sm font-bold">Today&apos;s 15-Minute Plan</h2>
+          <span className="text-[11px]" style={{ color: 'var(--text-muted)' }}>
+            4 fresh steps · 80 XP total
+          </span>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 sm:gap-3">
           {todayConv && (
             <div
               onClick={() => onNavigate('conversations', todayConv.id, 'full')}
-              className="surface-card surface-card-interactive rounded-2xl p-5 cursor-pointer group flex flex-col justify-between gap-4"
-              style={{ borderLeftWidth: '6px', borderLeftColor: 'var(--sky)' }}
+              className="surface-card surface-card-interactive rounded-xl p-3.5 sm:p-4 cursor-pointer group flex flex-col justify-between gap-3"
             >
-              <div className="space-y-2">
+              <div className="space-y-1.5">
                 <div className="flex items-center justify-between gap-2">
                   <span
-                    className="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full"
-                    style={{ backgroundColor: 'var(--bg-sky-soft)', color: 'var(--sky-dark)' }}
+                    className="text-[11px] font-semibold uppercase tracking-wide"
+                    style={{ color: 'var(--sky)' }}
                   >
-                    Quest 1 • Shadow Dialogue
+                    01 · Shadow Dialogue
                   </span>
                   <span
-                    className="text-[11px] font-black px-2 py-0.5 rounded-lg"
-                    style={{ backgroundColor: 'var(--bg-accent-soft)', color: 'var(--accent-dark)' }}
+                    className="text-[11px] font-mono font-semibold"
+                    style={{ color: 'var(--text-muted)' }}
                   >
                     +25 XP
                   </span>
                 </div>
-                <h3 className="text-lg font-extrabold group-hover:underline">{todayConv.title}</h3>
-                <p className="text-xs leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                <h3 className="text-sm font-semibold truncate group-hover:underline">
+                  {todayConv.title}
+                </h3>
+                <p
+                  className="text-xs leading-relaxed line-clamp-2"
+                  style={{ color: 'var(--text-secondary)' }}
+                >
                   {todayConv.subtitle}
                 </p>
               </div>
               <div
-                className="flex items-center justify-between text-xs font-extrabold"
-                style={{ color: 'var(--sky-dark)' }}
+                className="flex items-center justify-between text-[11px] pt-2 border-t"
+                style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-muted)' }}
               >
                 <span>
-                  {todayConv.category} • {todayConv.lines.length} lines
+                  {todayConv.category} · {todayConv.lines.length} lines
                 </span>
-                <span className="inline-flex items-center gap-1">
-                  Open Studio <ArrowRight className="h-3.5 w-3.5" />
+                <span
+                  className="inline-flex items-center gap-1 font-semibold"
+                  style={{ color: 'var(--accent)' }}
+                >
+                  Open Studio <ArrowRight className="h-3 w-3" />
                 </span>
               </div>
             </div>
@@ -365,40 +361,45 @@ export const HomePage: React.FC<HomePageProps> = ({
           {todayStory && (
             <div
               onClick={() => onNavigate('stories', todayStory.id)}
-              className="surface-card surface-card-interactive rounded-2xl p-5 cursor-pointer group flex flex-col justify-between gap-4"
-              style={{ borderLeftWidth: '6px', borderLeftColor: 'var(--violet)' }}
+              className="surface-card surface-card-interactive rounded-xl p-3.5 sm:p-4 cursor-pointer group flex flex-col justify-between gap-3"
             >
-              <div className="space-y-2">
+              <div className="space-y-1.5">
                 <div className="flex items-center justify-between gap-2">
                   <span
-                    className="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full"
-                    style={{ backgroundColor: 'var(--bg-violet-soft)', color: 'var(--violet)' }}
+                    className="text-[11px] font-semibold uppercase tracking-wide"
+                    style={{ color: 'var(--violet)' }}
                   >
-                    Quest 2 • Read &amp; Retell Story
+                    02 · Read &amp; Retell
                   </span>
                   <span
-                    className="text-[11px] font-black px-2 py-0.5 rounded-lg"
-                    style={{ backgroundColor: 'var(--bg-accent-soft)', color: 'var(--accent-dark)' }}
+                    className="text-[11px] font-mono font-semibold"
+                    style={{ color: 'var(--text-muted)' }}
                   >
                     +20 XP
                   </span>
                 </div>
-                <h3 className="font-story text-xl font-semibold group-hover:underline">
+                <h3 className="font-story text-[15px] font-semibold truncate group-hover:underline">
                   {todayStory.title}
                 </h3>
-                <p className="text-xs leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                <p
+                  className="text-xs leading-relaxed line-clamp-2"
+                  style={{ color: 'var(--text-secondary)' }}
+                >
                   {todayStory.summary}
                 </p>
               </div>
               <div
-                className="flex items-center justify-between text-xs font-extrabold"
-                style={{ color: 'var(--violet)' }}
+                className="flex items-center justify-between text-[11px] pt-2 border-t"
+                style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-muted)' }}
               >
                 <span>
-                  {todayStory.genre} • {todayStory.readTimeMin} min read
+                  {todayStory.genre} · {todayStory.readTimeMin} min read
                 </span>
-                <span className="inline-flex items-center gap-1">
-                  Read Story <ArrowRight className="h-3.5 w-3.5" />
+                <span
+                  className="inline-flex items-center gap-1 font-semibold"
+                  style={{ color: 'var(--accent)' }}
+                >
+                  Read Story <ArrowRight className="h-3 w-3" />
                 </span>
               </div>
             </div>
@@ -407,36 +408,43 @@ export const HomePage: React.FC<HomePageProps> = ({
           {todayGrammar && (
             <div
               onClick={() => onNavigate('grammar', todayGrammar.id)}
-              className="surface-card surface-card-interactive rounded-2xl p-5 cursor-pointer group flex flex-col justify-between gap-4"
-              style={{ borderLeftWidth: '6px', borderLeftColor: 'var(--amber-bright)' }}
+              className="surface-card surface-card-interactive rounded-xl p-3.5 sm:p-4 cursor-pointer group flex flex-col justify-between gap-3"
             >
-              <div className="space-y-2">
+              <div className="space-y-1.5">
                 <div className="flex items-center justify-between gap-2">
                   <span
-                    className="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full"
-                    style={{ backgroundColor: 'var(--bg-amber-soft)', color: 'var(--amber)' }}
+                    className="text-[11px] font-semibold uppercase tracking-wide"
+                    style={{ color: 'var(--amber)' }}
                   >
-                    Quest 3 • Spoken Pattern Fix
+                    03 · Spoken Pattern
                   </span>
                   <span
-                    className="text-[11px] font-black px-2 py-0.5 rounded-lg"
-                    style={{ backgroundColor: 'var(--bg-accent-soft)', color: 'var(--accent-dark)' }}
+                    className="text-[11px] font-mono font-semibold"
+                    style={{ color: 'var(--text-muted)' }}
                   >
                     +15 XP
                   </span>
                 </div>
-                <h3 className="text-lg font-extrabold group-hover:underline">{todayGrammar.title}</h3>
-                <p className="text-xs leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                <h3 className="text-sm font-semibold truncate group-hover:underline">
+                  {todayGrammar.title}
+                </h3>
+                <p
+                  className="text-xs leading-relaxed line-clamp-2"
+                  style={{ color: 'var(--text-secondary)' }}
+                >
                   {todayGrammar.tagline}
                 </p>
               </div>
               <div
-                className="flex items-center justify-between text-xs font-extrabold"
-                style={{ color: 'var(--amber)' }}
+                className="flex items-center justify-between text-[11px] pt-2 border-t"
+                style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-muted)' }}
               >
                 <span>{todayGrammar.category}</span>
-                <span className="inline-flex items-center gap-1">
-                  Learn Pattern <ArrowRight className="h-3.5 w-3.5" />
+                <span
+                  className="inline-flex items-center gap-1 font-semibold"
+                  style={{ color: 'var(--accent)' }}
+                >
+                  Learn Pattern <ArrowRight className="h-3 w-3" />
                 </span>
               </div>
             </div>
@@ -445,36 +453,43 @@ export const HomePage: React.FC<HomePageProps> = ({
           {todayPrompt && (
             <div
               onClick={() => onNavigate('speaking', todayPrompt.id, 'monologue')}
-              className="surface-card surface-card-interactive rounded-2xl p-5 cursor-pointer group flex flex-col justify-between gap-4"
-              style={{ borderLeftWidth: '6px', borderLeftColor: 'var(--accent)' }}
+              className="surface-card surface-card-interactive rounded-xl p-3.5 sm:p-4 cursor-pointer group flex flex-col justify-between gap-3"
             >
-              <div className="space-y-2">
+              <div className="space-y-1.5">
                 <div className="flex items-center justify-between gap-2">
                   <span
-                    className="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full"
-                    style={{ backgroundColor: 'var(--bg-accent-soft)', color: 'var(--accent-dark)' }}
+                    className="text-[11px] font-semibold uppercase tracking-wide"
+                    style={{ color: 'var(--accent)' }}
                   >
-                    Quest 4 • 60s Monologue
+                    04 · 60s Monologue
                   </span>
                   <span
-                    className="text-[11px] font-black px-2 py-0.5 rounded-lg"
-                    style={{ backgroundColor: 'var(--bg-accent-soft)', color: 'var(--accent-dark)' }}
+                    className="text-[11px] font-mono font-semibold"
+                    style={{ color: 'var(--text-muted)' }}
                   >
                     +20 XP
                   </span>
                 </div>
-                <h3 className="text-lg font-extrabold group-hover:underline">{todayPrompt.title}</h3>
-                <p className="text-xs leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                <h3 className="text-sm font-semibold truncate group-hover:underline">
+                  {todayPrompt.title}
+                </h3>
+                <p
+                  className="text-xs leading-relaxed line-clamp-2"
+                  style={{ color: 'var(--text-secondary)' }}
+                >
                   &ldquo;{todayPrompt.promptEn}&rdquo;
                 </p>
               </div>
               <div
-                className="flex items-center justify-between text-xs font-extrabold"
-                style={{ color: 'var(--accent-dark)' }}
+                className="flex items-center justify-between text-[11px] pt-2 border-t"
+                style={{ borderColor: 'var(--border-subtle)', color: 'var(--text-muted)' }}
               >
-                <span>{todayPrompt.suggestedChunks.length} target chunks included</span>
-                <span className="inline-flex items-center gap-1">
-                  Start Talking <ArrowRight className="h-3.5 w-3.5" />
+                <span>{todayPrompt.suggestedChunks.length} target chunks</span>
+                <span
+                  className="inline-flex items-center gap-1 font-semibold"
+                  style={{ color: 'var(--accent)' }}
+                >
+                  Start Talking <ArrowRight className="h-3 w-3" />
                 </span>
               </div>
             </div>
@@ -482,69 +497,69 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
-      {/* Today's 6 Natural Chunks */}
+      {/* Today's 6 Phrases */}
       {todayPhrases.length > 0 && (
-        <section className="space-y-4">
-          <div className="flex items-center justify-between">
+        <section className="space-y-2.5">
+          <div className="flex items-center justify-between gap-2">
             <div>
-              <h2 className="text-xl font-black">Fresh Native Chunks to Use Today</h2>
-              <p className="text-xs" style={{ color: 'var(--text-muted)' }}>
-                Tap audio, repeat out loud twice, and drop favorites into your SRS flashcard deck.
+              <h2 className="text-sm font-bold">Today&apos;s 6 Native Phrases</h2>
+              <p className="text-[11px]" style={{ color: 'var(--text-muted)' }}>
+                Listen, repeat out loud twice, and save favorites to your SRS deck.
               </p>
             </div>
             <button
               type="button"
               onClick={() => onNavigate('phrases')}
-              className="text-xs font-extrabold inline-flex items-center gap-1 cursor-pointer hover:underline"
-              style={{ color: 'var(--sky-dark)' }}
+              className="text-xs font-semibold inline-flex items-center gap-1 cursor-pointer hover:underline shrink-0"
+              style={{ color: 'var(--accent)' }}
             >
-              Browse all {phrases.length.toLocaleString()}+ <ArrowRight className="h-3.5 w-3.5" />
+              All {phrases.length.toLocaleString()}+ <ArrowRight className="h-3.5 w-3.5" />
             </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             {todayPhrases.map((p) => {
               const saved = isCardInDeck(`phrase:${p.id}`);
               return (
                 <div
                   key={p.id}
-                  className="surface-card surface-card-interactive rounded-2xl p-4 flex flex-col justify-between gap-3"
+                  className="surface-card rounded-xl p-3 flex flex-col justify-between gap-2"
                 >
-                  <div className="space-y-1.5">
-                    <div className="flex items-start justify-between gap-2">
-                      <span className="font-display font-extrabold text-base leading-snug">
-                        {p.en}
-                      </span>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          void speakText(p.en, { rate: progress.preferences.speechRate })
-                        }
-                        className="p-2 rounded-xl shrink-0 cursor-pointer text-white"
-                        style={{
-                          backgroundColor: 'var(--sky)',
-                          borderBottom: '3px solid var(--sky-dark)',
-                        }}
-                        title="Listen"
-                      >
-                        <Volume2 className="h-3.5 w-3.5" />
-                      </button>
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="min-w-0 space-y-0.5">
+                      <div className="text-[15px] font-semibold leading-snug">{p.en}</div>
+                      <p className="text-xs font-medium" style={{ color: 'var(--text-secondary)' }}>
+                        {p.idText}
+                      </p>
                     </div>
-                    <p className="text-xs font-bold" style={{ color: 'var(--amber)' }}>
-                      {p.idText}
-                    </p>
-                    <p className="text-xs italic leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-                      &ldquo;{p.exampleEn}&rdquo;
-                    </p>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        void speakText(p.en, { rate: progress.preferences.speechRate })
+                      }
+                      className="h-7 w-7 rounded-lg shrink-0 flex items-center justify-center cursor-pointer transition-colors"
+                      style={{
+                        backgroundColor: 'var(--bg-subtle)',
+                        color: 'var(--accent)',
+                      }}
+                      title="Listen"
+                    >
+                      <Volume2 className="h-3.5 w-3.5" />
+                    </button>
                   </div>
+
+                  <p
+                    className="text-xs leading-relaxed line-clamp-1"
+                    style={{ color: 'var(--text-muted)' }}
+                  >
+                    &ldquo;{p.exampleEn}&rdquo;
+                  </p>
+
                   <div
                     className="flex items-center justify-between pt-2 border-t"
                     style={{ borderColor: 'var(--border-subtle)' }}
                   >
-                    <span
-                      className="text-[11px] font-bold px-2 py-0.5 rounded-md"
-                      style={{ backgroundColor: 'var(--bg-subtle)', color: 'var(--text-secondary)' }}
-                    >
+                    <span className="text-[11px]" style={{ color: 'var(--text-muted)' }}>
                       {p.category}
                     </span>
                     <button
@@ -561,16 +576,16 @@ export const HomePage: React.FC<HomePageProps> = ({
                           source: 'phrase',
                         })
                       }
-                      className="inline-flex items-center gap-1 text-xs font-extrabold cursor-pointer disabled:opacity-50"
-                      style={{ color: 'var(--accent-dark)' }}
+                      className="inline-flex items-center gap-1 text-[11px] font-semibold cursor-pointer disabled:opacity-50"
+                      style={{ color: 'var(--accent)' }}
                     >
                       {saved ? (
                         <>
-                          <CheckCircle2 className="h-3.5 w-3.5" /> In Deck
+                          <CheckCircle2 className="h-3 w-3" /> In Deck
                         </>
                       ) : (
                         <>
-                          <Plus className="h-3.5 w-3.5" /> Save to Deck
+                          <Plus className="h-3 w-3" /> +Deck
                         </>
                       )}
                     </button>

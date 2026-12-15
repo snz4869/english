@@ -41,66 +41,22 @@ import type {
 const NAV_ITEMS: {
   id: NavTab;
   label: string;
+  shortLabel: string;
   icon: React.ComponentType<{ className?: string }>;
-  activeBg: string;
-  activeColor: string;
-  activeBorder: string;
 }[] = [
-  {
-    id: 'home',
-    label: 'Today',
-    icon: Home,
-    activeBg: 'var(--bg-accent-soft)',
-    activeColor: 'var(--accent-dark)',
-    activeBorder: 'var(--accent)',
-  },
-  {
-    id: 'conversations',
-    label: 'Dialogues',
-    icon: MessageCircle,
-    activeBg: 'var(--bg-sky-soft)',
-    activeColor: 'var(--sky-dark)',
-    activeBorder: 'var(--sky)',
-  },
-  {
-    id: 'stories',
-    label: 'Stories',
-    icon: BookOpen,
-    activeBg: 'var(--bg-violet-soft)',
-    activeColor: 'var(--violet)',
-    activeBorder: 'var(--violet)',
-  },
-  {
-    id: 'phrases',
-    label: '1,200+ Chunks',
-    icon: Layers,
-    activeBg: 'var(--bg-amber-soft)',
-    activeColor: 'var(--amber)',
-    activeBorder: 'var(--amber-bright)',
-  },
-  {
-    id: 'grammar',
-    label: 'Spoken Lab',
-    icon: Sparkles,
-    activeBg: 'var(--bg-violet-soft)',
-    activeColor: 'var(--violet)',
-    activeBorder: 'var(--violet)',
-  },
-  {
-    id: 'speaking',
-    label: 'Speak & Drills',
-    icon: Mic,
-    activeBg: 'var(--bg-rose-soft)',
-    activeColor: 'var(--rose)',
-    activeBorder: 'var(--rose)',
-  },
+  { id: 'home', label: 'Today', shortLabel: 'Today', icon: Home },
+  { id: 'conversations', label: 'Dialogues', shortLabel: 'Dialogues', icon: MessageCircle },
+  { id: 'stories', label: 'Stories', shortLabel: 'Stories', icon: BookOpen },
+  { id: 'phrases', label: 'Phrases', shortLabel: 'Phrases', icon: Layers },
+  { id: 'grammar', label: 'Grammar', shortLabel: 'Grammar', icon: Sparkles },
+  { id: 'speaking', label: 'Drills', shortLabel: 'Drills', icon: Mic },
 ];
 
 const THEME_LABELS: Record<AppTheme, string> = {
-  arcade: 'Arcade Pop',
-  midnight: 'Midnight',
-  sunset: 'Sunset',
-  ocean: 'Ocean',
+  arcade: 'Studio',
+  midnight: 'Obsidian',
+  sunset: 'Paper',
+  ocean: 'Nordic',
 };
 
 const AppShell: React.FC = () => {
@@ -174,145 +130,130 @@ const AppShell: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col pb-20 md:pb-10">
-      {/* Vibrant Sticky Top HUD */}
+    <div className="min-h-screen flex flex-col pb-16 md:pb-8">
+      {/* Sleek Frosted Top Bar */}
       <header
-        className="sticky top-0 z-30 border-b-2 backdrop-blur-md"
+        className="sticky top-0 z-30 border-b backdrop-blur-md"
         style={{
           backgroundColor:
             progress.preferences.theme === 'midnight'
-              ? 'rgba(19, 31, 36, 0.92)'
-              : 'rgba(255, 255, 255, 0.92)',
+              ? 'rgba(11, 15, 20, 0.85)'
+              : 'rgba(255, 255, 255, 0.85)',
           borderColor: 'var(--border-subtle)',
         }}
       >
-        <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
-          {/* Playful Brand Logo */}
+        <div className="max-w-5xl mx-auto px-3.5 sm:px-6 h-14 flex items-center justify-between gap-2">
+          {/* Minimal Brand */}
           <button
             type="button"
             onClick={() => navigateTo('home')}
-            className="flex items-center gap-2.5 cursor-pointer group"
+            className="flex items-center gap-2 cursor-pointer group shrink-0"
           >
             <div
-              className="h-10 w-10 rounded-2xl flex items-center justify-center text-white font-display font-black text-base shadow-sm transition-transform group-hover:scale-105"
-              style={{
-                background: 'var(--hero-gradient)',
-                borderBottom: '3px solid rgba(0,0,0,0.2)',
-              }}
+              className="h-7 w-7 rounded-lg flex items-center justify-center text-white font-bold text-xs tracking-tight"
+              style={{ backgroundColor: 'var(--accent)' }}
             >
               SF
             </div>
-            <div className="text-left">
-              <div className="font-display font-black text-lg leading-none tracking-tight">
-                SpeakFlow
-              </div>
-              <div
-                className="text-[10px] font-bold uppercase tracking-wider mt-0.5"
-                style={{ color: 'var(--sky)' }}
-              >
-                Fluency Studio
-              </div>
-            </div>
+            <span className="font-bold text-sm tracking-tight">SpeakFlow</span>
           </button>
 
-          {/* Desktop Color-Coded Nav */}
-          <nav className="hidden md:flex items-center gap-1.5">
-            {NAV_ITEMS.map(({ id, label, icon: Icon, activeBg, activeColor, activeBorder }) => {
+          {/* Desktop Clean Segmented Nav */}
+          <nav className="hidden md:flex items-center gap-0.5 rounded-lg p-0.5" style={{ backgroundColor: 'var(--bg-subtle)' }}>
+            {NAV_ITEMS.map(({ id, label, icon: Icon }) => {
               const active = tab === id;
               return (
                 <button
                   key={id}
                   type="button"
                   onClick={() => navigateTo(id)}
-                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-extrabold transition-all cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md text-xs font-semibold transition-all cursor-pointer"
                   style={{
-                    backgroundColor: active ? activeBg : 'transparent',
-                    color: active ? activeColor : 'var(--text-secondary)',
-                    border: active ? `2px solid ${activeBorder}` : '2px solid transparent',
+                    backgroundColor: active ? 'var(--bg-surface)' : 'transparent',
+                    color: active ? 'var(--text-primary)' : 'var(--text-muted)',
+                    boxShadow: active ? '0 1px 2px rgba(15, 23, 42, 0.06)' : undefined,
                   }}
                 >
-                  <Icon className="h-4 w-4" />
+                  <Icon className="h-3.5 w-3.5" />
                   {label}
                 </button>
               );
             })}
           </nav>
 
-          {/* Gamified HUD Right Controls */}
+          {/* Compact Right Metrics & Controls */}
           <div className="flex items-center gap-1.5">
             <div
-              className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-extrabold border-2"
+              className="hidden sm:inline-flex items-center gap-1 px-2 py-1 rounded-md text-[11px] font-mono font-semibold"
               style={{
-                backgroundColor: 'var(--bg-sky-soft)',
-                color: 'var(--sky-dark)',
-                borderColor: 'var(--sky)',
+                backgroundColor: 'var(--bg-subtle)',
+                color: 'var(--text-secondary)',
               }}
               title="Today's XP"
             >
-              <Zap className="h-3.5 w-3.5 fill-current" />
-              {progress.dailyXp || 0} XP
+              <Zap className="h-3 w-3" style={{ color: 'var(--accent)' }} />
+              {progress.dailyXp || 0}
             </div>
 
             <div
-              className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-extrabold border-2"
+              className="hidden sm:inline-flex items-center gap-1 px-2 py-1 rounded-md text-[11px] font-mono font-semibold"
               style={{
-                backgroundColor: 'var(--bg-amber-soft)',
-                color: 'var(--amber)',
-                borderColor: 'var(--amber-bright)',
+                backgroundColor: 'var(--bg-subtle)',
+                color: 'var(--text-secondary)',
               }}
               title="Daily speaking streak"
             >
-              <Flame className="h-3.5 w-3.5 fill-current" />
+              <Flame className="h-3 w-3" style={{ color: 'var(--amber-bright)' }} />
               {progress.streakDays}d
             </div>
 
             <button
               type="button"
               onClick={cycleTheme}
-              className="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl border-2 text-xs font-bold cursor-pointer hover:opacity-85"
+              className="inline-flex items-center gap-1.5 px-2 py-1.5 rounded-lg border text-xs font-medium cursor-pointer transition-colors"
               style={{
-                backgroundColor: 'var(--bg-violet-soft)',
-                borderColor: 'var(--violet)',
-                color: 'var(--violet)',
+                backgroundColor: 'var(--bg-surface)',
+                borderColor: 'var(--border-subtle)',
+                color: 'var(--text-secondary)',
               }}
-              title="Switch color theme (Arcade Pop / Midnight / Sunset / Ocean)"
+              title="Switch theme (Studio / Obsidian / Paper / Nordic)"
             >
-              <Palette className="h-4 w-4" />
+              <Palette className="h-3.5 w-3.5" />
               <span className="hidden lg:inline">{THEME_LABELS[progress.preferences.theme]}</span>
             </button>
 
             <button
               type="button"
               onClick={() => setSettingsOpen(true)}
-              className="p-2 rounded-xl border-2 cursor-pointer hover:opacity-80"
+              className="p-1.5 rounded-lg border cursor-pointer transition-colors"
               style={{
                 backgroundColor: 'var(--bg-surface)',
                 borderColor: 'var(--border-subtle)',
                 color: 'var(--text-secondary)',
               }}
-              title="Themes, Voice, Speed & Backup"
+              title="Settings, Voice & Backup"
             >
-              <Settings className="h-4 w-4" />
+              <Settings className="h-3.5 w-3.5" />
             </button>
           </div>
         </div>
       </header>
 
       {/* Main Content */}
-      <main className="flex-1 max-w-6xl w-full mx-auto px-4 py-6 sm:py-8">
+      <main className="flex-1 max-w-5xl w-full mx-auto px-3.5 sm:px-6 py-4 sm:py-6">
         {loading ? (
-          <div className="surface-card rounded-3xl p-12 text-center space-y-3">
+          <div className="surface-card rounded-xl p-10 text-center space-y-2.5">
             <div
-              className="h-9 w-9 rounded-full border-4 border-t-transparent animate-spin mx-auto"
-              style={{ borderColor: 'var(--sky)', borderTopColor: 'transparent' }}
+              className="h-6 w-6 rounded-full border-2 border-t-transparent animate-spin mx-auto"
+              style={{ borderColor: 'var(--accent)', borderTopColor: 'transparent' }}
             />
-            <p className="text-sm font-bold">
-              Loading your 1,150+ conversations &amp; interactive fluency studio...
+            <p className="text-xs font-medium" style={{ color: 'var(--text-muted)' }}>
+              Loading studio content...
             </p>
           </div>
         ) : loadError ? (
-          <div className="surface-card rounded-3xl p-10 text-center space-y-2">
-            <p className="text-base font-bold" style={{ color: 'var(--rose)' }}>
+          <div className="surface-card rounded-xl p-8 text-center space-y-1.5">
+            <p className="text-sm font-semibold" style={{ color: 'var(--rose)' }}>
               Could not load content library
             </p>
             <p className="text-xs" style={{ color: 'var(--text-muted)' }}>
@@ -360,29 +301,32 @@ const AppShell: React.FC = () => {
         )}
       </main>
 
-      {/* Mobile Bottom Nav */}
+      {/* Sleek Frosted Mobile Bottom Nav */}
       <nav
-        className="md:hidden fixed bottom-0 left-0 right-0 z-30 border-t-2 px-1 py-1.5 grid grid-cols-6 gap-0.5"
+        className="md:hidden fixed bottom-0 left-0 right-0 z-30 border-t backdrop-blur-md px-1 py-1 grid grid-cols-6 gap-0.5"
         style={{
-          backgroundColor: 'var(--bg-surface)',
+          backgroundColor:
+            progress.preferences.theme === 'midnight'
+              ? 'rgba(11, 15, 20, 0.92)'
+              : 'rgba(255, 255, 255, 0.92)',
           borderColor: 'var(--border-subtle)',
         }}
       >
-        {NAV_ITEMS.map(({ id, label, icon: Icon, activeColor, activeBg }) => {
+        {NAV_ITEMS.map(({ id, shortLabel, icon: Icon }) => {
           const active = tab === id;
           return (
             <button
               key={id}
               type="button"
               onClick={() => navigateTo(id)}
-              className="flex flex-col items-center justify-center py-1 rounded-xl text-[10px] font-extrabold cursor-pointer"
+              className="flex flex-col items-center justify-center py-1 rounded-lg text-[10px] font-semibold cursor-pointer transition-colors"
               style={{
-                backgroundColor: active ? activeBg : 'transparent',
-                color: active ? activeColor : 'var(--text-muted)',
+                backgroundColor: active ? 'var(--bg-accent-soft)' : 'transparent',
+                color: active ? 'var(--accent)' : 'var(--text-muted)',
               }}
             >
               <Icon className="h-4 w-4 mb-0.5" />
-              <span className="truncate max-w-full">{label.split(' ')[0]}</span>
+              <span className="truncate max-w-full">{shortLabel}</span>
             </button>
           );
         })}
