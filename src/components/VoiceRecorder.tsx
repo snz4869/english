@@ -16,34 +16,54 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
   const [error, setError] = useState<string | null>(null);
 
   const mediaRecorderRef = useRef<MediaRecorder | null>(null);
+  const streamRef = useRef<MediaStream | null>(null);
+  const audioUrlRef = useRef<string | null>(null);
   const chunksRef = useRef<Blob[]>([]);
   const timerRef = useRef<number | null>(null);
 
   useEffect(() => {
     return () => {
       if (timerRef.current) window.clearInterval(timerRef.current);
-      if (audioUrl) URL.revokeObjectURL(audioUrl);
+      if (mediaRecorderRef.current && mediaRecorderRef.current.state !== 'inactive') {
+        mediaRecorderRef.current.onstop = null;
+        try {
+          mediaRecorderRef.current.stop();
+        } catch {
+          // ignore
+        }
+      }
+      streamRef.current?.getTracks().forEach((t) => t.stop());
+      if (audioUrlRef.current) URL.revokeObjectURL(audioUrlRef.current);
     };
-  }, [audioUrl]);
+  }, []);
 
   const startRecording = async () => {
     setError(null);
-    if (!navigator.mediaDevices?.getUserMedia) {
+    if (!window.isSecureContext) {
+      setError('Microphone recording requires HTTPS or localhost.');
+      return;
+    }
+    if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {
       setError('Browser does not support microphone recording.');
       return;
     }
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      streamRef.current = stream;
       const recorder = new MediaRecorder(stream);
       chunksRef.current = [];
       recorder.ondataavailable = (e) => {
         if (e.data.size > 0) chunksRef.current.push(e.data);
       };
       recorder.onstop = () => {
-        const blob = new Blob(chunksRef.current, { type: 'audio/webm' });
-        if (audioUrl) URL.revokeObjectURL(audioUrl);
-        setAudioUrl(URL.createObjectURL(blob));
+        const mimeType = recorder.mimeType || 'audio/webm';
+        const blob = new Blob(chunksRef.current, { type: mimeType });
+        if (audioUrlRef.current) URL.revokeObjectURL(audioUrlRef.current);
+        const nextUrl = URL.createObjectURL(blob);
+        audioUrlRef.current = nextUrl;
+        setAudioUrl(nextUrl);
         stream.getTracks().forEach((t) => t.stop());
+        if (streamRef.current === stream) streamRef.current = null;
       };
       recorder.start();
       mediaRecorderRef.current = recorder;
@@ -52,14 +72,23 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
       timerRef.current = window.setInterval(() => {
         setSeconds((s) => s + 1);
       }, 1000);
-    } catch {
-      setError('Microphone permission denied. Allow mic access to record.');
+    } catch (err) {
+      const name = err instanceof DOMException ? err.name : '';
+      if (name === 'NotFoundError' || name === 'DevicesNotFoundError') {
+        setError('No microphone detected. Check your audio input device.');
+      } else if (name === 'NotAllowedError' || name === 'PermissionDeniedError') {
+        setError('Microphone permission denied. Allow mic access in browser settings.');
+      } else {
+        setError('Could not start microphone recording. Check browser mic permissions.');
+      }
     }
   };
 
   const stopRecording = () => {
     if (mediaRecorderRef.current && recording) {
-      mediaRecorderRef.current.stop();
+      if (mediaRecorderRef.current.state !== 'inactive') {
+        mediaRecorderRef.current.stop();
+      }
       setRecording(false);
       if (timerRef.current) {
         window.clearInterval(timerRef.current);
@@ -69,7 +98,10 @@ export const VoiceRecorder: React.FC<VoiceRecorderProps> = ({
   };
 
   const clearRecording = () => {
-    if (audioUrl) URL.revokeObjectURL(audioUrl);
+    if (audioUrlRef.current) {
+      URL.revokeObjectURL(audioUrlRef.current);
+      audioUrlRef.current = null;
+    }
     setAudioUrl(null);
     setSeconds(0);
   };

@@ -144,6 +144,7 @@ export interface SrsCard {
 }
 
 export type AppTheme = 'arcade' | 'midnight' | 'sunset' | 'ocean';
+export type TtsEngine = 'neural' | 'browser';
 
 export interface UserProgress {
   completedConversations: string[];
@@ -166,6 +167,9 @@ export interface UserProgress {
     soundEffects: boolean;
     speechRate: number;
     shadowPauseMultiplier: number;
+    ttsEngine: TtsEngine;
+    neuralVoiceA: string;
+    neuralVoiceB: string;
     voiceNameA: string;
     voiceNameB: string;
     defaultDisplayMode: 'both' | 'blur-id' | 'hide-en';

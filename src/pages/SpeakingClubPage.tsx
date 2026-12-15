@@ -1,6 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
   Clock,
   Headphones,
   Layers,
@@ -13,12 +15,14 @@ import {
   Square,
   Trash2,
   Volume2,
+  X,
   Zap,
 } from 'lucide-react';
 import { VoiceRecorder } from '../components/VoiceRecorder';
 import { useApp } from '../context/AppContext';
 import {
   evaluateSpokenLine,
+  formatSpeechError,
   isSpeechRecognitionSupported,
   speakText,
   startSpeechCheck,
@@ -112,8 +116,18 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
   // --- TAB 3: Duolingo/Babbel Sentence Builder ---
   const [builderSeed, setBuilderSeed] = useState(() => Math.floor(Math.random() * 500));
   const [pickedIndices, setPickedIndices] = useState<number[]>([]);
+  const [selectedPickedPos, setSelectedPickedPos] = useState<number | null>(null);
+  const [draggingPickedIdx, setDraggingPickedIdx] = useState<number | null>(null);
   const [builderStatus, setBuilderStatus] = useState<'playing' | 'correct' | 'wrong'>('playing');
   const [builderStreak, setBuilderStreak] = useState(0);
+  const pickedPillRefs = useRef<(HTMLButtonElement | null)[]>([]);
+  const dragStateRef = useRef<{
+    tokenIdx: number;
+    currentPos: number;
+    startX: number;
+    startY: number;
+    moved: boolean;
+  } | null>(null);
 
   // --- TAB 4: SRS Flashcard + ELSA Mic Check ---
   const [flipped, setFlipped] = useState(false);
@@ -121,7 +135,9 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
   const [srsMicActive, setSrsMicActive] = useState(false);
   const [srsMicTranscript, setSrsMicTranscript] = useState('');
   const [srsMicEval, setSrsMicEval] = useState<SpeechEvaluation | null>(null);
-  const stopSrsMicRef = useRef<(() => void) | null>(null);
+  const [srsMicError, setSrsMicError] = useState<string | null>(null);
+  const stopSrsMicRef = useRef<((abort?: boolean) => void) | null>(null);
+  const srsMicSessionRef = useRef(0);
 
   const dueCards = useMemo(() => getDueCards(progress.srsCards), [progress.srsCards]);
   const currentCard = dueCards[0] ?? null;
@@ -143,8 +159,9 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
   useEffect(() => {
     return () => {
       reflexRunIdRef.current += 1;
+      srsMicSessionRef.current += 1;
       stopSpeaking();
-      stopSrsMicRef.current?.();
+      stopSrsMicRef.current?.(true);
       if (timerRef.current) window.clearInterval(timerRef.current);
     };
   }, []);
@@ -293,12 +310,114 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
     [phrases, builderSeed]
   );
 
+  const movePickedWord = (from: number, to: number) => {
+    setPickedIndices((prev) => {
+      if (from === to || from < 0 || to < 0 || from >= prev.length || to >= prev.length) {
+        return prev;
+      }
+      const next = [...prev];
+      const [item] = next.splice(from, 1);
+      next.splice(to, 0, item);
+      return next;
+    });
+    setSelectedPickedPos(to);
+    setBuilderStatus('playing');
+  };
+
+  const removePickedWord = (pos: number) => {
+    setPickedIndices((prev) => prev.filter((_, i) => i !== pos));
+    setSelectedPickedPos(null);
+    setBuilderStatus('playing');
+  };
+
+  const handlePickedPointerDown = (
+    e: React.PointerEvent<HTMLButtonElement>,
+    tokenIdx: number,
+    pos: number
+  ) => {
+    if (builderStatus === 'correct') return;
+    e.currentTarget.setPointerCapture(e.pointerId);
+    dragStateRef.current = {
+      tokenIdx,
+      currentPos: pos,
+      startX: e.clientX,
+      startY: e.clientY,
+      moved: false,
+    };
+  };
+
+  const handlePickedPointerMove = (e: React.PointerEvent<HTMLButtonElement>) => {
+    const drag = dragStateRef.current;
+    if (!drag || builderStatus === 'correct') return;
+
+    if (!drag.moved) {
+      const dist = Math.hypot(e.clientX - drag.startX, e.clientY - drag.startY);
+      if (dist < 8) return;
+      drag.moved = true;
+      setDraggingPickedIdx(drag.tokenIdx);
+      setSelectedPickedPos(drag.currentPos);
+    }
+
+    // Find the pill under (or horizontally closest on the same row to) the pointer.
+    let targetPos = -1;
+    let bestDist = Infinity;
+    for (let i = 0; i < pickedIndices.length; i++) {
+      const el = pickedPillRefs.current[i];
+      if (!el) continue;
+      const rect = el.getBoundingClientRect();
+      if (
+        e.clientX >= rect.left &&
+        e.clientX <= rect.right &&
+        e.clientY >= rect.top &&
+        e.clientY <= rect.bottom
+      ) {
+        targetPos = i;
+        break;
+      }
+      const cy = (rect.top + rect.bottom) / 2;
+      if (Math.abs(e.clientY - cy) <= rect.height * 0.9) {
+        const cx = (rect.left + rect.right) / 2;
+        const dx = Math.abs(e.clientX - cx);
+        if (dx < bestDist && dx <= rect.width) {
+          bestDist = dx;
+          targetPos = i;
+        }
+      }
+    }
+
+    if (targetPos !== -1 && targetPos !== drag.currentPos) {
+      const from = drag.currentPos;
+      drag.currentPos = targetPos;
+      movePickedWord(from, targetPos);
+    }
+  };
+
+  const handlePickedPointerUp = (
+    e: React.PointerEvent<HTMLButtonElement>,
+    pos: number
+  ) => {
+    const drag = dragStateRef.current;
+    dragStateRef.current = null;
+    setDraggingPickedIdx(null);
+    if (e.currentTarget.hasPointerCapture(e.pointerId)) {
+      e.currentTarget.releasePointerCapture(e.pointerId);
+    }
+    if (!drag || drag.moved || builderStatus === 'correct') return;
+    // Tap once to select for left/right nudging; tap the selected word again to remove it.
+    if (selectedPickedPos === pos) {
+      removePickedWord(pos);
+    } else {
+      setSelectedPickedPos(pos);
+    }
+  };
+
   const checkBuilderAnswer = () => {
     if (!builderQ) return;
     const built = pickedIndices.map((i) => builderQ.shuffled[i]).join(' ');
     const target = builderQ.tokens.join(' ');
     if (built === target) {
       setBuilderStatus('correct');
+      setSelectedPickedPos(null);
       setBuilderStreak((s) => s + 1);
       addXp(10);
       void speakText(target, { rate: progress.preferences.speechRate });
@@ -311,6 +430,8 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
   const nextBuilderQuestion = () => {
     setBuilderSeed((s) => s + 17 + Math.floor(Math.random() * 40));
     setPickedIndices([]);
+    setSelectedPickedPos(null);
+    setDraggingPickedIdx(null);
     setBuilderStatus('playing');
   };
 
@@ -333,10 +454,13 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
 
   const handleRate = (rating: ReviewRating) => {
     if (!currentCard) return;
-    stopSrsMicRef.current?.();
+    srsMicSessionRef.current += 1;
+    stopSrsMicRef.current?.(true);
+    stopSrsMicRef.current = null;
     setSrsMicActive(false);
     setSrsMicTranscript('');
     setSrsMicEval(null);
+    setSrsMicError(null);
     reviewSrsCard(currentCard.id, rating);
     setFlipped(false);
   };
@@ -344,26 +468,40 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
   const toggleSrsMic = () => {
     if (!currentCard) return;
     if (srsMicActive) {
-      stopSrsMicRef.current?.();
-      stopSrsMicRef.current = null;
+      stopSrsMicRef.current?.(false);
       setSrsMicActive(false);
       return;
     }
+    const sessionId = ++srsMicSessionRef.current;
+    stopSrsMicRef.current?.(true);
+    stopSrsMicRef.current = null;
     setSrsMicActive(true);
     setSrsMicTranscript('');
     setSrsMicEval(null);
-    stopSrsMicRef.current = startSpeechCheck(
+    setSrsMicError(null);
+    const stopFn = startSpeechCheck(
       (transcript) => {
+        if (srsMicSessionRef.current !== sessionId) return;
+        setSrsMicError(null);
         setSrsMicTranscript(transcript);
         setSrsMicEval(evaluateSpokenLine(currentCard.en, transcript));
       },
       () => {
+        if (srsMicSessionRef.current !== sessionId) return;
+        stopSrsMicRef.current = null;
         setSrsMicActive(false);
       },
-      () => {
+      (errCode) => {
+        if (srsMicSessionRef.current !== sessionId) return;
+        setSrsMicError(formatSpeechError(errCode));
         setSrsMicActive(false);
       }
     );
+    if (stopFn) {
+      stopSrsMicRef.current = stopFn;
+    } else {
+      setSrsMicActive(false);
+    }
   };
 
   return (
@@ -886,38 +1024,111 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
             </p>
           </div>
 
-          {/* Answer Drop Zone */}
-          <div
-            className="min-h-[68px] rounded-2xl border-2 border-dashed p-3.5 flex flex-wrap gap-2 items-center"
-            style={{
-              borderColor:
-                builderStatus === 'correct'
-                  ? '#059669'
-                  : builderStatus === 'wrong'
-                  ? 'var(--rose)'
-                  : 'var(--border-strong)',
-              backgroundColor: 'var(--bg-subtle)',
-            }}
-          >
-            {pickedIndices.length === 0 ? (
-              <span className="text-xs" style={{ color: 'var(--text-muted)' }}>
-                Tap words below in natural spoken order...
-              </span>
-            ) : (
-              pickedIndices.map((idx, pos) => (
-                <button
-                  key={`${idx}-${pos}`}
-                  type="button"
-                  disabled={builderStatus === 'correct'}
-                  onClick={() => {
-                    setPickedIndices((prev) => prev.filter((_, i) => i !== pos));
-                    setBuilderStatus('playing');
-                  }}
-                  className="btn-3d btn-3d-sky px-3 py-1.5 text-sm animate-pop"
-                >
-                  {builderQ.shuffled[idx]}
-                </button>
-              ))
+          {/* Answer Drop Zone (drag any word left/right or tap to nudge/remove) */}
+          <div className="space-y-2.5">
+            <div
+              className="min-h-[68px] rounded-2xl border-2 border-dashed p-3.5 flex flex-wrap gap-2 items-center"
+              style={{
+                borderColor:
+                  builderStatus === 'correct'
+                    ? '#059669'
+                    : builderStatus === 'wrong'
+                    ? 'var(--rose)'
+                    : 'var(--border-strong)',
+                backgroundColor: 'var(--bg-subtle)',
+              }}
+            >
+              {pickedIndices.length === 0 ? (
+                <span className="text-xs" style={{ color: 'var(--text-muted)' }}>
+                  Tap words below in natural spoken order...
+                </span>
+              ) : (
+                pickedIndices.map((idx, pos) => {
+                  const isSelected = selectedPickedPos === pos && builderStatus !== 'correct';
+                  const isDragging = draggingPickedIdx === idx;
+                  return (
+                    <button
+                      key={idx}
+                      ref={(el) => {
+                        pickedPillRefs.current[pos] = el;
+                      }}
+                      type="button"
+                      disabled={builderStatus === 'correct'}
+                      onPointerDown={(e) => handlePickedPointerDown(e, idx, pos)}
+                      onPointerMove={handlePickedPointerMove}
+                      onPointerUp={(e) => handlePickedPointerUp(e, pos)}
+                      onPointerCancel={() => {
+                        dragStateRef.current = null;
+                        setDraggingPickedIdx(null);
+                      }}
+                      className={`btn-3d btn-3d-sky px-3 py-1.5 text-sm touch-none select-none ${
+                        isDragging ? 'scale-105 opacity-90 cursor-grabbing' : 'cursor-grab'
+                      }`}
+                      style={
+                        isSelected
+                          ? {
+                              boxShadow: '0 0 0 2.5px var(--amber-bright)',
+                            }
+                          : undefined
+                      }
+                      title="Drag left/right to reorder, or tap to move/remove"
+                    >
+                      {builderQ.shuffled[idx]}
+                    </button>
+                  );
+                })
+              )}
+            </div>
+
+            {builderStatus !== 'correct' && pickedIndices.length > 0 && (
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                {selectedPickedPos !== null && selectedPickedPos < pickedIndices.length ? (
+                  <div
+                    className="inline-flex flex-wrap items-center gap-1.5 rounded-xl px-2.5 py-1.5 border"
+                    style={{
+                      backgroundColor: 'var(--bg-surface)',
+                      borderColor: 'var(--border-subtle)',
+                    }}
+                  >
+                    <span className="font-bold" style={{ color: 'var(--text-secondary)' }}>
+                      &ldquo;{builderQ.shuffled[pickedIndices[selectedPickedPos]]}&rdquo;
+                    </span>
+                    <button
+                      type="button"
+                      disabled={selectedPickedPos <= 0}
+                      onClick={() => movePickedWord(selectedPickedPos, selectedPickedPos - 1)}
+                      className="inline-flex items-center gap-0.5 rounded-lg px-2 py-1 font-bold cursor-pointer disabled:opacity-35"
+                      style={{ backgroundColor: 'var(--bg-subtle)', color: 'var(--accent)' }}
+                      title="Geser ke kiri"
+                    >
+                      <ChevronLeft className="h-3.5 w-3.5" /> Kiri
+                    </button>
+                    <button
+                      type="button"
+                      disabled={selectedPickedPos >= pickedIndices.length - 1}
+                      onClick={() => movePickedWord(selectedPickedPos, selectedPickedPos + 1)}
+                      className="inline-flex items-center gap-0.5 rounded-lg px-2 py-1 font-bold cursor-pointer disabled:opacity-35"
+                      style={{ backgroundColor: 'var(--bg-subtle)', color: 'var(--accent)' }}
+                      title="Geser ke kanan"
+                    >
+                      Kanan <ChevronRight className="h-3.5 w-3.5" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => removePickedWord(selectedPickedPos)}
+                      className="inline-flex items-center gap-0.5 rounded-lg px-2 py-1 font-bold cursor-pointer"
+                      style={{ backgroundColor: 'rgba(225, 29, 72, 0.12)', color: 'var(--rose)' }}
+                      title="Hapus kata ini"
+                    >
+                      <X className="h-3.5 w-3.5" /> Hapus
+                    </button>
+                  </div>
+                ) : (
+                  <span className="text-[11px]" style={{ color: 'var(--text-muted)' }}>
+                    Geser kata ke kiri/kanan langsung (drag) atau ketuk kata untuk tombol Kiri/Kanan/Hapus.
+                  </span>
+                )}
+              </div>
             )}
           </div>
 
@@ -932,6 +1143,7 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
                   disabled={used || builderStatus === 'correct'}
                   onClick={() => {
                     setPickedIndices((prev) => [...prev, idx]);
+                    setSelectedPickedPos(null);
                     setBuilderStatus('playing');
                   }}
                   className="btn-3d btn-3d-surface px-3.5 py-2 text-sm disabled:opacity-25"
@@ -983,6 +1195,7 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
               type="button"
               onClick={() => {
                 setPickedIndices([]);
+                setSelectedPickedPos(null);
                 setBuilderStatus('playing');
               }}
               className="rounded-xl border px-3.5 py-2 text-xs font-semibold cursor-pointer"
@@ -1126,6 +1339,11 @@ export const SpeakingClubPage: React.FC<SpeakingClubPageProps> = ({
                       <Mic className="h-3.5 w-3.5" />
                       {srsMicActive ? 'Listening... Stop' : 'Speak Answer with Mic'}
                     </button>
+                    {srsMicError && (
+                      <p className="text-xs font-medium" style={{ color: 'var(--rose)' }}>
+                        {srsMicError}
+                      </p>
+                    )}
                     {srsMicEval && (
                       <div className="text-xs space-y-1">
                         <div className="font-bold" style={{ color: 'var(--accent)' }}>

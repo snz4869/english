@@ -18,6 +18,7 @@ import {
   Square,
   Users,
   Volume2,
+  X,
   Zap,
 } from 'lucide-react';
 import { HighlightText } from '../components/HighlightText';
@@ -26,7 +27,9 @@ import { useApp } from '../context/AppContext';
 import {
   estimateShadowPauseMs,
   evaluateSpokenLine,
+  formatSpeechError,
   isSpeechRecognitionSupported,
+  prefetchSpeech,
   speakText,
   startSpeechCheck,
   stopSpeaking,
@@ -99,12 +102,37 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
 
   // Per-line ELSA-style speech recognition check
   const [micLineIdx, setMicLineIdx] = useState<number | null>(null);
+  const [micListening, setMicListening] = useState(false);
   const [micTranscript, setMicTranscript] = useState('');
   const [micEval, setMicEval] = useState<SpeechEvaluation | null>(null);
-  const stopMicRef = useRef<(() => void) | null>(null);
+  const [micError, setMicError] = useState<string | null>(null);
+  const stopMicRef = useRef<((abort?: boolean) => void) | null>(null);
+  const micSessionRef = useRef(0);
 
   const playRunRef = useRef(0);
   const lineRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const toolbarRef = useRef<HTMLDivElement | null>(null);
+
+  const scrollLineIntoSafeView = (el: HTMLDivElement | null) => {
+    if (!el) return;
+    const headerBottom = document.querySelector('header')?.getBoundingClientRect().bottom ?? 64;
+    const toolbarHeight =
+      toolbarRef.current && getComputedStyle(toolbarRef.current).position === 'sticky'
+        ? toolbarRef.current.getBoundingClientRect().height
+        : 0;
+    const topOffset = headerBottom + toolbarHeight + 12;
+    const bottomLimit = window.innerWidth < 768 ? window.innerHeight - 68 : window.innerHeight - 16;
+    const visibleHeight = Math.max(120, bottomLimit - topOffset);
+    const rect = el.getBoundingClientRect();
+    const desiredTop =
+      rect.height >= visibleHeight
+        ? topOffset
+        : topOffset + (visibleHeight - rect.height) / 2;
+    window.scrollTo({
+      top: Math.max(0, window.scrollY + rect.top - desiredTop),
+      behavior: 'smooth',
+    });
+  };
 
   useEffect(() => {
     if (initialId) {
@@ -120,8 +148,10 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
   useEffect(() => {
     return () => {
       playRunRef.current += 1;
+      micSessionRef.current += 1;
       stopSpeaking();
-      stopMicRef.current?.();
+      stopMicRef.current?.(true);
+      stopMicRef.current = null;
     };
   }, [selectedId, subTab]);
 
@@ -192,6 +222,39 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
     [conversations, selectedId]
   );
 
+  // Pre-warm opening lines (Speaker A immediately, Speaker B staggered 350ms) so Turn 1->2 handoff has 0ms network gap.
+  useEffect(() => {
+    if (!activeConv || progress.preferences.ttsEngine !== 'neural') return;
+    const warmLine = (idx: number) => {
+      const line = activeConv.lines[idx];
+      if (!line) return;
+      const speaker =
+        activeConv.speakers.find((s) => s.id === line.speaker) ?? activeConv.speakers[0];
+      prefetchSpeech(line.en, {
+        rate: speed,
+        gender: speaker.voiceGender,
+        speaker: line.speaker,
+        voiceName:
+          line.speaker === 'A'
+            ? progress.preferences.voiceNameA || undefined
+            : progress.preferences.voiceNameB || undefined,
+        avoidVoiceName:
+          line.speaker === 'B' ? progress.preferences.voiceNameA || undefined : undefined,
+      });
+    };
+    warmLine(0);
+    const timer = window.setTimeout(() => warmLine(1), 350);
+    return () => window.clearTimeout(timer);
+  }, [
+    activeConv,
+    progress.preferences.ttsEngine,
+    speed,
+    progress.preferences.voiceNameA,
+    progress.preferences.voiceNameB,
+    progress.preferences.neuralVoiceA,
+    progress.preferences.neuralVoiceB,
+  ]);
+
   const stopPlayback = () => {
     playRunRef.current += 1;
     stopSpeaking();
@@ -227,7 +290,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
       window.requestAnimationFrame(tick);
     });
 
-  const speakSingleLine = async (
+  const getLineSpeakOpts = (
     conv: Conversation,
     lineIndex: number,
     customRate?: number
@@ -243,17 +306,41 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
         ? progress.preferences.voiceNameA || undefined
         : undefined;
 
-    await speakText(line.en, {
+    return {
       rate: customRate ?? speed,
       gender: speaker.voiceGender,
+      speaker: line.speaker,
       voiceName,
       avoidVoiceName,
+    };
+  };
+
+  const speakSingleLine = async (
+    conv: Conversation,
+    lineIndex: number,
+    customRate?: number,
+    prefetchIndices?: number[]
+  ) => {
+    const line = conv.lines[lineIndex];
+    const prefetchNext = (prefetchIndices ?? [])
+      .map((idx) =>
+        conv.lines[idx]
+          ? { text: conv.lines[idx].en, opts: getLineSpeakOpts(conv, idx, customRate) }
+          : null
+      )
+      .filter((x): x is NonNullable<typeof x> => x !== null);
+    await speakText(line.en, {
+      ...getLineSpeakOpts(conv, lineIndex, customRate),
+      prefetchNext: prefetchNext.length > 0 ? prefetchNext : undefined,
     });
   };
 
   const runSequence = async (mode: 'listen' | 'shadow' | 'roleplay') => {
     if (!activeConv) return;
     stopPlayback();
+    stopMicRef.current?.(true);
+    stopMicRef.current = null;
+    setMicListening(false);
     const runId = ++playRunRef.current;
     setPlayMode(mode);
 
@@ -261,11 +348,17 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
       if (playRunRef.current !== runId) return;
       const line = activeConv.lines[i];
       setActiveLineIdx(i);
-      lineRefs.current[i]?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      // Defer scroll one frame when playback just started so the compact sticky toolbar height is measured accurately.
+      window.requestAnimationFrame(() => scrollLineIntoSafeView(lineRefs.current[i]));
 
       const isUserRoleTurn = mode === 'roleplay' && line.speaker === roleplayUserSpeaker;
 
       if (isUserRoleTurn) {
+        // Prepare the partner's next reply in parallel while the user speaks.
+        const nextLine = activeConv.lines[i + 1];
+        if (nextLine && nextLine.speaker !== roleplayUserSpeaker) {
+          prefetchSpeech(nextLine.en, getLineSpeakOpts(activeConv, i + 1));
+        }
         setShadowState({ phase: 'repeating', progressPct: 0 });
         const gapMs = estimateShadowPauseMs(
           line.en,
@@ -278,7 +371,14 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
         if (!ok) return;
       } else {
         setShadowState({ phase: 'listening', progressPct: 0 });
-        await speakSingleLine(activeConv, i);
+        const prefetchIndices = [i + 1, i + 2].filter((idx) => {
+          const upcoming = activeConv.lines[idx];
+          return (
+            Boolean(upcoming) &&
+            !(mode === 'roleplay' && upcoming.speaker === roleplayUserSpeaker)
+          );
+        });
+        await speakSingleLine(activeConv, i, undefined, prefetchIndices);
         if (playRunRef.current !== runId) return;
 
         if (mode === 'shadow') {
@@ -292,7 +392,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
           );
           if (!ok) return;
         } else {
-          const ok = await waitWithProgress(450, runId, () => {});
+          const ok = await waitWithProgress(180, runId, () => {});
           if (!ok) return;
         }
       }
@@ -321,6 +421,18 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
     }
   };
 
+  const getQuickTurnOpts = (turn: QuickExchange['turns'][number]) => ({
+    rate: speed,
+    gender: (turn.speaker === 'A' ? 'female' : 'male') as 'female' | 'male',
+    speaker: turn.speaker,
+    voiceName:
+      turn.speaker === 'A'
+        ? progress.preferences.voiceNameA || undefined
+        : progress.preferences.voiceNameB || undefined,
+    avoidVoiceName:
+      turn.speaker === 'B' ? progress.preferences.voiceNameA || undefined : undefined,
+  });
+
   const playQuickOne = async (
     item: QuickExchange,
     runId: number,
@@ -330,23 +442,18 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
     for (let t = 0; t < item.turns.length; t++) {
       if (playRunRef.current !== runId) return false;
       const turn = item.turns[t];
+      const nextTurn = item.turns[t + 1];
       setActiveQuickTurn(t);
       await speakText(turn.en, {
-        rate: speed,
-        gender: turn.speaker === 'A' ? 'female' : 'male',
-        voiceName:
-          turn.speaker === 'A'
-            ? progress.preferences.voiceNameA || undefined
-            : progress.preferences.voiceNameB || undefined,
-        avoidVoiceName:
-          turn.speaker === 'B'
-            ? progress.preferences.voiceNameA || undefined
-            : undefined,
+        ...getQuickTurnOpts(turn),
+        prefetchNext: nextTurn
+          ? { text: nextTurn.en, opts: getQuickTurnOpts(nextTurn) }
+          : undefined,
       });
       if (playRunRef.current !== runId) return false;
       const pauseMs = shadow
         ? estimateShadowPauseMs(turn.en, speed, progress.preferences.shadowPauseMultiplier)
-        : 380;
+        : 150;
       const ok = await waitWithProgress(pauseMs, runId, () => {});
       if (!ok) return false;
     }
@@ -373,32 +480,59 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
     }
   };
 
-  const toggleLineMic = (idx: number, targetText: string) => {
-    if (micLineIdx === idx) {
-      stopMicRef.current?.();
-      stopMicRef.current = null;
-      setMicLineIdx(null);
-      return;
-    }
-    stopPlayback();
-    stopMicRef.current?.();
-    setMicLineIdx(idx);
+  const closeMic = () => {
+    micSessionRef.current += 1;
+    stopMicRef.current?.(true);
+    stopMicRef.current = null;
+    setMicLineIdx(null);
+    setMicListening(false);
     setMicTranscript('');
     setMicEval(null);
+    setMicError(null);
+  };
+
+  const toggleLineMic = (idx: number, targetText: string) => {
+    if (micLineIdx === idx && micListening) {
+      stopMicRef.current?.(false);
+      setMicListening(false);
+      return;
+    }
+
+    stopPlayback();
+    const sessionId = ++micSessionRef.current;
+    stopMicRef.current?.(true);
+    stopMicRef.current = null;
+
+    setMicLineIdx(idx);
+    setMicListening(true);
+    setMicTranscript('');
+    setMicEval(null);
+    setMicError(null);
 
     const stopFn = startSpeechCheck(
       (transcript) => {
+        if (micSessionRef.current !== sessionId) return;
+        setMicError(null);
         setMicTranscript(transcript);
         setMicEval(evaluateSpokenLine(targetText, transcript));
       },
       () => {
+        if (micSessionRef.current !== sessionId) return;
         stopMicRef.current = null;
+        setMicListening(false);
       },
-      () => {
-        setMicLineIdx(null);
+      (errCode) => {
+        if (micSessionRef.current !== sessionId) return;
+        setMicError(formatSpeechError(errCode));
+        setMicListening(false);
       }
     );
-    stopMicRef.current = stopFn;
+
+    if (stopFn) {
+      stopMicRef.current = stopFn;
+    } else {
+      setMicListening(false);
+    }
   };
 
   // Detailed Full Dialogue Studio View
@@ -416,6 +550,7 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
             type="button"
             onClick={() => {
               stopPlayback();
+              closeMic();
               setSelectedId(null);
               setRevealedLines({});
             }}
@@ -491,9 +626,14 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
           </div>
         </div>
 
-        {/* Sticky Practice Toolbar */}
-        <div className="surface-card rounded-2xl p-4 sticky top-16 z-20 space-y-3">
-          <div className="flex flex-wrap items-center justify-between gap-3">
+        {/* Sticky Practice Toolbar (compact on mobile while playing so active line is never covered) */}
+        <div
+          ref={toolbarRef}
+          className={`surface-card rounded-2xl p-3 sm:p-4 z-20 space-y-2.5 sm:space-y-3 ${
+            playMode !== 'idle' ? 'sticky top-16' : 'sm:sticky sm:top-16'
+          }`}
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
             <div className="flex flex-wrap items-center gap-2">
               {playMode === 'idle' ? (
                 <>
@@ -534,14 +674,18 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                 <button
                   type="button"
                   onClick={stopPlayback}
-                  className="btn-3d btn-3d-rose px-4 py-2 text-xs"
+                  className="btn-3d btn-3d-rose px-3.5 py-1.5 sm:px-4 sm:py-2 text-xs"
                 >
                   <Square className="h-3.5 w-3.5 fill-current" /> Stop ({playMode})
                 </button>
               )}
             </div>
 
-            <div className="flex flex-wrap items-center gap-2">
+            <div
+              className={`${
+                playMode !== 'idle' ? 'hidden sm:flex' : 'flex'
+              } flex-wrap items-center gap-2`}
+            >
               <div
                 className="inline-flex rounded-xl p-0.5 text-xs"
                 style={{ backgroundColor: 'var(--bg-subtle)' }}
@@ -732,13 +876,24 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                       <button
                         type="button"
                         onClick={() => toggleLineMic(idx, line.en)}
-                        className="p-1.5 rounded-lg cursor-pointer"
+                        className={`p-1.5 rounded-lg cursor-pointer ${
+                          micLineIdx === idx && micListening ? 'animate-pulse' : ''
+                        }`}
                         style={{
                           backgroundColor:
-                            micLineIdx === idx ? 'var(--rose)' : 'var(--bg-subtle)',
-                          color: micLineIdx === idx ? '#fff' : 'var(--text-secondary)',
+                            micLineIdx === idx && micListening
+                              ? 'var(--rose)'
+                              : 'var(--bg-subtle)',
+                          color:
+                            micLineIdx === idx && micListening
+                              ? '#fff'
+                              : 'var(--text-secondary)',
                         }}
-                        title="ELSA-style word-by-word speaking check"
+                        title={
+                          micLineIdx === idx && micListening
+                            ? 'Stop listening'
+                            : 'ELSA-style word-by-word speaking check'
+                        }
                       >
                         <Mic className="h-4 w-4" />
                       </button>
@@ -835,28 +990,82 @@ export const ConversationsPage: React.FC<ConversationsPageProps> = ({
                         border: '1px solid var(--border-subtle)',
                       }}
                     >
-                      <div className="flex items-center justify-between font-bold">
-                        <span style={{ color: 'var(--accent)' }}>
-                          {micTranscript
+                      <div className="flex flex-wrap items-center justify-between gap-2 font-bold">
+                        <span
+                          className="inline-flex items-center gap-1.5"
+                          style={{ color: micListening ? 'var(--rose)' : 'var(--accent)' }}
+                        >
+                          {micListening && (
+                            <span
+                              className="h-2 w-2 rounded-full animate-pulse"
+                              style={{ backgroundColor: 'var(--rose)' }}
+                            />
+                          )}
+                          {micListening
+                            ? micTranscript
+                              ? 'Listening... keep speaking or tap Stop'
+                              : 'Listening... speak the English line clearly!'
+                            : micEval
                             ? 'Word-by-Word Clarity Check:'
-                            : 'Listening... speak the English line clearly!'}
+                            : 'Mic stopped'}
                         </span>
-                        {micEval && (
-                          <span
-                            className="font-mono px-2 py-0.5 rounded-full text-white"
-                            style={{
-                              backgroundColor:
-                                micEval.score >= 80
-                                  ? '#059669'
-                                  : micEval.score >= 55
-                                  ? '#d97706'
-                                  : '#be123c',
-                            }}
-                          >
-                            {micEval.score}% clarity
-                          </span>
-                        )}
+
+                        <div className="flex items-center gap-1.5">
+                          {micEval && (
+                            <span
+                              className="font-mono px-2 py-0.5 rounded-full text-white"
+                              style={{
+                                backgroundColor:
+                                  micEval.score >= 80
+                                    ? '#059669'
+                                    : micEval.score >= 55
+                                    ? '#d97706'
+                                    : '#be123c',
+                              }}
+                            >
+                              {micEval.score}% clarity
+                            </span>
+                          )}
+                          {micListening ? (
+                            <button
+                              type="button"
+                              onClick={() => toggleLineMic(idx, line.en)}
+                              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[11px] font-semibold text-white cursor-pointer"
+                              style={{ backgroundColor: 'var(--rose)' }}
+                            >
+                              <Square className="h-2.5 w-2.5 fill-current" /> Stop
+                            </button>
+                          ) : (
+                            <>
+                              <button
+                                type="button"
+                                onClick={() => toggleLineMic(idx, line.en)}
+                                className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[11px] font-semibold cursor-pointer"
+                                style={{
+                                  backgroundColor: 'var(--bg-surface)',
+                                  color: 'var(--accent)',
+                                }}
+                              >
+                                <Mic className="h-3 w-3" /> Try Again
+                              </button>
+                              <button
+                                type="button"
+                                onClick={closeMic}
+                                className="p-0.5 rounded-md cursor-pointer hover:opacity-70"
+                                style={{ color: 'var(--text-muted)' }}
+                                title="Close feedback"
+                              >
+                                <X className="h-3.5 w-3.5" />
+                              </button>
+                            </>
+                          )}
+                        </div>
                       </div>
+                      {micError && (
+                        <p className="font-medium" style={{ color: 'var(--rose)' }}>
+                          {micError}
+                        </p>
+                      )}
                       {micEval && (
                         <div className="flex flex-wrap gap-1">
                           {micEval.words.map((w, wi) => (

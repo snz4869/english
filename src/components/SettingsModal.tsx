@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
-import { Check, Download, Palette, Upload, Volume2, X } from 'lucide-react';
+import { Check, Download, Palette, Sparkles, Upload, Volume2, X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
-import { speakText } from '../lib/speech';
+import { NEURAL_VOICES, speakText } from '../lib/speech';
 import { exportProgressFile } from '../lib/storage';
 import type { AppTheme, UserProgress } from '../types/content';
 
@@ -49,6 +49,7 @@ const THEME_OPTIONS: {
 
 export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) => {
   const { progress, voices, setTheme, updatePreferences, replaceProgress } = useApp();
+  const isNeural = progress.preferences.ttsEngine === 'neural';
   const fileRef = useRef<HTMLInputElement | null>(null);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
 
@@ -218,32 +219,105 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
           />
         </div>
 
+        {/* Narrator Engine */}
+        <div
+          className="rounded-2xl border-2 p-3.5 space-y-2"
+          style={{
+            backgroundColor: 'var(--bg-subtle)',
+            borderColor: 'var(--border-subtle)',
+          }}
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <div className="text-xs font-extrabold flex items-center gap-1.5">
+                <Sparkles className="h-3.5 w-3.5" style={{ color: 'var(--sky)' }} />
+                Narrator Voice Engine
+              </div>
+              <div className="text-[11px] mt-0.5" style={{ color: 'var(--text-muted)' }}>
+                Edge Neural streams natural studio voices instantly (auto-falls back to Browser offline).
+              </div>
+            </div>
+            <div
+              className="inline-flex rounded-xl p-0.5 text-xs"
+              style={{ backgroundColor: 'var(--bg-surface)' }}
+            >
+              {(
+                [
+                  ['neural', 'Edge Neural'],
+                  ['browser', 'Browser'],
+                ] as const
+              ).map(([key, label]) => (
+                <button
+                  key={key}
+                  type="button"
+                  onClick={() => updatePreferences({ ttsEngine: key })}
+                  className="px-2.5 py-1 rounded-lg font-bold cursor-pointer"
+                  style={{
+                    backgroundColor:
+                      progress.preferences.ttsEngine === key
+                        ? 'var(--sky)'
+                        : 'transparent',
+                    color:
+                      progress.preferences.ttsEngine === key
+                        ? '#fff'
+                        : 'var(--text-secondary)',
+                  }}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+
         {/* Voices */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div className="space-y-1.5">
             <label className="text-xs font-extrabold block">Speaker A Voice</label>
-            <select
-              value={progress.preferences.voiceNameA}
-              onChange={(e) => updatePreferences({ voiceNameA: e.target.value })}
-              className="w-full rounded-xl border-2 px-2.5 py-2 text-xs"
-              style={{
-                backgroundColor: 'var(--bg-subtle)',
-                borderColor: 'var(--border-subtle)',
-                color: 'var(--text-primary)',
-              }}
-            >
-              <option value="">Auto (Best Female/Natural)</option>
-              {voices.map((v) => (
-                <option key={v.voice.name} value={v.voice.name}>
-                  {v.voice.name} ({v.voice.lang})
-                </option>
-              ))}
-            </select>
+            {isNeural ? (
+              <select
+                value={progress.preferences.neuralVoiceA}
+                onChange={(e) => updatePreferences({ neuralVoiceA: e.target.value })}
+                className="w-full rounded-xl border-2 px-2.5 py-2 text-xs"
+                style={{
+                  backgroundColor: 'var(--bg-subtle)',
+                  borderColor: 'var(--border-subtle)',
+                  color: 'var(--text-primary)',
+                }}
+              >
+                {NEURAL_VOICES.map((v) => (
+                  <option key={v.id} value={v.id}>
+                    {v.label}
+                  </option>
+                ))}
+              </select>
+            ) : (
+              <select
+                value={progress.preferences.voiceNameA}
+                onChange={(e) => updatePreferences({ voiceNameA: e.target.value })}
+                className="w-full rounded-xl border-2 px-2.5 py-2 text-xs"
+                style={{
+                  backgroundColor: 'var(--bg-subtle)',
+                  borderColor: 'var(--border-subtle)',
+                  color: 'var(--text-primary)',
+                }}
+              >
+                <option value="">Auto (Best Female/Natural)</option>
+                {voices.map((v) => (
+                  <option key={v.voice.name} value={v.voice.name}>
+                    {v.voice.name} ({v.voice.lang})
+                  </option>
+                ))}
+              </select>
+            )}
             <button
               type="button"
               onClick={() =>
                 void speakText("Hey! How's your week going so far?", {
-                  voiceName: progress.preferences.voiceNameA || undefined,
+                  speaker: 'A',
+                  voiceName: isNeural
+                    ? progress.preferences.neuralVoiceA
+                    : progress.preferences.voiceNameA || undefined,
                   gender: 'female',
                   rate: progress.preferences.speechRate,
                 })
@@ -257,30 +331,54 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({ open, onClose }) =
 
           <div className="space-y-1.5">
             <label className="text-xs font-extrabold block">Speaker B Voice</label>
-            <select
-              value={progress.preferences.voiceNameB}
-              onChange={(e) => updatePreferences({ voiceNameB: e.target.value })}
-              className="w-full rounded-xl border-2 px-2.5 py-2 text-xs"
-              style={{
-                backgroundColor: 'var(--bg-subtle)',
-                borderColor: 'var(--border-subtle)',
-                color: 'var(--text-primary)',
-              }}
-            >
-              <option value="">Auto (Best Male/Distinct)</option>
-              {voices.map((v) => (
-                <option key={v.voice.name} value={v.voice.name}>
-                  {v.voice.name} ({v.voice.lang})
-                </option>
-              ))}
-            </select>
+            {isNeural ? (
+              <select
+                value={progress.preferences.neuralVoiceB}
+                onChange={(e) => updatePreferences({ neuralVoiceB: e.target.value })}
+                className="w-full rounded-xl border-2 px-2.5 py-2 text-xs"
+                style={{
+                  backgroundColor: 'var(--bg-subtle)',
+                  borderColor: 'var(--border-subtle)',
+                  color: 'var(--text-primary)',
+                }}
+              >
+                {NEURAL_VOICES.map((v) => (
+                  <option key={v.id} value={v.id}>
+                    {v.label}
+                  </option>
+                ))}
+              </select>
+            ) : (
+              <select
+                value={progress.preferences.voiceNameB}
+                onChange={(e) => updatePreferences({ voiceNameB: e.target.value })}
+                className="w-full rounded-xl border-2 px-2.5 py-2 text-xs"
+                style={{
+                  backgroundColor: 'var(--bg-subtle)',
+                  borderColor: 'var(--border-subtle)',
+                  color: 'var(--text-primary)',
+                }}
+              >
+                <option value="">Auto (Best Male/Distinct)</option>
+                {voices.map((v) => (
+                  <option key={v.voice.name} value={v.voice.name}>
+                    {v.voice.name} ({v.voice.lang})
+                  </option>
+                ))}
+              </select>
+            )}
             <button
               type="button"
               onClick={() =>
                 void speakText("Honestly, it's been pretty hectic, but I'm hanging in there!", {
-                  voiceName: progress.preferences.voiceNameB || undefined,
+                  speaker: 'B',
+                  voiceName: isNeural
+                    ? progress.preferences.neuralVoiceB
+                    : progress.preferences.voiceNameB || undefined,
                   gender: 'male',
-                  avoidVoiceName: progress.preferences.voiceNameA || undefined,
+                  avoidVoiceName: isNeural
+                    ? progress.preferences.neuralVoiceA
+                    : progress.preferences.voiceNameA || undefined,
                   rate: progress.preferences.speechRate,
                 })
               }

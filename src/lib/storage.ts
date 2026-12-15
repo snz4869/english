@@ -37,6 +37,9 @@ export function getDefaultProgress(): UserProgress {
       soundEffects: true,
       speechRate: 0.96,
       shadowPauseMultiplier: 1.15,
+      ttsEngine: 'neural',
+      neuralVoiceA: 'en-US-AriaNeural',
+      neuralVoiceB: 'en-US-GuyNeural',
       voiceNameA: '',
       voiceNameB: '',
       defaultDisplayMode: 'both',
@@ -65,6 +68,13 @@ export function loadProgress(): UserProgress {
         ...defaults.preferences,
         ...(parsed.preferences ?? {}),
         theme: normalizeTheme(parsed.preferences?.theme),
+        ttsEngine:
+          parsed.preferences?.ttsEngine === 'browser' ? 'browser' : 'neural',
+        neuralVoiceB:
+          parsed.preferences?.neuralVoiceB === 'en-US-AndrewMultilingualNeural' ||
+          parsed.preferences?.neuralVoiceB === 'en-US-BrianMultilingualNeural'
+            ? 'en-US-GuyNeural'
+            : parsed.preferences?.neuralVoiceB || defaults.preferences.neuralVoiceB,
       },
     };
 

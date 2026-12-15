@@ -1,7 +1,11 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { getTodayKey } from '../lib/dataLoader';
 import { playPop, playSuccessChime } from '../lib/sfx';
-import { getEnglishVoices, type RankedVoice } from '../lib/speech';
+import {
+  configureSpeechEngine,
+  getEnglishVoices,
+  type RankedVoice,
+} from '../lib/speech';
 import { applySrsReview, createSrsCard, type ReviewRating } from '../lib/srs';
 import { loadProgress, saveProgress } from '../lib/storage';
 import type { AppTheme, PhraseItem, SrsCard, UserProgress } from '../types/content';
@@ -61,6 +65,18 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', progress.preferences.theme);
   }, [progress.preferences.theme]);
+
+  useEffect(() => {
+    configureSpeechEngine({
+      engine: progress.preferences.ttsEngine,
+      neuralVoiceA: progress.preferences.neuralVoiceA,
+      neuralVoiceB: progress.preferences.neuralVoiceB,
+    });
+  }, [
+    progress.preferences.ttsEngine,
+    progress.preferences.neuralVoiceA,
+    progress.preferences.neuralVoiceB,
+  ]);
 
   useEffect(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;

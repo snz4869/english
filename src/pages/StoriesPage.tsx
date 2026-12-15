@@ -14,7 +14,7 @@ import {
 import { HighlightText } from '../components/HighlightText';
 import { VoiceRecorder } from '../components/VoiceRecorder';
 import { useApp } from '../context/AppContext';
-import { speakText, stopSpeaking } from '../lib/speech';
+import { prefetchSpeech, speakText, stopSpeaking } from '../lib/speech';
 import type { Level, Story } from '../types/content';
 
 interface StoriesPageProps {
@@ -41,6 +41,28 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
 
   const runRef = useRef(0);
   const segRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const toolbarRef = useRef<HTMLDivElement | null>(null);
+
+  const scrollSegIntoSafeView = (el: HTMLDivElement | null) => {
+    if (!el) return;
+    const headerBottom = document.querySelector('header')?.getBoundingClientRect().bottom ?? 64;
+    const toolbarHeight =
+      toolbarRef.current && getComputedStyle(toolbarRef.current).position === 'sticky'
+        ? toolbarRef.current.getBoundingClientRect().height
+        : 0;
+    const topOffset = headerBottom + toolbarHeight + 12;
+    const bottomLimit = window.innerWidth < 768 ? window.innerHeight - 68 : window.innerHeight - 16;
+    const visibleHeight = Math.max(120, bottomLimit - topOffset);
+    const rect = el.getBoundingClientRect();
+    const desiredTop =
+      rect.height >= visibleHeight
+        ? topOffset
+        : topOffset + (visibleHeight - rect.height) / 2;
+    window.scrollTo({
+      top: Math.max(0, window.scrollY + rect.top - desiredTop),
+      behavior: 'smooth',
+    });
+  };
 
   useEffect(() => {
     if (initialId) setSelectedId(initialId);
@@ -78,6 +100,24 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
     [stories, selectedId]
   );
 
+  // Pre-warm the opening paragraph when a story opens so clicking Play is instant.
+  useEffect(() => {
+    if (!activeStory || progress.preferences.ttsEngine !== 'neural') return;
+    const firstSeg = activeStory.segments[0];
+    if (!firstSeg) return;
+    prefetchSpeech(firstSeg.en, {
+      rate: speed,
+      speaker: 'A',
+      voiceName: progress.preferences.voiceNameA || undefined,
+    });
+  }, [
+    activeStory,
+    progress.preferences.ttsEngine,
+    speed,
+    progress.preferences.voiceNameA,
+    progress.preferences.neuralVoiceA,
+  ]);
+
   const stopReading = () => {
     runRef.current += 1;
     stopSpeaking();
@@ -92,11 +132,20 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
     for (let i = startIdx; i < activeStory.segments.length; i++) {
       if (runRef.current !== runId) return;
       setReadingIdx(i);
-      segRefs.current[i]?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      await speakText(activeStory.segments[i].en, {
+      window.requestAnimationFrame(() => scrollSegIntoSafeView(segRefs.current[i]));
+      const baseOpts = {
         rate: speed,
+        speaker: 'A' as const,
         voiceName: progress.preferences.voiceNameA || undefined,
+      };
+      const prefetchNext = [activeStory.segments[i + 1], activeStory.segments[i + 2]]
+        .filter((s): s is NonNullable<typeof s> => Boolean(s))
+        .map((s) => ({ text: s.en, opts: baseOpts }));
+      const ok = await speakText(activeStory.segments[i].en, {
+        ...baseOpts,
+        prefetchNext: prefetchNext.length > 0 ? prefetchNext : undefined,
       });
+      if (!ok || runRef.current !== runId) return;
     }
 
     if (runRef.current === runId) {
@@ -170,7 +219,12 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
         </article>
 
         {/* Reader Controls */}
-        <div className="surface-card rounded-2xl p-3.5 sticky top-16 z-20 flex flex-wrap items-center justify-between gap-3">
+        <div
+          ref={toolbarRef}
+          className={`surface-card rounded-2xl p-3 sm:p-3.5 z-20 flex flex-wrap items-center justify-between gap-2.5 sm:gap-3 ${
+            readingIdx !== null ? 'sticky top-16' : 'sm:sticky sm:top-16'
+          }`}
+        >
           <div className="flex items-center gap-2">
             {readingIdx === null ? (
               <button
@@ -211,7 +265,11 @@ export const StoriesPage: React.FC<StoriesPageProps> = ({ stories, initialId }) 
             </div>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div
+            className={`${
+              readingIdx !== null ? 'hidden sm:flex' : 'flex'
+            } items-center gap-2`}
+          >
             <div
               className="inline-flex rounded-xl p-0.5 text-xs"
               style={{ backgroundColor: 'var(--bg-subtle)' }}
